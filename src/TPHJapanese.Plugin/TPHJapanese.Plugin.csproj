@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- The game runs on Unity 2021.3 Mono (.NET 4.x profile, no netstandard facade). -->
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>TPHJapanese</AssemblyName>
+    <RootNamespace>TPHJapanese</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <Version>$(PatchVersion)</Version>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Values of Directory.Build.props that the plugin needs as constants. -->
+  <Target Name="WriteBuildInfo" BeforeTargets="CoreCompile" Inputs="$(MSBuildAllProjects)" Outputs="$(IntermediateOutputPath)BuildInfo.cs">
+    <WriteLinesToFile File="$(IntermediateOutputPath)BuildInfo.cs" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="namespace TPHJapanese { internal static class BuildInfo { public const string Version = &quot;$(PatchVersion)&quot;, FontSha256 = &quot;$(FontSha256)&quot;%3B } }" />
+  </Target>
+  <ItemGroup>
+    <Compile Include="$(IntermediateOutputPath)BuildInfo.cs" Visible="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx" Private="false">
+      <HintPath>$(BepInExDir)\BepInEx\core\BepInEx.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony" Private="false">
+      <HintPath>$(BepInExDir)\BepInEx\core\0Harmony.dll</HintPath>
+    </Reference>
+
+    <!-- Game assemblies (referenced from the local installation, never committed). -->
+    <Reference Include="Assembly-CSharp" Private="false">
+      <HintPath>$(TPHManagedDir)\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass" Private="false">
+      <HintPath>$(TPHManagedDir)\Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro" Private="false">
+      <HintPath>$(TPHManagedDir)\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine" Private="false">
+      <HintPath>$(TPHManagedDir)\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" Private="false">
+      <HintPath>$(TPHManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule" Private="false">
+      <HintPath>$(TPHManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule" Private="false">
+      <HintPath>$(TPHManagedDir)\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI" Private="false">
+      <HintPath>$(TPHManagedDir)\UnityEngine.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

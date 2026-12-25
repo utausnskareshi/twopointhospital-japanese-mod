@@ -1,0 +1,230 @@
+{
+ "Frontend/AmazonPromo_Description": {
+  "src": "0083d47381",
+  "ja": "「設定」メニューでアカウントを連携すると、お気に入りのゲーム向けのコンテンツを受け取れます。対象のコンテンツは今後も続々と増えていきます。"
+ },
+ "Frontend/AmazonPromo_Name": {
+  "src": "d0184d3f3e",
+  "ja": "Amazonプライム特典アイテム"
+ },
+ "Frontend/CampusPromo_Name": {
+  "src": "e6c0393833",
+  "ja": "『ツーポイントキャンパス』予約受付中"
+ },
+ "Frontend/Christmas_Items_2019_Description": {
+  "src": "5a3a1009d0",
+  "ja": "寒い季節の到来を祝して、皆さん全員に（そう、あなたにもですよ）冬らしい新アイテムをプレゼントします。アイテムの「特別」フィルターから見つけられます。"
+ },
+ "Frontend/Christmas_Items_2019_Name": {
+  "src": "58f2b3252f",
+  "ja": "ごきげんな冬の贈り物"
+ },
+ "Frontend/ContinueButton": {
+  "src": "a0bfb8e59e",
+  "ja": "続きから"
+ },
+ "Frontend/DidYouKnow_Name": {
+  "src": "9f411a112d",
+  "ja": "アルバート・クランクのヒント"
+ },
+ "Frontend/Exhibition_Pack_Description": {
+  "src": "2656ed7973",
+  "ja": "腕のない像、ロケットブタ、ぐにゃぐにゃ時計といったアイテムで、次の病院に美術館ならではのひんやりとした気品を添えましょう！"
+ },
+ "Frontend/Exhibition_Pack_Name": {
+  "src": "86ed7645f5",
+  "ja": "展覧会アイテムパック"
+ },
+ "Frontend/FancyDress_Free_Description": {
+  "src": "cd4ef2d17c",
+  "ja": "ここをクリックして仮装パックをチェックし、無料のスタッフカスタマイズ「死にかけトレンド」を受け取りましょう。"
+ },
+ "Frontend/FancyDress_Free_Name": {
+  "src": "5259a92b77",
+  "ja": "仮装パックの無料特典"
+ },
+ "Frontend/FancyDress_Pack_Description": {
+  "src": "e28ad41b45",
+  "ja": "普段着なんて脱ぎ捨てて、代わりに…何か別のものを着ちゃいましょう！ペンギンスーツ、死にかけトレンド、ローマン・スキャンダルといった衣装やアイテムで、病院をドレスアップしましょう！"
+ },
+ "Frontend/FancyDress_Pack_Name": {
+  "src": "b313bc2c7f",
+  "ja": "仮装パック"
+ },
+ "Frontend/FeaturedWorkshopItem_Description": {
+  "src": "f4d1cbb270",
+  "ja": "毎度のことですが、最新の注目アイテムがこれまでで一番のお気に入りです。自分だけのアイテムをデザインしてワークショップで共有すれば、いつの日か、あなたの作品が紹介されるかもしれません。"
+ },
+ "Frontend/FeaturedWorkshopItem_Name": {
+  "src": "8a8b2c7b93",
+  "ja": "注目のワークショップアイテム"
+ },
+ "Frontend/HospitalPass_Items_Name": {
+  "src": "885b2b4cde",
+  "ja": "ホスピタルパス"
+ },
+ "Frontend/HospitalPass_Items_Season_1_Description": {
+  "src": "b2bd5a1c07",
+  "ja": "スーパーバグのグローバルプロジェクト最初の3回分のアイテムが、すべて楽しめます。さらに黄金のトイレセットで、トイレを飾り付けましょう（そういう意味ではありません）。"
+ },
+ "Frontend/HospitalPass_Items_Season_1_Name": {
+  "src": "3cc78db731",
+  "ja": "スーパーバグアイテム：シーズン1"
+ },
+ "Frontend/HospitalPass_Items_Season_1_SignUp": {
+  "src": "3a8bef96a8",
+  "ja": "ホスピタルパスに登録すると、『ツーポイントホスピタル』の最新ニュースに加えて、黄金のトイレセットと、スーパーバグのグローバルプロジェクト最初の3回分のアイテムがすべて受け取れます。"
+ },
+ "Frontend/JingleJame_Description": {
+  "src": "5f12d031a3",
+  "ja": "Yogscastのジングルジャム2019に参加できることを誇りに思います。ここをクリックして詳細をチェックし、素晴らしい活動を支援しましょう（収益の100%がチャリティーに寄付されます）。たくさんのゲームやお楽しみに加えて、当社のスタッフカスタマイズ「ジングルパジャマ」も手に入ります。"
+ },
+ "Frontend/JingleJame_Name": {
+  "src": "f6ad6e62c0",
+  "ja": "ジングルジャム"
+ },
+ "Frontend/Lunar2021_Items_Description": {
+  "src": "a5475ae37f",
+  "ja": "旧正月を祝うアイテムで、うし年を迎えましょう。"
+ },
+ "Frontend/Lunar2021_Items_Name": {
+  "src": "e01436b223",
+  "ja": "うし年"
+ },
+ "Frontend/Lunar_Items_Description": {
+  "src": "10fa4aa73d",
+  "ja": "旧正月のアイテムで、ねずみ年を迎えましょう。アイテムは1週間かけて順次配信されるので、ときどきアイテムの「特別」フィルターをのぞいて、新着をチェックしてくださいね。"
+ },
+ "Frontend/Lunar_Items_Name": {
+  "src": "42c1138c6e",
+  "ja": "ねずみ年"
+ },
+ "Frontend/Music_Description": {
+  "src": "ccd7d7f64a",
+  "ja": "音楽の設定を自由にカスタマイズできるようになりました。曲ごとのオン／オフ切り替えはもちろん、自分の音楽をアップロードして共有することもでき、すべて「設定」メニューの「サウンド」から行えます。"
+ },
+ "Frontend/Music_Name": {
+  "src": "d987fa5b74",
+  "ja": "ラジオのカスタマイズ"
+ },
+ "Frontend/NewCareerButton": {
+  "src": "ec3f082667",
+  "ja": "新しいゲームを始める"
+ },
+ "Frontend/QuitButton": {
+  "src": "0d82790b06",
+  "ja": "終了"
+ },
+ "Frontend/Remix_Description": {
+  "src": "71c9cec818",
+  "ja": "バングルが開発中の病院シミュレーションソフトの試作版で、手ごわい仮想シナリオを「プレイ」しましょう。この「Rendered Environments of Medical Intrigue（医療の謎を描き出す仮想環境）X」は病院管理者の訓練に使われる予定ですが、その前に誰か（そう、あなたです）にテストしてもらう必要があるのです。"
+ },
+ "Frontend/Remix_Name": {
+  "src": "965c8df4d0",
+  "ja": "="
+ },
+ "Frontend/Remix_NewToRemix_Name": {
+  "src": "efdbb2526e",
+  "ja": "R.E.M.I. Xに新登場"
+ },
+ "Frontend/Remix_World2_Description": {
+  "src": "0e878d430f",
+  "ja": "\nR.E.M.I. Xに、ミットン大学、タンブル、フレミントンの別バージョンが登場しました。それぞれの病院で1つ星評価を獲得した病院管理者が遊べます。"
+ },
+ "Frontend/Retro_Pack_Description": {
+  "src": "d86def64d9",
+  "ja": "ジュークボックス、ピンボールマシン、催眠ポールといった過去の遺物で、ちょっと前の栄光の日々をもう一度！"
+ },
+ "Frontend/Retro_Pack_Name": {
+  "src": "63a8f2c519",
+  "ja": "レトロアイテムパック"
+ },
+ "Frontend/RoomTemplates_Description": {
+  "src": "2cf0fcb04a",
+  "ja": "新機能「部屋テンプレート」を使えば、お気に入りのレイアウトを保存して、どこへでも持っていけます！"
+ },
+ "Frontend/RoomTemplates_Name": {
+  "src": "9c611939d3",
+  "ja": "部屋テンプレート"
+ },
+ "Frontend/SEGA60th_Description": {
+  "src": "816413d2c7",
+  "ja": "『アウトラン』や『ペリスコープ』といったアーケードの名作で、セガの60周年をお祝いしましょう。"
+ },
+ "Frontend/SEGA60th_Name": {
+  "src": "e2dc9527f1",
+  "ja": "セガ60周年"
+ },
+ "Frontend/SaveSlotsButton": {
+  "src": "7de31335a8",
+  "ja": "セーブスロット"
+ },
+ "Frontend/SettingsButton": {
+  "src": "f4f70727dc",
+  "ja": "設定"
+ },
+ "Frontend/Sonic30th_Pack_Description": {
+  "src": "0d6a7f40c4",
+  "ja": "新しいアイテムやスタッフカスタマイズで、『ソニック・ザ・ヘッジホッグ』の30周年をお祝いしましょう！"
+ },
+ "Frontend/Sonic30th_Pack_Name": {
+  "src": "19c9cce1e2",
+  "ja": "ソニック30周年"
+ },
+ "Frontend/SummerFree_Items_2020_Description": {
+  "src": "b0c9321bc2",
+  "ja": "夏の訪れを祝して、肉々しさ満点のアイテムセットを追加しました。アイテムの「特別」フィルターから見つけられます。"
+ },
+ "Frontend/SummerFree_Items_2020_Name": {
+  "src": "0af8617d53",
+  "ja": "BBQシーズン"
+ },
+ "Frontend/SummerFree_Items_2021_Description": {
+  "src": "a3b34e39e1",
+  "ja": "夏の訪れを祝して、緑あふれる美しいボタニカルなアイテムを追加しました。アイテムの「特別」フィルターから見つけられます。"
+ },
+ "Frontend/SummerFree_Items_2021_Name": {
+  "src": "69ee84c70b",
+  "ja": "花ざかりプランツ"
+ },
+ "Frontend/Superbug_Beta_Name": {
+  "src": "4bd2083a50",
+  "ja": "スーパーバグ・ベータ版"
+ },
+ "Frontend/Superbug_Betal_Description": {
+  "src": "ebe85e5595",
+  "ja": "スーパーバグ・イニシアチブのオープンベータが始まりました。友達や医療コミュニティ全体と協力して報酬を見つけ出し、ツーポイント郡のテクノロジーをアップデートしましょう。"
+ },
+ "Frontend/Superbug_General_Description": {
+  "src": "4163337181",
+  "ja": "友達や医療コミュニティ全体と協力して最先端の研究に取り組み、ここでしか手に入らないゲーム内報酬を見つけましょう。まずはスーパーバグ・ネットワークへどうぞ。"
+ },
+ "Frontend/Superbug_General_Name": {
+  "src": "2fabea68cb",
+  "ja": "スーパーバグ・イニシアチブ"
+ },
+ "Frontend/Superbug_Global_Description": {
+  "src": "d42519ce33",
+  "ja": "現在、スーパーバグのグローバルプロジェクトが進行中です。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう！"
+ },
+ "Frontend/Superbug_Global_Name": {
+  "src": "10970c5724",
+  "ja": "スーパーバグ：グローバルプロジェクト開催中！"
+ },
+ "Frontend/Superbug_Jasmine_Music_Description": {
+  "src": "30640c1bc2",
+  "ja": "スーパーバグ・イニシアチブとのコラボを記念して、ジャスミン・オデッセイが自身のヒットシングル2曲を、お近くのゲームにお届けします。『Nice Smelling Face』と『Fish Whispers』は、「設定」メニューの「サウンド」で曲リストを編集すると、どちらも有効にできます。"
+ },
+ "Frontend/Superbug_Jasmine_Music_Name": {
+  "src": "c704661581",
+  "ja": "ジャスミン・オデッセイを聴こう"
+ },
+ "Frontend/Superbug_Jasmine_Project_Description": {
+  "src": "19196baa52",
+  "ja": "ジャスミン・オデッセイがスーパーバグ・イニシアチブとコラボして、清潔さに負けないくらい、いい香りのする手指消毒液を開発中です。スーパーバグ・ネットワークで彼女に協力して、思わず鼻高々になる報酬を手に入れましょう。"
+ },
+ "Frontend/Superbug_Jasmine_Project_Name": {
+  "src": "80e5e36578",
+  "ja": "いい香りの消毒液？"
+ }
+}

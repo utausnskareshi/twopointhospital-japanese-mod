@@ -1,0 +1,222 @@
+{
+ "Online/CompleteAdvisorMessage_CS": {
+  "src": "9b851e05ea",
+  "ja": "{0}をスコア{1}で完了しました。順位は{2}です。\n獲得した報酬：{3}"
+ },
+ "Online/Completed_CS": {
+  "src": "8f7afecbc8",
+  "ja": "完了"
+ },
+ "Online/DayCountdown_CS": {
+  "src": "e9b6ed94e4",
+  "ja": "{0} / {1}日[i2p_One]{0} / {1}日"
+ },
+ "Online/EventLog_ChallengeStatus_CS": {
+  "src": "19f19f11f6",
+  "ja": "チャレンジを完了しました"
+ },
+ "Online/EventLog_CuredPatientIneffective_CS": {
+  "src": "dfa9fee880",
+  "ja": "患者の治療に失敗しました"
+ },
+ "Online/EventLog_CuredPatientIneffective_Specific_CS": {
+  "src": "9df6a9505f",
+  "ja": "<b>{0}</b>の患者の治療に失敗しました"
+ },
+ "Online/EventLog_CuredPatient_CS": {
+  "src": "e5acf8e0e9",
+  "ja": "患者を完治させました"
+ },
+ "Online/EventLog_CuredPatient_Specific_CS": {
+  "src": "2f1dc82faf",
+  "ja": "<b>{0}</b>の患者を完治させました"
+ },
+ "Online/EventLog_Day_CS": {
+  "src": "f07451cc37",
+  "ja": "{0}日目："
+ },
+ "Online/EventLog_LoanTaken_CS": {
+  "src": "e2c0fde186",
+  "ja": "融資を受けました"
+ },
+ "Online/EventLog_LoanTaken_Specific_CS": {
+  "src": "a30af2f0d9",
+  "ja": "<b>{0}</b>の融資を受けました"
+ },
+ "Online/EventLog_NoEvent_CS": {
+  "src": "98213acf01",
+  "ja": "まだイベントの記録は<nobr>ありません…</nobr>"
+ },
+ "Online/EventLog_PatientDiagnosed_CS": {
+  "src": "ad07385d33",
+  "ja": "患者を診断しました"
+ },
+ "Online/EventLog_PatientDiagnosed_Specific_CS": {
+  "src": "a86cf2a782",
+  "ja": "患者を<b>{0}</b>と診断しました"
+ },
+ "Online/EventLog_PatientDied_CS": {
+  "src": "481afdea4e",
+  "ja": "患者を死なせました"
+ },
+ "Online/EventLog_PatientRageQuit_CS": {
+  "src": "9623cdabfd",
+  "ja": "患者がキレて帰宅しました"
+ },
+ "Online/EventLog_PatientSentHome_CS": {
+  "src": "394df45075",
+  "ja": "患者を帰宅させました"
+ },
+ "Online/EventLog_PlotBought_CS": {
+  "src": "13fe683e7a",
+  "ja": "新しい区画を購入しました"
+ },
+ "Online/EventLog_RoomBuilt_CS": {
+  "src": "1fd8fd2cb3",
+  "ja": "新しい部屋を建設しました"
+ },
+ "Online/EventLog_RoomBuilt_Specific_CS": {
+  "src": "8449da3cda",
+  "ja": "<b>{0}</b>を建設しました"
+ },
+ "Online/EventLog_StaffFired_CS": {
+  "src": "fd2858142c",
+  "ja": "スタッフを解雇しました"
+ },
+ "Online/EventLog_StaffFired_Specific_CS": {
+  "src": "88443ba43f",
+  "ja": "<b>{0}</b>を解雇しました"
+ },
+ "Online/EventLog_StaffHired_CS": {
+  "src": "7243f0e8a2",
+  "ja": "新しいスタッフを雇いました"
+ },
+ "Online/EventLog_StaffHired_Specific_CS": {
+  "src": "813a38ff09",
+  "ja": "<b>{0}</b>を雇いました"
+ },
+ "Online/EventLog_StaffPromoted_CS": {
+  "src": "976053132b",
+  "ja": "スタッフを昇進させました"
+ },
+ "Online/EventLog_StaffPromoted_Specific_CS": {
+  "src": "f8104dcb2b",
+  "ja": "<b>{0}</b>を昇進させました"
+ },
+ "Online/OnlineChallenges": {
+  "src": "5daba90e29",
+  "ja": "オンラインチャレンジ"
+ },
+ "Online/OnlineFriendChallengedAndBeat_CS": {
+  "src": "8f455ecfc7",
+  "ja": "<b>{[FRIEND_NAME]}</b>があなたに勝負を挑み、あなたのスコアを上回りました"
+ },
+ "Online/OnlineFriendChallengedAndDidntBeat_CS": {
+  "src": "2d2f52bf78",
+  "ja": "<b>{[FRIEND_NAME]}</b>があなたに勝負を挑みましたが、あなたのスコアには届きませんでした"
+ },
+ "Online/OnlineFriendChallengedYou_CS": {
+  "src": "f8a43047ab",
+  "ja": "<b>{[FRIEND_NAME]}</b>があなたに勝負を挑んできました"
+ },
+ "Online/OnlineFriendDrewWithYourScore_CS": {
+  "src": "25cfd4e563",
+  "ja": "<b>{[FRIEND_NAME]}</b>があなたに勝負を挑み、同点になりました"
+ },
+ "Online/OnlineFriendFinishedTheChallenged_CS": {
+  "src": "20bef82d9e",
+  "ja": "<b>{[FRIEND_NAME]}</b>がチャレンジを完了しました"
+ },
+ "Online/OnlineFriendStartedTheChallenged_CS": {
+  "src": "16ef0bc7a6",
+  "ja": "<b>{[FRIEND_NAME]}</b>がチャレンジを開始しました"
+ },
+ "Online/OrdinalNumber_Eigth_Big_CS": {
+  "src": "323635b6cd",
+  "ja": "<size=350%>8</size>位"
+ },
+ "Online/OrdinalNumber_Eigth_CS": {
+  "src": "fa8460fefa",
+  "ja": "8位"
+ },
+ "Online/OrdinalNumber_Fifth_Big_CS": {
+  "src": "8b5ef13b58",
+  "ja": "<size=350%>5</size>位"
+ },
+ "Online/OrdinalNumber_Fifth_CS": {
+  "src": "ceb7e32c2c",
+  "ja": "5位"
+ },
+ "Online/OrdinalNumber_First_Big_CS": {
+  "src": "323481d418",
+  "ja": "<size=350%>1</size>位"
+ },
+ "Online/OrdinalNumber_First_CS": {
+  "src": "ec31383cc7",
+  "ja": "1位"
+ },
+ "Online/OrdinalNumber_Fourth_Big_CS": {
+  "src": "30f55bee55",
+  "ja": "<size=350%>4</size>位"
+ },
+ "Online/OrdinalNumber_Fourth_CS": {
+  "src": "534810343c",
+  "ja": "4位"
+ },
+ "Online/OrdinalNumber_Second_Big_CS": {
+  "src": "60566c4292",
+  "ja": "<size=350%>2</size>位"
+ },
+ "Online/OrdinalNumber_Second_CS": {
+  "src": "9d5f1209e8",
+  "ja": "2位"
+ },
+ "Online/OrdinalNumber_Seventh_Big_CS": {
+  "src": "f4589aa4b9",
+  "ja": "<size=350%>7</size>位"
+ },
+ "Online/OrdinalNumber_Seventh_CS": {
+  "src": "727c6a8ffc",
+  "ja": "7位"
+ },
+ "Online/OrdinalNumber_Sixth_Big_CS": {
+  "src": "a6590ef67b",
+  "ja": "<size=350%>6</size>位"
+ },
+ "Online/OrdinalNumber_Sixth_CS": {
+  "src": "80a0000568",
+  "ja": "6位"
+ },
+ "Online/OrdinalNumber_Third_Big_CS": {
+  "src": "d04503efc5",
+  "ja": "<size=350%>3</size>位"
+ },
+ "Online/OrdinalNumber_Third_CS": {
+  "src": "b7b655045b",
+  "ja": "3位"
+ },
+ "Online/ScreenshotTooltip_CS": {
+  "src": "fe5d4d3f50",
+  "ja": "ライバルにスクリーンショットを送信\n<size=80%>残り枚数：{0}</size>"
+ },
+ "Online/Status_OfflineReason_CantFindSteam_CS": {
+  "src": "b65b24d718",
+  "ja": "オンラインサービスが見つかりません…\n"
+ },
+ "Online/Status_OfflineReason_NoNetwork_CS": {
+  "src": "e129fdaab5",
+  "ja": "ネットワークに接続されていません…"
+ },
+ "Online/Status_Offline_CS": {
+  "src": "7ed929f45b",
+  "ja": "オフライン"
+ },
+ "Online/Status_Online_CS": {
+  "src": "86d1debf3f",
+  "ja": "オンライン"
+ },
+ "Online/ZoomTooltip": {
+  "src": "9af8182e9e",
+  "ja": "ズーム切り替え"
+ }
+}

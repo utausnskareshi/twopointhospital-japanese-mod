@@ -1,0 +1,362 @@
+{
+ "DJ/Game Intro/Line_1": {
+  "src": "66cbfaeb27",
+  "ja": "ツーポイント郡に、また素晴らしい一日がやってきました。今朝ロワー・ブロックスにお出かけの方は、メリーダング農場で「ブタさんハグハグデー」が開催されることをお忘れなく―"
+ },
+ "DJ/Game Intro/Line_2": {
+  "src": "8f9091fbd2",
+  "ja": "―というわけで、人類という種はもうおしまいなんです。さて、ポインティ山脈には新雪が積もりました。医療キャンパスの研究者たちにとっては、あまりうれしくないニュースですね。研究室の機材がまた凍りついてしまったそうで―"
+ },
+ "DJ/Game Intro/Line_3": {
+  "src": "ffe51b2bde",
+  "ja": "―メルト・ダウンズで働いていないだけ、まだ運がいいと思うべきかもしれませんね。あちらでは、ちょっとした産業事故のせいで、地元の気温が観測史上最高を記録していますから―"
+ },
+ "DJ/Game Intro/Line_4": {
+  "src": "b6e65da20b",
+  "ja": "―スウェッティー・パームズで今年5回目の地震が観測されました。信じられます？揺れははるばるグロックル・ベイ動物園でも感じられたそうですが、動物たちはいたって元気だそうです―"
+ },
+ "DJ/Game Intro/Line_5": {
+  "src": "85aed68bff",
+  "ja": "―クロカンブッシュ株式市場では、ライバル各社との激しい競争をものともせず、大企業ジャンボが依然として首位を走っています。まあ、なにしろ社訓が「敵は残らずたたき潰せ」ですからね―"
+ },
+ "DJ/Game Intro/Line_6": {
+  "src": "f943bc434b",
+  "ja": "―さて、ホグスポートに目を向けてみましょう。たった今入った情報によりますと、我らが敬愛する安全衛生査察官、ヘンリー・ジョブズワース氏が、新しい病院の開業を認可したとのこと。その行く末を興味深く見守っていきましょう…郡の最新ニュースは、ツーポイントラジオでお聞き逃しなく。"
+ },
+ "DJ/SongArtists/BlueberryLonghorn": {
+  "src": "cc363a905e",
+  "ja": "="
+ },
+ "DJ/SongArtists/BookSmell": {
+  "src": "0dc3e4ba47",
+  "ja": "="
+ },
+ "DJ/SongArtists/BoysOnKrill": {
+  "src": "9907b4b670",
+  "ja": "="
+ },
+ "DJ/SongArtists/ChickenButter": {
+  "src": "249f9f5219",
+  "ja": "="
+ },
+ "DJ/SongArtists/CreditSequins": {
+  "src": "244ad8f721",
+  "ja": "="
+ },
+ "DJ/SongArtists/CuticleKarate": {
+  "src": "76e094445a",
+  "ja": "="
+ },
+ "DJ/SongArtists/EasilyEasely": {
+  "src": "ba6cc74b5b",
+  "ja": "="
+ },
+ "DJ/SongArtists/EggAndTerracottaSoldiers": {
+  "src": "ea2fc31cb3",
+  "ja": "="
+ },
+ "DJ/SongArtists/FlemingtonLa": {
+  "src": "21af52503c",
+  "ja": "="
+ },
+ "DJ/SongArtists/FourManTent": {
+  "src": "fbc0c59fc6",
+  "ja": "="
+ },
+ "DJ/SongArtists/GibbonMoon": {
+  "src": "828a333180",
+  "ja": "="
+ },
+ "DJ/SongArtists/HavingItLarge": {
+  "src": "a62c9b61a4",
+  "ja": "="
+ },
+ "DJ/SongArtists/JULIA": {
+  "src": "f3ebce401d",
+  "ja": "="
+ },
+ "DJ/SongArtists/JamThenScream": {
+  "src": "5addbad641",
+  "ja": "="
+ },
+ "DJ/SongArtists/JasmineOdyssey": {
+  "src": "8548ac5a52",
+  "ja": "="
+ },
+ "DJ/SongArtists/JorgeAndTheDeuce": {
+  "src": "b0a50c9638",
+  "ja": "="
+ },
+ "DJ/SongArtists/LindySue": {
+  "src": "7ea89f17f4",
+  "ja": "="
+ },
+ "DJ/SongArtists/NotMyCousin": {
+  "src": "04bd22cbf5",
+  "ja": "="
+ },
+ "DJ/SongArtists/OneThatSwingsAway": {
+  "src": "f1cbb9dd35",
+  "ja": "="
+ },
+ "DJ/SongArtists/PiñaCollider": {
+  "src": "e9a3404a4f",
+  "ja": "="
+ },
+ "DJ/SongArtists/PostalCeviche": {
+  "src": "2e1380d590",
+  "ja": "="
+ },
+ "DJ/SongArtists/ProjectVineyard": {
+  "src": "cceada44a6",
+  "ja": "="
+ },
+ "DJ/SongArtists/PuffinPot": {
+  "src": "78a1db09d5",
+  "ja": "="
+ },
+ "DJ/SongArtists/RightFootLeft": {
+  "src": "553192082d",
+  "ja": "="
+ },
+ "DJ/SongArtists/SpeakingFaces": {
+  "src": "8a956503e4",
+  "ja": "="
+ },
+ "DJ/SongArtists/Starfish&LunaTuna": {
+  "src": "8f01e9ff5c",
+  "ja": "="
+ },
+ "DJ/SongArtists/SteamTrout": {
+  "src": "22cc2e6d26",
+  "ja": "="
+ },
+ "DJ/SongArtists/TheHas": {
+  "src": "99f831251e",
+  "ja": "="
+ },
+ "DJ/SongArtists/TheSoupSwoons": {
+  "src": "15eb3b0afa",
+  "ja": "="
+ },
+ "DJ/SongArtists/TheStudMuffins": {
+  "src": "294edcf3d4",
+  "ja": "="
+ },
+ "DJ/SongArtists/TwoWithMustard": {
+  "src": "227e32f2dd",
+  "ja": "="
+ },
+ "DJ/SongArtists/UncleMonk": {
+  "src": "ce807ea46a",
+  "ja": "="
+ },
+ "DJ/SongArtists/VictoriaSpongeMuffin": {
+  "src": "7c857a2871",
+  "ja": "="
+ },
+ "DJ/SongArtists/Wend-E": {
+  "src": "2a4488d712",
+  "ja": "="
+ },
+ "DJ/SongArtists/WhatWhere": {
+  "src": "2d8bb8abb2",
+  "ja": "="
+ },
+ "DJ/SongNames/AstroJam": {
+  "src": "060ca858fb",
+  "ja": "="
+ },
+ "DJ/SongNames/AuroraTheExplorer": {
+  "src": "0a28e24f44",
+  "ja": "="
+ },
+ "DJ/SongNames/Bassinets": {
+  "src": "ab298e4ac8",
+  "ja": "="
+ },
+ "DJ/SongNames/BigFootsCommute": {
+  "src": "7268c78c27",
+  "ja": "="
+ },
+ "DJ/SongNames/BungleInTheJungle": {
+  "src": "65b5cca422",
+  "ja": "="
+ },
+ "DJ/SongNames/CityGritty": {
+  "src": "0d0e0b25a2",
+  "ja": "="
+ },
+ "DJ/SongNames/CoastalCanopy": {
+  "src": "c52610c88f",
+  "ja": "="
+ },
+ "DJ/SongNames/ComeOnOver": {
+  "src": "70f37b1f0c",
+  "ja": "="
+ },
+ "DJ/SongNames/DjangoInTheJungle": {
+  "src": "e588645c9f",
+  "ja": "="
+ },
+ "DJ/SongNames/FebricantFestival": {
+  "src": "71530fafd9",
+  "ja": "="
+ },
+ "DJ/SongNames/FiresideFling": {
+  "src": "01e0cf6e8e",
+  "ja": "="
+ },
+ "DJ/SongNames/FishWhispers": {
+  "src": "d36b0a1ea6",
+  "ja": "="
+ },
+ "DJ/SongNames/FossilFuel": {
+  "src": "f82c86c2ea",
+  "ja": "="
+ },
+ "DJ/SongNames/Frosty Bells": {
+  "src": "2eee949203",
+  "ja": "="
+ },
+ "DJ/SongNames/GoFutureSelf": {
+  "src": "fc5de0bb80",
+  "ja": "="
+ },
+ "DJ/SongNames/Gomer": {
+  "src": "e73cb15f9c",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/AstroFang": {
+  "src": "efa02683c7",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/AuroraTheHorror": {
+  "src": "2f95be2d1d",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/MidnightWolf": {
+  "src": "4776edbd3a",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/RemedyThrill": {
+  "src": "697519fb67",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/Spookinets": {
+  "src": "a42aad0782",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/SpookyHutParty": {
+  "src": "68d715295e",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/TheBogeyMan": {
+  "src": "2ae738b918",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/WetPumpkin": {
+  "src": "f6be957a2d",
+  "ja": "="
+ },
+ "DJ/SongNames/Halloween/WitchWard": {
+  "src": "492249a2e4",
+  "ja": "="
+ },
+ "DJ/SongNames/JingleFever": {
+  "src": "700e5edcde",
+  "ja": "="
+ },
+ "DJ/SongNames/MiamiSwing": {
+  "src": "b1e53895f3",
+  "ja": "="
+ },
+ "DJ/SongNames/MidnightBlue": {
+  "src": "e38bfa6dfe",
+  "ja": "="
+ },
+ "DJ/SongNames/NeedleInTheHay": {
+  "src": "874783d137",
+  "ja": "="
+ },
+ "DJ/SongNames/NiceSmellingFace": {
+  "src": "8191c23d2a",
+  "ja": "="
+ },
+ "DJ/SongNames/NightWard": {
+  "src": "837d444c2f",
+  "ja": "="
+ },
+ "DJ/SongNames/OnCall": {
+  "src": "b7a08712af",
+  "ja": "="
+ },
+ "DJ/SongNames/RegainRecover": {
+  "src": "9febec80a3",
+  "ja": "="
+ },
+ "DJ/SongNames/RemedyHill": {
+  "src": "8487bf656c",
+  "ja": "="
+ },
+ "DJ/SongNames/Route69": {
+  "src": "c01c3469ee",
+  "ja": "="
+ },
+ "DJ/SongNames/SambadeMedicana": {
+  "src": "a8af387e84",
+  "ja": "="
+ },
+ "DJ/SongNames/SitcomStrum": {
+  "src": "c32cbc6d53",
+  "ja": "="
+ },
+ "DJ/SongNames/Stethoscopes": {
+  "src": "46aab82d0b",
+  "ja": "="
+ },
+ "DJ/SongNames/Sundries": {
+  "src": "db8938f645",
+  "ja": "="
+ },
+ "DJ/SongNames/TheGalereGala": {
+  "src": "1c128383cd",
+  "ja": "="
+ },
+ "DJ/SongNames/TheGambleMan": {
+  "src": "557805b4ff",
+  "ja": "="
+ },
+ "DJ/SongNames/TheLastDose": {
+  "src": "56b728f019",
+  "ja": "="
+ },
+ "DJ/SongNames/ThePillagePeople": {
+  "src": "b765580a9f",
+  "ja": "="
+ },
+ "DJ/SongNames/TheUrbanElectric": {
+  "src": "7fc243d636",
+  "ja": "="
+ },
+ "DJ/SongNames/TheWaitingRoom": {
+  "src": "0d2d289ccc",
+  "ja": "="
+ },
+ "DJ/SongNames/TikiHutParty": {
+  "src": "241d061d22",
+  "ja": "="
+ },
+ "DJ/SongNames/TouchingFrost": {
+  "src": "435738e70c",
+  "ja": "="
+ },
+ "DJ/SongNames/WaterWednesdays": {
+  "src": "86719867aa",
+  "ja": "="
+ },
+ "DJ/SongNames/WetLaundry": {
+  "src": "b01b087183",
+  "ja": "="
+ }
+}

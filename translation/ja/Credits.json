@@ -1,0 +1,866 @@
+{
+ "Credits/Accounts Assistant": {
+  "src": "446b520356",
+  "ja": "経理アシスタント"
+ },
+ "Credits/Accounts Payable Supervisor": {
+  "src": "aa7d708c0a",
+  "ja": "買掛金管理スーパーバイザー"
+ },
+ "Credits/Additional Music & Support": {
+  "src": "688bfc90b2",
+  "ja": "追加楽曲・サポート"
+ },
+ "Credits/Administration and Finance Coordinator": {
+  "src": "92aec75b95",
+  "ja": "総務・財務コーディネーター"
+ },
+ "Credits/Assistant Mastering Technician": {
+  "src": "8c1390243e",
+  "ja": "アシスタントマスタリングテクニシャン"
+ },
+ "Credits/Assistant PR & Events Manager Americas": {
+  "src": "1d9c41b80a",
+  "ja": "広報・イベント担当アシスタントマネージャー（南北アメリカ）"
+ },
+ "Credits/Audio Consultant": {
+  "src": "88552a17f0",
+  "ja": "オーディオコンサルタント"
+ },
+ "Credits/Audio by": {
+  "src": "7936b1b77b",
+  "ja": "音楽・サウンドデザイン"
+ },
+ "Credits/Brand Licensing": {
+  "src": "227cd813f5",
+  "ja": "ブランドライセンス"
+ },
+ "Credits/Brand Manager": {
+  "src": "37198a8bc0",
+  "ja": "ブランドマネージャー"
+ },
+ "Credits/Business Analysis Manager": {
+  "src": "0db6744eee",
+  "ja": "ビジネス分析マネージャー"
+ },
+ "Credits/Business Analyst": {
+  "src": "cf81121543",
+  "ja": "ビジネスアナリスト"
+ },
+ "Credits/Business Analysts": {
+  "src": "830dfb9de5",
+  "ja": "ビジネスアナリスト"
+ },
+ "Credits/Business Development Director": {
+  "src": "76bcc29e63",
+  "ja": "事業開発ディレクター"
+ },
+ "Credits/Business Planning": {
+  "src": "9362d98079",
+  "ja": "事業計画"
+ },
+ "Credits/Business Planning Associate": {
+  "src": "2e929a0bf9",
+  "ja": "事業計画アソシエイト"
+ },
+ "Credits/Business Planning Co-ordinator": {
+  "src": "0b61bb111a",
+  "ja": "事業計画コーディネーター"
+ },
+ "Credits/CFO": {
+  "src": "b59862101b",
+  "ja": "最高財務責任者"
+ },
+ "Credits/COO": {
+  "src": "c9cdddf9eb",
+  "ja": "最高執行責任者"
+ },
+ "Credits/CTO Publishing": {
+  "src": "7e77d51cc5",
+  "ja": "最高技術責任者（パブリッシング）"
+ },
+ "Credits/ClickToExit": {
+  "src": "e48123e268",
+  "ja": "クリックまたはキー入力で終了"
+ },
+ "Credits/Clown Competition Winners": {
+  "src": "5fe8b0dbac",
+  "ja": "「道化師炎」の名付け親"
+ },
+ "Credits/Commercial Coordinator": {
+  "src": "3699c5196e",
+  "ja": "営業コーディネーター"
+ },
+ "Credits/Commercial Director (SOA and Atlus)": {
+  "src": "7d9d084eab",
+  "ja": "営業ディレクター（SOA・アトラス）"
+ },
+ "Credits/Commercial Director Japanese IP": {
+  "src": "b555d2fe74",
+  "ja": "営業ディレクター（日本IP）"
+ },
+ "Credits/Commercial Publishing": {
+  "src": "729257964d",
+  "ja": "パブリッシング営業"
+ },
+ "Credits/Community Manager": {
+  "src": "34903a37de",
+  "ja": "コミュニティマネージャー"
+ },
+ "Credits/Community Marketing Manager": {
+  "src": "4080cad892",
+  "ja": "コミュニティマーケティングマネージャー"
+ },
+ "Credits/Compliance QA Senior Tester": {
+  "src": "2ad5da7e4f",
+  "ja": "コンプライアンスQAシニアテスター"
+ },
+ "Credits/Compliance QA Team Leads": {
+  "src": "4335636cc7",
+  "ja": "コンプライアンスQAチームリード"
+ },
+ "Credits/Compliance QA Tester": {
+  "src": "3b63935859",
+  "ja": "コンプライアンスQAテスター"
+ },
+ "Credits/Content Director": {
+  "src": "c1aaebc46c",
+  "ja": "コンテンツディレクター"
+ },
+ "Credits/Corporate": {
+  "src": "c1cedbbf9e",
+  "ja": "コーポレート"
+ },
+ "Credits/Corporate Office Manager": {
+  "src": "40e50b920c",
+  "ja": "本社オフィスマネージャー"
+ },
+ "Credits/Creative Designer": {
+  "src": "f0be6a6cde",
+  "ja": "クリエイティブデザイナー"
+ },
+ "Credits/Creative Lead": {
+  "src": "707864726b",
+  "ja": "クリエイティブリード"
+ },
+ "Credits/Creative Project Manager": {
+  "src": "9d9508d16e",
+  "ja": "クリエイティブプロジェクトマネージャー"
+ },
+ "Credits/Creative Services": {
+  "src": "b80261ebfa",
+  "ja": "クリエイティブサービス"
+ },
+ "Credits/Credit Control Manager": {
+  "src": "f38d2975d4",
+  "ja": "与信管理マネージャー"
+ },
+ "Credits/Customer Service Manager": {
+  "src": "5fde1f1c08",
+  "ja": "カスタマーサービスマネージャー"
+ },
+ "Credits/Customer Support Assistant": {
+  "src": "9a967dfcd8",
+  "ja": "カスタマーサポートアシスタント"
+ },
+ "Credits/Data Architect": {
+  "src": "d4624ed806",
+  "ja": "データアーキテクト"
+ },
+ "Credits/Developed By": {
+  "src": "c7b780de70",
+  "ja": "開発"
+ },
+ "Credits/Development Babies": {
+  "src": "0e559f8e0a",
+  "ja": "開発中に生まれた赤ちゃん"
+ },
+ "Credits/Development Service Administrator": {
+  "src": "be8969c55f",
+  "ja": "開発サービス管理担当"
+ },
+ "Credits/Development Team": {
+  "src": "5b31523398",
+  "ja": "開発チーム"
+ },
+ "Credits/Digital Distribution Administrator": {
+  "src": "d9bc47a25b",
+  "ja": "デジタル配信管理担当"
+ },
+ "Credits/Director of Brand Licensing (EU)": {
+  "src": "65a4c6d546",
+  "ja": "ブランドライセンス担当ディレクター（EU）"
+ },
+ "Credits/Director of Business Analysis": {
+  "src": "63ac7999d0",
+  "ja": "ビジネス分析担当ディレクター"
+ },
+ "Credits/Director of HR": {
+  "src": "48e38db617",
+  "ja": "人事担当ディレクター"
+ },
+ "Credits/Director of Legal and Business Affairs": {
+  "src": "d02ebd37dd",
+  "ja": "法務・事業担当ディレクター"
+ },
+ "Credits/Director of Technology": {
+  "src": "66662c8123",
+  "ja": "技術担当ディレクター"
+ },
+ "Credits/EMEA Sales Account Manager": {
+  "src": "e1763c9d41",
+  "ja": "EMEA営業アカウントマネージャー"
+ },
+ "Credits/EMEA Sales Director": {
+  "src": "2a751776ff",
+  "ja": "EMEA営業ディレクター"
+ },
+ "Credits/EVP Publishing": {
+  "src": "a40c60259d",
+  "ja": "執行副社長（パブリッシング）"
+ },
+ "Credits/Equipment & Mastering Coordinator": {
+  "src": "f12e91b6f7",
+  "ja": "機材・マスタリングコーディネーター"
+ },
+ "Credits/Equipment & Shift Coordinator": {
+  "src": "950dee02dd",
+  "ja": "機材・シフトコーディネーター"
+ },
+ "Credits/Equipment Mastering Coordinator": {
+  "src": "f12e91b6f7",
+  "ja": "機材・マスタリングコーディネーター"
+ },
+ "Credits/Equipment Shift Coordinator": {
+  "src": "950dee02dd",
+  "ja": "機材・シフトコーディネーター"
+ },
+ "Credits/Facilities Manager": {
+  "src": "1f8d900398",
+  "ja": "施設管理マネージャー"
+ },
+ "Credits/Finance": {
+  "src": "c482980d38",
+  "ja": "財務"
+ },
+ "Credits/Finance Business Partner": {
+  "src": "4471bf11d9",
+  "ja": "財務ビジネスパートナー"
+ },
+ "Credits/Finance Controller": {
+  "src": "a5a7986b16",
+  "ja": "財務コントローラー"
+ },
+ "Credits/Finance Director": {
+  "src": "01b159ae76",
+  "ja": "財務ディレクター"
+ },
+ "Credits/Finance Manager": {
+  "src": "76701fe571",
+  "ja": "財務マネージャー"
+ },
+ "Credits/Functionality QA Lead": {
+  "src": "ee7eb9e47f",
+  "ja": "機能QAリード"
+ },
+ "Credits/Functionality QA Senior Tester": {
+  "src": "50251e4f69",
+  "ja": "機能QAシニアテスター"
+ },
+ "Credits/Functionality QA Testers": {
+  "src": "4b1bc2a01d",
+  "ja": "機能QAテスター"
+ },
+ "Credits/Game Play and BETA Testing": {
+  "src": "c5feecc075",
+  "ja": "ゲームプレイ／ベータテスト"
+ },
+ "Credits/General Counsel": {
+  "src": "201f8ab799",
+  "ja": "法務統括責任者"
+ },
+ "Credits/Group Finance Manager": {
+  "src": "c37464e971",
+  "ja": "グループ財務マネージャー"
+ },
+ "Credits/HR": {
+  "src": "fd4c638da5",
+  "ja": "人事"
+ },
+ "Credits/HR Advisor": {
+  "src": "f53fe1db92",
+  "ja": "人事アドバイザー"
+ },
+ "Credits/HR Assistant": {
+  "src": "b17b4162ff",
+  "ja": "人事アシスタント"
+ },
+ "Credits/HR Manager": {
+  "src": "a18b662c5e",
+  "ja": "人事マネージャー"
+ },
+ "Credits/HR Systems & Insights Manager": {
+  "src": "d03edb9d8e",
+  "ja": "人事システム・インサイトマネージャー"
+ },
+ "Credits/Head of Brand": {
+  "src": "ee5944ecaf",
+  "ja": "ブランド責任者"
+ },
+ "Credits/Head of Business Planning": {
+  "src": "68efe38017",
+  "ja": "事業計画責任者"
+ },
+ "Credits/Head of Commercial Analysis": {
+  "src": "1647464efd",
+  "ja": "営業分析責任者"
+ },
+ "Credits/Head of Console and Partnerships": {
+  "src": "33c9e590eb",
+  "ja": "コンソール・パートナーシップ責任者"
+ },
+ "Credits/Head of Creative Services": {
+  "src": "b08b5139bd",
+  "ja": "クリエイティブサービス責任者"
+ },
+ "Credits/Head of Design & Development": {
+  "src": "6d5c9f774b",
+  "ja": "デザイン・開発責任者"
+ },
+ "Credits/Head of Design Development": {
+  "src": "6d5c9f774b",
+  "ja": "デザイン・開発責任者"
+ },
+ "Credits/Head of Licensing": {
+  "src": "dcd8cd6704",
+  "ja": "ライセンス責任者"
+ },
+ "Credits/Head of Live Operations & Development": {
+  "src": "97e6141aa2",
+  "ja": "ライブオペレーション・開発責任者"
+ },
+ "Credits/Head of Live Operations Development": {
+  "src": "97e6141aa2",
+  "ja": "ライブオペレーション・開発責任者"
+ },
+ "Credits/Head of Network and Security": {
+  "src": "09d5ab7a00",
+  "ja": "ネットワーク・セキュリティ責任者"
+ },
+ "Credits/Head of Operations": {
+  "src": "c19a264d30",
+  "ja": "オペレーション責任者"
+ },
+ "Credits/Head of PR": {
+  "src": "9f57235494",
+  "ja": "広報責任者"
+ },
+ "Credits/Head of Production": {
+  "src": "25735db167",
+  "ja": "プロダクション責任者"
+ },
+ "Credits/Head of Program Office": {
+  "src": "8fd74e972c",
+  "ja": "プログラムオフィス責任者"
+ },
+ "Credits/Head of QA": {
+  "src": "a4ed3b9548",
+  "ja": "QA責任者"
+ },
+ "Credits/Head of QA Localisation": {
+  "src": "f7e9fcd985",
+  "ja": "QA・ローカライズ責任者"
+ },
+ "Credits/Head of Studio Localisation and ESD": {
+  "src": "1e9ff32aa4",
+  "ja": "スタジオローカライズ・ESD責任者"
+ },
+ "Credits/IT": {
+  "src": "cd32106bcb",
+  "ja": "="
+ },
+ "Credits/IT Support Manager": {
+  "src": "9ba897ef0e",
+  "ja": "ITサポートマネージャー"
+ },
+ "Credits/Junior Business Analyst": {
+  "src": "c08e68aff9",
+  "ja": "ジュニアビジネスアナリスト"
+ },
+ "Credits/Junior Commercial Analyst": {
+  "src": "adf9c8d777",
+  "ja": "ジュニア営業アナリスト"
+ },
+ "Credits/Junior Data Developer": {
+  "src": "a1d1189c61",
+  "ja": "ジュニアデータデベロッパー"
+ },
+ "Credits/Junior Digital Account Manager": {
+  "src": "e6b5afd2ae",
+  "ja": "ジュニアデジタルアカウントマネージャー"
+ },
+ "Credits/Junior Graphic Designer": {
+  "src": "be53c14af1",
+  "ja": "ジュニアグラフィックデザイナー"
+ },
+ "Credits/Junior IT Support Apprentice": {
+  "src": "12d3b682d4",
+  "ja": "ジュニアITサポート見習い"
+ },
+ "Credits/Junior IT Support Technician": {
+  "src": "07e20bf31c",
+  "ja": "ジュニアITサポートテクニシャン"
+ },
+ "Credits/Junior IT Support Technicians": {
+  "src": "1af1436837",
+  "ja": "ジュニアITサポートテクニシャン"
+ },
+ "Credits/Junior SDET": {
+  "src": "2994775f82",
+  "ja": "ジュニアSDET"
+ },
+ "Credits/Lead Interactive Designer": {
+  "src": "acab91a439",
+  "ja": "リードインタラクティブデザイナー"
+ },
+ "Credits/Legal": {
+  "src": "a10a9bcd45",
+  "ja": "法務"
+ },
+ "Credits/Legal & Licensing Co-ordinator": {
+  "src": "7cbe1d43ba",
+  "ja": "法務・ライセンスコーディネーター"
+ },
+ "Credits/Legal Counsel": {
+  "src": "6b5fb02de8",
+  "ja": "法務顧問"
+ },
+ "Credits/Legal Executive": {
+  "src": "5d70918bf4",
+  "ja": "法務エグゼクティブ"
+ },
+ "Credits/Legal Licensing Co-ordinator": {
+  "src": "7cbe1d43ba",
+  "ja": "法務・ライセンスコーディネーター"
+ },
+ "Credits/Licensing Co-ordinator": {
+  "src": "a177f21355",
+  "ja": "ライセンスコーディネーター"
+ },
+ "Credits/Linux Live Operations Engineer": {
+  "src": "10ca358689",
+  "ja": "Linuxライブオペレーションエンジニア"
+ },
+ "Credits/Live Operations Monitoring Engineer": {
+  "src": "d40d751292",
+  "ja": "ライブオペレーション監視エンジニア"
+ },
+ "Credits/Live Operations Monitoring Engineers": {
+  "src": "4ffcf5b2bd",
+  "ja": "ライブオペレーション監視エンジニア"
+ },
+ "Credits/Live Operations Monitoring Lead": {
+  "src": "9e12e85224",
+  "ja": "ライブオペレーション監視リード"
+ },
+ "Credits/Localisation Engineer": {
+  "src": "370a4c8f9c",
+  "ja": "ローカライズエンジニア"
+ },
+ "Credits/Localisation Manager": {
+  "src": "9d58430e7c",
+  "ja": "ローカライズマネージャー"
+ },
+ "Credits/Localisation Project Manager": {
+  "src": "148a5a421b",
+  "ja": "ローカライズプロジェクトマネージャー"
+ },
+ "Credits/Localisation QA Lead": {
+  "src": "cdffe24fd8",
+  "ja": "ローカライズQAリード"
+ },
+ "Credits/Localisation QA Senior Tester": {
+  "src": "433fedf8d0",
+  "ja": "ローカライズQAシニアテスター"
+ },
+ "Credits/Localisation QA Senior Testers": {
+  "src": "a376735da0",
+  "ja": "ローカライズQAシニアテスター"
+ },
+ "Credits/Localisation QA Supervisor": {
+  "src": "c99ce85dc6",
+  "ja": "ローカライズQAスーパーバイザー"
+ },
+ "Credits/Localisation QA Team Lead": {
+  "src": "874e4843e6",
+  "ja": "ローカライズQAチームリード"
+ },
+ "Credits/Localisation QA Testers": {
+  "src": "a4669e779c",
+  "ja": "ローカライズQAテスター"
+ },
+ "Credits/Management Accountant": {
+  "src": "cc241a0360",
+  "ja": "管理会計担当"
+ },
+ "Credits/Marketing Assistant": {
+  "src": "5a2efc75e5",
+  "ja": "マーケティングアシスタント"
+ },
+ "Credits/Marketing Director": {
+  "src": "bca2192996",
+  "ja": "マーケティングディレクター"
+ },
+ "Credits/Marketing Manager": {
+  "src": "8b69d2c8fa",
+  "ja": "マーケティングマネージャー"
+ },
+ "Credits/Marketing PR and Comms": {
+  "src": "58c6e910d9",
+  "ja": "マーケティング・広報・コミュニケーション"
+ },
+ "Credits/Martin Servante title": {
+  "src": "bc24833c24",
+  "ja": "上級副社長（戦略・開発サービス・\nブランドライセンス・消費者調査）"
+ },
+ "Credits/Mastering & Build Engineer": {
+  "src": "fd7c8c52ba",
+  "ja": "マスタリング・ビルドエンジニア"
+ },
+ "Credits/Mastering & Equipment Manager": {
+  "src": "3cb13217ed",
+  "ja": "マスタリング・機材マネージャー"
+ },
+ "Credits/Mastering Build Engineer": {
+  "src": "fd7c8c52ba",
+  "ja": "マスタリング・ビルドエンジニア"
+ },
+ "Credits/Mastering Equipment Manager": {
+  "src": "3cb13217ed",
+  "ja": "マスタリング・機材マネージャー"
+ },
+ "Credits/Network and Security Manager": {
+  "src": "42340234be",
+  "ja": "ネットワーク・セキュリティマネージャー"
+ },
+ "Credits/Network and Security Technician": {
+  "src": "38e404305a",
+  "ja": "ネットワーク・セキュリティテクニシャン"
+ },
+ "Credits/Network and Security Technicians": {
+  "src": "4b11c43a08",
+  "ja": "ネットワーク・セキュリティテクニシャン"
+ },
+ "Credits/Office Dog": {
+  "src": "93e45cce7a",
+  "ja": "オフィス犬"
+ },
+ "Credits/Online": {
+  "src": "54f664c70c",
+  "ja": "オンライン"
+ },
+ "Credits/Online Services Developer": {
+  "src": "2e7cd4461f",
+  "ja": "オンラインサービスデベロッパー"
+ },
+ "Credits/Operations": {
+  "src": "456d0deba6",
+  "ja": "オペレーション"
+ },
+ "Credits/Operations Co-ordinator": {
+  "src": "a596ae7491",
+  "ja": "オペレーションコーディネーター"
+ },
+ "Credits/Oracle Applications Support": {
+  "src": "373c7908f3",
+  "ja": "Oracleアプリケーションサポート"
+ },
+ "Credits/Oracle Finance Applications Support": {
+  "src": "4d10099859",
+  "ja": "Oracle財務アプリケーションサポート"
+ },
+ "Credits/Others": {
+  "src": "60de8b5aae",
+  "ja": "支えてくれたペットたち"
+ },
+ "Credits/PR Manager": {
+  "src": "4c76068100",
+  "ja": "広報マネージャー"
+ },
+ "Credits/PR Manager Americas": {
+  "src": "bc32aae1db",
+  "ja": "広報マネージャー（南北アメリカ）"
+ },
+ "Credits/PR Manager Japanese IP": {
+  "src": "f366dfc722",
+  "ja": "広報マネージャー（日本IP）"
+ },
+ "Credits/Payroll & Benefits Manager": {
+  "src": "e504454692",
+  "ja": "給与・福利厚生マネージャー"
+ },
+ "Credits/Payroll Benefits Manager": {
+  "src": "e504454692",
+  "ja": "給与・福利厚生マネージャー"
+ },
+ "Credits/Process & TCM Manager": {
+  "src": "cbbd947f78",
+  "ja": "プロセス・TCMマネージャー"
+ },
+ "Credits/Process TCM Manager": {
+  "src": "cbbd947f78",
+  "ja": "プロセス・TCMマネージャー"
+ },
+ "Credits/Product Development": {
+  "src": "d324e27fb1",
+  "ja": "製品開発"
+ },
+ "Credits/Product Development Manager": {
+  "src": "6b678f94a8",
+  "ja": "製品開発マネージャー"
+ },
+ "Credits/Product Launch Administrator": {
+  "src": "3e1a483c75",
+  "ja": "製品ローンチ管理担当"
+ },
+ "Credits/Product Launch Assistant": {
+  "src": "1f4e376b33",
+  "ja": "製品ローンチアシスタント"
+ },
+ "Credits/Product Launch Manager": {
+  "src": "6766d3327a",
+  "ja": "製品ローンチマネージャー"
+ },
+ "Credits/Product Launch Supervisor": {
+  "src": "c0ad48b0cd",
+  "ja": "製品ローンチスーパーバイザー"
+ },
+ "Credits/Product Manager": {
+  "src": "a147da59e1",
+  "ja": "プロダクトマネージャー"
+ },
+ "Credits/Product Marketing & PR Assistant": {
+  "src": "dd9f32ee8c",
+  "ja": "プロダクトマーケティング・広報アシスタント"
+ },
+ "Credits/Product Marketing & PR Assistant Japanese IP": {
+  "src": "c6cdefc220",
+  "ja": "プロダクトマーケティング・広報アシスタント（日本IP）"
+ },
+ "Credits/Product Marketing Manager Japanese IP": {
+  "src": "a40aa1701a",
+  "ja": "プロダクトマーケティングマネージャー（日本IP）"
+ },
+ "Credits/Product Marketing PR Assistant": {
+  "src": "dd9f32ee8c",
+  "ja": "プロダクトマーケティング・広報アシスタント"
+ },
+ "Credits/Production Manager": {
+  "src": "4e926214a6",
+  "ja": "プロダクションマネージャー"
+ },
+ "Credits/Project Lead": {
+  "src": "e2fe01fff4",
+  "ja": "プロジェクトリーダー"
+ },
+ "Credits/Project Manager": {
+  "src": "45f7c549c2",
+  "ja": "プロジェクトマネージャー"
+ },
+ "Credits/Published By": {
+  "src": "865fb76e5d",
+  "ja": "発売"
+ },
+ "Credits/Publishing Project Manager": {
+  "src": "4b80d6834e",
+  "ja": "パブリッシングプロジェクトマネージャー"
+ },
+ "Credits/Receptionist": {
+  "src": "15e58b70de",
+  "ja": "受付"
+ },
+ "Credits/Research Assistant": {
+  "src": "6deb8e6a5d",
+  "ja": "リサーチアシスタント"
+ },
+ "Credits/Research Executive": {
+  "src": "865304f674",
+  "ja": "リサーチエグゼクティブ"
+ },
+ "Credits/Research Manager": {
+  "src": "4685e298ff",
+  "ja": "リサーチマネージャー"
+ },
+ "Credits/Resource Manager": {
+  "src": "7b6d050902",
+  "ja": "リソースマネージャー"
+ },
+ "Credits/Retail Licensing Manager": {
+  "src": "84b626deb9",
+  "ja": "小売ライセンスマネージャー"
+ },
+ "Credits/SEGA HARDlight": {
+  "src": "d1c4c58400",
+  "ja": "="
+ },
+ "Credits/SVP Business Planning": {
+  "src": "c15177bb25",
+  "ja": "上級副社長（事業計画）"
+ },
+ "Credits/SVP Commercial Publishing": {
+  "src": "a9e36e81e8",
+  "ja": "上級副社長（パブリッシング営業）"
+ },
+ "Credits/Searchlight": {
+  "src": "0cd8b94ec9",
+  "ja": "="
+ },
+ "Credits/SegaInternalTPSTeam": {
+  "src": "b6dbf296da",
+  "ja": "ブランド・コミュニティチーム"
+ },
+ "Credits/Senior Business Analyst": {
+  "src": "0a7f4cea63",
+  "ja": "シニアビジネスアナリスト"
+ },
+ "Credits/Senior Business Manager": {
+  "src": "14e3042e3f",
+  "ja": "シニアビジネスマネージャー"
+ },
+ "Credits/Senior Business Planning Analyst": {
+  "src": "d82660ebf6",
+  "ja": "シニア事業計画アナリスト"
+ },
+ "Credits/Senior Content Manager": {
+  "src": "d9c10ee79e",
+  "ja": "シニアコンテンツマネージャー"
+ },
+ "Credits/Senior HR Manager": {
+  "src": "b64a57f9b9",
+  "ja": "シニア人事マネージャー"
+ },
+ "Credits/Senior Legal Counsel": {
+  "src": "07e3fa3d8f",
+  "ja": "上級法務顧問"
+ },
+ "Credits/Senior Licensing Manager": {
+  "src": "5d5de1475a",
+  "ja": "シニアライセンスマネージャー"
+ },
+ "Credits/Senior Marketing Manager Americas": {
+  "src": "376bc81176",
+  "ja": "シニアマーケティングマネージャー（南北アメリカ）"
+ },
+ "Credits/Senior Operations Manager Japanese IP": {
+  "src": "eda9af681a",
+  "ja": "シニアオペレーションマネージャー（日本IP）"
+ },
+ "Credits/Senior Producer": {
+  "src": "b44a992cd1",
+  "ja": "シニアプロデューサー"
+ },
+ "Credits/Senior Product Launch Manager": {
+  "src": "c541341304",
+  "ja": "シニア製品ローンチマネージャー"
+ },
+ "Credits/Senior Product Manager": {
+  "src": "7bd8c9a544",
+  "ja": "シニアプロダクトマネージャー"
+ },
+ "Credits/Senior SDET": {
+  "src": "c9114a44ee",
+  "ja": "シニアSDET"
+ },
+ "Credits/Senior Systems Infrastructure Analyst": {
+  "src": "8965e04a66",
+  "ja": "シニアシステムインフラアナリスト"
+ },
+ "Credits/Senior Video Suite Editor": {
+  "src": "6f94cc69a6",
+  "ja": "映像制作室シニアエディター"
+ },
+ "Credits/Senior Web Designer": {
+  "src": "8597d7f472",
+  "ja": "シニアウェブデザイナー"
+ },
+ "Credits/Special Thanks": {
+  "src": "2c2a9cb73a",
+  "ja": "スペシャルサンクス"
+ },
+ "Credits/Steam Marketing Co-ordinator": {
+  "src": "3070a38ce3",
+  "ja": "Steamマーケティングコーディネーター"
+ },
+ "Credits/Submission Manager": {
+  "src": "f1b86542d1",
+  "ja": "申請担当マネージャー"
+ },
+ "Credits/Support": {
+  "src": "db5eb84117",
+  "ja": "サポート"
+ },
+ "Credits/Talent Acquistion & Engagement Manager": {
+  "src": "91d4b771bb",
+  "ja": "人材獲得・エンゲージメントマネージャー"
+ },
+ "Credits/Talent Engagement Manager": {
+  "src": "e90f36dab4",
+  "ja": "人材・エンゲージメントマネージャー"
+ },
+ "Credits/Technical Business Analyst": {
+  "src": "cc7f3b83d3",
+  "ja": "テクニカルビジネスアナリスト"
+ },
+ "Credits/Technical Director": {
+  "src": "2ac55cc315",
+  "ja": "テクニカルディレクター"
+ },
+ "Credits/Testology QA Academy": {
+  "src": "4e30c82397",
+  "ja": "Testology QAアカデミー"
+ },
+ "Credits/Thanks for playing": {
+  "src": "0d14c8844b",
+  "ja": "プレイしていただき、ありがとうございました！"
+ },
+ "Credits/Training and Recruitment Supervisor": {
+  "src": "cb50d8e349",
+  "ja": "研修・採用スーパーバイザー"
+ },
+ "Credits/VP Digital Business": {
+  "src": "e8b9edefb5",
+  "ja": "副社長（デジタルビジネス）"
+ },
+ "Credits/VP HR": {
+  "src": "e1a935b82a",
+  "ja": "副社長（人事）"
+ },
+ "Credits/VP of Production and Development Services": {
+  "src": "a5007539da",
+  "ja": "副社長（プロダクション・開発サービス）"
+ },
+ "Credits/Video Suite Assistant": {
+  "src": "ac8a62f387",
+  "ja": "映像制作室アシスタント"
+ },
+ "Credits/Video Suite Editor": {
+  "src": "bd5a0c26d8",
+  "ja": "映像制作室エディター"
+ },
+ "Credits/Video Suite Manager": {
+  "src": "452c6a82e5",
+  "ja": "映像制作室マネージャー"
+ },
+ "Credits/Voice Actor": {
+  "src": "6ece3ed14e",
+  "ja": "ツーポイントラジオDJの声"
+ },
+ "Credits/Web Analytics Producer": {
+  "src": "cda1ec2254",
+  "ja": "ウェブ・アナリティクスプロデューサー"
+ },
+ "Credits/Web Developer": {
+  "src": "c7122a6bd6",
+  "ja": "ウェブデベロッパー"
+ }
+}

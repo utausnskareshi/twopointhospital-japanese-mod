@@ -1,0 +1,66 @@
+{
+ "TimeSpan/Days_CS": {
+  "src": "e2abe10f89",
+  "ja": "{[DAYS]}日[i2p_Zero]0日[i2p_One]1日"
+ },
+ "TimeSpan/Months_CS": {
+  "src": "4c453b50ad",
+  "ja": "{[MONTHS]}か月[i2p_Zero]0か月[i2p_One]1か月"
+ },
+ "TimeSpan/NumericDay_CS": {
+  "src": "ba3ee8ccc8",
+  "ja": "{[DAYS]}日"
+ },
+ "TimeSpan/NumericMonth_CS": {
+  "src": "df704ec534",
+  "ja": "="
+ },
+ "TimeSpan/NumericYear_CS": {
+  "src": "6ca97b8f27",
+  "ja": "="
+ },
+ "TimeSpan/TimeSpan_DayAgo_CS": {
+  "src": "44ba1391bb",
+  "ja": "1日前"
+ },
+ "TimeSpan/TimeSpan_DaysAgo_CS": {
+  "src": "e43416b0e3",
+  "ja": "{[DAYS]}日前[i2p_One]{[DAYS]}日前"
+ },
+ "TimeSpan/TimeSpan_HourAgo_CS": {
+  "src": "d33d790d61",
+  "ja": "1時間前"
+ },
+ "TimeSpan/TimeSpan_HoursAgo_CS": {
+  "src": "b967dd52c1",
+  "ja": "{[HOURS]}時間前"
+ },
+ "TimeSpan/TimeSpan_LongTimeAgo_CS": {
+  "src": "4665414361",
+  "ja": "ずいぶん前"
+ },
+ "TimeSpan/TimeSpan_MinuteAgo_CS": {
+  "src": "93415a8e88",
+  "ja": "1分前"
+ },
+ "TimeSpan/TimeSpan_MinutesAgo_CS": {
+  "src": "c08128974b",
+  "ja": "{[MINUTES]}分前"
+ },
+ "TimeSpan/TimeSpan_Minutes_CS": {
+  "src": "847fc682b0",
+  "ja": "{[MINUTES]}分"
+ },
+ "TimeSpan/TimeSpan_Now_CS": {
+  "src": "2654992d78",
+  "ja": "たった今"
+ },
+ "TimeSpan/TimeSpan_Seconds_CS": {
+  "src": "65b8cfd104",
+  "ja": "{[SECONDS]}秒"
+ },
+ "TimeSpan/Years_CS": {
+  "src": "a6eb13e5c2",
+  "ja": "{[YEARS]}年[i2p_Zero]0年[i2p_One]1年"
+ }
+}

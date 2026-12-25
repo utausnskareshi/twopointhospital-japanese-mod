@@ -1,0 +1,174 @@
+{
+ "Code/AmbulanceLeagueMenu.SetBaselineText/MonthAndYear": {
+  "src": "3b53df3f4f",
+  "ja": "{0}\n{1}年目"
+ },
+ "Code/AmbulanceLeagueMenu.SetBaselineText/Year": {
+  "src": "9102d3c05b",
+  "ja": "{0}年目"
+ },
+ "Code/AmbulanceStatus.Update/Space": {
+  "src": "7215ee9c7d",
+  "ja": ""
+ },
+ "Code/App.QuickLoad/Button": {
+  "src": "c02a008ce2",
+  "ja": "それは残念"
+ },
+ "Code/App.QuickLoad/Message": {
+  "src": "0b4aab7c58",
+  "ja": "続きから遊べる最近のセーブデータがありません。ごめんなさい！"
+ },
+ "Code/App.QuickLoad/Title": {
+  "src": "a45459b05c",
+  "ja": "セーブデータを読み込めません"
+ },
+ "Code/CollaborationInviteItem.Refresh/Range": {
+  "src": "b74dc887de",
+  "ja": "{0}～{1}"
+ },
+ "Code/CollaborationNewItem.Refresh/Range": {
+  "src": "b74dc887de",
+  "ja": "{0}～{1}"
+ },
+ "Code/CollaborativeResearchMenu.OnPortfolioInitialisationFailed/Message": {
+  "src": "f9022cf0ce",
+  "ja": "接続がタイムアウトしたため、\n共同プロジェクトのデータを取得できませんでした。"
+ },
+ "Code/CollaborativeResearchPanelNew.RefreshDescription/Leader": {
+  "src": "f6bcafdb64",
+  "ja": "リーダー：{0}"
+ },
+ "Code/CollaborativeResearchTabButton.OnWarningTooltip/Message": {
+  "src": "b2066079f4",
+  "ja": "{0}のデータは最新ではありません。"
+ },
+ "Code/CollaborativeVictoryComponentItem.OnTooltip/Completed": {
+  "src": "b6f98ea651",
+  "ja": "<color=#10CC10>達成済み</color>"
+ },
+ "Code/CollaborativeVictoryComponentItem.OnTooltip/Incomplete": {
+  "src": "0a29fc1b7c",
+  "ja": "<color=#CC1010>未達成</color>"
+ },
+ "Code/GameStringUtils.GetRequiredStaffText/Space": {
+  "src": "7215ee9c7d",
+  "ja": ""
+ },
+ "Code/GameStringUtils.StaffTitle/NameAndRank": {
+  "src": "0073243a40",
+  "ja": "{0}（{1}）"
+ },
+ "Code/HospitalEvent.GetDateString/MonthAndDay": {
+  "src": "04037fc7a6",
+  "ja": "{0}{1}"
+ },
+ "Code/InspectorCharacterLogRow.Setup/Event": {
+  "src": "f2631dedd2",
+  "ja": "<color=#{0}>{1}：</color>{2}"
+ },
+ "Code/InspectorCharacterLogRow.Setup/Value": {
+  "src": "e7966604dc",
+  "ja": "（{0}）"
+ },
+ "Code/InspectorSubItemRoomInfo.GetRequiredItemString/Required": {
+  "src": "04037fc7a6",
+  "ja": "{0}が{1}"
+ },
+ "Code/InspectorSubItemStaffInfo.Update/Salary": {
+  "src": "04037fc7a6",
+  "ja": "{0}{1}"
+ },
+ "Code/InspectorSubItemStaffStats.Setup/Colon": {
+  "src": "853ae90f03",
+  "ja": "："
+ },
+ "Code/NotificationMenuListItem.UpdateTooltipText/Forward": {
+  "src": "cc51889637",
+  "ja": "転送："
+ },
+ "Code/OnlineChallengeView.OnObjectiveActionTooltip/Finish": {
+  "src": "8dece753f3",
+  "ja": "チャレンジを終了"
+ },
+ "Code/ResearchNetworkInteractionView.ConstructStringForRecommendLevels/Separator": {
+  "src": "fc763cb31e",
+  "ja": "、"
+ },
+ "Code/ResearchProjectMenu.SelectProject/Colon": {
+  "src": "e265492707",
+  "ja": "："
+ },
+ "Code/RewardCharacterAttribute.Description/Change": {
+  "src": "04037fc7a6",
+  "ja": "{1}{0}"
+ },
+ "Code/SandboxMenu.OnLoadWorkshopSaveInner/Message": {
+  "src": "7dd0584486",
+  "ja": "サンドボックスのセーブデータを読み込めませんでした。"
+ },
+ "Code/SandboxMenu.OnLoadWorkshopSaveInner/Title": {
+  "src": "ef7bd68a02",
+  "ja": "エラー"
+ },
+ "Code/SandboxMenu.OnPublishGameInner/Message": {
+  "src": "f209b5c4c1",
+  "ja": "サンドボックスのセーブデータを公開できませんでした。"
+ },
+ "Code/SandboxMenu.OnPublishGameInner/Title": {
+  "src": "ef7bd68a02",
+  "ja": "エラー"
+ },
+ "Code/Staff.GetStatusText/OnBreak": {
+  "src": "0073243a40",
+  "ja": "{0}（あと{1}）"
+ },
+ "Code/StarAwardNotificationUI.Setup/CollaborativeProjects": {
+  "src": "614892d3e0",
+  "ja": "共同プロジェクト"
+ },
+ "Code/StringUtils.FormatNumericDay/Digits": {
+  "src": "b4b147bc52",
+  "ja": "0"
+ },
+ "Code/StringUtils.FormatTimeSpanDaysMonthsYears/Space": {
+  "src": "7215ee9c7d",
+  "ja": ""
+ },
+ "Code/TrainingMenu.UpdateOptionsUIInfo/Fees": {
+  "src": "53cff67498",
+  "ja": "{0}{5}{1}×{3}{2}人＝{4}"
+ },
+ "Code/TrainingMenu.UpdateOptionsUIInfo/FeesUnaffordable": {
+  "src": "8ca3150567",
+  "ja": "{0}{5}<color=red>{1}×{3}{2}人＝{4}</color>"
+ },
+ "Code/TrainingMenu.UpdateOptionsUIInfo/Unaffordable": {
+  "src": "22b12bfdce",
+  "ja": "{0}{3}<color=red>{1}（{2}）</color>"
+ },
+ "Code/UI.FinanceTabHospitalValuePanel.Setup/Digits": {
+  "src": "9102d3c05b",
+  "ja": "{0}"
+ },
+ "Code/UI.OverviewMenuGraphPanelBase.SetBaselineText/MonthAndYear": {
+  "src": "3b53df3f4f",
+  "ja": "{0}\n{1}年目"
+ },
+ "Code/UI.OverviewMenuGraphPanelBase.SetBaselineText/Year": {
+  "src": "9102d3c05b",
+  "ja": "{0}年目"
+ },
+ "Code/UI.RibbonDispatchRow.UpdateRowInformation/Space": {
+  "src": "7215ee9c7d",
+  "ja": ""
+ },
+ "Code/UI.UIPinSelectMenu.DisplayEmergencyInformation/Distance": {
+  "src": "b3e25c799c",
+  "ja": "{0}：{1}"
+ },
+ "Code/UI.UIPinSelectMenu.DisplayUpdateInformation/Space": {
+  "src": "7215ee9c7d",
+  "ja": ""
+ }
+}

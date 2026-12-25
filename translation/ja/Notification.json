@@ -1,0 +1,478 @@
+{
+ "Notification/CancelRoom_Message": {
+  "src": "d8b32dd089",
+  "ja": "この部屋の編集を中止しますか？"
+ },
+ "Notification/CancelRoom_Title": {
+  "src": "a8a070f7bf",
+  "ja": "部屋をキャンセル"
+ },
+ "Notification/Challenge_ChallengeText_CS": {
+  "src": "1c445aa39d",
+  "ja": "報酬：{[REWARDS]}"
+ },
+ "Notification/Challenge_PenaltyText_CS": {
+  "src": "e95ff77d75",
+  "ja": "ペナルティ：{[REWARDS]}"
+ },
+ "Notification/DefaultTemplateName_CS": {
+  "src": "01c9156491",
+  "ja": "新しいテンプレート"
+ },
+ "Notification/DeleteTemplate_Message_CS": {
+  "src": "8b769ebfa7",
+  "ja": "この部屋テンプレートを削除しますか？"
+ },
+ "Notification/DeleteTemplate_Title_CS": {
+  "src": "d7bb93bbf4",
+  "ja": "テンプレートを削除しますか？"
+ },
+ "Notification/DiagnosisMessage_Message": {
+  "src": "d6c68dad18",
+  "ja": "患者の{[NAME]}さんが、当院の診断用の部屋をすべて回り終えました。ですが、診断確度はまだ{[CERTAINTY]}にとどまっています。\n\n診断用の部屋が増えるまで待ってもらうか、リスクを承知で治療するか、帰ってもらうかを選べます。どうしますか？"
+ },
+ "Notification/DiagnosisMessage_Message_f": {
+  "src": "d6c68dad18",
+  "ja": "患者の{[NAME]}さんが、当院の診断用の部屋をすべて回り終えました。ですが、診断確度はまだ{[CERTAINTY]}にとどまっています。\n\n診断用の部屋が増えるまで待ってもらうか、リスクを承知で治療するか、帰ってもらうかを選べます。どうしますか？"
+ },
+ "Notification/DiagnosisMessage_Message_m": {
+  "src": "d6c68dad18",
+  "ja": "患者の{[NAME]}さんが、当院の診断用の部屋をすべて回り終えました。ですが、診断確度はまだ{[CERTAINTY]}にとどまっています。\n\n診断用の部屋が増えるまで待ってもらうか、リスクを承知で治療するか、帰ってもらうかを選べます。どうしますか？"
+ },
+ "Notification/DiagnosisMessage_Title": {
+  "src": "44ced5f7d7",
+  "ja": "診断に関する判断"
+ },
+ "Notification/FailStateGameOver_Message_CS": {
+  "src": "4c04d76f00",
+  "ja": "残念ながら、残高が{[GAMEOVER]}に達してしまいました。\n{[WARNING]}の時点で警告を受けていましたが、そこから状況は悪化する一方で…\n\nこの病院は閉鎖されることになりました。"
+ },
+ "Notification/FailStateGameOver_Title": {
+  "src": "8201cbe3a8",
+  "ja": "破産通知"
+ },
+ "Notification/FailStateWarning_Message_CS": {
+  "src": "f3f93f19c6",
+  "ja": "残高が次の額に達したため、正式な警告を受けました。\n{[WARNING]}\n\n残高が{[GAMEOVER]}に達すると、病院は閉鎖されます。"
+ },
+ "Notification/FailStateWarning_Title": {
+  "src": "d49ea2cdb7",
+  "ja": "破産警告"
+ },
+ "Notification/NameTemplate_Title_CS": {
+  "src": "9d492957f1",
+  "ja": "新しい部屋テンプレートの名前"
+ },
+ "Notification/NewIllnessRoomBuilt_Message": {
+  "src": "7ad418d349",
+  "ja": "当院の医師たちが新しい病気を発見しました。\n{[ILLNESS]}\n\n{[DESCRIPTION]}\n\nこの患者は当院の{[ROOM]}に送って治療します。"
+ },
+ "Notification/NewIllness_Message": {
+  "src": "ab286492b3",
+  "ja": "当院の医師たちが新しい病気を発見しました。\n{[ILLNESS]}\n\n{[DESCRIPTION]}\n\nただちにこの患者を治療に回します。"
+ },
+ "Notification/NewIllness_Title": {
+  "src": "52235551b2",
+  "ja": "新しい病気「{[ILLNESS]}」を発見！"
+ },
+ "Notification/ObjectiveComplete_Message": {
+  "src": "fd709322ad",
+  "ja": "お見事、やりましたね！"
+ },
+ "Notification/ObjectiveComplete_Title": {
+  "src": "8864164863",
+  "ja": "目標達成"
+ },
+ "Notification/PatientChallenge_ChallengeText_CS": {
+  "src": "456970e0a7",
+  "ja": "チャレンジ：\n{[OBJECTIVE]}\n{[ROOM]}\n{[TIMELIMIT]}\n報酬：{[REWARDS]}"
+ },
+ "Notification/QualificationLearned_CS": {
+  "src": "4a410c208a",
+  "ja": "{[QUALIFICATION]}を習得"
+ },
+ "Notification/RefusedToPay_CS": {
+  "src": "e069f942d3",
+  "ja": "支払い拒否"
+ },
+ "Notification/RenameTemplate_Title_CS": {
+  "src": "f9c716f29b",
+  "ja": "テンプレート名を変更"
+ },
+ "Notification/ReplaceTemplate_Message_CS": {
+  "src": "b684456f73",
+  "ja": "この部屋テンプレートを上書きしますか？"
+ },
+ "Notification/ReplaceTemplate_Title_CS": {
+  "src": "be683b79a1",
+  "ja": "テンプレートを上書きしますか？"
+ },
+ "Notification/ResearchComplete_Message": {
+  "src": "411d6fcef7",
+  "ja": "研究が完了しました。やりますね！"
+ },
+ "Notification/ResearchComplete_Title": {
+  "src": "11b039f3f5",
+  "ja": "研究完了"
+ },
+ "Notification/Response_Accept": {
+  "src": "c4408d3350",
+  "ja": "承諾"
+ },
+ "Notification/Response_Continue": {
+  "src": "a0bfb8e59e",
+  "ja": "続ける"
+ },
+ "Notification/Response_GetPatientToWait": {
+  "src": "d4b25293d1",
+  "ja": "患者に待ってもらう"
+ },
+ "Notification/Response_No": {
+  "src": "bafd7322c6",
+  "ja": "いいえ"
+ },
+ "Notification/Response_NotNow": {
+  "src": "8dff1db0cc",
+  "ja": "後で"
+ },
+ "Notification/Response_OK": {
+  "src": "e0aa021e21",
+  "ja": "="
+ },
+ "Notification/Response_OpenMetaMap": {
+  "src": "affcf6b57e",
+  "ja": "地図を開く"
+ },
+ "Notification/Response_Promote": {
+  "src": "3ea4ba4aad",
+  "ja": "昇進させる"
+ },
+ "Notification/Response_Reject": {
+  "src": "d98ac12774",
+  "ja": "断る"
+ },
+ "Notification/Response_ReloadLastSave": {
+  "src": "a67d72d6b0",
+  "ja": "最後のセーブをロード"
+ },
+ "Notification/Response_ReturnToMap": {
+  "src": "5d9f4f5b42",
+  "ja": "地図に戻る"
+ },
+ "Notification/Response_SendPatientForTreatment": {
+  "src": "349a0ad3f6",
+  "ja": "患者を治療に回す"
+ },
+ "Notification/Response_SendPatientHome": {
+  "src": "bfcb9f4e0c",
+  "ja": "患者を帰す"
+ },
+ "Notification/Response_TrainNow": {
+  "src": "99322bb24b",
+  "ja": "今すぐ研修"
+ },
+ "Notification/Response_ViewCredits": {
+  "src": "6f9d69694c",
+  "ja": "クレジットを見る"
+ },
+ "Notification/Response_Yes": {
+  "src": "93cba07454",
+  "ja": "はい"
+ },
+ "Notification/RestartLevel_Message": {
+  "src": "db5e5488b3",
+  "ja": "この病院を最初からやり直してもよろしいですか？現在の進行状況は失われ、この病院のセーブファイルも削除されます。"
+ },
+ "Notification/RestartLevel_Title": {
+  "src": "2597d131f2",
+  "ja": "病院をやり直しますか？"
+ },
+ "Notification/SellInvalidItems_Message": {
+  "src": "5ae4638cf0",
+  "ja": "無効なアイテム{[COUNT]}個を{[COST]}で売却しますか？"
+ },
+ "Notification/SellInvalidItems_Title": {
+  "src": "7f55c2412b",
+  "ja": "無効なアイテムを売却しますか？"
+ },
+ "Notification/SellRoom_Message_CS": {
+  "src": "e0410eb1c1",
+  "ja": "この部屋を{[COST]}で売却しますか？"
+ },
+ "Notification/SellRoom_Title_CS": {
+  "src": "93f01dfba6",
+  "ja": "部屋を売却"
+ },
+ "Notification/SessionResult_CS": {
+  "src": "8b2d3df81a",
+  "ja": "診断：{[DIAGNOSIS]}\n幸福度：{[HAPPINESS]}"
+ },
+ "Notification/StaffChallenge_ChallengeText_CS": {
+  "src": "1b2590617d",
+  "ja": "チャレンジ：\n{[OBJECTIVE]}\n{[TIMELIMIT]}\n報酬：{[REWARDS]}"
+ },
+ "Notification/StaffChallenge_TimeLimitText_CS": {
+  "src": "d8ffb1db39",
+  "ja": "制限時間：{[DAYS]}日"
+ },
+ "Notification/StaffChallenge_TooltipText_CS": {
+  "src": "feec59d6e1",
+  "ja": "{[NAME]}からのスタッフチャレンジ"
+ },
+ "Notification/StaffFire_Message_CS": {
+  "src": "5663d69b8a",
+  "ja": "{[STAFF]}を解雇してもよろしいですか？"
+ },
+ "Notification/StaffFire_Title_CS": {
+  "src": "ea0553ed94",
+  "ja": "スタッフを解雇"
+ },
+ "Notification/StaffHasResigned_CS": {
+  "src": "9a20eb80db",
+  "ja": "{[STAFF]}が辞職しました！"
+ },
+ "Notification/StaffPromoted_Message": {
+  "src": "ce4d38e150",
+  "ja": "{[STAFF]}が{[RANK]}に昇進しました！\n\n新しい役職により、仕事のスピードと効果が向上します。年間の給料は{[SALARY]}から{[NEWSALARY]}に上がりました。"
+ },
+ "Notification/StaffPromoted_Title": {
+  "src": "3fdd4d8c65",
+  "ja": "スタッフ昇進"
+ },
+ "Notification/StaffPromotion_Benefits_CS": {
+  "src": "8c7401da16",
+  "ja": "{[RANK]}から{[NEXTRANK]}に昇進すると、次のものが得られます：\n{[BENEFITS]}"
+ },
+ "Notification/StaffPromotion_Message": {
+  "src": "f0a076dc82",
+  "ja": "{[NAME]}は{[RANK]}から{[NEXTRANK]}への昇進の準備ができています。"
+ },
+ "Notification/StaffPromotion_Message_F": {
+  "src": "f0a076dc82",
+  "ja": "{[NAME]}は{[RANK]}から{[NEXTRANK]}への昇進の準備ができています。"
+ },
+ "Notification/StaffPromotion_Message_M": {
+  "src": "f0a076dc82",
+  "ja": "{[NAME]}は{[RANK]}から{[NEXTRANK]}への昇進の準備ができています。"
+ },
+ "Notification/StaffPromotion_PayRise_CS": {
+  "src": "2941fb5627",
+  "ja": "スタッフを満足させるため、昇給を提示しましょう：\n現在の給料：{[SALARY]}\n新しい給料：{[NEWSALARY]}"
+ },
+ "Notification/StaffPromotion_Title": {
+  "src": "28147a9fbd",
+  "ja": "スタッフの昇進"
+ },
+ "Notification/StaffResignationWarning_MessageNote_CS": {
+  "src": "808cc01614",
+  "ja": "※現在、強い不満を抱えているスタッフが{[COUNT]}人います。[i2p_One]※現在、強い不満を抱えているスタッフが{[COUNT]}人います。"
+ },
+ "Notification/StaffResignationWarning_Message_CS": {
+  "src": "f884ce7c07",
+  "ja": "{[STAFF]}は強い不満を抱えていて、辞めると言っています！\n\n{[COMPLAINTS]}\n\n{[DAYS]}日以内に状況が改善されなければ、辞職するそうです。"
+ },
+ "Notification/StaffResignation_Message_CS": {
+  "src": "eeb6d6a9fe",
+  "ja": "{[STAFF]}は、やっぱり辞めずに残ることにしました。"
+ },
+ "Notification/StaffResignation_Title": {
+  "src": "87a418bd45",
+  "ja": "スタッフの辞職警告"
+ },
+ "Notification/StaffTrainingRequired_AvailableRooms_CS": {
+  "src": "82576792bc",
+  "ja": "研修室{[TOTAL]}室のうち、{[COUNT]}室が利用可能です。"
+ },
+ "Notification/StaffTrainingRequired_CurrentQualifications": {
+  "src": "8bd6220848",
+  "ja": "現在の資格"
+ },
+ "Notification/StaffTrainingRequired_Message": {
+  "src": "28887108c2",
+  "ja": "{[NAME]}は仕事で多くの経験を積みました。研修を修了すれば、{[RANK]}に昇進できるようになります。新しい資格を取ると、能力がさらに向上します。"
+ },
+ "Notification/StaffTrainingRequired_Message_CS": {
+  "src": "8c7401da16",
+  "ja": "{[RANK]}から{[NEXTRANK]}に昇進すると、次のものが得られます：\n{[BENEFITS]}"
+ },
+ "Notification/StaffTrainingRequired_Message_f": {
+  "src": "28887108c2",
+  "ja": "{[NAME]}は仕事で多くの経験を積みました。研修を修了すれば、{[RANK]}に昇進できるようになります。新しい資格を取ると、能力がさらに向上します。"
+ },
+ "Notification/StaffTrainingRequired_Message_m": {
+  "src": "28887108c2",
+  "ja": "{[NAME]}は仕事で多くの経験を積みました。研修を修了すれば、{[RANK]}に昇進できるようになります。新しい資格を取ると、能力がさらに向上します。"
+ },
+ "Notification/StaffTrainingRequired_NoTrainingRoom_CS": {
+  "src": "8e2bfcf95e",
+  "ja": "<color=#ffff00>スタッフの研修には研修室が必要です。</color>"
+ },
+ "Notification/StaffTrainingRequired_OtherStaff_CS": {
+  "src": "c8fab55b1e",
+  "ja": "※ほかにも研修を受けられるスタッフが{[COUNT]}人います。[i2p_One]※ほかにもう1人、研修を受けられるスタッフがいます。"
+ },
+ "Notification/StaffTrainingRequired_Title": {
+  "src": "ff2db6310c",
+  "ja": "スタッフの研修が必要"
+ },
+ "Notification/StaffVeryUnhapppyNote_CS": {
+  "src": "60ff26fd3a",
+  "ja": "※現在、強い不満を抱えているスタッフが{0}人います。"
+ },
+ "Notification/TreatmentMessage_CompleteObjectives_CS": {
+  "src": "73cccc2177",
+  "ja": "{[ROOM]}を解放するには、さらに目標を達成する必要があります。"
+ },
+ "Notification/TreatmentMessage_Decision_CS": {
+  "src": "b73a4cc0c6",
+  "ja": "どうしますか？"
+ },
+ "Notification/TreatmentMessage_Message": {
+  "src": "49b7f978e5",
+  "ja": "{[ILLNESS]}の患者が治療を求めています。治療には{[ROOM]}が必要です。"
+ },
+ "Notification/TreatmentMessage_ResearchCost_CS": {
+  "src": "01aeb8d2a1",
+  "ja": "建設には{[COST]}かかります。"
+ },
+ "Notification/TreatmentMessage_ResearchNeeded_CS": {
+  "src": "d7d5cc574b",
+  "ja": "{[ROOM]}を研究する必要があります。"
+ },
+ "Notification/TreatmentMessage_Title": {
+  "src": "0c61c2b78e",
+  "ja": "{[ROOM]}が必要"
+ },
+ "Notification/TreatmentNewIllness_Message": {
+  "src": "95454b0d66",
+  "ja": "当院の医師たちが新しい病気を発見しました。\n\n{[ILLNESS]}\n\n{[DESCRIPTION]}\n\n患者は治療を求めています。治療するには{[ROOM]}が必要です。"
+ },
+ "Notification/TreatmentNewIllness_Title": {
+  "src": "0c61c2b78e",
+  "ja": "{[ROOM]}が必要"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Characters_Text": {
+  "src": "77ee669b28",
+  "ja": "スタッフ一覧、患者一覧、病気一覧を使って、病院にいる人々を把握・管理しましょう。スタッフや患者をすばやく見つけて、病院内のその人のところへジャンプできます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Characters_Title": {
+  "src": "5d4bc93cda",
+  "ja": "スタッフ・患者・病気"
+ },
+ "Notification/Tutorial_GUI_HubMenu_DataView_Text": {
+  "src": "38598e0504",
+  "ja": "最先端の病院管理者用ゴーグルで世界を見てみましょう。バングル・テクノロジーズ社が設計したこのハイテク眼鏡は、高性能な光学センサーと特許取得済みの「プライバシー侵害」アルゴリズムを使って、視界に入った人やアイテムの状態を分析します。科学者たちは入念な調整を重ね、この驚くべき発明の力を引き出すことに成功しました。今では「どれくらいトイレに行きたいか」や「どれくらいポテトチップスが食べたいか」まで検知できます。胸が熱くなりますね。\n\nこれらの可視化モードを使って、病院内の環境の状態、患者やスタッフの気分や欲求、病院内のアイテムのメンテナンス状況を分析しましょう。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_DataView_Title": {
+  "src": "18591d746b",
+  "ja": "可視化モード"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Finance_Text": {
+  "src": "ca12a4eaca",
+  "ja": "財務タブでは、経営概要画面を開いて病院のあらゆる面をじっくり分析できます。また、この病院で請求する料金を調整したり、資金が必要なときに融資を受けたりすることもできます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Finance_Title": {
+  "src": "c482980d38",
+  "ja": "財務"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Illnesses_Text": {
+  "src": "798debe21b",
+  "ja": "病気一覧では、この病院でこれまでに見つかった病気を確認できます。\n\n来院した患者のデータをもとに、病気ごとの治癒率や統計を確認できます。また、それぞれの病気への対応に対する評判も見られます。これは病院全体の医療面の評判にも反映されます。ある病気の評判が高いほど、その病気の症状を持つ患者が多く来院するようになります。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Illnesses_Title": {
+  "src": "ce950055b5",
+  "ja": "病気一覧"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Loans_Text": {
+  "src": "12bad06abb",
+  "ja": "ここでは、さまざまな会社からの融資の提案を確認したり、融資を受けたり、既存の融資を返済したりできます。会社によって融資額は異なり、毎月の返済額は返済期間と金利によって決まります。病院が特定の条件を満たすまで利用できない融資もあります。\n\n融資を受ける前に、スライダーで借りる金額を調整できます。融資を受けた後は、お金が足りていればいつでも返済できます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Loans_Title": {
+  "src": "64e109fb6d",
+  "ja": "融資"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Overview_Text": {
+  "src": "f5a86cedbc",
+  "ja": "経営概要画面では、病院の財務、スタッフ概要、患者概要、病院のイベントログを確認できます。また、あなたの病院をほかの組織が所有する病院と比べるランキングや、病院が過去に受賞した賞も見ることができます。\n\n毎年の終わりには病院表彰式が開かれ、その後、年次経営レビューに招待されます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Overview_Title": {
+  "src": "c08b5e73b4",
+  "ja": "概要画面"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Patients_Text": {
+  "src": "994f3e1683",
+  "ja": "患者一覧では、病院にいるすべての患者を把握し、診断や治療の進み具合、健康状態や幸福度を確認できます。不満を抱えている人や具合の悪い人をすばやく見つけて、待ち列の順番を繰り上げ、優先的に診察を受けさせましょう。\n\n一覧の患者をクリックすると、病院内のその人のところへジャンプします。各列の見出しの横にある矢印をクリックすると、その列を基準に一覧を並べ替えられます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Patients_Title": {
+  "src": "591f3a8172",
+  "ja": "患者一覧"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Prices_Text": {
+  "src": "1a5c679507",
+  "ja": "診断や治療など、病院内のさまざまな料金を調整できます。新しい病院を開設したときは、料金がその地域の相場に設定されています。来院者はこの料金なら払ってくれるでしょう。\n\n料金を上げると収入は増えますが、評判が下がったり、患者が怒って出ていったりすることがあります。料金を下げると収入は減りますが、評判を高めるのに役立ちます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Prices_Title": {
+  "src": "712910a959",
+  "ja": "料金一覧"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Jobs_Text": {
+  "src": "06d237760d",
+  "ja": "病院内の各仕事について、どのスタッフが資格を持っているかを確認し、誰にどの仕事を任せるかを管理できます。たとえば、診察室では優秀なスタッフだけを働かせたい場合、経験の浅いスタッフに対してはその仕事を無効にできます。\n\n初期設定では、資格さえあれば、どのスタッフもすべての仕事を担当できます。ボタンを使って、スタッフごとに各仕事を有効・無効に切り替えましょう。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Jobs_Title": {
+  "src": "29d66ff908",
+  "ja": "スタッフの業務割り当て"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Pay_Text": {
+  "src": "a038208e51",
+  "ja": "スタッフの給料を見直し、それぞれが給料にどれだけ満足しているかを確認しましょう。スタッフは昇進したり研修を受けたりするにつれて、より高い給料を期待するようになります。給料への満足度は、全体的な幸福度に影響します。\n\n各スタッフの給料の横にある顔は、給料への満足度を表しています。昇給させるには、給料の下にあるスライダーを調整してから確定ボタンをクリックします。給料が安いと感じている全員をまとめて昇給させるには、「昇給要求に応じる」ボタンを使いましょう。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Pay_Title": {
+  "src": "ccca1c5d41",
+  "ja": "スタッフの給与査定"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Text": {
+  "src": "81a64a2034",
+  "ja": "スタッフ一覧では、職種、能力、資格をもとにすばやく人を探せます。それぞれが今何をしているかを確認し、幸福度や体力にも気を配りましょう。\n\n一覧の人をクリックすると、病院内のその人のところへジャンプします。職種フィルターを使うと、スタッフの種類ごとに表示できます。各列の見出しの横にある矢印をクリックすると、その列を基準に一覧を並べ替えられます。\n\n「給与査定」ボタンでは、各スタッフの給料と給料への満足度を確認できます。「業務割り当て」ボタンでは、各スタッフが担当できる仕事を管理できます。"
+ },
+ "Notification/Tutorial_GUI_HubMenu_Staff_Title": {
+  "src": "6b9100ee21",
+  "ja": "スタッフ一覧"
+ },
+ "Notification/Tutorial_GUI_MultiplayerChallenges_Text": {
+  "src": "b01df73514",
+  "ja": "時間制限のあるさまざまなチャレンジで、ほかの医療組織と競い合いましょう。ライバルに勝てば、追加の報酬と自慢のタネが手に入ります。ツーポイント郡のライバル組織に挑むもよし、Steamのフレンドが所有する病院に挑戦するもよし。\n\n各チャレンジは数か月にわたって行われます。ライバルと同時に競うことも、別々の時期に競うこともでき、結果はツーポイント競技委員会が記録します。チャレンジ中は、各参加者がその時点でどんな成績だったかの最新情報が届きます。"
+ },
+ "Notification/Tutorial_GUI_MultiplayerChallenges_Text_Epic": {
+  "src": "0b7309e98f",
+  "ja": "時間制限のあるさまざまなチャレンジで、ほかの医療組織と競い合いましょう。ライバルに勝てば、追加の報酬と自慢のタネが手に入ります。ツーポイント郡のライバル組織に挑むもよし、フレンドが所有する病院に挑戦するもよし。\n\n各チャレンジは数か月にわたって行われます。ライバルと同時に競うことも、別々の時期に競うこともでき、結果はツーポイント競技委員会が記録します。チャレンジ中は、各参加者がその時点でどんな成績だったかの最新情報が届きます。"
+ },
+ "Notification/Tutorial_GUI_MultiplayerChallenges_Title": {
+  "src": "c2252fa24d",
+  "ja": "組織チャレンジ"
+ },
+ "Notification/Tutorial_Temperature_Text": {
+  "src": "47a7a4aa69",
+  "ja": "この郡には、かなり寒い地域もあれば、暑すぎる地域もあります。人々が快適に過ごせるよう、十分に暖かく、それでいて暑すぎない状態を保つ必要があります。寒すぎたり暑すぎたりすると、人々は不満を抱き、最終的には帰ってしまうかもしれません。\n\n寒い場所では、病院のあちこちにラジエーターを置きましょう。暑い場所ではエアコンが必要です。温度の可視化モードを使って、病院内の寒い場所と暑い場所を見つけましょう。\n\n病院全体を快適な温度にして、「温度快適度」の評価を最大にしましょう。"
+ },
+ "Notification/Tutorial_Temperature_Title": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Notification/UnlockSilverItem_Message": {
+  "src": "56d56bdd7d",
+  "ja": "{[ITEM]}を{[SILVER]}で解放しますか？\n現在{[BALANCE]}を所持しています。\n病院に1つ設置するごとに{[COST]}かかります。"
+ },
+ "Notification/UnlockSilverItem_Title": {
+  "src": "7864e7d280",
+  "ja": "アイテムの解放"
+ },
+ "Notification/UnlockStaffCustomisationSilverItem_Message": {
+  "src": "b7c29758e7",
+  "ja": "{[ITEM]}を{[SILVER]}で解放しますか？\n現在{[BALANCE]}を所持しています。"
+ },
+ "Notification/UnlockStaffCustomisationSilverItem_Title": {
+  "src": "cf68c7da85",
+  "ja": "スタッフカスタマイズの解放"
+ }
+}

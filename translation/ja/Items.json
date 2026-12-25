@@ -1,0 +1,5938 @@
+{
+ "Items/Advisor_Maintenance_PlantsNoJanitors": {
+  "src": "b97fc9a8fe",
+  "ja": "かなりの数の植物がしおれてぐったりしていて、患者たちが憂うつになっていますよ。「雇用」メニューから用務員を雇えば、水やりをしてもらえます。"
+ },
+ "Items/AirConUnit_Description": {
+  "src": "0134d794ed",
+  "ja": "謎の「つめたいのをつくる」箱。たぶん魔法。"
+ },
+ "Items/AirConUnit_Name": {
+  "src": "5bbd9eb1ca",
+  "ja": "エアコン"
+ },
+ "Items/AirConUnit_Small_Description": {
+  "src": "d9eb84128d",
+  "ja": "遠くにあるから小さく見えるのではありません。本当に普通のものより小さいのです。"
+ },
+ "Items/AirConUnit_Small_Name": {
+  "src": "a1ae21dbd6",
+  "ja": "小型エアコン"
+ },
+ "Items/AirConUnit_Wall_Description": {
+  "src": "75c5b29c1d",
+  "ja": "頭上から冷気を降らせます。"
+ },
+ "Items/AirConUnit_Wall_Name": {
+  "src": "34aa2da455",
+  "ja": "壁掛けエアコン"
+ },
+ "Items/AmazonPromo/Eagle_Description": {
+  "src": "013fa2c4c7",
+  "ja": "命なき鳥の中で、最も自由な鳥。"
+ },
+ "Items/AmazonPromo/Eagle_Name": {
+  "src": "3a5aac7e9e",
+  "ja": "ワシの像"
+ },
+ "Items/AnatomyModel_Description": {
+  "src": "49fabfcce2",
+  "ja": "人間の胸部。ただし人間抜き。"
+ },
+ "Items/AnatomyModel_Name": {
+  "src": "77bd5c6dd3",
+  "ja": "人体模型"
+ },
+ "Items/AnimalMagnetism_Machine_Description": {
+  "src": "5defc2c36d",
+  "ja": "繊細な気配りと圧縮空気で、患者から生き物を引きはがします。（この大砲の発射において、動物は一切傷つけられていません）"
+ },
+ "Items/AnimalMagnetism_Machine_Name": {
+  "src": "6809d2d648",
+  "ja": "超音波砲"
+ },
+ "Items/AnimalMagnetism_Machine_Upgrade_0_Description": {
+  "src": "05feb7e360",
+  "ja": "生き物の除去性能が向上。"
+ },
+ "Items/AnimalMagnetism_Machine_Upgrade_0_Name": {
+  "src": "40f60e7be3",
+  "ja": "超音波砲 II"
+ },
+ "Items/AnimalMagnetism_Machine_Upgrade_1_Description": {
+  "src": "09cb7624c9",
+  "ja": "生き物の除去性能が大幅に向上。"
+ },
+ "Items/AnimalMagnetism_Machine_Upgrade_1_Name": {
+  "src": "6b03d960f3",
+  "ja": "超音波砲 III"
+ },
+ "Items/ArcadeMachine_Description": {
+  "src": "e580c4e41a",
+  "ja": "患者とスタッフを楽しませます。"
+ },
+ "Items/ArcadeMachine_Name": {
+  "src": "1cac119f95",
+  "ja": "アーケードゲーム機"
+ },
+ "Items/Armchair_Description": {
+  "src": "86289023f9",
+  "ja": "みんなを幸せにする、ふかふかの椅子。"
+ },
+ "Items/Armchair_Name": {
+  "src": "1152f736e5",
+  "ja": "アームチェア"
+ },
+ "Items/Banana_Phone_Name": {
+  "src": "c865f01234",
+  "ja": "バナナフォン"
+ },
+ "Items/BeanBag_Description": {
+  "src": "4c27b59289",
+  "ja": "豆が（ほぼ）ぎっしり詰まった袋。"
+ },
+ "Items/BeanBag_Name": {
+  "src": "58f5546ee8",
+  "ja": "ビーンバッグ"
+ },
+ "Items/Bed_Description": {
+  "src": "06ce2d11c6",
+  "ja": "病人を1名収納できます。"
+ },
+ "Items/Bed_Jasmine_Collab_Tooltip": {
+  "src": "42ebf75c59",
+  "ja": "プロジェクトへの協力のお礼として、ジャスミン・オデッセイのベッドカバーが贈られてきました。"
+ },
+ "Items/Bed_Jasmine_Description": {
+  "src": "7fac40c1f0",
+  "ja": "いい香りの夢が見られること間違いなし。"
+ },
+ "Items/Bed_Jasmine_Name": {
+  "src": "628b79387a",
+  "ja": "ジャスミンベッド"
+ },
+ "Items/Bed_Jazza_Name": {
+  "src": "628b79387a",
+  "ja": "ジャスミンベッド"
+ },
+ "Items/Bed_Name": {
+  "src": "d19c65bc26",
+  "ja": "ベッド"
+ },
+ "Items/BedsideTable_Description": {
+  "src": "dda6f36e68",
+  "ja": "患者がガラクタを置いておけるテーブル。"
+ },
+ "Items/BedsideTable_Name": {
+  "src": "45de62f97c",
+  "ja": "サイドテーブル"
+ },
+ "Items/BenchTwoSeater_Collab_Name": {
+  "src": "002f925a14",
+  "ja": "コラボベンチ"
+ },
+ "Items/BenchTwoSeater_Description": {
+  "src": "057a8ed11d",
+  "ja": "腰を下ろす場所。そして、暮らす場所。"
+ },
+ "Items/BenchTwoSeater_Name": {
+  "src": "88b3a3fcf7",
+  "ja": "ベンチ[i2p_One]ベンチ"
+ },
+ "Items/BenchTwoSeater_V2_Description": {
+  "src": "d4a06f28f0",
+  "ja": "ご想像どおり。紫色のベンチです。"
+ },
+ "Items/BenchTwoSeater_V2_Name": {
+  "src": "8c35e9134c",
+  "ja": "紫のベンチ"
+ },
+ "Items/BenchTwoSeater_V3_Description": {
+  "src": "130401925e",
+  "ja": "夢にまで見た、クロームメッキに輝く未来的なベンチ。"
+ },
+ "Items/BenchTwoSeater_V3_Name": {
+  "src": "fcf58180ff",
+  "ja": "銀のベンチ"
+ },
+ "Items/Bin_Description": {
+  "src": "cf431c7e4e",
+  "ja": "地元のゴミたちの憩いの場。\n用務員に空にしてもらう必要があります。"
+ },
+ "Items/Bin_Name": {
+  "src": "5f631f23f4",
+  "ja": "ゴミ箱[i2p_One]ゴミ箱"
+ },
+ "Items/Bin_Square_Description": {
+  "src": "6ab8105a87",
+  "ja": "より大きく、より食いしん坊なゴミ箱。\n普通のゴミ箱より空にする回数が少なくて済みます。"
+ },
+ "Items/Bin_Square_Name": {
+  "src": "523f5f5acf",
+  "ja": "大型ゴミ箱"
+ },
+ "Items/Bin_Toxic_Description": {
+  "src": "e93ca44020",
+  "ja": "頑丈な入れ物。\nより品よく、魅力的かつ衛生的に廃棄物を収めます。"
+ },
+ "Items/Bin_Toxic_Name": {
+  "src": "96183370fd",
+  "ja": "有害廃棄物ゴミ箱"
+ },
+ "Items/BookcaseOffice_Description": {
+  "src": "22361cd7e8",
+  "ja": "もっと幅広い品ぞろえをご覧になりたいなら…図書館へどうぞ。"
+ },
+ "Items/BookcaseOffice_Name": {
+  "src": "00c6840c39",
+  "ja": "本棚"
+ },
+ "Items/Bookcase_Trophy_Description": {
+  "src": "f905122679",
+  "ja": "トロフィーはフリーマーケットで買ったものですが、患者がそれを知る必要はありません。"
+ },
+ "Items/Bookcase_Trophy_Name": {
+  "src": "6f48fa9b81",
+  "ja": "トロフィー棚"
+ },
+ "Items/BrainChair_Description": {
+  "src": "c668fc475e",
+  "ja": "脳みそ専用の便利な置き場所がある椅子は、そう多くありません。"
+ },
+ "Items/BrainChair_Name": {
+  "src": "93eeb77cab",
+  "ja": "脳みそチェア"
+ },
+ "Items/Cafe_Food_Bin_Description": {
+  "src": "0f7d059436",
+  "ja": "あなたのバチ当たり度を数値化する装置。\n食べ残しを捨てるためのもの。"
+ },
+ "Items/Cafe_Food_Bin_Name": {
+  "src": "db4ab10ba7",
+  "ja": "残飯入れ"
+ },
+ "Items/Cafe_Table_and Seats_Description": {
+  "src": "477b1e2a42",
+  "ja": "学生時代に逆戻りしたみたい。"
+ },
+ "Items/Cafe_Table_and Seats_Name": {
+  "src": "3720c1497d",
+  "ja": "カフェテーブルセット"
+ },
+ "Items/Chair_Brain_Sensor_Name": {
+  "src": "b7c1e8f560",
+  "ja": "脳波センサーチェア"
+ },
+ "Items/Chair_Description": {
+  "src": "8276f55490",
+  "ja": "座り心地の悪い硬さか、それとも心地よい硬さか？"
+ },
+ "Items/Chair_Massage_Name": {
+  "src": "c7e191275e",
+  "ja": "マッサージチェア"
+ },
+ "Items/Chair_Name": {
+  "src": "a60db0f0d5",
+  "ja": "椅子"
+ },
+ "Items/ChangingBooth_Description": {
+  "src": "754537a7ba",
+  "ja": "プライバシーの再現度はいまひとつ。\nここで服を着替えます。"
+ },
+ "Items/ChangingBooth_Name": {
+  "src": "2fc3359e12",
+  "ja": "ついたて"
+ },
+ "Items/Charity_Pot_1_Description": {
+  "src": "b673006802",
+  "ja": "安上がりに良心をなだめる方法。"
+ },
+ "Items/Charity_Pot_1_Name": {
+  "src": "527006bbec",
+  "ja": "募金箱"
+ },
+ "Items/Christmas_Kiosk_Description": {
+  "src": "7d6777cf0c",
+  "ja": "サンタの隠れ家風シック。"
+ },
+ "Items/Christmas_Kiosk_Name": {
+  "src": "223ec82b12",
+  "ja": "ほっこり売店"
+ },
+ "Items/Christmas_Lights_Description": {
+  "src": "7b5d26b4d4",
+  "ja": "雰囲気の8割は照明で決まります。もう半分は音と、ちょっとしたにおいです。"
+ },
+ "Items/Christmas_Lights_Name": {
+  "src": "f9f03dc294",
+  "ja": "イルミネーション"
+ },
+ "Items/Christmas_PresentSack_Description": {
+  "src": "bdfea7114f",
+  "ja": "はちきれんばかりに満杯。"
+ },
+ "Items/Christmas_PresentSack_Name": {
+  "src": "3d241260bf",
+  "ja": "パンパンの袋"
+ },
+ "Items/Christmas_Snowman_Description": {
+  "src": "1b46efc027",
+  "ja": "情が移らないように。"
+ },
+ "Items/Christmas_Snowman_Name": {
+  "src": "649d99bc81",
+  "ja": "スノーパーソン"
+ },
+ "Items/Clock_1_Description": {
+  "src": "3c2424e672",
+  "ja": "中身は壊れています。まあ、誰だってそうでしょう？"
+ },
+ "Items/Clock_1_Name": {
+  "src": "98a892aea3",
+  "ja": "時計"
+ },
+ "Items/Clown_Cannon_Description": {
+  "src": "fc61bf3715",
+  "ja": "元々はフレミントン包囲戦で使われていたもの。"
+ },
+ "Items/Clown_Cannon_Name": {
+  "src": "22ef5d9468",
+  "ja": "大砲"
+ },
+ "Items/Clown_Hay_Description": {
+  "src": "1ea95f990b",
+  "ja": "観賞用に乾燥させてあります。"
+ },
+ "Items/Clown_Hay_Name": {
+  "src": "f63319b32f",
+  "ja": "干し草"
+ },
+ "Items/Clown_Lamp_Description": {
+  "src": "ad30a8f035",
+  "ja": "お祭り気分で、しかも実用的。"
+ },
+ "Items/Clown_Lamp_Name": {
+  "src": "0b2f99c3b3",
+  "ja": "サーカス照明"
+ },
+ "Items/Clown_Machine_Description": {
+  "src": "ec789af9e1",
+  "ja": "陰気さにさらすことで、患者の期待値を調整し直します。"
+ },
+ "Items/Clown_Machine_Name": {
+  "src": "517099062b",
+  "ja": "除笑機"
+ },
+ "Items/Clown_Machine_Upgrade_0_Description": {
+  "src": "2fb5b51473",
+  "ja": "陰気さのレベルが向上。"
+ },
+ "Items/Clown_Machine_Upgrade_0_Name": {
+  "src": "d65d1fbd01",
+  "ja": "除笑機 II"
+ },
+ "Items/Clown_Machine_Upgrade_1_Description": {
+  "src": "5b690202f9",
+  "ja": "陰気さのレベルが大幅に向上。"
+ },
+ "Items/Clown_Machine_Upgrade_1_Name": {
+  "src": "648376cb9d",
+  "ja": "除笑機 III"
+ },
+ "Items/CoffeeMaker_Description": {
+  "src": "ad10068b08",
+  "ja": "なぜか医師が摂取してもいいことになっている薬物を生成します。\nカフェインの供給源。"
+ },
+ "Items/CoffeeMaker_Name": {
+  "src": "8a6076bfc5",
+  "ja": "コーヒーメーカー"
+ },
+ "Items/CoffeeTable_Description": {
+  "src": "b893042551",
+  "ja": "コースターを使わなかった者は即刻クビです。"
+ },
+ "Items/CoffeeTable_Name": {
+  "src": "ad4aa92b17",
+  "ja": "コーヒーテーブル"
+ },
+ "Items/Conversation_Description": {
+  "src": "86f9be36e0",
+  "ja": "会話スポット"
+ },
+ "Items/Conversation_Name": {
+  "src": "3317a001d2",
+  "ja": "会話アイテム"
+ },
+ "Items/Cupboard_Storage_Description": {
+  "src": "7ce2fa0267",
+  "ja": "10種類のビスケットと、トイレットペーパーが少々入っています。"
+ },
+ "Items/Cupboard_Storage_Name": {
+  "src": "60d7dd9d68",
+  "ja": "戸棚"
+ },
+ "Items/CureMachine_Description": {
+  "src": "95a13bbcf8",
+  "ja": "汎用のホワイトボックス病を幅広く治療します。"
+ },
+ "Items/CureMachine_Name": {
+  "src": "e192a03d10",
+  "ja": "治療装置"
+ },
+ "Items/DLC_1/Armchair_Luxury_Description": {
+  "src": "832cce05e6",
+  "ja": "ほかの椅子より座り心地がいいはずだと利用者に思い込ませる、プラセボ効果を活用した椅子。"
+ },
+ "Items/DLC_1/Armchair_Luxury_Name": {
+  "src": "8334142643",
+  "ja": "高級アームチェア"
+ },
+ "Items/DLC_1/Armchair_V2_Description": {
+  "src": "d65a289764",
+  "ja": "カーテンで張り替えたのかもしれません。"
+ },
+ "Items/DLC_1/Armchair_V2_Name": {
+  "src": "0db2cfb4d8",
+  "ja": "チェック柄アームチェア"
+ },
+ "Items/DLC_1/BeanBag_V2_Description": {
+  "src": "da3a3dec59",
+  "ja": "もう片方の、いわゆる「普通の」ビーンバッグとは宿敵同士です。"
+ },
+ "Items/DLC_1/BeanBag_V2_Name": {
+  "src": "1e1a60d8f9",
+  "ja": "赤いビーンバッグ"
+ },
+ "Items/DLC_1/BenchTwoSeater_Luxury_Description": {
+  "src": "dd93c37ad9",
+  "ja": "ツーポイント郡のアーティスト兼デザイナー、ザラ・フィッツポケットが流行させたデザインのレプリカ。"
+ },
+ "Items/DLC_1/BenchTwoSeater_Luxury_Name": {
+  "src": "8ab71e3bbd",
+  "ja": "デザイナーズベンチ"
+ },
+ "Items/DLC_1/Chair_Square_Artsy_Description": {
+  "src": "31a82a30da",
+  "ja": "ほかのことにも使えますが、使ってはいけません。"
+ },
+ "Items/DLC_1/Chair_Square_Artsy_Name": {
+  "src": "7930c05e4d",
+  "ja": "着座の立方体"
+ },
+ "Items/DLC_1/Clock_Cookoo_Description": {
+  "src": "29ee230023",
+  "ja": "定期的にこちらに向かって叫ぶよう設計された、昔ながらの時報装置。"
+ },
+ "Items/DLC_1/Clock_Cookoo_Name": {
+  "src": "ce9c7aeb85",
+  "ja": "鳩時計"
+ },
+ "Items/DLC_1/Debris_Ice_Name": {
+  "src": "2a024edafb",
+  "ja": "ひょうの粒"
+ },
+ "Items/DLC_1/Dog_Bowl_V1_Description": {
+  "src": "eb6ee9f4b8",
+  "ja": "物をつかめる親指がなくても使える、水飲み用の器。"
+ },
+ "Items/DLC_1/Dog_Bowl_V1_Name": {
+  "src": "54b2c0b54f",
+  "ja": "犬用ボウル"
+ },
+ "Items/DLC_1/Dog_Bowl_V2_Description": {
+  "src": "bda5b1c8e3",
+  "ja": "ちょっと店員さん、スープに骨が入ってるんですけど。"
+ },
+ "Items/DLC_1/Dog_Hydrant_Description": {
+  "src": "7091989d48",
+  "ja": "犬のおしっこの行き先として一番人気の無機物。"
+ },
+ "Items/DLC_1/Dog_TennisBall_Description": {
+  "src": "5a09963339",
+  "ja": "くわえごたえ満点。"
+ },
+ "Items/DLC_1/Dog_TennisBall_Name": {
+  "src": "911a3c14a2",
+  "ja": "巨大テニスボール"
+ },
+ "Items/DLC_1/Frankenstein_Chamber_Description": {
+  "src": "58799f1aba",
+  "ja": "ドロドロをしまっておく場所は、誰にでも必要です。あなたはこちらをどうぞ。"
+ },
+ "Items/DLC_1/Frankenstein_Chamber_Name": {
+  "src": "8bb2494abb",
+  "ja": "粘液タンク"
+ },
+ "Items/DLC_1/Frankenstein_Chambers_Description": {
+  "src": "74577bd0c0",
+  "ja": "どうやって実現しているのかは不明。まあ、そういうことです。"
+ },
+ "Items/DLC_1/Frankenstein_Chambers_Name": {
+  "src": "98992ae65c",
+  "ja": "瓶詰め電気"
+ },
+ "Items/DLC_1/Frankenstein_PlasmBall_Description": {
+  "src": "dd17c00f0a",
+  "ja": "触ったら、なんだか変な気分になった。"
+ },
+ "Items/DLC_1/Frankenstein_PlasmBall_Name": {
+  "src": "269a617a54",
+  "ja": "プラズマボール"
+ },
+ "Items/DLC_1/Frankenstein_Torch_Description": {
+  "src": "4ecbc0a7aa",
+  "ja": "取り外して持ち歩いてはいけません。"
+ },
+ "Items/DLC_1/Frankenstein_Torch_Name": {
+  "src": "7fffe598a0",
+  "ja": "壁掛けたいまつ"
+ },
+ "Items/DLC_1/Function_Drink_Gamble": {
+  "src": "a443ffb843",
+  "ja": "喉の渇きを軽減\nカオスが増加"
+ },
+ "Items/DLC_1/Function_Drink_HotChocolate": {
+  "src": "8e29144880",
+  "ja": "喉の渇きを軽減\n幸福度を上昇"
+ },
+ "Items/DLC_1/Function_Food_Sponge": {
+  "src": "55cf3c6d6e",
+  "ja": "空腹を軽減\n喉の渇きが増加\nトイレ欲求を軽減"
+ },
+ "Items/DLC_1/Globe_Description": {
+  "src": "d57d8aaf98",
+  "ja": "その中心には偉大な英知が眠っています。"
+ },
+ "Items/DLC_1/Globe_Name": {
+  "src": "4a32f7fbd1",
+  "ja": "地球儀"
+ },
+ "Items/DLC_1/HollyWreath_Description": {
+  "src": "c79ad71dad",
+  "ja": "植物を屋内に持ち込むという、クリスマスの伝統の一環。"
+ },
+ "Items/DLC_1/HollyWreath_Name": {
+  "src": "b3c715531c",
+  "ja": "ヒイラギのリース"
+ },
+ "Items/DLC_1/HotChocolateMaker_Description": {
+  "src": "f8058528d9",
+  "ja": "大事な仕事を抱えて忙しく飛び回る、大人のビジネスパーソンのために、液体チョコレートをプロフェッショナルに提供します。"
+ },
+ "Items/DLC_1/HotChocolateMaker_Name": {
+  "src": "e5144a12b7",
+  "ja": "ホットチョコメーカー"
+ },
+ "Items/DLC_1/Lantern_Stick_Description": {
+  "src": "0ac6b422d4",
+  "ja": "便利な棒付き。"
+ },
+ "Items/DLC_1/Lantern_Stick_Name": {
+  "src": "a22aaaf774",
+  "ja": "ランタン"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Description": {
+  "src": "92db8abbd2",
+  "ja": "犬っぽい傾向を治療するための、戦略的に偽装された機器。"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Name": {
+  "src": "7dad8bef2d",
+  "ja": "ワン・オフ"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Upgrade_1_Description": {
+  "src": "84aa48d35e",
+  "ja": "嗅覚とリハビリの機能が向上。"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Upgrade_1_Name": {
+  "src": "3b891c56a9",
+  "ja": "ワン・オフ II"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Upgrade_2_Description": {
+  "src": "706fd4c3a1",
+  "ja": "嗅覚とリハビリの機能が大幅に向上。"
+ },
+ "Items/DLC_1/Machine_BarkingMad_Upgrade_2_Name": {
+  "src": "5426e2e5bb",
+  "ja": "ワン・オフ III"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Description": {
+  "src": "804f454497",
+  "ja": "治療には冷水を、回収には巨大な爪を。"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Name": {
+  "src": "1b0b775f88",
+  "ja": "冷凍マチック"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Upgrade_1_Description": {
+  "src": "d05cf45b81",
+  "ja": "冷凍ユニットと爪の性能が向上。"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Upgrade_1_Name": {
+  "src": "1fdf8415b4",
+  "ja": "冷凍マチック II"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Upgrade_2_Description": {
+  "src": "01e1b9fe26",
+  "ja": "冷凍ユニットと爪の性能が大幅に向上。"
+ },
+ "Items/DLC_1/Machine_Frankenstein_Upgrade_2_Name": {
+  "src": "ddca324f2f",
+  "ja": "冷凍マチック III"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Description": {
+  "src": "a7cd869242",
+  "ja": "患者に「自分は都会にいる」と思い込ませるシミュレーション装置。"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Name": {
+  "src": "fe0ce90e50",
+  "ja": "都心シミュレーター"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Upgrade_1_Description": {
+  "src": "a4c2694359",
+  "ja": "伸縮性と都会っぽさが向上。"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Upgrade_1_Name": {
+  "src": "5d1c6cc699",
+  "ja": "都心シミュレーター II"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Upgrade_2_Description": {
+  "src": "2c0a221c0b",
+  "ja": "伸縮性と都会っぽさが大幅に向上。"
+ },
+ "Items/DLC_1/Machine_RobotZilla_Upgrade_2_Name": {
+  "src": "6e1938f19b",
+  "ja": "都心シミュレーター III"
+ },
+ "Items/DLC_1/MooseHead_Description": {
+  "src": "4bf7a6761d",
+  "ja": "誰からも愛されるポインティ山脈の王、ギャレスを再現したもの。"
+ },
+ "Items/DLC_1/MooseHead_Name": {
+  "src": "daddbc96ef",
+  "ja": "ヘラジカの頭"
+ },
+ "Items/DLC_1/Picture_Poster_Dog_Description": {
+  "src": "dd4ca35f7e",
+  "ja": "変な犬人間の中には、必ず変な人間がいる。なかなか考えさせられるでしょう？"
+ },
+ "Items/DLC_1/Picture_Poster_Dog_Name": {
+  "src": "da96578f62",
+  "ja": "ワンワン錯乱のポスター"
+ },
+ "Items/DLC_1/Picture_Poster_Frankenstein_Description": {
+  "src": "56906154a8",
+  "ja": "自分が自分でない感覚を視覚的に表現しています。"
+ },
+ "Items/DLC_1/Picture_Poster_Frankenstein_Name": {
+  "src": "4ece518749",
+  "ja": "ツギハギモンスターのポスター"
+ },
+ "Items/DLC_1/Picture_Poster_Robotzilla_Description": {
+  "src": "4001f99d09",
+  "ja": "ありふれた街の、ありふれた一日（ではない）。"
+ },
+ "Items/DLC_1/Picture_Poster_Robotzilla_Name": {
+  "src": "34ea2791cf",
+  "ja": "メトロポリズムのポスター"
+ },
+ "Items/DLC_1/Radiator_Fireplace_Description": {
+  "src": "e5c5524a7a",
+  "ja": "激しい怒りとともに、激しい熱を放ちます。"
+ },
+ "Items/DLC_1/Radiator_Fireplace_Name": {
+  "src": "7399ee9906",
+  "ja": "薪ストーブ"
+ },
+ "Items/DLC_1/RobotZilla_Building_Bridge_Description": {
+  "src": "3e79d124ae",
+  "ja": "おそらく、もっと大きな（それでもミニチュアの）橋の一部だったのでしょう。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Bridge_Name": {
+  "src": "8a9c5421a9",
+  "ja": "橋のかけら"
+ },
+ "Items/DLC_1/RobotZilla_Building_Destroyed_Description": {
+  "src": "51c6a15542",
+  "ja": "破壊された建物。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Destroyed_Name": {
+  "src": "8ae441cee5",
+  "ja": "破壊されたビル"
+ },
+ "Items/DLC_1/RobotZilla_Building_Electric_Description": {
+  "src": "d37d39b62a",
+  "ja": "電気だか電話だかWi-Fiだかを運んでいます。よく知りませんけど。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Electric_Name": {
+  "src": "c0bffdc055",
+  "ja": "鉄塔"
+ },
+ "Items/DLC_1/RobotZilla_Building_Lamp_Description": {
+  "src": "e890e2b39f",
+  "ja": "破壊されている真っ最中の建物。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Lamp_Name": {
+  "src": "e68d61b94f",
+  "ja": "燃えるビル"
+ },
+ "Items/DLC_1/RobotZilla_Building_Large_Description": {
+  "src": "5cf5c1dc85",
+  "ja": "ミニチュアにしてはかなり大きい。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Large_Name": {
+  "src": "7f1892cced",
+  "ja": "大きなビル"
+ },
+ "Items/DLC_1/RobotZilla_Building_Medium_Description": {
+  "src": "bbcd6c0138",
+  "ja": "典型的なミニチュアサイズ。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Medium_Name": {
+  "src": "4e0e7f9917",
+  "ja": "中くらいのビル"
+ },
+ "Items/DLC_1/RobotZilla_Building_Small_Description": {
+  "src": "7d0cee8a1a",
+  "ja": "ミニチュアの中でもミニチュア。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Small_Name": {
+  "src": "5aec0a1a91",
+  "ja": "小さなビル"
+ },
+ "Items/DLC_1/RobotZilla_Building_Water_Description": {
+  "src": "4c73641573",
+  "ja": "水が作られる場所。"
+ },
+ "Items/DLC_1/RobotZilla_Building_Water_Name": {
+  "src": "fd5ff17329",
+  "ja": "給水塔"
+ },
+ "Items/DLC_1/Robotzilla_Set_Camera_Description": {
+  "src": "bf40ffddd3",
+  "ja": "撮影されていないときでも、撮影されていると思わせる装置。"
+ },
+ "Items/DLC_1/Robotzilla_Set_Camera_Name": {
+  "src": "967d35e40f",
+  "ja": "カメラ"
+ },
+ "Items/DLC_1/Robotzilla_Set_Crate_Description": {
+  "src": "7e83a4ab19",
+  "ja": "きっと大事なものが詰まっているに違いありません。"
+ },
+ "Items/DLC_1/Robotzilla_Set_Crate_Name": {
+  "src": "007f02e6c9",
+  "ja": "木箱"
+ },
+ "Items/DLC_1/Robotzilla_Set_Lamp_Description": {
+  "src": "1765ee6300",
+  "ja": "「人をちょっと偉い気分にさせる」光線。おだて上手な光を放ちます。"
+ },
+ "Items/DLC_1/Robotzilla_Set_Lamp_Name": {
+  "src": "5331717d33",
+  "ja": "照明"
+ },
+ "Items/DLC_1/Rug_AceCard_Description": {
+  "src": "3bf4ca5443",
+  "ja": "スペードのエースを描いたラグ。「エース」とはカードにある13のランクの1つ、「スペード」とはその13ランクのカードが属する4つのスートの1つで、これらで計52枚のデッキが構成されます。おわかりいただけましたか？"
+ },
+ "Items/DLC_1/Rug_AceCard_Name": {
+  "src": "e60f12058d",
+  "ja": "エースのラグ"
+ },
+ "Items/DLC_1/Rug_Cat_Description": {
+  "src": "6ce75f52b5",
+  "ja": "ちょうどいい角度から見ると、猫たちが1匹の大きな猫になると言われています。"
+ },
+ "Items/DLC_1/Rug_Cat_Name": {
+  "src": "38295a1f47",
+  "ja": "ネコ柄ラグ"
+ },
+ "Items/DLC_1/Rug_Duck_Description": {
+  "src": "9d549df17f",
+  "ja": "本来ならアヒルの色である黄色が「海」となって背景を成し、そこに池のような青色をしたアヒルの群れが浮かんでいます。挑発的な反転の表現で、相いれないもの同士の逆説的なつながりを表しているか―もしくは、アヒルを表しています。"
+ },
+ "Items/DLC_1/Rug_Duck_Name": {
+  "src": "7ea66fb3c5",
+  "ja": "アヒル柄ラグ"
+ },
+ "Items/DLC_1/Rug_Fur_Description": {
+  "src": "af1fadc1e0",
+  "ja": "大型、もしくは中型の中でも大きめの哺乳類を模したものです。"
+ },
+ "Items/DLC_1/Rug_Fur_Name": {
+  "src": "c0790ca8f4",
+  "ja": "フェイクファーラグ"
+ },
+ "Items/DLC_1/Rug_Leopard_Description": {
+  "src": "c9b2badd1a",
+  "ja": "これ1枚で、場の格がぐっと上がります。"
+ },
+ "Items/DLC_1/Rug_Leopard_Name": {
+  "src": "b13459aa65",
+  "ja": "ヒョウ柄ラグ"
+ },
+ "Items/DLC_1/Rug_Retro_Description": {
+  "src": "2a4f208980",
+  "ja": "20世紀を生きた我らが祖先から受け継がれてきたラグ。"
+ },
+ "Items/DLC_1/Rug_Retro_Name": {
+  "src": "d910fad951",
+  "ja": "レトロなラグ"
+ },
+ "Items/DLC_1/SkiRack_Description": {
+  "src": "acc5b69de7",
+  "ja": "装飾用のスキー板を掛けておくラック。くれぐれも…スキー板と間違えないように。雰囲気作り専用です。"
+ },
+ "Items/DLC_1/SkiRack_Name": {
+  "src": "7e62f35f98",
+  "ja": "スキーラック"
+ },
+ "Items/DLC_1/Sofa_Luxury_Description": {
+  "src": "61d6bdc57a",
+  "ja": "てっきり運動スペースか遊び場だと思っていました。勘違いでした。"
+ },
+ "Items/DLC_1/Sofa_Luxury_Name": {
+  "src": "64cb4cb2e2",
+  "ja": "高級ソファー"
+ },
+ "Items/DLC_1/Sofa_V2_Description": {
+  "src": "d561ddc8a7",
+  "ja": "ジャケットを羽織ったソファーのよう。"
+ },
+ "Items/DLC_1/Sofa_V2_L_Description": {
+  "src": "9976c6d0f9",
+  "ja": "「L」の字のパワーで、椅子業界の一角を席巻するデザイン。"
+ },
+ "Items/DLC_1/Sofa_V2_L_Name": {
+  "src": "b13989883d",
+  "ja": "L字型ソファー"
+ },
+ "Items/DLC_1/Sofa_V2_Name": {
+  "src": "19194ecda6",
+  "ja": "チェック柄ソファー"
+ },
+ "Items/DLC_1/Tree_Xmas_Description": {
+  "src": "b25977c3dc",
+  "ja": "タキシードでおめかしした植物。"
+ },
+ "Items/DLC_1/Tree_Xmas_Name": {
+  "src": "5e01997492",
+  "ja": "モミの木"
+ },
+ "Items/DLC_1/VendingMachine_Gamble_Description": {
+  "src": "75f868c84c",
+  "ja": "「ロシアンティー」を販売中。喉が渇いているのと同じくらいスリルにも飢えている、ツーポイント郡民のための飲み物です。\n健康を回復するはずですが、健康を損なうかもしれません。"
+ },
+ "Items/DLC_1/VendingMachine_Gamble_Name": {
+  "src": "04c0a7d4ce",
+  "ja": "運だめしドリンク自販機"
+ },
+ "Items/DLC_1/VendingMachine_ReduceToilet_Description": {
+  "src": "617bfd5709",
+  "ja": "「チョコスポンジケーキボール」を販売中。トイレに行く暇もない人のために作られたこのお菓子は、不要な体液を吸収してくれます。\nトイレ欲求を軽減します。"
+ },
+ "Items/DLC_1/VendingMachine_ReduceToilet_Name": {
+  "src": "a95d93f24e",
+  "ja": "吸収スナック自販機"
+ },
+ "Items/DLC_1Dog_Bowl_V2_Name": {
+  "src": "75fa10ea6a",
+  "ja": "犬用ボウルと骨"
+ },
+ "Items/DLC_1Dog_Hydrant_Name": {
+  "src": "f594224941",
+  "ja": "消火栓"
+ },
+ "Items/DLC_2/8Ball_Cues_Description": {
+  "src": "1dc78e1734",
+  "ja": "ごく普通のキューの数々。ずっと高価な医療用キューの着想の元になりましたが、取り違えてはいけません。"
+ },
+ "Items/DLC_2/8Ball_Cues_Name": {
+  "src": "fab250ee20",
+  "ja": "キューラック"
+ },
+ "Items/DLC_2/8Ball_Lamp_Description": {
+  "src": "f54ed9e49d",
+  "ja": "なぜか部屋を暗く見せる照明。"
+ },
+ "Items/DLC_2/8Ball_Lamp_Name": {
+  "src": "53f0b96af2",
+  "ja": "壁掛けランプ"
+ },
+ "Items/DLC_2/8Ball_NeonSign_Description": {
+  "src": "852153a288",
+  "ja": "いい意味で場末感たっぷり。"
+ },
+ "Items/DLC_2/8Ball_NeonSign_Name": {
+  "src": "5074bc1aaa",
+  "ja": "8ボールの看板"
+ },
+ "Items/DLC_2/AirConUnit_Tropical_Description": {
+  "src": "00f0f3b489",
+  "ja": "これはパイナップルではありません。"
+ },
+ "Items/DLC_2/AirConUnit_Tropical_Name": {
+  "src": "06aed45ff2",
+  "ja": "氷の彫刻"
+ },
+ "Items/DLC_2/Aquarium_Description": {
+  "src": "90f6dd01af",
+  "ja": "川か海か湖の一部を、そのまま切り取った断面。"
+ },
+ "Items/DLC_2/Aquarium_Name": {
+  "src": "cfceb879c5",
+  "ja": "魚の水槽"
+ },
+ "Items/DLC_2/Armchair_Wicker_Description": {
+  "src": "62bb58631b",
+  "ja": "…でも、普通の家具を外に持ち出すのはやめましょう。"
+ },
+ "Items/DLC_2/Armchair_Wicker_Name": {
+  "src": "087b36e45d",
+  "ja": "ラタンアームチェア"
+ },
+ "Items/DLC_2/BenchTwoSeater_Tropical_Description": {
+  "src": "4194054c4e",
+  "ja": "ベンチの、風通しのいい親戚。"
+ },
+ "Items/DLC_2/BenchTwoSeater_Tropical_Name": {
+  "src": "672ef57008",
+  "ja": "竹のベンチ"
+ },
+ "Items/DLC_2/BlankLooks_3DPrinter_Description": {
+  "src": "d7594d0416",
+  "ja": "物の絵ではなく、物そのものを作るプリンター。"
+ },
+ "Items/DLC_2/BlankLooks_3DPrinter_Name": {
+  "src": "9445e42595",
+  "ja": "3Dプリンター"
+ },
+ "Items/DLC_2/BlankLooks_DisplayFaces_Description": {
+  "src": "341fe9294a",
+  "ja": "素材がぴったり決まるまでに、試作の顔をいくつも作りました。こちらは試行錯誤の中で生まれた、お気に入りの失敗作です。"
+ },
+ "Items/DLC_2/BlankLooks_DisplayFaces_Name": {
+  "src": "206b8fc7cc",
+  "ja": "顔の試作品"
+ },
+ "Items/DLC_2/BlankLooks_Spares_Description": {
+  "src": "48fa3d9d4e",
+  "ja": "必要ないとは思いますが、それでも念のため。"
+ },
+ "Items/DLC_2/BlankLooks_Spares_Name": {
+  "src": "cc27429506",
+  "ja": "予備のスタンプ"
+ },
+ "Items/DLC_2/Chair_Egg_Description": {
+  "src": "6d079b93e3",
+  "ja": "卵の中に座ってみたいと思ったことはありますか？ない？そうですか。"
+ },
+ "Items/DLC_2/Chair_Egg_Name": {
+  "src": "65b60a3d34",
+  "ja": "エッグチェア"
+ },
+ "Items/DLC_2/Chair_Wicker_Description": {
+  "src": "70bbe81d22",
+  "ja": "これも一応、木工のうち？"
+ },
+ "Items/DLC_2/Chair_Wicker_Name": {
+  "src": "6b776855fc",
+  "ja": "ラタンチェア"
+ },
+ "Items/DLC_2/Explorer_Crate_Description": {
+  "src": "0fd6f4d8d8",
+  "ja": "木でできた箱。中にはさらに木が入っているかもしれないし、入っていないかもしれません。"
+ },
+ "Items/DLC_2/Explorer_Crate_Name": {
+  "src": "007f02e6c9",
+  "ja": "木箱"
+ },
+ "Items/DLC_2/Explorer_Map_Description": {
+  "src": "dd1cef9554",
+  "ja": "あるものが、別のものから見てどこにあるかを説明してくれます。"
+ },
+ "Items/DLC_2/Explorer_Map_Name": {
+  "src": "46f3ea056c",
+  "ja": "地図"
+ },
+ "Items/DLC_2/Explorer_StuffedLeopard_Description": {
+  "src": "3a2591689f",
+  "ja": "かわいらしい学術機材です。遊ばないように。"
+ },
+ "Items/DLC_2/Explorer_StuffedLeopard_Name": {
+  "src": "f10d2b4c6f",
+  "ja": "ヒョウの剥製"
+ },
+ "Items/DLC_2/Explorer_Torch_Description": {
+  "src": "9170da5ebe",
+  "ja": "なぜか燃えている石。"
+ },
+ "Items/DLC_2/Explorer_Torch_Name": {
+  "src": "a8b6ce53a1",
+  "ja": "たいまつ"
+ },
+ "Items/DLC_2/Explorer_WeaponRack_Description": {
+  "src": "8beca874a5",
+  "ja": "射程は、人間の腕の長さにも及びません。"
+ },
+ "Items/DLC_2/Explorer_WeaponRack_Name": {
+  "src": "c6711562e0",
+  "ja": "ラッパ銃"
+ },
+ "Items/DLC_2/Fountain_Tropical_Description": {
+  "src": "d0bbe857ac",
+  "ja": "半分は水生の哺乳類、半分は噴水。誰にでも何かしら楽しめるところがあります。"
+ },
+ "Items/DLC_2/Fountain_Tropical_Name": {
+  "src": "0f95adf391",
+  "ja": "イルカ噴水"
+ },
+ "Items/DLC_2/Fridge_Description": {
+  "src": "613dad31e4",
+  "ja": "中身を室温より低い温度に保ちます。服の代わりにマグネットを身にまとっています。"
+ },
+ "Items/DLC_2/Fridge_Name": {
+  "src": "5b9ccf3999",
+  "ja": "冷蔵庫"
+ },
+ "Items/DLC_2/Function_Drinks_Laxative": {
+  "src": "bb94c8546a",
+  "ja": "喉の渇きを軽減\n健康を回復\nトイレ欲求が大幅に増加"
+ },
+ "Items/DLC_2/Function_Snacks_Toy": {
+  "src": "2b37dd6346",
+  "ja": "空腹を軽減\n退屈を軽減"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Description": {
+  "src": "10749e6a67",
+  "ja": "のっぺらぼうの人に、人間の顔に昔からある特徴をひととおり刻み込みます。これで見分けがつくようになり、食事なんかもできるようになります。"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Name": {
+  "src": "ba83b718eb",
+  "ja": "フェイススタンプ"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Upgrade_0_Description": {
+  "src": "12576b9522",
+  "ja": "油圧パワーと目鼻立ちの繊細さが向上。"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Upgrade_0_Name": {
+  "src": "8b5e996466",
+  "ja": "フェイススタンプ II"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Upgrade_1_Description": {
+  "src": "58df08c622",
+  "ja": "油圧パワーと目鼻立ちの繊細さが大幅に向上。"
+ },
+ "Items/DLC_2/Machine_BlankLooks_Upgrade_1_Name": {
+  "src": "bb8cf5d714",
+  "ja": "フェイススタンプ III"
+ },
+ "Items/DLC_2/Machine_EightBall_Description": {
+  "src": "37ba0d0da7",
+  "ja": "つるつるで重たく、困惑した頭部を正確に弾き飛ばし、ポケットに沈めます。"
+ },
+ "Items/DLC_2/Machine_EightBall_Name": {
+  "src": "82e6d02d04",
+  "ja": "オートキュー"
+ },
+ "Items/DLC_2/Machine_EightBall_Upgrade_0_Description": {
+  "src": "2419c02af9",
+  "ja": "キューの最適化と泡の吸収力が向上。"
+ },
+ "Items/DLC_2/Machine_EightBall_Upgrade_0_Name": {
+  "src": "91454dc3f5",
+  "ja": "オートキュー II"
+ },
+ "Items/DLC_2/Machine_EightBall_Upgrade_1_Description": {
+  "src": "8a20b3826c",
+  "ja": "キューの最適化と泡の吸収力が大幅に向上。"
+ },
+ "Items/DLC_2/Machine_EightBall_Upgrade_1_Name": {
+  "src": "b51560f50b",
+  "ja": "オートキュー III"
+ },
+ "Items/DLC_2/Machine_Explorer_Description": {
+  "src": "8955335b07",
+  "ja": "病的かつ非現実的なまでに冒険に飢えた人に、はけ口を与える装置。"
+ },
+ "Items/DLC_2/Machine_Explorer_Name": {
+  "src": "8a031b5d33",
+  "ja": "フェイクエスト"
+ },
+ "Items/DLC_2/Machine_Explorer_Upgrade_0_Description": {
+  "src": "7cd56647cb",
+  "ja": "危険の再現度が向上し、実際の危険は減少。"
+ },
+ "Items/DLC_2/Machine_Explorer_Upgrade_0_Name": {
+  "src": "f20a449379",
+  "ja": "フェイクエスト II"
+ },
+ "Items/DLC_2/Machine_Explorer_Upgrade_1_Description": {
+  "src": "87dd9ea71a",
+  "ja": "危険の再現度が大幅に向上し、実際の危険はさらに減少。"
+ },
+ "Items/DLC_2/Machine_Explorer_Upgrade_1_Name": {
+  "src": "7dc924e881",
+  "ja": "フェイクエスト III"
+ },
+ "Items/DLC_2/Machine_Parakeet_Name": {
+  "src": "e19d858d54",
+  "ja": "インコ装置"
+ },
+ "Items/DLC_2/Machine_Parakeet_Upgrade_0_Name": {
+  "src": "6e24847853",
+  "ja": "インコ装置2"
+ },
+ "Items/DLC_2/Machine_Parakeet_Upgrade_1_Name": {
+  "src": "87abf45c15",
+  "ja": "インコ装置3"
+ },
+ "Items/DLC_2/MiniGolf_Description": {
+  "src": "575142096b",
+  "ja": "小さくて、よりヘンテコになったゴルフ。"
+ },
+ "Items/DLC_2/MiniGolf_Name": {
+  "src": "03733c9397",
+  "ja": "パターゴルフ"
+ },
+ "Items/DLC_2/Picture_Poster_BlankLooks_Description": {
+  "src": "9f9e6b78cf",
+  "ja": "うれしい時は1回、悲しい時は2回、手をたたいてください。"
+ },
+ "Items/DLC_2/Picture_Poster_BlankLooks_Name": {
+  "src": "bf0b09f055",
+  "ja": "のっぺらぼうのポスター"
+ },
+ "Items/DLC_2/Picture_Poster_Bureaucats_Description": {
+  "src": "b745e4e52c",
+  "ja": "バングル・キッズの看板アニメ。小さな子供と大学生に人気です。"
+ },
+ "Items/DLC_2/Picture_Poster_Bureaucats_Name": {
+  "src": "57b8f9430e",
+  "ja": "『ビューロキャッツ』のポスター"
+ },
+ "Items/DLC_2/Picture_Poster_EightBall_Description": {
+  "src": "9031cd6240",
+  "ja": "ネジ外れボールの患者が語った、繰り返し見る悪夢の話をもとにしたイラスト。"
+ },
+ "Items/DLC_2/Picture_Poster_EightBall_Name": {
+  "src": "cf93c8ab7f",
+  "ja": "ネジ外れボールのポスター"
+ },
+ "Items/DLC_2/Picture_Poster_Explorer_Description": {
+  "src": "b022a07533",
+  "ja": "妄想じみた考古学への情熱は、厳重な罠に守られた秘宝ではなく、骨にぶつけよう、という注意喚起。"
+ },
+ "Items/DLC_2/Picture_Poster_Explorer_Name": {
+  "src": "9ca0c85a03",
+  "ja": "サビつき冒険心のポスター"
+ },
+ "Items/DLC_2/Plant_Carnivorous_Description": {
+  "src": "a99e5f674c",
+  "ja": "危険。でも動けません。"
+ },
+ "Items/DLC_2/Plant_Carnivorous_Name": {
+  "src": "832f17789d",
+  "ja": "食虫植物"
+ },
+ "Items/DLC_2/Plant_Palm_Description": {
+  "src": "ab9231407e",
+  "ja": "夏のバイブスを放っています。"
+ },
+ "Items/DLC_2/Plant_Palm_Name": {
+  "src": "7843ffca5e",
+  "ja": "ヤシの木"
+ },
+ "Items/DLC_2/ShipInBottle_Description": {
+  "src": "aff2f53071",
+  "ja": "船を取り出そうとしてみました。おすすめはしません。"
+ },
+ "Items/DLC_2/ShipInBottle_Name": {
+  "src": "024b2850b7",
+  "ja": "ボトルシップ"
+ },
+ "Items/DLC_2/Shop_Kiosk_Tropical_Description": {
+  "src": "48c14531a5",
+  "ja": "本物の竹ではありません。本物のわらでもありません。本物のアイスでもありません。…まあ、そういうことです。"
+ },
+ "Items/DLC_2/Shop_Kiosk_Tropical_Name": {
+  "src": "5e0ccd9102",
+  "ja": "売店小屋"
+ },
+ "Items/DLC_2/Sofa_Wicker_Description": {
+  "src": "26be1268f4",
+  "ja": "屋外用の家具を室内に持ち込むのはいいとして…"
+ },
+ "Items/DLC_2/Sofa_Wicker_Name": {
+  "src": "94a48869f1",
+  "ja": "ラタンソファー"
+ },
+ "Items/DLC_2/Table_Wicker_Description": {
+  "src": "9edc0f15de",
+  "ja": "表面が平らではなかった。だからガラス。"
+ },
+ "Items/DLC_2/Table_Wicker_Name": {
+  "src": "6bb293cf2c",
+  "ja": "ラタンテーブル"
+ },
+ "Items/DLC_2/TalkingFish_Description": {
+  "src": "0263c3619a",
+  "ja": "天使の歌声に、魚の体。"
+ },
+ "Items/DLC_2/TalkingFish_Name": {
+  "src": "83444fe2b4",
+  "ja": "歌う魚"
+ },
+ "Items/DLC_2/Tropical_Flamingo_Description": {
+  "src": "0eb411f929",
+  "ja": "ばかげた色をした、架空の鳥の像。"
+ },
+ "Items/DLC_2/Tropical_Flamingo_Name": {
+  "src": "e86fb4e028",
+  "ja": "ピンクの鳥"
+ },
+ "Items/DLC_2/VendingMachine_Drinks_Laxative_Description": {
+  "src": "fb767f0f51",
+  "ja": "「ドロドロン」を販売中。健康的で、濃厚で、食物繊維たっぷり。"
+ },
+ "Items/DLC_2/VendingMachine_Drinks_Laxative_Name": {
+  "src": "af3fb8cc48",
+  "ja": "お通じドリンク自販機"
+ },
+ "Items/DLC_2/VendingMachine_Snacks_Toy_Description": {
+  "src": "ca45053b7b",
+  "ja": "「ひとくちメン」を販売中。いろいろな味のキャラクターが勢ぞろいしたスナックです。"
+ },
+ "Items/DLC_2/VendingMachine_Snacks_Toy_Name": {
+  "src": "8d4a30a537",
+  "ja": "おもしろスナック自販機"
+ },
+ "Items/DLC_3/Astro_Astronaut_Suit_Description": {
+  "src": "79b5667734",
+  "ja": "宇宙をぶらりと散歩するのに必要なものが、これ一着に。"
+ },
+ "Items/DLC_3/Astro_Astronaut_Suit_Name": {
+  "src": "ce4bd6666f",
+  "ja": "宇宙服"
+ },
+ "Items/DLC_3/Astro_Console_Description": {
+  "src": "37e7c65b6a",
+  "ja": "人類に関する情報がいくらか入っています。"
+ },
+ "Items/DLC_3/Astro_Console_Name": {
+  "src": "e307db07b3",
+  "ja": "データベース"
+ },
+ "Items/DLC_3/Astro_Planet_Model_Description": {
+  "src": "c8ac0f6f15",
+  "ja": "人類の母星…地球を詳しく再現しています。"
+ },
+ "Items/DLC_3/Astro_Planet_Model_Name": {
+  "src": "bf17fb4d1e",
+  "ja": "世界地図"
+ },
+ "Items/DLC_3/BenchTwoSeater_Alien_Description": {
+  "src": "1b3b0fb5a8",
+  "ja": "宇宙（スペース）気分を味わえる、2人分のスペース。"
+ },
+ "Items/DLC_3/BenchTwoSeater_Alien_Name": {
+  "src": "7bf2d19d07",
+  "ja": "宇宙ベンチ"
+ },
+ "Items/DLC_3/Bin_Incinerator_Description": {
+  "src": "b6bcdf2bf2",
+  "ja": "二度と戻ってきてほしくないゴミのために。"
+ },
+ "Items/DLC_3/Bin_Incinerator_Name": {
+  "src": "0f38576875",
+  "ja": "焼却炉"
+ },
+ "Items/DLC_3/Brain_Container_Description": {
+  "src": "6837e55004",
+  "ja": "後世のためのホルマリン漬け。"
+ },
+ "Items/DLC_3/Brain_Container_Name": {
+  "src": "63c895e2d1",
+  "ja": "脳みその瓶詰め"
+ },
+ "Items/DLC_3/Cardboard_Cup_Description": {
+  "src": "44880810eb",
+  "ja": "使いにくいおもしろペンを収納します。"
+ },
+ "Items/DLC_3/Cardboard_Cup_Name": {
+  "src": "cac3ef492e",
+  "ja": "特大ペン立て"
+ },
+ "Items/DLC_3/Cardboard_Shredder_Description": {
+  "src": "6860b1c89a",
+  "ja": "1つのものを、たくさんの小さなものに交換します。"
+ },
+ "Items/DLC_3/Cardboard_Shredder_Name": {
+  "src": "4515c41bfc",
+  "ja": "シュレッダー"
+ },
+ "Items/DLC_3/Cardboard_Supplies_Description": {
+  "src": "27930d39ee",
+  "ja": "んー、たまらない文房具。"
+ },
+ "Items/DLC_3/Cardboard_Supplies_Name": {
+  "src": "5e09743bce",
+  "ja": "備品ラック"
+ },
+ "Items/DLC_3/Chair_Director_Description": {
+  "src": "a0f0431b63",
+  "ja": "権威を示す椅子。"
+ },
+ "Items/DLC_3/Chair_Director_Name": {
+  "src": "3ad700aa7b",
+  "ja": "折りたたみ椅子"
+ },
+ "Items/DLC_3/ChargingPost_RoboJanitor_Description": {
+  "src": "3340a09655",
+  "ja": "栄養満点の電気を完備。"
+ },
+ "Items/DLC_3/ChargingPost_RoboJanitor_Name": {
+  "src": "39b35cae05",
+  "ja": "充電スタンド"
+ },
+ "Items/DLC_3/FortuneTeller_Description": {
+  "src": "10a73988c6",
+  "ja": "「あなたのチーズは、すでにおろされています」"
+ },
+ "Items/DLC_3/FortuneTeller_Name": {
+  "src": "dea3c8256c",
+  "ja": "占い師"
+ },
+ "Items/DLC_3/Frog_Lamp_Description": {
+  "src": "6a12e321ad",
+  "ja": "常夜灯ではありません。"
+ },
+ "Items/DLC_3/Frog_Lamp_Name": {
+  "src": "3a5e075cc2",
+  "ja": "カエルのランプ"
+ },
+ "Items/DLC_3/Frog_RockingHorse_Description": {
+  "src": "68c72becdb",
+  "ja": "楽しいひととき。"
+ },
+ "Items/DLC_3/Frog_RockingHorse_Name": {
+  "src": "2e075ed2dc",
+  "ja": "揺り木馬"
+ },
+ "Items/DLC_3/Frog_Shelf_Description": {
+  "src": "63bdf4b0fa",
+  "ja": "不意の裸に備えて。"
+ },
+ "Items/DLC_3/Frog_Shelf_Name": {
+  "src": "bf8ff6e3ee",
+  "ja": "着替え"
+ },
+ "Items/DLC_3/Function_Bin_Incinerator": {
+  "src": "a5e3243671",
+  "ja": "温度を上昇\n燃える、燃える、燃えさかる…"
+ },
+ "Items/DLC_3/Function_ChargingPost_RoboJanitor": {
+  "src": "7491198702",
+  "ja": "ロボ用務員を充電"
+ },
+ "Items/DLC_3/Function_RoboKit": {
+  "src": "2e002c8b99",
+  "ja": "ロボ用務員を1体組み立て"
+ },
+ "Items/DLC_3/Function_WaterCooler": {
+  "src": "6c3741abf0",
+  "ja": "喉の渇きを軽減"
+ },
+ "Items/DLC_3/Gnome_Description": {
+  "src": "9aee84d71a",
+  "ja": "あなたを陥れようと企んでいます。"
+ },
+ "Items/DLC_3/Gnome_Name": {
+  "src": "1fd967a816",
+  "ja": "ノームの置物"
+ },
+ "Items/DLC_3/LongCat_Description": {
+  "src": "498e69bd4e",
+  "ja": "警告：びっくり演出あり。"
+ },
+ "Items/DLC_3/LongCat_Name": {
+  "src": "60e33a7857",
+  "ja": "ネコびっくり箱"
+ },
+ "Items/DLC_3/Machine_Astro_Description": {
+  "src": "389267c2cd",
+  "ja": "遠心力のひと回しで、宇宙人の正体を一瞬のうちに隠します。"
+ },
+ "Items/DLC_3/Machine_Astro_Name": {
+  "src": "51b54f79d1",
+  "ja": "スピンドクター"
+ },
+ "Items/DLC_3/Machine_Astro_Upgrade_1_Description": {
+  "src": "eb74a6ed36",
+  "ja": "隠蔽度が向上。"
+ },
+ "Items/DLC_3/Machine_Astro_Upgrade_1_Name": {
+  "src": "b2ec7b3a1e",
+  "ja": "スピンドクター II"
+ },
+ "Items/DLC_3/Machine_Astro_Upgrade_2_Description": {
+  "src": "9073b3f3bb",
+  "ja": "隠蔽度が大幅に向上。"
+ },
+ "Items/DLC_3/Machine_Astro_Upgrade_2_Name": {
+  "src": "bb20fb534e",
+  "ja": "スピンドクター III"
+ },
+ "Items/DLC_3/Machine_Cardboard_Description": {
+  "src": "69c9987c5f",
+  "ja": "人を内側も外側も丁寧に細断し、作り直します。"
+ },
+ "Items/DLC_3/Machine_Cardboard_Name": {
+  "src": "35a72528df",
+  "ja": "キャラクリエイター"
+ },
+ "Items/DLC_3/Machine_Cardboard_Upgrade_0_Description": {
+  "src": "ba56e8de22",
+  "ja": "人間的な奥行きと細断スピードが向上。"
+ },
+ "Items/DLC_3/Machine_Cardboard_Upgrade_0_Name": {
+  "src": "0c967fadcf",
+  "ja": "キャラクリエイター II"
+ },
+ "Items/DLC_3/Machine_Cardboard_Upgrade_1_Description": {
+  "src": "a64af4d257",
+  "ja": "人間的な奥行きと細断スピードが大幅に向上。"
+ },
+ "Items/DLC_3/Machine_Cardboard_Upgrade_1_Name": {
+  "src": "5a26870b2a",
+  "ja": "キャラクリエイター III"
+ },
+ "Items/DLC_3/Machine_Frog_Description": {
+  "src": "fb247c0c68",
+  "ja": "ベルトコンベアーの上で、両生類を急速に育成します。"
+ },
+ "Items/DLC_3/Machine_Frog_Name": {
+  "src": "809cad83e8",
+  "ja": "オタマジャッキ"
+ },
+ "Items/DLC_3/Machine_Frog_Upgrade_1_Description": {
+  "src": "855d091eac",
+  "ja": "ベルトコンベアーの単調さが向上。"
+ },
+ "Items/DLC_3/Machine_Frog_Upgrade_1_Name": {
+  "src": "ca7641f8e3",
+  "ja": "オタマジャッキ II"
+ },
+ "Items/DLC_3/Machine_Frog_Upgrade_2_Description": {
+  "src": "080d47635f",
+  "ja": "ベルトコンベアーの単調さが大幅に向上。"
+ },
+ "Items/DLC_3/Machine_Frog_Upgrade_2_Name": {
+  "src": "8404c17b01",
+  "ja": "オタマジャッキ III"
+ },
+ "Items/DLC_3/Model_SpaceShip_Description": {
+  "src": "dc109871a2",
+  "ja": "まさに模範的な宇宙船（モデル）。"
+ },
+ "Items/DLC_3/Model_SpaceShip_Name": {
+  "src": "5d78b6e557",
+  "ja": "宇宙船の模型"
+ },
+ "Items/DLC_3/Monobeast_Race_Track_Description": {
+  "src": "57baa631a7",
+  "ja": "逃げ出したマユケモノたちが行き着く安住の地。"
+ },
+ "Items/DLC_3/Monobeast_Race_Track_Name": {
+  "src": "17fc72002d",
+  "ja": "マユサーカス"
+ },
+ "Items/DLC_3/Pet_Tortoise_Description": {
+  "src": "dec81c3daf",
+  "ja": "指に気をつけて。"
+ },
+ "Items/DLC_3/Pet_Tortoise_Name": {
+  "src": "bf18f3f8a1",
+  "ja": "カメリウム"
+ },
+ "Items/DLC_3/Picture_Poster_Astro_Description": {
+  "src": "ef1738e615",
+  "ja": "「イケてるね、きみ」"
+ },
+ "Items/DLC_3/Picture_Poster_Astro_Name": {
+  "src": "ff1f5da170",
+  "ja": "人間味不足のポスター"
+ },
+ "Items/DLC_3/Picture_Poster_Cardboard_Description": {
+  "src": "65ae8a365b",
+  "ja": "いっしょに切り抜けよう。"
+ },
+ "Items/DLC_3/Picture_Poster_Cardboard_Name": {
+  "src": "7f1fa3afc0",
+  "ja": "ぺちゃんこ梱包のポスター"
+ },
+ "Items/DLC_3/Picture_Poster_Frog_Description": {
+  "src": "c5680f75e5",
+  "ja": "最新の治療で、ぴょんとおうちにカエろう。"
+ },
+ "Items/DLC_3/Picture_Poster_Frog_Name": {
+  "src": "98143810c8",
+  "ja": "帰れないカエルのポスター"
+ },
+ "Items/DLC_3/Plant_Alien_Description": {
+  "src": "126de8838b",
+  "ja": "きっと向こうから見れば、こっちの植物も変なんでしょうね。"
+ },
+ "Items/DLC_3/Plant_Alien_Name": {
+  "src": "38c760aaff",
+  "ja": "エイリアン植物"
+ },
+ "Items/DLC_3/PuppetShow_Description": {
+  "src": "91350241d4",
+  "ja": "リメイクした古い靴下で、現実と向き合います。"
+ },
+ "Items/DLC_3/PuppetShow_Name": {
+  "src": "8b5fdc1796",
+  "ja": "人形劇"
+ },
+ "Items/DLC_3/RoboKit_Description": {
+  "src": "50d022438c",
+  "ja": "電池は別売りです。"
+ },
+ "Items/DLC_3/RoboKit_Name": {
+  "src": "0fd8fd832d",
+  "ja": "ロボキット"
+ },
+ "Items/DLC_3/Robot_Assistant_Description": {
+  "src": "5491249115",
+  "ja": "あなたに手を貸すようプログラムされています。"
+ },
+ "Items/DLC_3/Robot_Assistant_Name": {
+  "src": "19bca01c35",
+  "ja": "アームボット"
+ },
+ "Items/DLC_3/Science_Station_Description": {
+  "src": "3e70b62b15",
+  "ja": "奇抜さを引き出すため、あえて散らかしてあります。"
+ },
+ "Items/DLC_3/Science_Station_Name": {
+  "src": "cd95b18b4b",
+  "ja": "実験ステーション"
+ },
+ "Items/DLC_3/SleepingPod_Alien_Description": {
+  "src": "a5acaae690",
+  "ja": "不時着にも耐えられるベッド。"
+ },
+ "Items/DLC_3/SleepingPod_Alien_Name": {
+  "src": "8a0813c70c",
+  "ja": "ポッド"
+ },
+ "Items/DLC_3/Sofa_Polygon_Description": {
+  "src": "8b8c8310d9",
+  "ja": "姿勢がピシッと決まるポリゴン。"
+ },
+ "Items/DLC_3/Sofa_Polygon_Name": {
+  "src": "348723f4b7",
+  "ja": "幾何学ソファー"
+ },
+ "Items/DLC_3/Sofa_Retro_Description": {
+  "src": "7014f360b2",
+  "ja": "かつての人々が「未来の人はこれに座るはず」と思い描いたもの。"
+ },
+ "Items/DLC_3/Sofa_Retro_Name": {
+  "src": "b73a3dc3c1",
+  "ja": "未来のソファー"
+ },
+ "Items/DLC_3/WaterCooler_Description": {
+  "src": "f71541385b",
+  "ja": "ありきたりな、現代の井戸端会議スポット。"
+ },
+ "Items/DLC_3/WaterCooler_Name": {
+  "src": "a62e5c74be",
+  "ja": "ウォーターサーバー"
+ },
+ "Items/DLC_4/BeanBag_Cushion_Description": {
+  "src": "99921ddf01",
+  "ja": "いろいろと見てきました。"
+ },
+ "Items/DLC_4/BeanBag_Cushion_Name": {
+  "src": "fff9c28b1f",
+  "ja": "絞り染めビーンバッグ"
+ },
+ "Items/DLC_4/BenchTwoSeater_Log_Description": {
+  "src": "d98622628a",
+  "ja": "木のいいヤツ。ダニはいません。"
+ },
+ "Items/DLC_4/BenchTwoSeater_Log_Name": {
+  "src": "780ef08e0e",
+  "ja": "丸太ベンチ"
+ },
+ "Items/DLC_4/Bin_Recycling_Description": {
+  "src": "a1f8f4b399",
+  "ja": "リユースすれば、ロスはナシ。"
+ },
+ "Items/DLC_4/Bin_Recycling_Name": {
+  "src": "97773c4742",
+  "ja": "資源ゴミ箱"
+ },
+ "Items/DLC_4/Bongos_Description": {
+  "src": "ab3a57a8ce",
+  "ja": "複数選択可。"
+ },
+ "Items/DLC_4/Bongos_Name": {
+  "src": "663a3e1ab5",
+  "ja": "ボンゴ"
+ },
+ "Items/DLC_4/ButterChurner_Description": {
+  "src": "a1397ed3f9",
+  "ja": "「いい手つきだね」"
+ },
+ "Items/DLC_4/ButterChurner_Name": {
+  "src": "53e08b0e45",
+  "ja": "バター作り機"
+ },
+ "Items/DLC_4/ButterflyJar_Desciption": {
+  "src": "2360f5a573",
+  "ja": "非常時は\nガラスを割ってください。"
+ },
+ "Items/DLC_4/ButterflyJar_Name": {
+  "src": "65d5fa1f03",
+  "ja": "虫入りの瓶"
+ },
+ "Items/DLC_4/Candlestick_Description": {
+  "src": "62b5a02322",
+  "ja": "ロウまみれの、炎のトライデント。"
+ },
+ "Items/DLC_4/Candlestick_Name": {
+  "src": "5f13640eb2",
+  "ja": "キャンドルスタンド"
+ },
+ "Items/DLC_4/D20_Description": {
+  "src": "f050405b33",
+  "ja": "角がいっぱい。"
+ },
+ "Items/DLC_4/D20_Name": {
+  "src": "77ed635864",
+  "ja": "神秘の多面体"
+ },
+ "Items/DLC_4/Didgeridoo_Description": {
+  "src": "98350a9121",
+  "ja": "筒抜けです。"
+ },
+ "Items/DLC_4/Didgeridoo_Name": {
+  "src": "3fb575ebfb",
+  "ja": "ロングホーン"
+ },
+ "Items/DLC_4/DimensionDoor_Description": {
+  "src": "4f6593b01e",
+  "ja": "問題は「誰が」いるかではなく、「何が」いるかです。"
+ },
+ "Items/DLC_4/DimensionDoor_Name": {
+  "src": "4d98bc4bac",
+  "ja": "次元の扉"
+ },
+ "Items/DLC_4/Doormat_Description": {
+  "src": "bee1cc30e4",
+  "ja": "みんなに踏みつけにされても、文句ひとつ言いません。"
+ },
+ "Items/DLC_4/Doormat_InWorldText": {
+  "src": "45ef2127ac",
+  "ja": "帰れ"
+ },
+ "Items/DLC_4/Doormat_Name": {
+  "src": "fd174308ea",
+  "ja": "玄関マット"
+ },
+ "Items/DLC_4/DreamCatcher_Description": {
+  "src": "0b0dbe6e9d",
+  "ja": "頼れる名キャッチャー。"
+ },
+ "Items/DLC_4/DreamCatcher_Name": {
+  "src": "7579bc2a8b",
+  "ja": "ドリームキャッチャー"
+ },
+ "Items/DLC_4/FlowerBed_V1_Description": {
+  "src": "b815b29663",
+  "ja": "芽吹いたばかりの治療法。"
+ },
+ "Items/DLC_4/FlowerBed_V1_Name": {
+  "src": "544e87a7a9",
+  "ja": "花壇"
+ },
+ "Items/DLC_4/FlowerBed_V2_Description": {
+  "src": "e366e28157",
+  "ja": "薬効とピンク度が向上。"
+ },
+ "Items/DLC_4/FlowerBed_V2_Name": {
+  "src": "5dc24221b6",
+  "ja": "パワフル花壇"
+ },
+ "Items/DLC_4/FlowerBed_V3_Description": {
+  "src": "f8ba3b18cb",
+  "ja": "なんだか調子が悪い？足がつる？"
+ },
+ "Items/DLC_4/FlowerBed_V3_Name": {
+  "src": "5a8440daef",
+  "ja": "つるの庭"
+ },
+ "Items/DLC_4/Function_FlowerBed": {
+  "src": "a312739fe3",
+  "ja": "患者を治療\n自給自足"
+ },
+ "Items/DLC_4/Function_VendingMachine_Carrot": {
+  "src": "ec8f0f0218",
+  "ja": "空腹を軽減\n自給自足"
+ },
+ "Items/DLC_4/Function_VendingMachine_Lemon": {
+  "src": "977c735b48",
+  "ja": "空腹を軽減\n喉の渇きを軽減\n自給自足"
+ },
+ "Items/DLC_4/Function_VendingMachine_Tomato": {
+  "src": "ec8f0f0218",
+  "ja": "空腹を軽減\n自給自足"
+ },
+ "Items/DLC_4/Function_VendingMachine_Water_": {
+  "src": "e29b2cc616",
+  "ja": "喉の渇きを軽減\n自給自足"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Description": {
+  "src": "24172a06a3",
+  "ja": "回復への道のりで避けては通れない、不快な一章。"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Name": {
+  "src": "40804ee116",
+  "ja": "除ウソ器"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Upgrade_0_Description": {
+  "src": "96d8007464",
+  "ja": "駆虫と教育の効果が向上。"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Upgrade_0_Name": {
+  "src": "17c9b9f39d",
+  "ja": "除ウソ器 II"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Upgrade_1_Description": {
+  "src": "40a3d2c189",
+  "ja": "駆虫と教育の効果が大幅に向上。"
+ },
+ "Items/DLC_4/Machine_Pinocchio_Upgrade_1_Name": {
+  "src": "7a0a1e312d",
+  "ja": "除ウソ器 III"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Description": {
+  "src": "8a4ab789c9",
+  "ja": "わらを抜き取って、笑顔を取り戻します。"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Name": {
+  "src": "9587b55cbf",
+  "ja": "カリトール"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Upgrade_0_Description": {
+  "src": "b38104d31b",
+  "ja": "収穫量が増加。"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Upgrade_0_Name": {
+  "src": "89dbc93dbf",
+  "ja": "カリトール II"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Upgrade_1_Description": {
+  "src": "a11174868f",
+  "ja": "収穫量が大幅に増加。"
+ },
+ "Items/DLC_4/Machine_Scarecrow_Upgrade_1_Name": {
+  "src": "f3c471330a",
+  "ja": "カリトール III"
+ },
+ "Items/DLC_4/Machine_Tech_Description": {
+  "src": "29de33e69f",
+  "ja": "アップデートの確認は大切です。"
+ },
+ "Items/DLC_4/Machine_Tech_Name": {
+  "src": "95d6d39f99",
+  "ja": "ネクストジェネレーター"
+ },
+ "Items/DLC_4/Machine_Tech_Upgrade_0_Description": {
+  "src": "64d7df362b",
+  "ja": "パフォーマンスと神秘性が向上。"
+ },
+ "Items/DLC_4/Machine_Tech_Upgrade_0_Name": {
+  "src": "8412bbb6f9",
+  "ja": "ネクストジェネレーター II"
+ },
+ "Items/DLC_4/Machine_Tech_Upgrade_1_Description": {
+  "src": "9c43dea85c",
+  "ja": "パフォーマンスと神秘性が大幅に向上。"
+ },
+ "Items/DLC_4/Machine_Tech_Upgrade_1_Name": {
+  "src": "294bb72e07",
+  "ja": "ネクストジェネレーター III"
+ },
+ "Items/DLC_4/Parrot_Description": {
+  "src": "791f6f61fa",
+  "ja": "美しい羽並み。"
+ },
+ "Items/DLC_4/Parrot_Name": {
+  "src": "e7cb1e977e",
+  "ja": "オウム"
+ },
+ "Items/DLC_4/Picture_Poster_Pinocchio_Description": {
+  "src": "5d7e2efa09",
+  "ja": "そういう設計です。"
+ },
+ "Items/DLC_4/Picture_Poster_Pinocchio_Name": {
+  "src": "320b6847f0",
+  "ja": "ウソつき虫のポスター"
+ },
+ "Items/DLC_4/Picture_Poster_Scarecrow_Description": {
+  "src": "3f3ce5bab5",
+  "ja": "カラスの逆襲。"
+ },
+ "Items/DLC_4/Picture_Poster_Scarecrow_Name": {
+  "src": "0dbdf34adb",
+  "ja": "わら乱しのポスター"
+ },
+ "Items/DLC_4/Picture_Poster_Tech_Description": {
+  "src": "113746c5e8",
+  "ja": "「締め出されたんじゃなくて、閉じ込められたのだとしたら？」"
+ },
+ "Items/DLC_4/Picture_Poster_Tech_Name": {
+  "src": "86ea8c84d5",
+  "ja": "バグパッチのポスター"
+ },
+ "Items/DLC_4/Picture_Poster_Windsock_Description": {
+  "src": "6151015fb3",
+  "ja": "ウィンドソックに清き一票を。"
+ },
+ "Items/DLC_4/Picture_Poster_Windsock_Name": {
+  "src": "7b1e10e9c1",
+  "ja": "ウィンドソックのポスター"
+ },
+ "Items/DLC_4/Pinocchio_Limbs_Description": {
+  "src": "493be2a901",
+  "ja": "圧倒的、手足。"
+ },
+ "Items/DLC_4/Pinocchio_Limbs_Name": {
+  "src": "2feaa4e9e2",
+  "ja": "人形のパーツ"
+ },
+ "Items/DLC_4/Pinocchio_Puppet_Description": {
+  "src": "9e9c9802fc",
+  "ja": "悪夢の中から、あなたの心の中へ。"
+ },
+ "Items/DLC_4/Pinocchio_Puppet_Name": {
+  "src": "9248f8c529",
+  "ja": "ドリー"
+ },
+ "Items/DLC_4/Pinocchio_WorkBench_Description": {
+  "src": "398d269a87",
+  "ja": "道具のあるトコ。"
+ },
+ "Items/DLC_4/Pinocchio_WorkBench_Name": {
+  "src": "760a44fa1a",
+  "ja": "作業台"
+ },
+ "Items/DLC_4/Scarecrow_Corn_Description": {
+  "src": "5e91a938e6",
+  "ja": "スイート、スイートコーン。"
+ },
+ "Items/DLC_4/Scarecrow_Corn_Name": {
+  "src": "ef0bcf6fd2",
+  "ja": "トウモロコシ畑"
+ },
+ "Items/DLC_4/Scarecrow_HatRack_Description": {
+  "src": "514ef5cca7",
+  "ja": "帽子にとっての、第二の頭。"
+ },
+ "Items/DLC_4/Scarecrow_HatRack_Name": {
+  "src": "f1afc06af2",
+  "ja": "帽子掛け"
+ },
+ "Items/DLC_4/Scarecrow_HayBale_Description": {
+  "src": "5fefb2d236",
+  "ja": "お金と同じで、木にはなりません。"
+ },
+ "Items/DLC_4/Scarecrow_HayBale_Name": {
+  "src": "f3140f6cdf",
+  "ja": "干し草の束"
+ },
+ "Items/DLC_4/Tech_Phone&Tablet_Description": {
+  "src": "7d25172aa1",
+  "ja": "賛否両論のデバイス。"
+ },
+ "Items/DLC_4/Tech_Phone&Tablet_Name": {
+  "src": "fb6996ba20",
+  "ja": "小さな画面"
+ },
+ "Items/DLC_4/Tech_Screen_Description": {
+  "src": "9923659c2d",
+  "ja": "ねえ、そこのあなた。何か買って。"
+ },
+ "Items/DLC_4/Tech_Screen_InWolrdText": {
+  "src": "ac250e3f85",
+  "ja": "ついに\nちょっと\n変わった"
+ },
+ "Items/DLC_4/Tech_Screen_InWolrdText_V2": {
+  "src": "98d0a16bac",
+  "ja": "なんと\nさらに\n壊れやすく"
+ },
+ "Items/DLC_4/Tech_Screen_Name": {
+  "src": "0ea3c6630b",
+  "ja": "大きな画面"
+ },
+ "Items/DLC_4/Tech_TurtleNecks_Description": {
+  "src": "1f12ff5219",
+  "ja": "フリーサイズならぬ、ワンスタイル。"
+ },
+ "Items/DLC_4/Tech_TurtleNecks_Name": {
+  "src": "2c38a4b1f0",
+  "ja": "セーター"
+ },
+ "Items/DLC_4/VendingMachine_Carrot_Description": {
+  "src": "30f8570f82",
+  "ja": "どうしたってんだい、先生？\n育つのに時間はかかりません。"
+ },
+ "Items/DLC_4/VendingMachine_Carrot_Name": {
+  "src": "431ff22259",
+  "ja": "ニンジン"
+ },
+ "Items/DLC_4/VendingMachine_Lemon_Description": {
+  "src": "22de3cde88",
+  "ja": "人生がレモンをくれたら、ちょっと踊ってみよう。\n育つのに長い時間がかかります。"
+ },
+ "Items/DLC_4/VendingMachine_Lemon_Name": {
+  "src": "89093574ad",
+  "ja": "レモン"
+ },
+ "Items/DLC_4/VendingMachine_Tomato_Description": {
+  "src": "fea18eb48f",
+  "ja": "私はトマトを、あなたはトメイトを育てる。\n育つのに少し時間がかかります。"
+ },
+ "Items/DLC_4/VendingMachine_Tomato_Name": {
+  "src": "74810820ef",
+  "ja": "トマト"
+ },
+ "Items/DLC_4/VendingMachine_Water_Description": {
+  "src": "893afc95ab",
+  "ja": "空から降ってきました。\n時間とともに貯まっていきます。"
+ },
+ "Items/DLC_4/VendingMachine_Water_Name": {
+  "src": "7ffc79413d",
+  "ja": "雨水"
+ },
+ "Items/DLC_4/VirtualReality_Description": {
+  "src": "f8c80a2587",
+  "ja": "実質リアル。"
+ },
+ "Items/DLC_4/VirtualReality_Name": {
+  "src": "918566d99a",
+  "ja": "でっちあげゴーグル"
+ },
+ "Items/DLC_4/WallPlant_Description": {
+  "src": "944bc6fdd6",
+  "ja": "ただ、ぶらぶらしてるだけ。"
+ },
+ "Items/DLC_4/WallPlant_Name": {
+  "src": "4556aaf309",
+  "ja": "壁掛けグリーン"
+ },
+ "Items/DLC_4/WindChimes_Description": {
+  "src": "c4c37a7a0f",
+  "ja": "最初のうちは心地いい。"
+ },
+ "Items/DLC_4/WindChimes_Name": {
+  "src": "65691b9c0d",
+  "ja": "ウィンドチャイム"
+ },
+ "Items/DLC_5/ArtTank_Description": {
+  "src": "07241c3b4d",
+  "ja": "あなたを（文字どおり）飲み込むアート。"
+ },
+ "Items/DLC_5/ArtTank_Name": {
+  "src": "cdc8fa8343",
+  "ja": "サメアート"
+ },
+ "Items/DLC_5/BenchTwoSeater_Posh_Description": {
+  "src": "e8f184c02b",
+  "ja": "座っているだけで絵になる。"
+ },
+ "Items/DLC_5/BenchTwoSeater_Posh_Name": {
+  "src": "c3c3d43617",
+  "ja": "フレンチベンチ"
+ },
+ "Items/DLC_5/Bin_Shark_Description": {
+  "src": "1a6ca9d56a",
+  "ja": "人助けがしたくて、いつも空腹です。"
+ },
+ "Items/DLC_5/Bin_Shark_Name": {
+  "src": "ee22e865b0",
+  "ja": "サメのゴミ箱"
+ },
+ "Items/DLC_5/BoomBox_Description": {
+  "src": "fa1cbdc9ee",
+  "ja": "低音を顔で感じよう。"
+ },
+ "Items/DLC_5/BoomBox_Name": {
+  "src": "d02c55b793",
+  "ja": "ラジカセ"
+ },
+ "Items/DLC_5/Chair_Throne_Description": {
+  "src": "217c4d9b61",
+  "ja": "やりすぎ。"
+ },
+ "Items/DLC_5/Chair_Throne_Name": {
+  "src": "9d2c2ef748",
+  "ja": "玉座"
+ },
+ "Items/DLC_5/Clapperboard_Description": {
+  "src": "710db19676",
+  "ja": "「カット」"
+ },
+ "Items/DLC_5/Clapperboard_Name": {
+  "src": "bb6e710f39",
+  "ja": "カチンコ"
+ },
+ "Items/DLC_5/CocktailGlass_Description": {
+  "src": "4a4a5bb075",
+  "ja": "なかなかの飲みごたえ。"
+ },
+ "Items/DLC_5/CocktailGlass_Name": {
+  "src": "1952deeeb3",
+  "ja": "巨大グラス"
+ },
+ "Items/DLC_5/Diamond_Description": {
+  "src": "3bbd309698",
+  "ja": "最大の価値を引き出すため、圧縮済み。"
+ },
+ "Items/DLC_5/Diamond_Name": {
+  "src": "5a240bd5fa",
+  "ja": "宝石"
+ },
+ "Items/DLC_5/FilmAward_Description": {
+  "src": "2860c925f0",
+  "ja": "大変名誉ある賞で、つい最近どこかに置き忘れられたものです。"
+ },
+ "Items/DLC_5/FilmAward_Name": {
+  "src": "df54f759f0",
+  "ja": "黄金の小像"
+ },
+ "Items/DLC_5/Function_VendingMachine_Caviar": {
+  "src": "46aa4ec011",
+  "ja": "空腹を軽減\n喉の渇きが増加\n幸福度を大幅に上昇"
+ },
+ "Items/DLC_5/GrandfatherClock_Description": {
+  "src": "0239c1e9c6",
+  "ja": "この時計の子供たちにも、もう子供がいます。"
+ },
+ "Items/DLC_5/GrandfatherClock_Name": {
+  "src": "1476e4ea92",
+  "ja": "おじいさん時計"
+ },
+ "Items/DLC_5/IceSculpture_Description": {
+  "src": "601b54d83e",
+  "ja": "なかなかクール。"
+ },
+ "Items/DLC_5/IceSculpture_Name": {
+  "src": "5c82b5dbb8",
+  "ja": "氷のアート"
+ },
+ "Items/DLC_5/Machine_Mud_Description": {
+  "src": "dea7c6839c",
+  "ja": "すすいだら、繰り返さないこと。"
+ },
+ "Items/DLC_5/Machine_Mud_Name": {
+  "src": "9b971dae28",
+  "ja": "ゴシゴシ湯船"
+ },
+ "Items/DLC_5/Machine_Mud_Upgrade_0_Description": {
+  "src": "7258f68d10",
+  "ja": "泡の密度とスポンジの働きが向上。"
+ },
+ "Items/DLC_5/Machine_Mud_Upgrade_0_Name": {
+  "src": "771294ea5d",
+  "ja": "ゴシゴシ湯船 II"
+ },
+ "Items/DLC_5/Machine_Mud_Upgrade_1_Description": {
+  "src": "89b8f81843",
+  "ja": "泡の密度とスポンジの働きが大幅に向上。"
+ },
+ "Items/DLC_5/Machine_Mud_Upgrade_1_Name": {
+  "src": "afd8e3c4b5",
+  "ja": "ゴシゴシ湯船 III"
+ },
+ "Items/DLC_5/Machine_Stuntman_Description": {
+  "src": "0230806ae3",
+  "ja": "「ヒャッホー！」（とおしっこ）を誘発"
+ },
+ "Items/DLC_5/Machine_Stuntman_Name": {
+  "src": "aa7572346c",
+  "ja": "クラッシュコース"
+ },
+ "Items/DLC_5/Machine_Stuntman_Upgrade_0_Description": {
+  "src": "e6112635a3",
+  "ja": "単調な労働とブルルン音が向上。"
+ },
+ "Items/DLC_5/Machine_Stuntman_Upgrade_0_Name": {
+  "src": "c77f335780",
+  "ja": "クラッシュコース II"
+ },
+ "Items/DLC_5/Machine_Stuntman_Upgrade_1_Description": {
+  "src": "26b885ec05",
+  "ja": "単調な労働とブルルン音が大幅に向上。"
+ },
+ "Items/DLC_5/Machine_Stuntman_Upgrade_1_Name": {
+  "src": "9070692835",
+  "ja": "クラッシュコース III"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Description": {
+  "src": "82feca3e2e",
+  "ja": "プラスチックの患者をリサイクル。"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Name": {
+  "src": "a0ef7fda9e",
+  "ja": "メルト＆モールド"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Upgrade_0_Description": {
+  "src": "d71759681a",
+  "ja": "軍隊ごっこの楽しさと熱拡大率が向上。"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Upgrade_0_Name": {
+  "src": "02010db8b0",
+  "ja": "メルト＆モールド II"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Upgrade_1_Description": {
+  "src": "d66ff04582",
+  "ja": "軍隊ごっこの楽しさと熱拡大率が大幅に向上。"
+ },
+ "Items/DLC_5/Machine_ToySoldier_Upgrade_1_Name": {
+  "src": "e17c5e5361",
+  "ja": "メルト＆モールド III"
+ },
+ "Items/DLC_5/Mud_CautionSign_Description": {
+  "src": "4744a6f5ce",
+  "ja": "これを読んでいる時点で、もう手遅れかもしれません。"
+ },
+ "Items/DLC_5/Mud_CautionSign_Name": {
+  "src": "4558afde6e",
+  "ja": "すべり注意の看板"
+ },
+ "Items/DLC_5/Mud_Mop&Bucket_Description": {
+  "src": "8f8524e5db",
+  "ja": "お笑いの王道コンビ。"
+ },
+ "Items/DLC_5/Mud_Mop&Bucket_Name": {
+  "src": "e2a005797b",
+  "ja": "モップ＆バケツ"
+ },
+ "Items/DLC_5/Mud_SoapBottle_Description": {
+  "src": "37c5d7d39f",
+  "ja": "詳しくは裏面の「泡知らせ」をご覧ください。"
+ },
+ "Items/DLC_5/Mud_SoapBottle_Name": {
+  "src": "180f292563",
+  "ja": "せっけんボトル"
+ },
+ "Items/DLC_5/Mud_SoapBottle_V2_Description": {
+  "src": "456b89f212",
+  "ja": "またせっけんボトル…？"
+ },
+ "Items/DLC_5/Mud_SoapBottle_V2_Name": {
+  "src": "94d33b439a",
+  "ja": "泡の大瓶"
+ },
+ "Items/DLC_5/NeonSign_One_Description": {
+  "src": "fe9d049a6c",
+  "ja": "どんな部屋もぱっと明るくします。"
+ },
+ "Items/DLC_5/NeonSign_One_Name": {
+  "src": "218b80b4cc",
+  "ja": "ネオンその1"
+ },
+ "Items/DLC_5/NeonSign_Two_Description": {
+  "src": "27e28c2741",
+  "ja": "前向きに光り輝いています。"
+ },
+ "Items/DLC_5/NeonSign_Two_Name": {
+  "src": "42ce284586",
+  "ja": "ネオンその2"
+ },
+ "Items/DLC_5/Origami_Description": {
+  "src": "47fce34ce3",
+  "ja": "「ガチョウです」"
+ },
+ "Items/DLC_5/Origami_Name": {
+  "src": "50f4f41e03",
+  "ja": "折り紙"
+ },
+ "Items/DLC_5/Picture_Poster_Mud_Description": {
+  "src": "a1ee9f4beb",
+  "ja": "衛生状態が悪いと、健康に影響するおそれがあります。"
+ },
+ "Items/DLC_5/Picture_Poster_Mud_Name": {
+  "src": "fb1e680b4d",
+  "ja": "土に還りかけのポスター"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_Description": {
+  "src": "d7e9d34e1b",
+  "ja": "ロデリック・クッション出演映画『マイルド・スピード』より。"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_Name": {
+  "src": "951c197cc6",
+  "ja": "アクション映画のポスター"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_V2_Description": {
+  "src": "d629da2fdf",
+  "ja": "ロデリック・クッション出演映画『共に働く人々』より。"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_V2_Name": {
+  "src": "efd5232f0d",
+  "ja": "ラブコメのポスター"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_V3_Description": {
+  "src": "fb5ccc5966",
+  "ja": "ロデリック・クッション出演映画『ロッティング・ヒル』より。"
+ },
+ "Items/DLC_5/Picture_Poster_Roderick_V3_Name": {
+  "src": "47ca238bbd",
+  "ja": "ゾンビ映画のポスター"
+ },
+ "Items/DLC_5/Picture_Poster_Stuntman_Description": {
+  "src": "158081eb95",
+  "ja": "峡谷には近づかないこと。"
+ },
+ "Items/DLC_5/Picture_Poster_Stuntman_Name": {
+  "src": "ad66d60c9c",
+  "ja": "スタントラブルのポスター"
+ },
+ "Items/DLC_5/Picture_Poster_ToySoldier_Description": {
+  "src": "a13350dfc1",
+  "ja": "治療を受けろ。これは命令だ。"
+ },
+ "Items/DLC_5/Picture_Poster_ToySoldier_Name": {
+  "src": "a5dcb2e75c",
+  "ja": "二等兵パーツのポスター"
+ },
+ "Items/DLC_5/PoolToy_Description": {
+  "src": "c6e5efa9f6",
+  "ja": "ああ、浮き浮きする。"
+ },
+ "Items/DLC_5/PoolToy_Name": {
+  "src": "358b4364be",
+  "ja": "プールのおもちゃ"
+ },
+ "Items/DLC_5/Speakers_Description": {
+  "src": "be60a42f42",
+  "ja": "「音、下げてくれない？」\n「え、何？」"
+ },
+ "Items/DLC_5/Speakers_Name": {
+  "src": "54d908524f",
+  "ja": "積み上げスピーカー"
+ },
+ "Items/DLC_5/Stuntman_Barrel_Description": {
+  "src": "6b64cafddc",
+  "ja": "楽しさを量る標準単位、それがドラム缶。"
+ },
+ "Items/DLC_5/Stuntman_Barrel_Name": {
+  "src": "e0ba2977e9",
+  "ja": "お楽しみドラム缶"
+ },
+ "Items/DLC_5/Stuntman_Cutout_Description": {
+  "src": "540c7e120f",
+  "ja": "今のところは応援してくれています。"
+ },
+ "Items/DLC_5/Stuntman_Cutout_Name": {
+  "src": "6cfa3c1361",
+  "ja": "ニセファン"
+ },
+ "Items/DLC_5/Stuntman_Cutout_V2_Description": {
+  "src": "dab7385ec1",
+  "ja": "周りに流されるタイプ。"
+ },
+ "Items/DLC_5/Stuntman_Cutout_V2_Name": {
+  "src": "06916ffcfd",
+  "ja": "にわかファン"
+ },
+ "Items/DLC_5/Stuntman_Flags_Description": {
+  "src": "1f59e0be62",
+  "ja": "がんばれ、チーム。"
+ },
+ "Items/DLC_5/Stuntman_Flags_Name": {
+  "src": "8855b8caf4",
+  "ja": "フラッグガーランド"
+ },
+ "Items/DLC_5/ToySoldier_Blocks_Description": {
+  "src": "654eef8fef",
+  "ja": "「あとは忘れちゃった…」"
+ },
+ "Items/DLC_5/ToySoldier_Blocks_Name": {
+  "src": "94b5def634",
+  "ja": "ABC積み木"
+ },
+ "Items/DLC_5/ToySoldier_BookCase_Description": {
+  "src": "0476f5cc42",
+  "ja": "いい子の兵隊さんのためのお話。"
+ },
+ "Items/DLC_5/ToySoldier_BookCase_Name": {
+  "src": "416ce04286",
+  "ja": "本棚ジュニア"
+ },
+ "Items/DLC_5/ToySoldier_Chest_Description": {
+  "src": "ea68bcafdc",
+  "ja": "お宝の山。"
+ },
+ "Items/DLC_5/ToySoldier_Chest_Name": {
+  "src": "e24ec88bd4",
+  "ja": "おもちゃ箱"
+ },
+ "Items/DLC_5/VendingMachine_Caviar_Description": {
+  "src": "891ae18849",
+  "ja": "金に糸目をつけずに探し出した、最高級の魚卵を販売中。"
+ },
+ "Items/DLC_5/VendingMachine_Caviar_Name": {
+  "src": "e851fbe160",
+  "ja": "高級グルメ自販機"
+ },
+ "Items/DLC_6/4DChess_Description": {
+  "src": "b0d3222ec9",
+  "ja": "勝利の鍵は、3手後ろを読むことです。"
+ },
+ "Items/DLC_6/4DChess_Name": {
+  "src": "663a4e630e",
+  "ja": "4次元チェス"
+ },
+ "Items/DLC_6/ArtificialTimePortal_Description": {
+  "src": "6344361c30",
+  "ja": "時代迷子の患者を院内に送り出します。"
+ },
+ "Items/DLC_6/ArtificialTimePortal_Name": {
+  "src": "9b4cd42f7a",
+  "ja": "タイムポータル"
+ },
+ "Items/DLC_6/BanquetTable_Description": {
+  "src": "83702f20ab",
+  "ja": "目のごちそう（ただし目だけ）。"
+ },
+ "Items/DLC_6/BanquetTable_Name": {
+  "src": "c0c8435e13",
+  "ja": "ろう細工の晩餐テーブル"
+ },
+ "Items/DLC_6/BenchTwoSeater_Rock_Description": {
+  "src": "685804ffbd",
+  "ja": "骨の髄までひんやり。"
+ },
+ "Items/DLC_6/BenchTwoSeater_Rock_Name": {
+  "src": "8fa094d022",
+  "ja": "ホネホネベンチ"
+ },
+ "Items/DLC_6/Bin_Wormhole_Description": {
+  "src": "23c376e988",
+  "ja": "これであなたのゴミは、どこか別の銀河の問題です。"
+ },
+ "Items/DLC_6/Bin_Wormhole_Name": {
+  "src": "34360e84a7",
+  "ja": "ワームホールゴミ箱"
+ },
+ "Items/DLC_6/Chair_Rock_Description": {
+  "src": "64cb76789b",
+  "ja": "やっぱり定番が一番。"
+ },
+ "Items/DLC_6/Chair_Rock_Name": {
+  "src": "8807507542",
+  "ja": "岩のアームチェア"
+ },
+ "Items/DLC_6/EnergyBeam_Description": {
+  "src": "98b0d5b22b",
+  "ja": "コーヒーを飲むより効率的で、副作用も少なめ。"
+ },
+ "Items/DLC_6/EnergyBeam_Name": {
+  "src": "65943a708a",
+  "ja": "体力ビーム"
+ },
+ "Items/DLC_6/Function_ArtificialTimePortal": {
+  "src": "597da940a4",
+  "ja": "患者を呼び寄せる\n時空の歪みを増大"
+ },
+ "Items/DLC_6/Function_Bin_Wormhole": {
+  "src": "d5b7e65368",
+  "ja": "ゴミを削減\nこちらをのぞき返す"
+ },
+ "Items/DLC_6/Function_EnergyBeam": {
+  "src": "dd754dd1ba",
+  "ja": "エナジーでハイ状態に"
+ },
+ "Items/DLC_6/Function_Machine_TimeTunnel": {
+  "src": "09d076fbad",
+  "ja": "出身の時代を特定\n患者を別の時代へ送る"
+ },
+ "Items/DLC_6/Function_VendingMachine_Replicator": {
+  "src": "5d61266e7d",
+  "ja": "空腹または喉の渇きを軽減\n予測不能度を上昇\nランダムな商品を生成"
+ },
+ "Items/DLC_6/Machine_TimeTunnel_Description": {
+  "src": "0ef08edba0",
+  "ja": "テレビでおなじみ。"
+ },
+ "Items/DLC_6/Machine_TimeTunnel_Name": {
+  "src": "9d33392ed0",
+  "ja": "キノウモドール"
+ },
+ "Items/DLC_6/NaturalTimePortal_Description": {
+  "src": "7d592959da",
+  "ja": "時間酔いした患者を送り届けます。"
+ },
+ "Items/DLC_6/NaturalTimePortal_Name": {
+  "src": "9b4cd42f7a",
+  "ja": "タイムポータル"
+ },
+ "Items/DLC_6/OldTimeMachine_Description": {
+  "src": "dff7bb70f6",
+  "ja": "シンプルだったあの頃を思い出させてくれます。"
+ },
+ "Items/DLC_6/OldTimeMachine_Name": {
+  "src": "96a3a67743",
+  "ja": "レトロタイムマシン"
+ },
+ "Items/DLC_6/PhoneBox_Blue_Description": {
+  "src": "9cfc0c1873",
+  "ja": "中は意外と広々。"
+ },
+ "Items/DLC_6/PhoneBox_Blue_Name": {
+  "src": "ae3b08317a",
+  "ja": "古い電話ボックス"
+ },
+ "Items/DLC_6/Picture_Expensive_CavePainting_Description": {
+  "src": "7ad49b7d04",
+  "ja": "正真正銘のオリジナル。"
+ },
+ "Items/DLC_6/Picture_Expensive_CavePainting_Name": {
+  "src": "16f81e8e66",
+  "ja": "洞窟壁画"
+ },
+ "Items/DLC_6/Picture_Poster_ArtificialIntelligence_Description": {
+  "src": "1c84453854",
+  "ja": "頭がキレすぎて痛むなら、治療を受けましょう。"
+ },
+ "Items/DLC_6/Picture_Poster_ArtificialIntelligence_Name": {
+  "src": "3c9fb386b4",
+  "ja": "人工知能ホログラム"
+ },
+ "Items/DLC_6/Picture_Poster_CaveEyeChart_Description": {
+  "src": "bad78df9e3",
+  "ja": "文字が生まれる前からある視力検査。"
+ },
+ "Items/DLC_6/Picture_Poster_CaveEyeChart_Name": {
+  "src": "0cf3e19cb1",
+  "ja": "洞窟の視力検査表"
+ },
+ "Items/DLC_6/Picture_Poster_Dragon_Description": {
+  "src": "bf138c1821",
+  "ja": "症状を放っておくと、\n火を噴きますよ。"
+ },
+ "Items/DLC_6/Picture_Poster_Dragon_Name": {
+  "src": "f8b8516397",
+  "ja": "爬虫類機能不全の絵"
+ },
+ "Items/DLC_6/Picture_Poster_WoolyManMouth_Description": {
+  "src": "a4b817776c",
+  "ja": "今日はモジャモジャ？明日はサヨウナラ。"
+ },
+ "Items/DLC_6/Picture_Poster_WoolyManMouth_Name": {
+  "src": "5199a2eecf",
+  "ja": "毛長マンマウスの石板"
+ },
+ "Items/DLC_6/Plant_Shrubbery_Description": {
+  "src": "cb6048103e",
+  "ja": "真ん中に小道が通った、2段構えの植え込み。"
+ },
+ "Items/DLC_6/Plant_Shrubbery_Name": {
+  "src": "9410f44f9a",
+  "ja": "植え込み"
+ },
+ "Items/DLC_6/PrimordialSoup_Description": {
+  "src": "46dcc38c24",
+  "ja": "成長期の有機分子に必要な栄養がすべてそろっています。"
+ },
+ "Items/DLC_6/PrimordialSoup_Name": {
+  "src": "4cc1a9cf76",
+  "ja": "原始のスープ"
+ },
+ "Items/DLC_6/RoundThing_Barrel_Name": {
+  "src": "4429d3684b",
+  "ja": "丸いモノ"
+ },
+ "Items/DLC_6/RoundThing_Description": {
+  "src": "2e236bb0a2",
+  "ja": "絶対に流行らない。"
+ },
+ "Items/DLC_6/RoundThing_Name": {
+  "src": "4429d3684b",
+  "ja": "丸いモノ"
+ },
+ "Items/DLC_6/SlicedBread_Description": {
+  "src": "64bdef710a",
+  "ja": "最新にして、最高の発明。"
+ },
+ "Items/DLC_6/SlicedBread_Name": {
+  "src": "3d3d809650",
+  "ja": "切れてる食パン"
+ },
+ "Items/DLC_6/Sofa_Rock_Description": {
+  "src": "e44287c733",
+  "ja": "お尻にとっての、どん底。"
+ },
+ "Items/DLC_6/Sofa_Rock_Name": {
+  "src": "3281f5cd1e",
+  "ja": "岩のソファー"
+ },
+ "Items/DLC_6/TimeTunnel_Clock_Description": {
+  "src": "688514adfc",
+  "ja": "このごちゃごちゃを理解する助けになります。"
+ },
+ "Items/DLC_6/TimeTunnel_Clock_Name": {
+  "src": "03639ffaf6",
+  "ja": "非線形の掛け時計"
+ },
+ "Items/DLC_6/TimeTunnel_Map_Description": {
+  "src": "cb7009cfe7",
+  "ja": "便利な4次元ナビゲーション補助具。"
+ },
+ "Items/DLC_6/TimeTunnel_Map_Name": {
+  "src": "a6af777604",
+  "ja": "時の地図"
+ },
+ "Items/DLC_6/VendingMachine_Replicator_Description": {
+  "src": "df31b6b0f9",
+  "ja": "ボタン一つで、どんな食べ物でも再現できます。そして実際にやります。"
+ },
+ "Items/DLC_6/VendingMachine_Replicator_Name": {
+  "src": "c9e522e005",
+  "ja": "複製ステーション"
+ },
+ "Items/DLC_7/AmbulanceRaceTrack_Description": {
+  "src": "2cdeda28f9",
+  "ja": "本物そっくりのシミュレーション。"
+ },
+ "Items/DLC_7/AmbulanceRaceTrack_Name": {
+  "src": "819da1094f",
+  "ja": "救急車サーキット"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DaVinci_Description": {
+  "src": "c49431cb02",
+  "ja": "ウィトルウィウス的車体図。"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DaVinci_Name": {
+  "src": "93fba46058",
+  "ja": "いにしえコプター"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DaVinci_Upgrade_0_Name": {
+  "src": "1bee3dfe17",
+  "ja": "いにしえコプター II"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DaVinci_Upgrade_1_Name": {
+  "src": "44486602c9",
+  "ja": "いにしえコプター III"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DuckBlimp_Description": {
+  "src": "3c5859fc70",
+  "ja": "天国への階段よりも早く上に行けます。"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DuckBlimp_Name": {
+  "src": "9542c13c5a",
+  "ja": "羽毛バルーン"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DuckBlimp_Upgrade_0_Name": {
+  "src": "611d544d74",
+  "ja": "羽毛バルーン II"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_DuckBlimp_Upgrade_1_Name": {
+  "src": "cb647f2a77",
+  "ja": "羽毛バルーン III"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_Portaloo_Description": {
+  "src": "8ce902f895",
+  "ja": "プカプカ浮いてます。"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_Portaloo_Name": {
+  "src": "2c1ab7951b",
+  "ja": "トイレベーター"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_Portaloo_Upgrade_0_Name": {
+  "src": "8ca09a54c5",
+  "ja": "トイレベーター II"
+ },
+ "Items/DLC_7/Ambulances/AirAmbulance_Portaloo_Upgrade_1_Name": {
+  "src": "ff5f1e0153",
+  "ja": "トイレベーター III"
+ },
+ "Items/DLC_7/Ambulances/Function_AirAmbulance_DaVinci": {
+  "src": "d6f33e5db6",
+  "ja": "速度：普通\n耐久性：普通\n収容力：低い\n診断力：普通\n古典的なデザイン"
+ },
+ "Items/DLC_7/Ambulances/Function_AirAmbulance_DuckBlimp": {
+  "src": "3b2359062e",
+  "ja": "速度：遅い\n耐久性：高い\n収容力：高い\n診断力：良好\n見逃しようがない"
+ },
+ "Items/DLC_7/Ambulances/Function_AirAmbulance_Portaloo": {
+  "src": "44d40124a7",
+  "ja": "速度：抜群\n耐久性：普通\n収容力：非常に低い\n診断力：非常に低い\nトイレ完備"
+ },
+ "Items/DLC_7/Ambulances/Function_RoadAmbulance_ClownCar": {
+  "src": "a07cc457bc",
+  "ja": "速度：遅い\n耐久性：非常に低い\n収容力：抜群\n診断力：低い\n愉快な見た目"
+ },
+ "Items/DLC_7/Ambulances/Function_RoadAmbulance_CompliantColin": {
+  "src": "1ec79934c5",
+  "ja": "速度：普通\n耐久性：低い\n収容力：普通\n診断力：普通\n危なっかしいコーナリング"
+ },
+ "Items/DLC_7/Ambulances/Function_RoadAmbulance_MonsterTruck": {
+  "src": "25c8b0d53d",
+  "ja": "速度：速い\n耐久性：抜群\n収容力：低い\n診断力：低い\n威圧感たっぷり"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_ClownCar_Description": {
+  "src": "9cfc0c1873",
+  "ja": "中は意外と広々。"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_ClownCar_Name": {
+  "src": "6b4b808796",
+  "ja": "ドタバタモービル"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_ClownCar_Upgrade_0_Name": {
+  "src": "f9df311bfd",
+  "ja": "ドタバタモービル II"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_ClownCar_Upgrade_1_Name": {
+  "src": "8f0f24920f",
+  "ja": "ドタバタモービル III"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_CompliantColin_Description": {
+  "src": "38a3f60f20",
+  "ja": "安くて楽しい。まあ、どちらか片方は。"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_CompliantColin_Name": {
+  "src": "63702cbaa2",
+  "ja": "すなおなコリン"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_CompliantColin_Upgrade_0_Name": {
+  "src": "a9c40399dd",
+  "ja": "すなおなコリン II"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_CompliantColin_Upgrade_1_Name": {
+  "src": "d890449671",
+  "ja": "すなおなコリン III"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_MonsterTruck_Description": {
+  "src": "181be1d71d",
+  "ja": "市街地を進むなら、サイレンよりずっと効果的です。"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_MonsterTruck_Name": {
+  "src": "52a7b8576d",
+  "ja": "ビッグヒーラー"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_MonsterTruck_Upgrade_0_Name": {
+  "src": "bcc4a7899f",
+  "ja": "ビッグヒーラー II"
+ },
+ "Items/DLC_7/Ambulances/RoadAmbulance_MonsterTruck_Upgrade_1_Name": {
+  "src": "286e292116",
+  "ja": "ビッグヒーラー III"
+ },
+ "Items/DLC_7/BeeRug_Description": {
+  "src": "87ba70cacb",
+  "ja": "全身からハチきれんばかりの魅力。"
+ },
+ "Items/DLC_7/BeeRug_Name": {
+  "src": "092f51983c",
+  "ja": "もふもふラグ"
+ },
+ "Items/DLC_7/BenchTwoSeater_Ambulance_Description": {
+  "src": "9bb13c8cb5",
+  "ja": "サイレンの音マネでスタッフの気を散らさないでください。"
+ },
+ "Items/DLC_7/BenchTwoSeater_Ambulance_Name": {
+  "src": "8f70a3a141",
+  "ja": "救急車チェア"
+ },
+ "Items/DLC_7/Duck_Bin_Description": {
+  "src": "96748df65d",
+  "ja": "よりよい世界づくりに、クワッとひと役。"
+ },
+ "Items/DLC_7/Duck_Bin_Name": {
+  "src": "a8fb6f2759",
+  "ja": "アヒルのゴミ箱"
+ },
+ "Items/DLC_7/GoldenLegCast_Description": {
+  "src": "089dd26f7b",
+  "ja": "救急車による並外れた功績をたたえて贈られます。"
+ },
+ "Items/DLC_7/GoldenLegCast_Name": {
+  "src": "c4ff37fb23",
+  "ja": "黄金の脚ギプス"
+ },
+ "Items/DLC_7/HoneyPot_Description": {
+  "src": "bc1d5dad28",
+  "ja": "くっついて動けなくならないように。"
+ },
+ "Items/DLC_7/HoneyPot_Name": {
+  "src": "e04843ae8a",
+  "ja": "はちみつポット"
+ },
+ "Items/DLC_7/Machine_Hives_Description": {
+  "src": "323cba2e05",
+  "ja": "こんがり焼けた、町の人気者。"
+ },
+ "Items/DLC_7/Machine_Hives_Name": {
+  "src": "24efc262cb",
+  "ja": "ハニートラップ"
+ },
+ "Items/DLC_7/Machine_Hives_Upgrade_0_Description": {
+  "src": "ecaf4ae7d3",
+  "ja": "焼き加減と煙の濃さが向上。"
+ },
+ "Items/DLC_7/Machine_Hives_Upgrade_0_Name": {
+  "src": "4e0f9edb40",
+  "ja": "ハニートラップ II"
+ },
+ "Items/DLC_7/Machine_Hives_Upgrade_1_Description": {
+  "src": "0e0fd361c3",
+  "ja": "焼き加減と煙の濃さが大幅に向上。"
+ },
+ "Items/DLC_7/Machine_Hives_Upgrade_1_Name": {
+  "src": "c0ce124180",
+  "ja": "ハニートラップ III"
+ },
+ "Items/DLC_7/Machine_Snowballed_Description": {
+  "src": "7dd45bfb5a",
+  "ja": "特ダネをすくい上げよう。"
+ },
+ "Items/DLC_7/Machine_Snowballed_Name": {
+  "src": "0afe39a023",
+  "ja": "雪かきキャノン"
+ },
+ "Items/DLC_7/Machine_Snowballed_Upgrade_0_Description": {
+  "src": "572208ee43",
+  "ja": "シャベルさばきとヤバいトリックが向上。"
+ },
+ "Items/DLC_7/Machine_Snowballed_Upgrade_0_Name": {
+  "src": "8512bcfb2c",
+  "ja": "雪かきキャノン II"
+ },
+ "Items/DLC_7/Machine_Snowballed_Upgrade_1_Description": {
+  "src": "ae2b0ff126",
+  "ja": "シャベルさばきとヤバいトリックが大幅に向上。"
+ },
+ "Items/DLC_7/Machine_Snowballed_Upgrade_1_Name": {
+  "src": "d47224b339",
+  "ja": "雪かきキャノン III"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Description": {
+  "src": "1bc8e690ef",
+  "ja": "雨よ、永遠に君臨せよ。"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Name": {
+  "src": "966c902c50",
+  "ja": "雨雲ドレイン"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Upgrade_0_Description": {
+  "src": "fc2e93172c",
+  "ja": "予報の精度と晴れ間が向上。"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Upgrade_0_Name": {
+  "src": "806537b1ed",
+  "ja": "雨雲ドレイン II"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Upgrade_1_Description": {
+  "src": "bd72f46b75",
+  "ja": "予報の精度と晴れ間が大幅に向上。"
+ },
+ "Items/DLC_7/Machine_UnderTheWeather_Upgrade_1_Name": {
+  "src": "30288d3b84",
+  "ja": "雨雲ドレイン III"
+ },
+ "Items/DLC_7/MiniSnowman_Description": {
+  "src": "65ab9b7bcb",
+  "ja": "なかなかクールなやつです。"
+ },
+ "Items/DLC_7/MiniSnowman_Name": {
+  "src": "5136434fbb",
+  "ja": "ミニ雪だるま"
+ },
+ "Items/DLC_7/NeonSign_Description": {
+  "src": "e7c7348191",
+  "ja": "時代を映す看板。"
+ },
+ "Items/DLC_7/NeonSign_Name": {
+  "src": "d826c51806",
+  "ja": "グレッチェン看板"
+ },
+ "Items/DLC_7/PlushPenguin_Description": {
+  "src": "629ec253e5",
+  "ja": "おしくらまんじゅうの仲間入り気分。"
+ },
+ "Items/DLC_7/PlushPenguin_Name": {
+  "src": "9c8b0c2987",
+  "ja": "ペンギンのぬいぐるみ"
+ },
+ "Items/DLC_7/Poster_Hives_Description": {
+  "src": "a1d4e2c6f2",
+  "ja": "ハチャメチャはダメよ、ハニー。"
+ },
+ "Items/DLC_7/Poster_Hives_Name": {
+  "src": "f2f5b507f9",
+  "ja": "ハチの巣頭のポスター"
+ },
+ "Items/DLC_7/Poster_Snowballed_Description": {
+  "src": "55cf0482c6",
+  "ja": "寄ってらっしゃい、転がってらっしゃい！治療はこちらですよ。"
+ },
+ "Items/DLC_7/Poster_Snowballed_Name": {
+  "src": "1d168887f0",
+  "ja": "スノープロブレムのポスター"
+ },
+ "Items/DLC_7/Poster_UnderTheWeather_Description": {
+  "src": "04174a704d",
+  "ja": "雨よ雨よ、どこかへ行け。症状が続くようなら、また来てね。"
+ },
+ "Items/DLC_7/Poster_UnderTheWeather_Name": {
+  "src": "9cbdd90ff0",
+  "ja": "どんより気分のポスター"
+ },
+ "Items/DLC_7/RainbowArches_Description": {
+  "src": "708312efe8",
+  "ja": "紫外線のアーチにつまずかないよう、ご注意を。"
+ },
+ "Items/DLC_7/RainbowArches_Name": {
+  "src": "4e61f18909",
+  "ja": "虹のアーチ"
+ },
+ "Items/DLC_7/Toboggan_Description": {
+  "src": "413c9e30c8",
+  "ja": "ワイルド・スベリード。"
+ },
+ "Items/DLC_7/Toboggan_Name": {
+  "src": "7dc8f7660c",
+  "ja": "鼻のつぼみ号"
+ },
+ "Items/DLC_7/UnderTheWeatherPuddle_Name": {
+  "src": "3304b5cf02",
+  "ja": "水たまり"
+ },
+ "Items/DLC_7/WeatherOrNot_Description": {
+  "src": "d1213940b7",
+  "ja": "少なくとも70%の確率で、プロの天気予報と同じくらい正確です。"
+ },
+ "Items/DLC_7/WeatherOrNot_Name": {
+  "src": "0677c570d1",
+  "ja": "天気まぐれ"
+ },
+ "Items/DLC_Campus/Cauldron_Description": {
+  "src": "452f809d8d",
+  "ja": "大釜"
+ },
+ "Items/DLC_Campus/Cauldron_Name": {
+  "src": "452f809d8d",
+  "ja": "大釜"
+ },
+ "Items/DLC_Campus/Suit_Of_Armour_Description": {
+  "src": "d40d8d36d0",
+  "ja": "騎士のよろい一式"
+ },
+ "Items/DLC_Campus/Suit_Of_Armour_Name": {
+  "src": "840cb68009",
+  "ja": "騎士のよろい"
+ },
+ "Items/DNA_Machine_Description": {
+  "src": "4a5fa26ca2",
+  "ja": "遺伝物質の分析と操作に使います。"
+ },
+ "Items/DNA_Machine_Name": {
+  "src": "34ff6f09b4",
+  "ja": "ヒーリクサー"
+ },
+ "Items/DNA_Machine_Upgrade_0_Description": {
+  "src": "a1bae5b27f",
+  "ja": "さらにヒーリクサー度アップ。"
+ },
+ "Items/DNA_Machine_Upgrade_0_Name": {
+  "src": "a67513a9d3",
+  "ja": "ヒーリクサー II"
+ },
+ "Items/DNA_Machine_Upgrade_1_Description": {
+  "src": "2bb4d18957",
+  "ja": "ヒーリクサー度、最高潮。"
+ },
+ "Items/DNA_Machine_Upgrade_1_Name": {
+  "src": "cdbeb9e0f7",
+  "ja": "ヒーリクサー III"
+ },
+ "Items/Debris_Ceiling_Name": {
+  "src": "7e4a693bfe",
+  "ja": "がれき"
+ },
+ "Items/Debris_Frog_Name": {
+  "src": "9290d661c5",
+  "ja": "目を回したカエル"
+ },
+ "Items/Debris_LightningSoot_Name": {
+  "src": "d5be9db22e",
+  "ja": "落雷のすす"
+ },
+ "Items/Debris_MachinePart_Name": {
+  "src": "2f410a0ebb",
+  "ja": "機械の部品"
+ },
+ "Items/Debris_Meteor_Name": {
+  "src": "c1bfb800f9",
+  "ja": "宇宙の石"
+ },
+ "Items/Debris_Rock_Name": {
+  "src": "b3d1e79ed1",
+  "ja": "焼け石"
+ },
+ "Items/Debris_Satellite_Name": {
+  "src": "c2b5e73361",
+  "ja": "人工衛星"
+ },
+ "Items/Debris_Sunbeam_Name": {
+  "src": "61ccbfedbd",
+  "ja": "焦げ跡"
+ },
+ "Items/Debris_WaterTornado_Name": {
+  "src": "3304b5cf02",
+  "ja": "水たまり"
+ },
+ "Items/Defib_Description": {
+  "src": "af5907d1d3",
+  "ja": "居眠りしているスタッフを起こすための医療機器…だと聞いています。"
+ },
+ "Items/Defib_Name": {
+  "src": "8b642bcc20",
+  "ja": "ビリビリ棒"
+ },
+ "Items/DiagnosisMachine_Description": {
+  "src": "b2de6c858d",
+  "ja": "基本的な診断を行う装置。"
+ },
+ "Items/DiagnosisMachine_Name": {
+  "src": "f7c09cc261",
+  "ja": "らくらくスキャン"
+ },
+ "Items/DiagnosisMachine_Upgrade_0_Description": {
+  "src": "3d90c4996b",
+  "ja": "汎用的な水準が向上。"
+ },
+ "Items/DiagnosisMachine_Upgrade_0_Name": {
+  "src": "e3e567bceb",
+  "ja": "らくらくスキャン II"
+ },
+ "Items/DiagnosisMachine_Upgrade_1_Description": {
+  "src": "e3b3942b17",
+  "ja": "汎用的な水準が大幅に向上。"
+ },
+ "Items/DiagnosisMachine_Upgrade_1_Name": {
+  "src": "4de1ed6c2e",
+  "ja": "らくらくスキャン III"
+ },
+ "Items/Dirt_Name": {
+  "src": "7cf334b79a",
+  "ja": "汚れ"
+ },
+ "Items/DisplaySkeleton_Description": {
+  "src": "e909ff65bd",
+  "ja": "患者に「こうなるかもしれませんよ」と示す見本。ちょっと悪趣味です。"
+ },
+ "Items/DisplaySkeleton_Name": {
+  "src": "630e45c935",
+  "ja": "骨格標本"
+ },
+ "Items/Door_Cafe_Description": {
+  "src": "ba64967e07",
+  "ja": "ドアは部屋に入るとき、そして時には出るときに役立つと考えられています。"
+ },
+ "Items/Door_Cafe_Name": {
+  "src": "f44e14d49c",
+  "ja": "ドア"
+ },
+ "Items/Door_Description": {
+  "src": "ba64967e07",
+  "ja": "ドアは部屋に入るとき、そして時には出るときに役立つと考えられています。"
+ },
+ "Items/Door_Name": {
+  "src": "f44e14d49c",
+  "ja": "ドア"
+ },
+ "Items/Door_Reception_Description": {
+  "src": "954f0c459b",
+  "ja": "内へ外へではなく、上へ下へと動くドア。"
+ },
+ "Items/Door_Reception_Name": {
+  "src": "1ca570bb90",
+  "ja": "はね上げ扉"
+ },
+ "Items/Door_Toilet_Description": {
+  "src": "ba64967e07",
+  "ja": "ドアは部屋に入るとき、そして時には出るときに役立つと考えられています。"
+ },
+ "Items/Door_Toilet_Name": {
+  "src": "f44e14d49c",
+  "ja": "ドア"
+ },
+ "Items/Door_Ward_Description": {
+  "src": "ba64967e07",
+  "ja": "ドアは部屋に入るとき、そして時には出るときに役立つと考えられています。"
+ },
+ "Items/Door_Ward_Name": {
+  "src": "814fd23b30",
+  "ja": "病棟のドア"
+ },
+ "Items/DrugDispenser_Description": {
+  "src": "52b5e3ecd4",
+  "ja": "どの装置の中にも小さな薬剤師が住んでいるという伝説があります。薬のカクテルを作ります。"
+ },
+ "Items/DrugDispenser_Name": {
+  "src": "d809494ee1",
+  "ja": "調剤ミキサー"
+ },
+ "Items/DrugDispenser_Upgrade_0_Description": {
+  "src": "55f1d83dec",
+  "ja": "レシピが向上（しかも全部新作！）。"
+ },
+ "Items/DrugDispenser_Upgrade_0_Name": {
+  "src": "814fd32a33",
+  "ja": "調剤ミキサー II"
+ },
+ "Items/DrugDispenser_Upgrade_1_Description": {
+  "src": "e4f61fa48a",
+  "ja": "レシピが大幅に向上（しかも全部新作！）。"
+ },
+ "Items/DrugDispenser_Upgrade_1_Name": {
+  "src": "3dd0209221",
+  "ja": "調剤ミキサー III"
+ },
+ "Items/Ectoplasm_Description": {
+  "src": "689ff5eac4",
+  "ja": "="
+ },
+ "Items/Ectoplasm_Name": {
+  "src": "8253f20b8b",
+  "ja": "エクトプラズム"
+ },
+ "Items/Ectovat_Description": {
+  "src": "cbec039bff",
+  "ja": "「人は死んだらどこへ行くのか」という昔からの問いに対する、新しく革新的な答え。"
+ },
+ "Items/Ectovat_Name": {
+  "src": "2162b9c057",
+  "ja": "エクトタンク"
+ },
+ "Items/ExaminationTable_Description": {
+  "src": "6f624833d4",
+  "ja": "必要悪。\nこの台の上で患者を診察できます。"
+ },
+ "Items/ExaminationTable_Name": {
+  "src": "86387b21d4",
+  "ja": "診察台"
+ },
+ "Items/ExerciseFrame_Description": {
+  "src": "d12b342198",
+  "ja": "大人のための遊び場。"
+ },
+ "Items/ExerciseFrame_Name": {
+  "src": "2a8edaedbb",
+  "ja": "運動用フレーム"
+ },
+ "Items/Exhibition_Pack/Abstract _Blob_Description": {
+  "src": "e18e3f3659",
+  "ja": "自分でも作れそう？でも、作らなかったでしょう？\nロランダ・チーズウォーター作の彫刻。"
+ },
+ "Items/Exhibition_Pack/Abstract _Blob_Name": {
+  "src": "859897a9d1",
+  "ja": "チーズウォーターの彫刻"
+ },
+ "Items/Exhibition_Pack/Abstract _Ring_Description": {
+  "src": "3f47a19f63",
+  "ja": "彼女が「こうあるべき」と決めた形。\nザラ・フィッツポケット作の彫刻。"
+ },
+ "Items/Exhibition_Pack/Abstract _Ring_Name": {
+  "src": "930a56f3d2",
+  "ja": "フィッツポケットの彫刻"
+ },
+ "Items/Exhibition_Pack/Abstract _Three_Description": {
+  "src": "002435a85f",
+  "ja": "存在する何か。\nセシル・ガスプランク作の彫刻。"
+ },
+ "Items/Exhibition_Pack/Abstract _Three_Name": {
+  "src": "ff52e8f807",
+  "ja": "ガスプランクの彫刻"
+ },
+ "Items/Exhibition_Pack/Accordion_Description": {
+  "src": "f2828982b7",
+  "ja": "「ロボットはアコーディオンが大好き」\n―作者不詳"
+ },
+ "Items/Exhibition_Pack/Accordion_Name": {
+  "src": "0ae3fa9201",
+  "ja": "アコーディオトロン"
+ },
+ "Items/Exhibition_Pack/Armless_Statue_Description": {
+  "src": "e792b9d9bc",
+  "ja": "手出しはできません。まったくの無害です。"
+ },
+ "Items/Exhibition_Pack/Armless_Statue_Name": {
+  "src": "9f4292e486",
+  "ja": "腕のない像"
+ },
+ "Items/Exhibition_Pack/Blob_Fish_Description": {
+  "src": "2ebf96c52b",
+  "ja": "「ブクブク・ブロブ」"
+ },
+ "Items/Exhibition_Pack/Blob_Fish_Name": {
+  "src": "747d395756",
+  "ja": "ブロブフィッシュ"
+ },
+ "Items/Exhibition_Pack/Bust_Description": {
+  "src": "ef7a755bd1",
+  "ja": "粘土が足りなくなったんでしょうか？"
+ },
+ "Items/Exhibition_Pack/Bust_Name": {
+  "src": "8e374c79f7",
+  "ja": "胸像"
+ },
+ "Items/Exhibition_Pack/Cowboy_Description": {
+  "src": "83eb41b288",
+  "ja": "スペースカウボーイに、このスペースを。"
+ },
+ "Items/Exhibition_Pack/Cowboy_Name": {
+  "src": "0bd5e96be3",
+  "ja": "スペースカウボーイ"
+ },
+ "Items/Exhibition_Pack/Cube_Shifting_Description": {
+  "src": "120503f0d3",
+  "ja": "立方体ではないのに、立方体を思い起こさせます。"
+ },
+ "Items/Exhibition_Pack/Cube_Shifting_Name": {
+  "src": "4a7519fbb6",
+  "ja": "謎のキューブ"
+ },
+ "Items/Exhibition_Pack/Cube_WithinCube_Description": {
+  "src": "d983ce26a1",
+  "ja": "過剰なまでに立方体。"
+ },
+ "Items/Exhibition_Pack/Cube_WithinCube_Name": {
+  "src": "d725a4c0d9",
+  "ja": "ハイパーキューブ"
+ },
+ "Items/Exhibition_Pack/Dinosaur_Description": {
+  "src": "bef82d5dd9",
+  "ja": "かなり古いらしい。"
+ },
+ "Items/Exhibition_Pack/Dinosaur_Horny_Description": {
+  "src": "d299317466",
+  "ja": "音もなく、死んでいる。"
+ },
+ "Items/Exhibition_Pack/Dinosaur_Horny_Name": {
+  "src": "566e8873af",
+  "ja": "元トカゲ"
+ },
+ "Items/Exhibition_Pack/Dinosaur_Name": {
+  "src": "fc9fb55ce8",
+  "ja": "ホネ怪獣"
+ },
+ "Items/Exhibition_Pack/Fossil_Description": {
+  "src": "a9b0584bcc",
+  "ja": "この化石を見つけたのは私です！私のものです！"
+ },
+ "Items/Exhibition_Pack/Fossil_Name": {
+  "src": "22fc4f79e2",
+  "ja": "化石"
+ },
+ "Items/Exhibition_Pack/Ghost_Mirror_Description": {
+  "src": "9f7d98c3d0",
+  "ja": "いわく憑きの持ち物。"
+ },
+ "Items/Exhibition_Pack/Ghost_Mirror_Name": {
+  "src": "2d2fee44b4",
+  "ja": "幽霊の鏡"
+ },
+ "Items/Exhibition_Pack/Kinetic_Black&White_Description": {
+  "src": "4ffa9617f5",
+  "ja": "悪循環から抜け出せない。"
+ },
+ "Items/Exhibition_Pack/Kinetic_Black&White_Name": {
+  "src": "6773a8ac58",
+  "ja": "白と黒"
+ },
+ "Items/Exhibition_Pack/Kinetic_Bronze_Description": {
+  "src": "289a999973",
+  "ja": "帽子ではありません。ただ興味深いだけです。"
+ },
+ "Items/Exhibition_Pack/Kinetic_Bronze_Name": {
+  "src": "8cb9122b14",
+  "ja": "ファシネーター"
+ },
+ "Items/Exhibition_Pack/Lionhead_Statue_Description": {
+  "src": "4f6567521b",
+  "ja": "作り物のプライド（群れ）に君臨する王。"
+ },
+ "Items/Exhibition_Pack/Lionhead_Statue_Name": {
+  "src": "b2de6a7c68",
+  "ja": "ライオンの頭"
+ },
+ "Items/Exhibition_Pack/Lost_Keys_Description": {
+  "src": "538ac70e68",
+  "ja": "決して完成しない。ただ、なくなるだけ。"
+ },
+ "Items/Exhibition_Pack/Lost_Keys_Name": {
+  "src": "3092e9a5dc",
+  "ja": "誰かの鍵"
+ },
+ "Items/Exhibition_Pack/Melted_Clock_Description": {
+  "src": "080e893f75",
+  "ja": "光陰、溶けるが如し。"
+ },
+ "Items/Exhibition_Pack/Melted_Clock_Name": {
+  "src": "7bbfc6bd6f",
+  "ja": "ぐにゃぐにゃ時計"
+ },
+ "Items/Exhibition_Pack/Mount_Facemore_Description": {
+  "src": "d143d6e4c2",
+  "ja": "4つの頭を持つ石の悪魔。"
+ },
+ "Items/Exhibition_Pack/Mount_Facemore_Name": {
+  "src": "e1d87ab919",
+  "ja": "フェイスモア山"
+ },
+ "Items/Exhibition_Pack/Penny_Farthing_Description": {
+  "src": "41a66437d0",
+  "ja": "のちに「二輪式足こぎ車」と改名されました。"
+ },
+ "Items/Exhibition_Pack/Penny_Farthing_Name": {
+  "src": "a4b8b10094",
+  "ja": "だるま自転車"
+ },
+ "Items/Exhibition_Pack/Pig_Rocket_Description": {
+  "src": "7fffc5ad36",
+  "ja": "鳥でもなく、飛行機でもない。"
+ },
+ "Items/Exhibition_Pack/Pig_Rocket_Name": {
+  "src": "347857c7ab",
+  "ja": "ロケットブタ"
+ },
+ "Items/Exhibition_Pack/Pin_Board_Description": {
+  "src": "33851bad69",
+  "ja": "自分にグサッと刺さる。"
+ },
+ "Items/Exhibition_Pack/Pin_Board_Name": {
+  "src": "a084385190",
+  "ja": "ピンアート"
+ },
+ "Items/Exhibition_Pack/Pine_Cone_Description": {
+  "src": "d2a2aa8f42",
+  "ja": "何の役にも立たない。"
+ },
+ "Items/Exhibition_Pack/Pine_Cone_Name": {
+  "src": "e4664c60c3",
+  "ja": "松ぼっくり"
+ },
+ "Items/Exhibition_Pack/Portrait_Description": {
+  "src": "6d74899798",
+  "ja": "由緒正しい芸術の血統。"
+ },
+ "Items/Exhibition_Pack/Portrait_Name": {
+  "src": "be807ced05",
+  "ja": "犬の肖像画"
+ },
+ "Items/Exhibition_Pack/Silver_Fox_Description": {
+  "src": "2233eb598b",
+  "ja": "いい歳の取り方をしています。"
+ },
+ "Items/Exhibition_Pack/Silver_Fox_Name": {
+  "src": "7fbebbbb66",
+  "ja": "銀ギツネ"
+ },
+ "Items/Exhibition_Pack/Snail_Description": {
+  "src": "f82fefcbfe",
+  "ja": "ただいま大流行中。"
+ },
+ "Items/Exhibition_Pack/Snail_Name": {
+  "src": "38aa417b9f",
+  "ja": "マエストロツムリ"
+ },
+ "Items/Exhibition_Pack/Solar_System_Description": {
+  "src": "fcf6e600ed",
+  "ja": "宇宙から生中継。"
+ },
+ "Items/Exhibition_Pack/Solar_System_Name": {
+  "src": "760ca94391",
+  "ja": "太陽系模型"
+ },
+ "Items/Exhibition_Pack/Sphinx_Description": {
+  "src": "d5b38a35f4",
+  "ja": "人と猫の絆を象徴しています。"
+ },
+ "Items/Exhibition_Pack/Sphinx_Name": {
+  "src": "6dd4321d14",
+  "ja": "ネコ派の人"
+ },
+ "Items/Exhibition_Pack/Swinging_Balls_Description": {
+  "src": "3e69e54d91",
+  "ja": "揺れる様子をご覧ください。"
+ },
+ "Items/Exhibition_Pack/Swinging_Balls_Name": {
+  "src": "71fbc8bc3b",
+  "ja": "ぶらぶらボール"
+ },
+ "Items/FancyDress_Pack/Bunting_Description": {
+  "src": "9a1d976ec7",
+  "ja": "壁だって仮装したいんです。"
+ },
+ "Items/FancyDress_Pack/Bunting_Name": {
+  "src": "d5eaff55b0",
+  "ja": "壁のおめかし"
+ },
+ "Items/FancyDress_Pack/CakeSale_Description": {
+  "src": "caf4083ae0",
+  "ja": "チョコレートとその仲間たち。"
+ },
+ "Items/FancyDress_Pack/CakeSale_Name": {
+  "src": "35530161f5",
+  "ja": "ケーキバザー"
+ },
+ "Items/FancyDress_Pack/Chest_Description": {
+  "src": "9682409bf7",
+  "ja": "更衣室のようなもの。ただし小さめ。"
+ },
+ "Items/FancyDress_Pack/Chest_Name": {
+  "src": "e39eff16d8",
+  "ja": "衣装箱"
+ },
+ "Items/FancyDress_Pack/CoinDrop_Description": {
+  "src": "23b1dd3007",
+  "ja": "くるくる回りながら、自由へと向かう。"
+ },
+ "Items/FancyDress_Pack/CoinDrop_Name": {
+  "src": "4471582865",
+  "ja": "うずまき募金箱"
+ },
+ "Items/FancyDress_Pack/HatStand_Description": {
+  "src": "d1587e2ae1",
+  "ja": "どの季節にも、それに合う帽子を。"
+ },
+ "Items/FancyDress_Pack/HatStand_Name": {
+  "src": "0ad83d66ed",
+  "ja": "帽子掛け"
+ },
+ "Items/FancyDress_Pack/Tombola_Description": {
+  "src": "c494974c56",
+  "ja": "ハンドルを回して、キャンドルを当てよう。"
+ },
+ "Items/FancyDress_Pack/Tombola_Name": {
+  "src": "f3196f23fe",
+  "ja": "福引きガラガラ"
+ },
+ "Items/FilingCabinet_Description": {
+  "src": "d6b8041596",
+  "ja": "カルテと恋愛小説をしまっておけます。"
+ },
+ "Items/FilingCabinet_Mini_Description": {
+  "src": "ffd72b7b61",
+  "ja": "実用的で、かわいい。"
+ },
+ "Items/FilingCabinet_Mini_Name": {
+  "src": "e346ce5b4d",
+  "ja": "ミニ書類棚"
+ },
+ "Items/FilingCabinet_Name": {
+  "src": "a7cea9942d",
+  "ja": "書類棚"
+ },
+ "Items/FilingCabinet_Upgrade_Description": {
+  "src": "e7ca97607d",
+  "ja": "診断がはかどり、スタッフもご機嫌に。"
+ },
+ "Items/FilingCabinet_Upgrade_Name": {
+  "src": "9f046f4be4",
+  "ja": "書類棚アップグレード"
+ },
+ "Items/Filters/All": {
+  "src": "b1c94ca2fb",
+  "ja": "すべて"
+ },
+ "Items/Filters/Decorative": {
+  "src": "c830fbfb2e",
+  "ja": "装飾"
+ },
+ "Items/Filters/Entertainment": {
+  "src": "336fdcf7d5",
+  "ja": "娯楽"
+ },
+ "Items/Filters/Exhibition": {
+  "src": "05fb319e01",
+  "ja": "展覧会"
+ },
+ "Items/Filters/FancyDress": {
+  "src": "5dbbc788da",
+  "ja": "仮装"
+ },
+ "Items/Filters/FoodDrink": {
+  "src": "614adc8c0f",
+  "ja": "飲食"
+ },
+ "Items/Filters/HealthSafety": {
+  "src": "d9b21073ad",
+  "ja": "安全・衛生"
+ },
+ "Items/Filters/Locked": {
+  "src": "d0f2e53762",
+  "ja": "ロック中"
+ },
+ "Items/Filters/Pictures": {
+  "src": "b11ddc7e16",
+  "ja": "絵画"
+ },
+ "Items/Filters/Plants": {
+  "src": "cc63c46ece",
+  "ja": "植物"
+ },
+ "Items/Filters/Promo_Name": {
+  "src": "b4c2b55063",
+  "ja": "特別"
+ },
+ "Items/Filters/Recommended": {
+  "src": "654866693f",
+  "ja": "おすすめ"
+ },
+ "Items/Filters/Retro": {
+  "src": "20efa99be0",
+  "ja": "レトロ"
+ },
+ "Items/Filters/Rugs": {
+  "src": "c814ce7fdc",
+  "ja": "ラグ"
+ },
+ "Items/Filters/Seating": {
+  "src": "b12082d552",
+  "ja": "椅子"
+ },
+ "Items/Filters/Superbug": {
+  "src": "6baf151d64",
+  "ja": "スーパーバグ"
+ },
+ "Items/Filters/Temperature": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Items/Filters/UGC": {
+  "src": "858eafd0a2",
+  "ja": "ユーザー作成"
+ },
+ "Items/FireExtinguisher_Description": {
+  "src": "5e7971ba4b",
+  "ja": "くしゃみのように消火泡を噴き出し、ドアストッパーとしても使えます。\n火災が起きたら、用務員にはこれが必要です。"
+ },
+ "Items/FireExtinguisher_Name": {
+  "src": "a08e1a18e2",
+  "ja": "消火器[i2p_One]消火器"
+ },
+ "Items/Flower_Vase_1_Description": {
+  "src": "56398f54a5",
+  "ja": "花がいっぱいに生けられた金色の花瓶"
+ },
+ "Items/Flower_Vase_1_Name": {
+  "src": "4a769ed3d8",
+  "ja": "花瓶"
+ },
+ "Items/FluidAnalysis_Machine_Description": {
+  "src": "bcf23bbab9",
+  "ja": "人から体液を抜き取り、高速で検査します。"
+ },
+ "Items/FluidAnalysis_Machine_Name": {
+  "src": "6100b0895b",
+  "ja": "体液加速器"
+ },
+ "Items/FluidAnalysis_Machine_Upgrade_0_Description": {
+  "src": "530a4f73ac",
+  "ja": "体液の流速が向上。"
+ },
+ "Items/FluidAnalysis_Machine_Upgrade_0_Name": {
+  "src": "bb118023bb",
+  "ja": "体液加速器 II"
+ },
+ "Items/FluidAnalysis_Machine_Upgrade_1_Description": {
+  "src": "09552e1714",
+  "ja": "体液の流速が大幅に向上。"
+ },
+ "Items/FluidAnalysis_Machine_Upgrade_1_Name": {
+  "src": "4a224b522a",
+  "ja": "体液加速器 III"
+ },
+ "Items/FractureWard_Bed_Description": {
+  "src": "3e1c2ea5f6",
+  "ja": "科学が誇る、技術の粋を集めたベッド。登らないでください。"
+ },
+ "Items/FractureWard_Bed_Name": {
+  "src": "360c08e55f",
+  "ja": "けん引ベッド"
+ },
+ "Items/FruitLoot_AppleChair_Description": {
+  "src": "72b1f92d0d",
+  "ja": "目に入れても痛くないリンゴ。"
+ },
+ "Items/FruitLoot_AppleChair_Name": {
+  "src": "a95517f850",
+  "ja": "リンゴチェア"
+ },
+ "Items/FruitLoot_BananaPhone_Description": {
+  "src": "67c7700092",
+  "ja": "「これはバナナマンの出番だな」"
+ },
+ "Items/FruitLoot_BananaPhone_Name": {
+  "src": "c865f01234",
+  "ja": "バナナフォン"
+ },
+ "Items/FruitLoot_TomatoClock_Description": {
+  "src": "dc1108113a",
+  "ja": "いつだってサラダの時間。"
+ },
+ "Items/FruitLoot_TomatoClock_Name": {
+  "src": "06fed7de5c",
+  "ja": "トマト時計"
+ },
+ "Items/Fume_Cupboard_Gloves_Name": {
+  "src": "fb2ce397d3",
+  "ja": "ドラフトチャンバー"
+ },
+ "Items/Function_Attractiveness": {
+  "src": "0eea012fd1",
+  "ja": "病院の魅力を向上"
+ },
+ "Items/Function_Attractiveness_RoomPrestige": {
+  "src": "b478178be6",
+  "ja": "病院の魅力と部屋の格式を向上"
+ },
+ "Items/Function_Bin": {
+  "src": "fae5980e25",
+  "ja": "ゴミを削減"
+ },
+ "Items/Function_BrainChair": {
+  "src": "49cc2528ae",
+  "ja": "スタッフを頭脳ブースト状態に"
+ },
+ "Items/Function_Cure": {
+  "src": "f33dd6c6d8",
+  "ja": "患者を治療"
+ },
+ "Items/Function_Cure_Diagnose": {
+  "src": "3138de2d50",
+  "ja": "患者を治療・診断"
+ },
+ "Items/Function_Decoration": {
+  "src": "6498aa7541",
+  "ja": "装飾アイテム"
+ },
+ "Items/Function_Diagnose": {
+  "src": "c037dae3f4",
+  "ja": "患者を診断"
+ },
+ "Items/Function_Drink": {
+  "src": "6c3741abf0",
+  "ja": "喉の渇きを軽減"
+ },
+ "Items/Function_Drink_Coffee": {
+  "src": "419b84e23c",
+  "ja": "喉の渇きを軽減\nカフェインでハイ状態に"
+ },
+ "Items/Function_Drink_Energy": {
+  "src": "18975f40fe",
+  "ja": "喉の渇きを軽減\nエナジーでハイ状態に"
+ },
+ "Items/Function_Drink_Luxury": {
+  "src": "8e29144880",
+  "ja": "喉の渇きを軽減\n幸福度を上昇"
+ },
+ "Items/Function_Drinking_Fountain": {
+  "src": "a3bf54bb1c",
+  "ja": "喉の渇きを軽減\nあまり衛生的ではない"
+ },
+ "Items/Function_Ectovat": {
+  "src": "504578e8ae",
+  "ja": "幽霊を再利用"
+ },
+ "Items/Function_Energy": {
+  "src": "b1cfa5cb62",
+  "ja": "体力を回復"
+ },
+ "Items/Function_Entertainment": {
+  "src": "5a3b04bc3d",
+  "ja": "退屈を軽減"
+ },
+ "Items/Function_Entertainment2": {
+  "src": "560c6f7edb",
+  "ja": "娯楽を提供"
+ },
+ "Items/Function_FireExtinguisher": {
+  "src": "1f1e40b328",
+  "ja": "火を消す"
+ },
+ "Items/Function_Food": {
+  "src": "6e0ace0e4e",
+  "ja": "空腹を軽減"
+ },
+ "Items/Function_Food_Luxury": {
+  "src": "1f2b7456f4",
+  "ja": "空腹を軽減\n幸福度を上昇"
+ },
+ "Items/Function_Food_Salty": {
+  "src": "392f59fabe",
+  "ja": "空腹を軽減\n喉の渇きが増加"
+ },
+ "Items/Function_Happiness": {
+  "src": "e1299b8009",
+  "ja": "幸福度を上昇"
+ },
+ "Items/Function_Health": {
+  "src": "7a10087b59",
+  "ja": "健康を回復"
+ },
+ "Items/Function_Hygiene": {
+  "src": "8c2f59bbf9",
+  "ja": "衛生を向上"
+ },
+ "Items/Function_Kiosk": {
+  "src": "e9acd9111a",
+  "ja": "収入を生む"
+ },
+ "Items/Function_Kiosk_Cafe": {
+  "src": "8c0b58e990",
+  "ja": "空腹・喉の渇きを軽減\n幸福度を上昇・体力を回復\n満足感が長続き\n"
+ },
+ "Items/Function_Kiosk_Flowers": {
+  "src": "1cdc1f16a8",
+  "ja": "退屈を軽減\n幸福度を上昇"
+ },
+ "Items/Function_Kiosk_Gifts": {
+  "src": "1cdc1f16a8",
+  "ja": "退屈を軽減\n幸福度を上昇"
+ },
+ "Items/Function_Kiosk_Tropical": {
+  "src": "f1e33ea7e2",
+  "ja": "空腹・喉の渇きを軽減\n幸福度を上昇\n暑さを和らげる"
+ },
+ "Items/Function_Laughing_Gas": {
+  "src": "54f4aad4e3",
+  "ja": "クスクス笑い状態に"
+ },
+ "Items/Function_MonoBeast_Trap": {
+  "src": "ec931a961c",
+  "ja": "マユケモノをおびき寄せる"
+ },
+ "Items/Function_NS_Sanitiser": {
+  "src": "c7a63d2bac",
+  "ja": "衛生を向上\nいい香り"
+ },
+ "Items/Function_Research": {
+  "src": "70d4df2631",
+  "ja": "研究を補助"
+ },
+ "Items/Function_RoomPrestige": {
+  "src": "e16219d1db",
+  "ja": "部屋の格式を向上"
+ },
+ "Items/Function_Seating": {
+  "src": "1796d39966",
+  "ja": "快適さを向上"
+ },
+ "Items/Function_Superbug_Ice&Fire_Cold_Thing": {
+  "src": "844839216b",
+  "ja": "温度を大幅に低下"
+ },
+ "Items/Function_Superbug_Ice&Fire_Hot_Thing": {
+  "src": "9059af88b5",
+  "ja": "温度を大幅に上昇"
+ },
+ "Items/Function_Temperature_Cool": {
+  "src": "13dc8c1cd6",
+  "ja": "温度を低下"
+ },
+ "Items/Function_Temperature_Heat": {
+  "src": "59a7f9ed92",
+  "ja": "温度を上昇"
+ },
+ "Items/Function_Toilet": {
+  "src": "cfae901f37",
+  "ja": "トイレ欲求を軽減"
+ },
+ "Items/Function_TraineeDesk": {
+  "src": "0ca6fc6a94",
+  "ja": "研修の定員を増加"
+ },
+ "Items/GP_Lamp_Description": {
+  "src": "023270f0f2",
+  "ja": "電気エネルギーを光と熱に変換します。バカなの？"
+ },
+ "Items/GP_Lamp_Name": {
+  "src": "5331717d33",
+  "ja": "照明"
+ },
+ "Items/GhostCapture_Description": {
+  "src": "c446105072",
+  "ja": "="
+ },
+ "Items/GhostCapture_Name": {
+  "src": "14f136ab56",
+  "ja": "幽霊捕獲機"
+ },
+ "Items/GiantPipette_Description": {
+  "src": "fa1350eeaa",
+  "ja": "手に余る。"
+ },
+ "Items/GiantPipette_Name": {
+  "src": "01095ca5b1",
+  "ja": "巨大ピペット"
+ },
+ "Items/Global_GenericMachine_Reward_Tooltip": {
+  "src": "0edcd8c737",
+  "ja": "この研究分野から、ジャイロナットを利用した新しい医療技術の設計図が生まれました。"
+ },
+ "Items/GoldenGubbins_Description": {
+  "src": "c20c6c5bbf",
+  "ja": "チーズィー・ガビンズの代わりに使ってはいけません。"
+ },
+ "Items/GoldenGubbins_Name": {
+  "src": "3f8c08ce1d",
+  "ja": "ゴールデン・ガビンズ"
+ },
+ "Items/GoldenRecord_Collab_Tooltip": {
+  "src": "857d318630",
+  "ja": "プロジェクトへの貢献のお礼に、ジャスミンが自身のアルバム『Salivation』の装飾用レコードを贈ってくれました。"
+ },
+ "Items/GoldenRecord_Description": {
+  "src": "d99d9ca9f4",
+  "ja": "ジャスミン・オデッセイのアルバム『Salivation』の金メッキ盤。金メッキなので、当然再生はできません。"
+ },
+ "Items/GoldenRecord_Name": {
+  "src": "c6b63bf28a",
+  "ja": "ゴールドディスク"
+ },
+ "Items/HD_Fountain_1_Description": {
+  "src": "11b39fc284",
+  "ja": "これさえあれば、あなたの病院もちょっとヴィクトリア朝の庭園風に。"
+ },
+ "Items/HD_Fountain_1_Name": {
+  "src": "c3196c34f5",
+  "ja": "屋内噴水"
+ },
+ "Items/HD_Fountain_Large_Description": {
+  "src": "85da7a05c9",
+  "ja": "まあ、さすがにちょっとやりすぎかも。"
+ },
+ "Items/HD_Fountain_Large_Name": {
+  "src": "c95c1010de",
+  "ja": "大きな噴水"
+ },
+ "Items/HandSanitiserDispenser_Description": {
+  "src": "94cab318c0",
+  "ja": "無菌だけど、ベタベタ。"
+ },
+ "Items/HandSanitiserDispenser_Name": {
+  "src": "4e2991a375",
+  "ja": "手指消毒液"
+ },
+ "Items/HandSanitiser_Jazza_Name": {
+  "src": "5f4b6e1d50",
+  "ja": "いい香りの手指消毒液"
+ },
+ "Items/Hologram_Description": {
+  "src": "a8e0896db2",
+  "ja": "役に立つというより、見栄えがするだけ。"
+ },
+ "Items/Hologram_Name": {
+  "src": "0884137821",
+  "ja": "ホログラム"
+ },
+ "Items/Hospital_MainEntrance_Description": {
+  "src": "4139da86d8",
+  "ja": "病院の正面玄関"
+ },
+ "Items/Hospital_MainEntrance_Name": {
+  "src": "4139da86d8",
+  "ja": "病院の正面玄関"
+ },
+ "Items/Hospital_SideEntrance_Description": {
+  "src": "704a8dedfc",
+  "ja": "病院の通用口"
+ },
+ "Items/Hospital_SideEntrance_Name": {
+  "src": "704a8dedfc",
+  "ja": "病院の通用口"
+ },
+ "Items/Ice&Fire_Cold_Description": {
+  "src": "845dfadaac",
+  "ja": "完全に凍結。"
+ },
+ "Items/Ice&Fire_Cold_Name": {
+  "src": "e394417a19",
+  "ja": "氷の噴水"
+ },
+ "Items/Ice&Fire_Hot_Description": {
+  "src": "87abd96b05",
+  "ja": "まさに灼熱。"
+ },
+ "Items/Ice&Fire_Hot_Name": {
+  "src": "ccf555b7eb",
+  "ja": "炎の噴水"
+ },
+ "Items/Injection_Machine_Description": {
+  "src": "1bec465a38",
+  "ja": "治療のために、患者に物を注入します。主に薬を。"
+ },
+ "Items/Injection_Machine_Name": {
+  "src": "1fa1b74442",
+  "ja": "チックンマスター"
+ },
+ "Items/Injection_Machine_Upgrade_0_Description": {
+  "src": "a0d1bf4989",
+  "ja": "注射の成功率が向上。"
+ },
+ "Items/Injection_Machine_Upgrade_0_Name": {
+  "src": "1ecc736b6e",
+  "ja": "チックンマスター II"
+ },
+ "Items/Injection_Machine_Upgrade_1_Description": {
+  "src": "4597ee3572",
+  "ja": "注射の成功率が大幅に向上。"
+ },
+ "Items/Injection_Machine_Upgrade_1_Name": {
+  "src": "8e626752c2",
+  "ja": "チックンマスター III"
+ },
+ "Items/Invalid_CS": {
+  "src": "6ae02aa45d",
+  "ja": "病院内で問題を起こしているアイテムがあります。<style=\"AdvisorHighlight\">{[ITEM]}</style>が置いてはいけない場所にあるか、たどり着けない場所にあるのかもしれません。ほかのアイテムを配置する前に、移動するか撤去してください。ここをクリックすると、その場所へ移動します。"
+ },
+ "Items/Laughing_Gas_Description": {
+  "src": "c1c33a2c17",
+  "ja": "大まじめな、科学的おふざけ。"
+ },
+ "Items/Laughing_Gas_Name": {
+  "src": "35490bd44b",
+  "ja": "クスクスポンプ"
+ },
+ "Items/LeafletStand_Description": {
+  "src": "2d24791496",
+  "ja": "地元の人気スポットや、うまく生き延びるコツを案内する便利なパンフレットが入っています。"
+ },
+ "Items/LeafletStand_Name": {
+  "src": "06d634d9f6",
+  "ja": "パンフレット立て"
+ },
+ "Items/Litter_1_Name": {
+  "src": "888147940b",
+  "ja": "ゴミ"
+ },
+ "Items/LoveStatue_Description": {
+  "src": "2b292c1a82",
+  "ja": "ロマンス、のぼせ上がり、そして求愛行動全般へのオマージュ。"
+ },
+ "Items/LoveStatue_Name": {
+  "src": "b41d21b324",
+  "ja": "愛の像"
+ },
+ "Items/Lunar2021_Ox_Description": {
+  "src": "557bb94c8a",
+  "ja": "モーれつにご機嫌な新年を。"
+ },
+ "Items/Lunar2021_Ox_Name": {
+  "src": "54a9c423d4",
+  "ja": "ウシの像"
+ },
+ "Items/Lunar_Dragon_Corner_Description": {
+  "src": "a2e546ef70",
+  "ja": "好転／暗転の曲がり角。"
+ },
+ "Items/Lunar_Dragon_Corner_Name": {
+  "src": "e77d010b36",
+  "ja": "竜の曲がり角"
+ },
+ "Items/Lunar_Dragon_Head_Description": {
+  "src": "b7b7f0cce1",
+  "ja": "ほんの序の口。"
+ },
+ "Items/Lunar_Dragon_Head_Name": {
+  "src": "1fc385a784",
+  "ja": "竜の頭"
+ },
+ "Items/Lunar_Dragon_Legs_Description": {
+  "src": "51e5bc5ea7",
+  "ja": "頭でもなければ、しっぽでもない。"
+ },
+ "Items/Lunar_Dragon_Legs_Name": {
+  "src": "2d783ed4b6",
+  "ja": "竜の脚"
+ },
+ "Items/Lunar_Dragon_NoLegs_Description": {
+  "src": "c0c96d1352",
+  "ja": "完全に足腰立たず。"
+ },
+ "Items/Lunar_Dragon_NoLegs_Name": {
+  "src": "c33032f280",
+  "ja": "竜の胴"
+ },
+ "Items/Lunar_Dragon_Tail_Description": {
+  "src": "3b3ecfe3db",
+  "ja": "そろそろおしまい。"
+ },
+ "Items/Lunar_Dragon_Tail_Name": {
+  "src": "1d9f594427",
+  "ja": "竜のしっぽ"
+ },
+ "Items/Lunar_Gong_Description": {
+  "src": "a3929388a6",
+  "ja": "ゴーンと鳴るからゴング。擬音語です。"
+ },
+ "Items/Lunar_Gong_Name": {
+  "src": "c76d331a81",
+  "ja": "ゴング"
+ },
+ "Items/Lunar_Lanterns_Description": {
+  "src": "a3b9d5e4d8",
+  "ja": "重厚な輝き。"
+ },
+ "Items/Lunar_Lanterns_Name": {
+  "src": "20975f46ce",
+  "ja": "春節ランタン"
+ },
+ "Items/Lunar_Rat_Description": {
+  "src": "a2b80347a0",
+  "ja": "「今年はボクの年だ」"
+ },
+ "Items/Lunar_Rat_Name": {
+  "src": "5fb85faa2e",
+  "ja": "ネズ吉"
+ },
+ "Items/MRI_Scanner_Description": {
+  "src": "7f4afff7a9",
+  "ja": "ハイテクなスキャナー。"
+ },
+ "Items/MRI_Scanner_Name": {
+  "src": "b6fc078521",
+  "ja": "M.E.G.A.スキャナー"
+ },
+ "Items/MRI_Scanner_Upgrade_0_Description": {
+  "src": "f65a3c4ff6",
+  "ja": "磁力が向上。"
+ },
+ "Items/MRI_Scanner_Upgrade_0_Name": {
+  "src": "22852bd4d8",
+  "ja": "M.E.G.A.スキャナー II"
+ },
+ "Items/MRI_Scanner_Upgrade_1_Description": {
+  "src": "6cc6252126",
+  "ja": "磁力が大幅に向上。"
+ },
+ "Items/MRI_Scanner_Upgrade_1_Name": {
+  "src": "f5c280fae9",
+  "ja": "M.E.G.A.スキャナー III"
+ },
+ "Items/Machine_8Bit_Description": {
+  "src": "be0b7093f1",
+  "ja": "ピクセル密度を上げ、危険なまでに高まったノスタルジーを下げます。"
+ },
+ "Items/Machine_8Bit_Name": {
+  "src": "b94d8a074e",
+  "ja": "デバッガー"
+ },
+ "Items/Machine_8Bit_Upgrade_0_Description": {
+  "src": "7ad26329e1",
+  "ja": "GPUとRAMを改良、USBポートも増設。"
+ },
+ "Items/Machine_8Bit_Upgrade_0_Name": {
+  "src": "e2f6186137",
+  "ja": "デバッガー II"
+ },
+ "Items/Machine_8Bit_Upgrade_1_Description": {
+  "src": "f1322eb1c3",
+  "ja": "GPUとRAMを大幅に改良、USBポートもさらに増設。"
+ },
+ "Items/Machine_8Bit_Upgrade_1_Name": {
+  "src": "39d4358345",
+  "ja": "デバッガー III"
+ },
+ "Items/Machine_Chromatherapy_Description": {
+  "src": "0b761d703d",
+  "ja": "色が抜けてしまった患者に、色を塗り直すための装置。"
+ },
+ "Items/Machine_Chromatherapy_Name": {
+  "src": "641305fe8e",
+  "ja": "イロツケール"
+ },
+ "Items/Machine_Chromatherapy_Upgrade_0_Description": {
+  "src": "de800fb579",
+  "ja": "彩度が向上。"
+ },
+ "Items/Machine_Chromatherapy_Upgrade_0_Name": {
+  "src": "ab78c3e94b",
+  "ja": "イロツケール II"
+ },
+ "Items/Machine_Chromatherapy_Upgrade_1_Description": {
+  "src": "98d726fb04",
+  "ja": "彩度が最大に。"
+ },
+ "Items/Machine_Chromatherapy_Upgrade_1_Name": {
+  "src": "7886391b9e",
+  "ja": "イロツケール III"
+ },
+ "Items/Machine_Control_Console_Description": {
+  "src": "c84eb666c3",
+  "ja": "装置を動かすための操作盤。"
+ },
+ "Items/Machine_Control_Console_Name": {
+  "src": "bccaa4aa80",
+  "ja": "操作盤"
+ },
+ "Items/Machine_Cubism_Description": {
+  "src": "52bd206ef6",
+  "ja": "キュビズムに苦しむ患者をいったん分解してから、再構築します。"
+ },
+ "Items/Machine_Cubism_Name": {
+  "src": "77059d8ff4",
+  "ja": "まるまる回復ユニット"
+ },
+ "Items/Machine_Cubism_Upgrade_0_Description": {
+  "src": "e49ab41794",
+  "ja": "再構築能力が向上。"
+ },
+ "Items/Machine_Cubism_Upgrade_0_Name": {
+  "src": "9f301f9f32",
+  "ja": "まるまる回復ユニット II"
+ },
+ "Items/Machine_Cubism_Upgrade_1_Description": {
+  "src": "295805b55c",
+  "ja": "再構築能力が大幅に向上。"
+ },
+ "Items/Machine_Cubism_Upgrade_1_Name": {
+  "src": "633e7fdcf4",
+  "ja": "まるまる回復ユニット III"
+ },
+ "Items/Machine_ElectricShock_Description": {
+  "src": "65801ee75c",
+  "ja": "身の毛もよだつ体験ですが、ピリピリとした心地よい刺激も味わえます。"
+ },
+ "Items/Machine_ElectricShock_Name": {
+  "src": "ae13524e30",
+  "ja": "放電マシン"
+ },
+ "Items/Machine_ElectricShock_Upgrade_0_Description": {
+  "src": "fe32f91489",
+  "ja": "放電能力が向上。"
+ },
+ "Items/Machine_ElectricShock_Upgrade_0_Name": {
+  "src": "abf764b561",
+  "ja": "放電マシン II"
+ },
+ "Items/Machine_ElectricShock_Upgrade_1_Description": {
+  "src": "ebf7ad2be2",
+  "ja": "放電能力が大幅に向上。"
+ },
+ "Items/Machine_ElectricShock_Upgrade_1_Name": {
+  "src": "a6d9816c72",
+  "ja": "放電マシン III"
+ },
+ "Items/Machine_LightHeaded_Description": {
+  "src": "787f6f5726",
+  "ja": "電球頭を交換するのに、医者は何人必要？どうやら1人で十分なようです。"
+ },
+ "Items/Machine_LightHeaded_Name": {
+  "src": "26c2b42960",
+  "ja": "デ・ルクス"
+ },
+ "Items/Machine_LightHeaded_Upgrade_0_Description": {
+  "src": "ae9cab3fc7",
+  "ja": "頭部交換の性能が向上。"
+ },
+ "Items/Machine_LightHeaded_Upgrade_0_Name": {
+  "src": "ad6e9d01f5",
+  "ja": "デ・ルクス II"
+ },
+ "Items/Machine_LightHeaded_Upgrade_1_Description": {
+  "src": "546e739789",
+  "ja": "頭部交換の性能が大幅に向上。"
+ },
+ "Items/Machine_LightHeaded_Upgrade_1_Name": {
+  "src": "b863f8efe1",
+  "ja": "デ・ルクス III"
+ },
+ "Items/Machine_Mummy_Description": {
+  "src": "0614d434f2",
+  "ja": "ミイラ化の初期段階を元に戻します。ついでにトイレットペーパーも生産します。"
+ },
+ "Items/Machine_Mummy_Name": {
+  "src": "9dce9191c7",
+  "ja": "ホドキング"
+ },
+ "Items/Machine_Mummy_Upgrade_0_Description": {
+  "src": "f3c83894ea",
+  "ja": "解きほぐし能力が向上。"
+ },
+ "Items/Machine_Mummy_Upgrade_0_Name": {
+  "src": "48f612cc0f",
+  "ja": "ホドキング II"
+ },
+ "Items/Machine_Mummy_Upgrade_1_Description": {
+  "src": "7e29447544",
+  "ja": "解きほぐし能力が大幅に向上。"
+ },
+ "Items/Machine_Mummy_Upgrade_1_Name": {
+  "src": "cdbc8b63cb",
+  "ja": "ホドキング III"
+ },
+ "Items/Machine_Plaster_Caster_Description": {
+  "src": "01b51a38e9",
+  "ja": "石膏を速攻で固めます。"
+ },
+ "Items/Machine_Plaster_Caster_Name": {
+  "src": "83ece8412b",
+  "ja": "パパッとギプス"
+ },
+ "Items/MagazineRack_Description": {
+  "src": "01b49ad4c0",
+  "ja": "誰かがクロスワードを全部まちがった答えで埋めてしまっています。それを除けば、そこそこ楽しめます。"
+ },
+ "Items/MagazineRack_Name": {
+  "src": "5109710e8a",
+  "ja": "マガジンラック"
+ },
+ "Items/Marketing_Armchair_Description": {
+  "src": "950151fa4f",
+  "ja": "すごく小さいソファーのようなもの。"
+ },
+ "Items/Marketing_Armchair_Name": {
+  "src": "1152f736e5",
+  "ja": "アームチェア"
+ },
+ "Items/Marketing_Desk_Description": {
+  "src": "cecf5f4e19",
+  "ja": "メールをチェックできる場所。"
+ },
+ "Items/Marketing_Desk_Name": {
+  "src": "afc001e429",
+  "ja": "マーケターのデスク"
+ },
+ "Items/Marketing_DrawingBoard_Description": {
+  "src": "a65c91f496",
+  "ja": "計画がおじゃんになったら、ここに戻って白紙からやり直し。"
+ },
+ "Items/Marketing_DrawingBoard_Name": {
+  "src": "7181bd4109",
+  "ja": "製図板"
+ },
+ "Items/Marketing_Flipboard_Description": {
+  "src": "08da7b2ffd",
+  "ja": "「悪いアイデアなんてない」…ということになっているアイデアで埋め尽くせます。"
+ },
+ "Items/Marketing_Flipboard_Name": {
+  "src": "529d55c0cc",
+  "ja": "フリップボード"
+ },
+ "Items/Marketing_Lamp_Description": {
+  "src": "023270f0f2",
+  "ja": "電気エネルギーを光と熱に変換します。バカなの？"
+ },
+ "Items/Marketing_Lamp_Name": {
+  "src": "5331717d33",
+  "ja": "照明"
+ },
+ "Items/Marketing_LavaLamp_Description": {
+  "src": "12eaad16d1",
+  "ja": "「すげぇ…」"
+ },
+ "Items/Marketing_LavaLamp_Name": {
+  "src": "f61efbaa21",
+  "ja": "ラバランプ"
+ },
+ "Items/Marketing_Rug_Description": {
+  "src": "4d7c0b77a2",
+  "ja": "ジャムのシミを隠すのに便利。"
+ },
+ "Items/Marketing_Rug_Name": {
+  "src": "54cc2e9045",
+  "ja": "ラグ"
+ },
+ "Items/Marketing_Sofa_Description": {
+  "src": "15ef3cbe3f",
+  "ja": "すごく大きい椅子のようなもの。"
+ },
+ "Items/Marketing_Sofa_Name": {
+  "src": "528f274c30",
+  "ja": "ソファー"
+ },
+ "Items/Marketing_Table_Description": {
+  "src": "d9d8600589",
+  "ja": "魔法が生まれる場所。\n新しいマーケティングキャンペーンを始めるときに使います。"
+ },
+ "Items/Marketing_Table_Name": {
+  "src": "0e19f1ff91",
+  "ja": "マーケティング台"
+ },
+ "Items/Medical_Cabinet_1_Description": {
+  "src": "dfe558df36",
+  "ja": "期限切れの薬がぎっしり。部屋がよりプロっぽく見えます。"
+ },
+ "Items/Medical_Cabinet_1_Name": {
+  "src": "bbd9dfb783",
+  "ja": "薬品棚"
+ },
+ "Items/MonoBeast_Name": {
+  "src": "4b96e6dfef",
+  "ja": "マユケモノ"
+ },
+ "Items/MonoBeast_Trap_Description": {
+  "src": "534d753afa",
+  "ja": "次から次へと登場する現代の便利グッズ、その最新作。この装置があれば、マユケモノ退治もかつてないほど手間いらず。"
+ },
+ "Items/MonoBeast_Trap_Name": {
+  "src": "57b5749fb2",
+  "ja": "眉たたき"
+ },
+ "Items/Mummy_Lamp_Description": {
+  "src": "08368f6e9f",
+  "ja": "いけにえの儀式用の、すてきなたいまつ。灰皿にもなります。"
+ },
+ "Items/Mummy_Lamp_Name": {
+  "src": "a8b6ce53a1",
+  "ja": "たいまつ"
+ },
+ "Items/Mummy_Vase_1_Description": {
+  "src": "16fe6c5f4c",
+  "ja": "本来は別の場所にあるべき品。"
+ },
+ "Items/Mummy_Vase_1_Name": {
+  "src": "539845ce4b",
+  "ja": "つぼ"
+ },
+ "Items/Mummy_Vase_2_Description": {
+  "src": "86271becc2",
+  "ja": "なぜうちにこんな物があるのでしょう？レプリカだといいのですが。"
+ },
+ "Items/Mummy_Vase_2_Name": {
+  "src": "795194b278",
+  "ja": "骨つぼ"
+ },
+ "Items/NS_Sanitiser_Collab_Tooltip": {
+  "src": "a5c37d7440",
+  "ja": "ついにレシピが完成しました。ジャスミンが自信を持って「いい香りの消毒液」をお披露目します。皆さん、お見事でした。"
+ },
+ "Items/NS_Sanitiser_Description": {
+  "src": "9d2a76c0ed",
+  "ja": "これほど無菌で、これほど香り高いものを、一人の力だけで作れるはずがありません…"
+ },
+ "Items/NS_Sanitiser_Name": {
+  "src": "d6f135bfd6",
+  "ja": "いい香りの消毒液"
+ },
+ "Items/Notice_Board_1_Description": {
+  "src": "a66aabe6e3",
+  "ja": "大事なお知らせから、わけの分からないたわごとまで、何でも貼られています。"
+ },
+ "Items/Notice_Board_1_Name": {
+  "src": "d5248d324a",
+  "ja": "掲示板"
+ },
+ "Items/OfficeChair_Description": {
+  "src": "c0eecbf2cc",
+  "ja": "快適なお尻は、ご機嫌なお尻。"
+ },
+ "Items/OfficeChair_Name": {
+  "src": "967ad15425",
+  "ja": "オフィスチェア（アイテムから削除できる？）"
+ },
+ "Items/OfficeDesk_Description": {
+  "src": "a6dc8fcb4e",
+  "ja": "スタッフと病人との間に立ちはだかる、頼もしい緩衝地帯。"
+ },
+ "Items/OfficeDesk_Name": {
+  "src": "6e6c545721",
+  "ja": "オフィスデスク"
+ },
+ "Items/OfficeDesk_NoChair_Description": {
+  "src": "2256b9c8d9",
+  "ja": "デスクっぽいことをするための、すてきなデスク。"
+ },
+ "Items/OfficeDesk_NoChair_Name": {
+  "src": "66041d61ab",
+  "ja": "デスク（アイテムとプレハブを削除できる？）"
+ },
+ "Items/OnExploded_CS": {
+  "src": "4cb050a1fb",
+  "ja": "<style=\"AdvisorHighlight\">{[ITEM]}</style>が爆発しました！買い替えが必要です。それから、周辺に消火器が十分にあるか確認してください。"
+ },
+ "Items/OnFire_CS": {
+  "src": "801b1a145b",
+  "ja": "<style=\"AdvisorHighlight\">{[ITEM]}</style>が燃えています！用務員と消火器が必要です！"
+ },
+ "Items/Pandemic_Machine_Description": {
+  "src": "8f9c75c09d",
+  "ja": "鍋にはまり込んだ頭から、鍋を取り外します。"
+ },
+ "Items/Pandemic_Machine_Name": {
+  "src": "3379f423e4",
+  "ja": "鍋すっぽん"
+ },
+ "Items/Pandemic_Machine_Upgrade_0_Description": {
+  "src": "49556bcbd2",
+  "ja": "摘出能力が向上。"
+ },
+ "Items/Pandemic_Machine_Upgrade_0_Name": {
+  "src": "cbbb6e6284",
+  "ja": "鍋すっぽん II"
+ },
+ "Items/Pandemic_Machine_Upgrade_1_Description": {
+  "src": "bcccbe4056",
+  "ja": "摘出能力が大幅に向上。"
+ },
+ "Items/Pandemic_Machine_Upgrade_1_Name": {
+  "src": "5fdf57367b",
+  "ja": "鍋すっぽん III"
+ },
+ "Items/Pet_Ant_Description": {
+  "src": "89d69d5bcb",
+  "ja": "スーパーじゃない虫たちの、\nスーパーなコレクション。"
+ },
+ "Items/Pet_Ant_Name": {
+  "src": "2ab80c9814",
+  "ja": "昆虫牧場"
+ },
+ "Items/Pet_Goldfish_Description": {
+  "src": "3727872786",
+  "ja": "事故が起きるのは時間の問題。"
+ },
+ "Items/Pet_Goldfish_Name": {
+  "src": "6a82ae17a9",
+  "ja": "アクアスフィア"
+ },
+ "Items/Pet_Hamster_Description": {
+  "src": "825fb44a69",
+  "ja": "密閉されていないといいのですが。"
+ },
+ "Items/Pet_Hamster_Name": {
+  "src": "0b3ae1aef9",
+  "ja": "小動物ハウス"
+ },
+ "Items/PhysiciansScale_Description": {
+  "src": "32d541d6c6",
+  "ja": "あなたの抽象的な社会的価値を量る装置。"
+ },
+ "Items/PhysiciansScale_Name": {
+  "src": "6fce563795",
+  "ja": "体重計"
+ },
+ "Items/Picture_1_Description": {
+  "src": "f5fffbe4cf",
+  "ja": "すてきな絵を眺めて、すてきなひとときを。"
+ },
+ "Items/Picture_1_Name": {
+  "src": "8ae5811be1",
+  "ja": "絵画"
+ },
+ "Items/Picture_2_Description": {
+  "src": "3a6c779bb8",
+  "ja": "本物らしさを出すため、ラミネート加工済み。"
+ },
+ "Items/Picture_2_Name": {
+  "src": "eb0f48a107",
+  "ja": "認定証"
+ },
+ "Items/Picture_Award_Jazza_Description": {
+  "src": "ae4444419f",
+  "ja": "スーパースター本人の（印刷による）サイン入り写真。添えられた一言は「ヤバい」。"
+ },
+ "Items/Picture_Award_Jazza_Name": {
+  "src": "e5a5bab7d9",
+  "ja": "ジャスミン・オデッセイの写真"
+ },
+ "Items/Picture_Award_Star_Bronze_Description": {
+  "src": "03e66e6975",
+  "ja": "上から3番目の良さ：イイ。"
+ },
+ "Items/Picture_Award_Star_Bronze_Name": {
+  "src": "29282bb447",
+  "ja": "銅の星の表彰状"
+ },
+ "Items/Picture_Award_Star_Gold_Description": {
+  "src": "785b5a8ef9",
+  "ja": "上から1番目の良さ：神。"
+ },
+ "Items/Picture_Award_Star_Gold_Name": {
+  "src": "f245a96057",
+  "ja": "金の星の表彰状"
+ },
+ "Items/Picture_Award_Star_Silver_Description": {
+  "src": "e2073d7047",
+  "ja": "上から2番目の良さ：スゴい。"
+ },
+ "Items/Picture_Award_Star_Silver_Name": {
+  "src": "20f9632a0b",
+  "ja": "銀の星の表彰状"
+ },
+ "Items/Picture_Canvas_1_Description": {
+  "src": "d3497ea8fc",
+  "ja": "ロランダ・チーズウォーター作『No.4：お昼まであと少し』の複製画。"
+ },
+ "Items/Picture_Canvas_1_Name": {
+  "src": "02b238538a",
+  "ja": "チーズウォーターの絵"
+ },
+ "Items/Picture_Canvas_2_Description": {
+  "src": "0fde89d447",
+  "ja": "セシル・ガスプランク作『鉛筆削りに扮して』の複製画。"
+ },
+ "Items/Picture_Canvas_2_Name": {
+  "src": "992b1ed5cf",
+  "ja": "ガスプランクの絵"
+ },
+ "Items/Picture_Canvas_3_Description": {
+  "src": "706453172e",
+  "ja": "ザラ・フィッツポケット作『宇宙のポーチドエッグ』の複製画。"
+ },
+ "Items/Picture_Canvas_3_Name": {
+  "src": "5e10702c2a",
+  "ja": "フィッツポケットの絵"
+ },
+ "Items/Picture_Canvas_Doggo_Description": {
+  "src": "074101ec70",
+  "ja": "大きなキャンバスに、小さな犬。正直、かなり戸惑います。"
+ },
+ "Items/Picture_Canvas_Doggo_Name": {
+  "src": "4e0f132e99",
+  "ja": "犬のキャンバス"
+ },
+ "Items/Picture_Expensive_Devs_Description": {
+  "src": "eb798d4451",
+  "ja": "驚くほど写真のようにリアルな、とある人々の絵。出どころは不明。"
+ },
+ "Items/Picture_Expensive_Devs_Name": {
+  "src": "b17da9fb48",
+  "ja": "とんがり絵画"
+ },
+ "Items/Picture_Expensive_Doggo_Description": {
+  "src": "1346ba66ef",
+  "ja": "どうやら本物の絵画のようです。筆づかいまで、しっかり見えます。まるで犬が目と鼻の先にいるかのよう。"
+ },
+ "Items/Picture_Expensive_Doggo_Name": {
+  "src": "c453b71dc2",
+  "ja": "犬アート"
+ },
+ "Items/Picture_Expensive_Mountains_Description": {
+  "src": "da860be4d2",
+  "ja": "この郡の名の由来となった山々を描いた絵画。"
+ },
+ "Items/Picture_Expensive_Mountains_Name": {
+  "src": "8bb94644a2",
+  "ja": "山々の絵"
+ },
+ "Items/Picture_Jazza_Album_Name": {
+  "src": "86c4c2c3ef",
+  "ja": "ジャザのレコード"
+ },
+ "Items/Picture_Light_Box_Description": {
+  "src": "b64e28f4ff",
+  "ja": "歴代のお気に入りスキャン画像を集めた殿堂。"
+ },
+ "Items/Picture_Light_Box_Name": {
+  "src": "94b4e8c3af",
+  "ja": "X線写真ボード"
+ },
+ "Items/Picture_Painting_Beach_Description": {
+  "src": "33d2f3d9af",
+  "ja": "実際に行くのが一番、その次がこの絵…もっとも、大きく水をあけられた2位ですが。"
+ },
+ "Items/Picture_Painting_Beach_Name": {
+  "src": "73c47fcc85",
+  "ja": "海辺の絵"
+ },
+ "Items/Picture_Painting_Doggo_Description": {
+  "src": "0c8548b020",
+  "ja": "犬の絵。もしかしたら有名な犬かもしれません。"
+ },
+ "Items/Picture_Painting_Doggo_Name": {
+  "src": "4b1ddfc889",
+  "ja": "犬の絵"
+ },
+ "Items/Picture_Painting_Expensive_Drawings_Description": {
+  "src": "8f262a8bf0",
+  "ja": "誰かの子どもが描いたものであってほしいところです。"
+ },
+ "Items/Picture_Painting_Expensive_Drawings_Name": {
+  "src": "022d963a49",
+  "ja": "お絵かき"
+ },
+ "Items/Picture_Poster_8bit_Description": {
+  "src": "1d42db61d5",
+  "ja": "かわいらしく見えるのは結構ですが、この人たちは問題を抱えているのです。"
+ },
+ "Items/Picture_Poster_8bit_Name": {
+  "src": "8097432b04",
+  "ja": "ドット絵症のポスター"
+ },
+ "Items/Picture_Poster_Anatomy_Brain_Description": {
+  "src": "9d21caa05b",
+  "ja": "この騒動の元凶である臓器の、詳細な（ただし古い）図解。"
+ },
+ "Items/Picture_Poster_Anatomy_Brain_Name": {
+  "src": "151a3f0dfb",
+  "ja": "脳の解剖図ポスター"
+ },
+ "Items/Picture_Poster_Anatomy_Cubism_Description": {
+  "src": "a55911b57a",
+  "ja": "パブロが見せてくれなかったもの。"
+ },
+ "Items/Picture_Poster_Anatomy_Cubism_Name": {
+  "src": "c66f0e3cc0",
+  "ja": "キュビズム解剖図ポスター"
+ },
+ "Items/Picture_Poster_Anatomy_Description": {
+  "src": "ead83bc9a4",
+  "ja": "装置も道具も使わずに、体の中がどうなっているかを知る方法。"
+ },
+ "Items/Picture_Poster_Anatomy_Name": {
+  "src": "4ff237739b",
+  "ja": "解剖図ポスター"
+ },
+ "Items/Picture_Poster_Animal_Description": {
+  "src": "5051f91939",
+  "ja": "動物があなたにこんな反応を示すなら、野獣系フェロモンにかかっているかもしれません。"
+ },
+ "Items/Picture_Poster_Animal_Name": {
+  "src": "fb4bad5494",
+  "ja": "野獣系フェロモンのポスター"
+ },
+ "Items/Picture_Poster_Clown_Description": {
+  "src": "a19c87729c",
+  "ja": "ピエロ啓発キャンペーン。ピエロはもう人間ではありませんが、支援があれば、また人間に戻れます。"
+ },
+ "Items/Picture_Poster_Clown_Name": {
+  "src": "8c208e8df5",
+  "ja": "ピエロのポスター"
+ },
+ "Items/Picture_Poster_Cubism_Description": {
+  "src": "dcd2c9d16a",
+  "ja": "芸術は危険だと気づかせてくれる一枚。ほどほどにお楽しみください。"
+ },
+ "Items/Picture_Poster_Cubism_Name": {
+  "src": "3f14ade52f",
+  "ja": "キュビズムのポスター"
+ },
+ "Items/Picture_Poster_FoodPyramid_Description": {
+  "src": "ee6e89533d",
+  "ja": "理想の食事。無理そうな食事。"
+ },
+ "Items/Picture_Poster_FoodPyramid_Name": {
+  "src": "44ec436082",
+  "ja": "フードピラミッドのポスター"
+ },
+ "Items/Picture_Poster_Grey_Description": {
+  "src": "d0428ca3d9",
+  "ja": "この角度の発見は、グレイ・アナトミーの診断における大躍進でした。「心のへこみ角」と呼ばれています。"
+ },
+ "Items/Picture_Poster_Grey_Name": {
+  "src": "9a2ff2b6cb",
+  "ja": "グレイ・アナトミーのポスター"
+ },
+ "Items/Picture_Poster_LightHeaded_Description": {
+  "src": "aa5ab9f527",
+  "ja": "ヘッドライト症の患者が、どんな配線になっているのかが分かります。"
+ },
+ "Items/Picture_Poster_LightHeaded_Name": {
+  "src": "95a22d462f",
+  "ja": "電球頭のポスター"
+ },
+ "Items/Picture_Poster_MockStar_Description": {
+  "src": "e0ed524331",
+  "ja": "仮装は、完全な妄想への入り口。自分や他人に衣装を着せるときは、よく考えて。"
+ },
+ "Items/Picture_Poster_MockStar_Name": {
+  "src": "bc9f3ef3c7",
+  "ja": "ロックスター気取りのポスター"
+ },
+ "Items/Picture_Poster_Mummy_Description": {
+  "src": "6d1326499b",
+  "ja": "トイレットペーパーが体を化学的に変化させうることは、あまり知られていません。"
+ },
+ "Items/Picture_Poster_Mummy_Name": {
+  "src": "7c89fc0855",
+  "ja": "早すぎたミイラ化のポスター"
+ },
+ "Items/Picture_Poster_Pandemic_Description": {
+  "src": "6f95ed078e",
+  "ja": "はまって抜けなくなるまでは、ただのお遊び。冗談は安全なうちに切り上げましょう。"
+ },
+ "Items/Picture_Poster_Pandemic_Name": {
+  "src": "ebd1aacb00",
+  "ja": "フライパンデミックのポスター"
+ },
+ "Items/Picture_Poster_Shock_Description": {
+  "src": "2406a962f7",
+  "ja": "骸骨が透けて見えるなら、問題を抱えていることも一目瞭然。"
+ },
+ "Items/Picture_Poster_Shock_Name": {
+  "src": "c5861ffc75",
+  "ja": "ビリビリショックのポスター"
+ },
+ "Items/Picture_Poster_Test_Eye_Description": {
+  "src": "2336fdc7d0",
+  "ja": "フォントサイズで遊んでみました。"
+ },
+ "Items/Picture_Poster_Test_Eye_Name": {
+  "src": "1517a71733",
+  "ja": "視力検査ポスター"
+ },
+ "Items/Picture_Poster_Test_Rorschach_Description": {
+  "src": "da44d1ae3d",
+  "ja": "古来の合否判定テスト。プレッシャーは感じなくていいですよ。"
+ },
+ "Items/Picture_Poster_Test_Rorschach_Name": {
+  "src": "da392b06b0",
+  "ja": "ロールシャッハのポスター"
+ },
+ "Items/Picture_Poster_TurtleHead_Description": {
+  "src": "9e8800e486",
+  "ja": "首ひっこみ思案の、さりげない見た目のサインを見分けるコツを教えてくれる、親切なポスター。"
+ },
+ "Items/Picture_Poster_TurtleHead_Name": {
+  "src": "4152c1f779",
+  "ja": "首ひっこみ思案のポスター"
+ },
+ "Items/Pippette_Name": {
+  "src": "dfd865f8f6",
+  "ja": "ピペット"
+ },
+ "Items/Plant_Cactus_Description": {
+  "src": "9a3b385c7e",
+  "ja": "友だちのようなものですが、ちょっとトゲトゲしています。ハグは禁止。\nあまり魅力的ではありませんが、水やりはほとんど必要ありません。"
+ },
+ "Items/Plant_Cactus_Name": {
+  "src": "fb860a9b61",
+  "ja": "サボテン"
+ },
+ "Items/Plant_Large_Description": {
+  "src": "1be31e7256",
+  "ja": "クリスマスだけのものではありません。水やりが必要です。"
+ },
+ "Items/Plant_Large_Name": {
+  "src": "2751e0752c",
+  "ja": "観葉植物"
+ },
+ "Items/Plant_RoseBush_Description": {
+  "src": "f54cde3aeb",
+  "ja": "ペンキで塗られたのかも…今のところは赤です。\n美しいですが、こまめな水やりが必要です。"
+ },
+ "Items/Plant_RoseBush_Name": {
+  "src": "6dbf5edda4",
+  "ja": "バラの木"
+ },
+ "Items/Plant_SunFlower_Description": {
+  "src": "87a8cce0ee",
+  "ja": "病院の中に、ささやかなお日さまを。\nきれいですが、定期的な水やりが必要です。"
+ },
+ "Items/Plant_SunFlower_Name": {
+  "src": "b54b4b341b",
+  "ja": "ヒマワリ"
+ },
+ "Items/Plant_Yucca_Description": {
+  "src": "5bb344be87",
+  "ja": "これが何なのか、分かりません。\nなかなか魅力的で、水やりはあまり必要ありません。"
+ },
+ "Items/Plant_Yucca_Name": {
+  "src": "b760da6ae7",
+  "ja": "ユッカ"
+ },
+ "Items/PlotMachine_Avalanche": {
+  "src": "771d02d57d",
+  "ja": "雪崩安定装置"
+ },
+ "Items/PlotMachine_Earthquake": {
+  "src": "69afd1da7a",
+  "ja": "地震安定装置"
+ },
+ "Items/PlotMachine_Epidemic": {
+  "src": "7f6739ba32",
+  "ja": "伝染病安定装置"
+ },
+ "Items/PlotMachine_FrogRain": {
+  "src": "3b9c617132",
+  "ja": "カエル安定装置"
+ },
+ "Items/PlotMachine_Ghost": {
+  "src": "be7e759325",
+  "ja": "幽霊安定装置"
+ },
+ "Items/PlotMachine_Thunder": {
+  "src": "6011bef5da",
+  "ja": "雷雨安定装置"
+ },
+ "Items/PlotMachine_Volcanic": {
+  "src": "93ae75c956",
+  "ja": "火山安定装置"
+ },
+ "Items/PlotMachine_WaterTornado": {
+  "src": "f45833d697",
+  "ja": "水上竜巻安定装置"
+ },
+ "Items/Poo_Name": {
+  "src": "6746bf2941",
+  "ja": "うんち"
+ },
+ "Items/PriceModifier_ArcadeMachine": {
+  "src": "1cac119f95",
+  "ja": "アーケードゲーム機"
+ },
+ "Items/PriceModifier_Cafe": {
+  "src": "604f00b2a3",
+  "ja": "カフェ"
+ },
+ "Items/PriceModifier_DrinkMachine": {
+  "src": "fd7914a910",
+  "ja": "ドリンク自販機"
+ },
+ "Items/PriceModifier_EnergyDrinkMachine": {
+  "src": "baeddc8b94",
+  "ja": "エナジードリンク自販機"
+ },
+ "Items/PriceModifier_GiftShop": {
+  "src": "850fff325d",
+  "ja": "ギフトショップ"
+ },
+ "Items/PriceModifier_LuxuryDrinkMachine": {
+  "src": "76ead15604",
+  "ja": "高級ドリンク自販機"
+ },
+ "Items/PriceModifier_LuxurySnackMachine": {
+  "src": "b6c1294e05",
+  "ja": "高級スナック自販機"
+ },
+ "Items/PriceModifier_Newsagent": {
+  "src": "705fe0f631",
+  "ja": "ニューススタンド"
+ },
+ "Items/PriceModifier_SaltySnackMachine": {
+  "src": "af2b8545f2",
+  "ja": "塩味スナック自販機"
+ },
+ "Items/PriceModifier_SnackMachine": {
+  "src": "f0dfd7323d",
+  "ja": "スナック自販機"
+ },
+ "Items/PriceModifier_Telephone": {
+  "src": "b2a1e8c4e7",
+  "ja": "電話機"
+ },
+ "Items/Printer_1_Description": {
+  "src": "b46485d37d",
+  "ja": "お金は刷れません。試しました。"
+ },
+ "Items/Printer_1_Name": {
+  "src": "37fe93164a",
+  "ja": "プリンター"
+ },
+ "Items/Printer_Big_Name": {
+  "src": "37fe93164a",
+  "ja": "プリンター"
+ },
+ "Items/Promo/Am_ArcadeMachine_Description": {
+  "src": "731e54f005",
+  "ja": "エンドレスなゲームプレイを楽しめます（コインを入れ続ければ）。"
+ },
+ "Items/Promo/Am_ArcadeMachine_Name": {
+  "src": "53682d3200",
+  "ja": "エンドレス・アーケードゲーム機"
+ },
+ "Items/Promo/Am_HoratioStatue_Description": {
+  "src": "e990206392",
+  "ja": "オリジナルにそっくり。"
+ },
+ "Items/Promo/Am_HoratioStatue_Name": {
+  "src": "b582e5dff9",
+  "ja": "ホレイショーの像"
+ },
+ "Items/Promo/Am_Poster_Description": {
+  "src": "bf7cf07eb1",
+  "ja": "この温室の絵を見ていると、暖かく…いや、ほとんど蒸し暑いくらいの気分になります。"
+ },
+ "Items/Promo/Am_Poster_Name": {
+  "src": "7bbc6fc16c",
+  "ja": "温室のキャンバス"
+ },
+ "Items/Promo/Am_Rug_Description": {
+  "src": "ce1ff13871",
+  "ja": "床のごく一部を覆います。ダスト（ホコリ）がたまりがち。"
+ },
+ "Items/Promo/Am_Rug_Name": {
+  "src": "a31012b35f",
+  "ja": "スペースラグ"
+ },
+ "Items/Promo/CA_Bench_Description": {
+  "src": "dff662c9f5",
+  "ja": "精巧で優雅…ですが、あまり支えにはなってくれません。"
+ },
+ "Items/Promo/CA_Bench_Name": {
+  "src": "b112126e98",
+  "ja": "背もたれなしベンチ"
+ },
+ "Items/Promo/CA_Canvas_Description": {
+  "src": "3b3159fa9d",
+  "ja": "芸術的な技法で3D空間を表現した、2Dの平面。"
+ },
+ "Items/Promo/CA_Canvas_Name": {
+  "src": "8d2642a067",
+  "ja": "渓谷のキャンバス"
+ },
+ "Items/Promo/CA_DragonStatue_Description": {
+  "src": "69b19fb481",
+  "ja": "高品質な彫刻用発泡材でできています。重そうに見えます。"
+ },
+ "Items/Promo/CA_DragonStatue_Name": {
+  "src": "f1d869bb59",
+  "ja": "竜の置物"
+ },
+ "Items/Promo/CA_FourSeasons_Description": {
+  "src": "70b9b04076",
+  "ja": "天気をテーマにした四連画（そう、三連ではなく四連）。"
+ },
+ "Items/Promo/CA_FourSeasons_Name": {
+  "src": "4bd2007bc6",
+  "ja": "四季の絵"
+ },
+ "Items/Promo/FM_BeanBag_Description": {
+  "src": "14cbd2d25b",
+  "ja": "引退したサッカーボールを縫い合わせ、豆を詰めて椅子にしたもの。"
+ },
+ "Items/Promo/FM_BeanBag_Name": {
+  "src": "ee4431f2c3",
+  "ja": "サッカーボールチェア"
+ },
+ "Items/Promo/FM_Framed_TShirt_Description": {
+  "src": "9441e3bda3",
+  "ja": "うやうやしくガラスの額に収められた、正真正銘のシャツ。"
+ },
+ "Items/Promo/FM_Framed_TShirt_Name": {
+  "src": "0c7d373c17",
+  "ja": "額入りユニフォーム"
+ },
+ "Items/Promo/FM_Rug_Description": {
+  "src": "05f3f4155d",
+  "ja": "サッカーのピッチを細部まで再現したラグ。素材は人工の人工芝。"
+ },
+ "Items/Promo/FM_Rug_Name": {
+  "src": "34553676ff",
+  "ja": "ピッチ柄ラグ"
+ },
+ "Items/Psych_Armchair_Description": {
+  "src": "5f12c088ba",
+  "ja": "有資格者専用。"
+ },
+ "Items/Psych_Armchair_Name": {
+  "src": "473c318fc7",
+  "ja": "精神科医のアームチェア"
+ },
+ "Items/Psych_Bookcase_V1_Description": {
+  "src": "0c48bf6f34",
+  "ja": "診断能力を高める精神医学書。"
+ },
+ "Items/Psych_Bookcase_V1_Name": {
+  "src": "d7ade8e5d6",
+  "ja": "診断用の本棚"
+ },
+ "Items/Psych_Bookcase_V2_Description": {
+  "src": "97e2c88a90",
+  "ja": "治療能力を高める精神医学書。"
+ },
+ "Items/Psych_Bookcase_V2_Name": {
+  "src": "92890d3bc0",
+  "ja": "治療用の本棚"
+ },
+ "Items/Psych_ChangingScreen_Description": {
+  "src": "31bbded570",
+  "ja": "かくれんぼ好きにぴったりの贈り物。"
+ },
+ "Items/Psych_ChangingScreen_Name": {
+  "src": "dc6e473432",
+  "ja": "着替え用ついたて"
+ },
+ "Items/Psych_Couch_Description": {
+  "src": "10fcf375fa",
+  "ja": "背筋を伸ばして座ったままで、殻を破れた人などいません。"
+ },
+ "Items/Psych_Couch_Name": {
+  "src": "390acdd1b7",
+  "ja": "精神科のカウチ"
+ },
+ "Items/Psych_Fireplace_Description": {
+  "src": "625df258d7",
+  "ja": "暖かさと雰囲気を演出します。"
+ },
+ "Items/Psych_Fireplace_Name": {
+  "src": "d71de05e57",
+  "ja": "暖炉"
+ },
+ "Items/Psych_Lamp_Description": {
+  "src": "023270f0f2",
+  "ja": "電気エネルギーを光と熱に変換します。バカなの？"
+ },
+ "Items/Psych_Lamp_Name": {
+  "src": "5331717d33",
+  "ja": "照明"
+ },
+ "Items/PunchingBag_Description": {
+  "src": "32562de412",
+  "ja": "選手同士が頭を殴り合っていたらしい、古代スポーツの練習用具。"
+ },
+ "Items/PunchingBag_Name": {
+  "src": "589246c465",
+  "ja": "サンドバッグ"
+ },
+ "Items/Radiation_Box_Description": {
+  "src": "cf591643b7",
+  "ja": "まるで両手だけ、まったく別の部屋にあるような感覚です。"
+ },
+ "Items/Radiation_Box_Name": {
+  "src": "0b463a07d6",
+  "ja": "放射線ボックス"
+ },
+ "Items/RadiatorSmall_Description": {
+  "src": "f58d4798c4",
+  "ja": "手の届きにくい場所に。"
+ },
+ "Items/RadiatorSmall_Name": {
+  "src": "485d2e706c",
+  "ja": "小型ラジエーター"
+ },
+ "Items/Radiator_Description": {
+  "src": "183e4e2b8f",
+  "ja": "物言わぬ熱いヤツ。"
+ },
+ "Items/Radiator_Large_Description": {
+  "src": "a80bf377fd",
+  "ja": "本気（マジ）です。"
+ },
+ "Items/Radiator_Large_Name": {
+  "src": "a1a7d605c3",
+  "ja": "大型ラジエーター"
+ },
+ "Items/Radiator_Mini_Description": {
+  "src": "e22e8b1ab9",
+  "ja": "ミニラジエーター"
+ },
+ "Items/Radiator_Mini_Name": {
+  "src": "e22e8b1ab9",
+  "ja": "ミニラジエーター"
+ },
+ "Items/Radiator_Name": {
+  "src": "9a6575494f",
+  "ja": "ラジエーター"
+ },
+ "Items/Radio_1_Description": {
+  "src": "4981f36385",
+  "ja": "ツーポイントラジオの怪しげな放送を、まるごとダイレクトにお届け。"
+ },
+ "Items/Radio_1_Name": {
+  "src": "1f32d2c1b4",
+  "ja": "ラジオ"
+ },
+ "Items/Radio_Boombox_1_Description": {
+  "src": "9b0bf4d5cc",
+  "ja": "「ビッグビート」を分泌します。"
+ },
+ "Items/Radio_Boombox_1_Name": {
+  "src": "9220c72724",
+  "ja": "ラジカセ"
+ },
+ "Items/ReceptionHatch_Description": {
+  "src": "aaf7ad71c9",
+  "ja": "受付係はここで働きます。"
+ },
+ "Items/ReceptionHatch_Name": {
+  "src": "6214ef1506",
+  "ja": "受付ポッド"
+ },
+ "Items/Reception_Description": {
+  "src": "a16758d780",
+  "ja": "患者は病院に到着すると、ここで受付をします。"
+ },
+ "Items/Reception_Flowers_1_Description": {
+  "src": "cda5f4dc01",
+  "ja": "受付係をご機嫌にしておくためのお花。"
+ },
+ "Items/Reception_Flowers_1_Name": {
+  "src": "472a15a57f",
+  "ja": "お花"
+ },
+ "Items/Reception_Flowers_2_Description": {
+  "src": "049a4bd509",
+  "ja": "ほとんどは患者から盗んだものです。"
+ },
+ "Items/Reception_Flowers_2_Name": {
+  "src": "88421b274a",
+  "ja": "もっとお花"
+ },
+ "Items/Reception_Name": {
+  "src": "1d58b02872",
+  "ja": "受付"
+ },
+ "Items/Reception_Vase_Gold_Description": {
+  "src": "e3df977e10",
+  "ja": "ゴージャス。"
+ },
+ "Items/Reception_Vase_Gold_Name": {
+  "src": "6262b4a4a5",
+  "ja": "金の花瓶"
+ },
+ "Items/Research_Desk_Description": {
+  "src": "3228a80269",
+  "ja": "ソフトウェアがぎっしり詰まっています。"
+ },
+ "Items/Research_Desk_Name": {
+  "src": "de458021bf",
+  "ja": "研究員のデスク"
+ },
+ "Items/Research_Machine_Description": {
+  "src": "bcbdf9571c",
+  "ja": "複雑そうです。\n研究プロジェクトを始めるときに使います。"
+ },
+ "Items/Research_Machine_Name": {
+  "src": "8f8b8b16c8",
+  "ja": "研究ポッド"
+ },
+ "Items/Research_Monitors_Description": {
+  "src": "2c2e05a24d",
+  "ja": "データの大爆発。どんな科学者も、興奮でクラクラするほどです。\n研究速度が上がります。"
+ },
+ "Items/Research_Monitors_Name": {
+  "src": "752174888b",
+  "ja": "研究用モニター"
+ },
+ "Items/Retro_Pack/Barber_Pole_Description": {
+  "src": "9741273a7a",
+  "ja": "思わず見入ってしまう、懐かしの逸品。"
+ },
+ "Items/Retro_Pack/Barber_Pole_Name": {
+  "src": "d8432004c4",
+  "ja": "催眠ポール"
+ },
+ "Items/Retro_Pack/Cabinet_Entertainment_Description": {
+  "src": "3a2cb8bc76",
+  "ja": "かつては人々に楽しまれていた、往年のキャビネット。"
+ },
+ "Items/Retro_Pack/Cabinet_Entertainment_Name": {
+  "src": "27605a3877",
+  "ja": "娯楽キャビネット"
+ },
+ "Items/Retro_Pack/Charity_Dog_ Name": {
+  "src": "09129c65ce",
+  "ja": "チャリティー犬"
+ },
+ "Items/Retro_Pack/Charity_Dog_Description": {
+  "src": "e873bae06a",
+  "ja": "とってもいい子。"
+ },
+ "Items/Retro_Pack/Dipping_Duck_Description": {
+  "src": "ccc5e23c44",
+  "ja": "原発の安全査察官ではありません。"
+ },
+ "Items/Retro_Pack/Dipping_Duck_Name": {
+  "src": "4ae1cb96bf",
+  "ja": "水飲みアヒル"
+ },
+ "Items/Retro_Pack/Elephant_Bin_Description": {
+  "src": "25f26e916a",
+  "ja": "ゴミを踏みつけて取り締まります。"
+ },
+ "Items/Retro_Pack/Elephant_Bin_Name": {
+  "src": "3249d5dcc8",
+  "ja": "ゾウのゴミ箱"
+ },
+ "Items/Retro_Pack/Flying_Ducks_Description": {
+  "src": "423aed10c1",
+  "ja": "ただいま舞台袖へ退場中。"
+ },
+ "Items/Retro_Pack/Flying_Ducks_Name": {
+  "src": "f71e280daa",
+  "ja": "空飛ぶカモ"
+ },
+ "Items/Retro_Pack/Gramophone_Description": {
+  "src": "a578de6e81",
+  "ja": "音楽を奏でる、ラッパ型ロボットのお友だち。"
+ },
+ "Items/Retro_Pack/Gramophone_Name": {
+  "src": "5d9a1d2312",
+  "ja": "蓄音機"
+ },
+ "Items/Retro_Pack/Gum_Dispenser_Description": {
+  "src": "327bef2b49",
+  "ja": "「ボブのガム醸造所」のガムが入っています。"
+ },
+ "Items/Retro_Pack/Gum_Dispenser_Name": {
+  "src": "b347f4e33c",
+  "ja": "ガムボールマシン"
+ },
+ "Items/Retro_Pack/Jukebox_Description": {
+  "src": "a33f7017a7",
+  "ja": "懐かしの曲が、限られたラインナップで楽しめます。"
+ },
+ "Items/Retro_Pack/Jukebox_Name": {
+  "src": "d0e32c9d14",
+  "ja": "ジュークボックス"
+ },
+ "Items/Retro_Pack/Lung_Capacity_Description": {
+  "src": "4fefe68482",
+  "ja": "あなたが「ほら吹き」かどうかを判定する装置。"
+ },
+ "Items/Retro_Pack/Lung_Capacity_Name": {
+  "src": "75a9ee1d1a",
+  "ja": "肺活量メーター"
+ },
+ "Items/Retro_Pack/Meat_Machine_Description": {
+  "src": "9bd61db018",
+  "ja": "ご先祖様たちが何を大事にしていたのか、よく分かります。"
+ },
+ "Items/Retro_Pack/Meat_Machine_Name": {
+  "src": "8a6219494e",
+  "ja": "肉スナック自販機"
+ },
+ "Items/Retro_Pack/Peacock_Chair_Description": {
+  "src": "25aaf2841c",
+  "ja": "派手好きな人のための椅子。"
+ },
+ "Items/Retro_Pack/Peacock_Chair_Name": {
+  "src": "ce96ac6fb2",
+  "ja": "ピーコックチェア"
+ },
+ "Items/Retro_Pack/Penny_Ride_Description": {
+  "src": "3021b32988",
+  "ja": "昔は1ペニーで乗れましたが、今は違います。"
+ },
+ "Items/Retro_Pack/Penny_Ride_Name": {
+  "src": "66bf52e0fc",
+  "ja": "スリルライド"
+ },
+ "Items/Retro_Pack/Photo_Booth_Description": {
+  "src": "6817636f16",
+  "ja": "照明が完璧な押し入れ。"
+ },
+ "Items/Retro_Pack/Photo_Booth_Name": {
+  "src": "381b169016",
+  "ja": "うぬぼれボックス"
+ },
+ "Items/Retro_Pack/Pinballl_Machine_Description": {
+  "src": "6b92f7fd11",
+  "ja": "「跳弾」という言葉を使う絶好のチャンス。"
+ },
+ "Items/Retro_Pack/Pinballl_Machine_Name": {
+  "src": "7db52a3ef2",
+  "ja": "ピンボールマシン"
+ },
+ "Items/Retro_Pack/Reel_To_Reel_Description": {
+  "src": "2022995d33",
+  "ja": "洞窟壁画の後継機。"
+ },
+ "Items/Retro_Pack/Reel_To_Reel_Name": {
+  "src": "e36911d013",
+  "ja": "オープンリール"
+ },
+ "Items/Retro_Pack/Retro_Chair_Description": {
+  "src": "36b73af73a",
+  "ja": "ツーポイント郡のアーティスト兼デザイナー、マギー・フィッツポケットがかつて流行させたデザインの複製品。"
+ },
+ "Items/Retro_Pack/Retro_Chair_Name": {
+  "src": "2a4f114021",
+  "ja": "レトロチェア"
+ },
+ "Items/Retro_Pack/Retro_Scales_Description": {
+  "src": "41a87643a6",
+  "ja": "今は使われていない単位で体重を量ります。"
+ },
+ "Items/Retro_Pack/Retro_Scales_Name": {
+  "src": "53a32b8418",
+  "ja": "体重測定機"
+ },
+ "Items/Retro_Pack/Retro_TV_Description": {
+  "src": "f4813be8c0",
+  "ja": "おじいちゃんおばあちゃん世代は、これでリアリティー番組を見ていました。"
+ },
+ "Items/Retro_Pack/Retro_TV_Name": {
+  "src": "de5105e007",
+  "ja": "レトロテレビ"
+ },
+ "Items/Retro_Pack/Shop_Kiosk_Carnival_Description": {
+  "src": "8ffd9f0bf1",
+  "ja": "甘いお菓子と甘い思い出、売ってます。"
+ },
+ "Items/Retro_Pack/Shop_Kiosk_Carnival_Name": {
+  "src": "eeb07732bd",
+  "ja": "お祭り屋台"
+ },
+ "Items/Retro_Pack/Snake_Basket_Description": {
+  "src": "0837cab9f9",
+  "ja": "天地無用。"
+ },
+ "Items/Retro_Pack/Snake_Basket_Name": {
+  "src": "e34b5fb14d",
+  "ja": "にょろにょろカゴ"
+ },
+ "Items/Retro_Pack/Strength_Machine_Description": {
+  "src": "2c1e053e0b",
+  "ja": "寄ってらっしゃい、見てらっしゃい。"
+ },
+ "Items/Retro_Pack/Strength_Machine_Name": {
+  "src": "a2c159ab89",
+  "ja": "力だめし"
+ },
+ "Items/Retro_Pack/Table_Triangle_Description": {
+  "src": "f39ab693e8",
+  "ja": "三角形のものが大流行していた頃の品。"
+ },
+ "Items/Retro_Pack/Table_Triangle_Name": {
+  "src": "4c4278f733",
+  "ja": "三角テーブル"
+ },
+ "Items/Retro_Pack/ToiletCubicle_Description": {
+  "src": "7711115781",
+  "ja": "いにしえの厠（かわや）。"
+ },
+ "Items/Retro_Pack/ToiletCubicle_Name": {
+  "src": "72ade444ae",
+  "ja": "水洗便所"
+ },
+ "Items/Retro_Pack/Trampoline_Description": {
+  "src": "612b4e3dfd",
+  "ja": "伸び縮みする床を、ちょっぴり体験。"
+ },
+ "Items/Retro_Pack/Trampoline_Name": {
+  "src": "d113494f87",
+  "ja": "トランポリン"
+ },
+ "Items/Retro_Pack/Vaulting_Box_Description": {
+  "src": "3d2d3c9ba4",
+  "ja": "昔ながらのケガ製造機。"
+ },
+ "Items/Retro_Pack/Vaulting_Box_Name": {
+  "src": "d4ef09c226",
+  "ja": "跳び箱"
+ },
+ "Items/Rug_V1_Description": {
+  "src": "4d7c0b77a2",
+  "ja": "ジャムのシミを隠すのに便利。"
+ },
+ "Items/Rug_V1_Name": {
+  "src": "54cc2e9045",
+  "ja": "ラグ"
+ },
+ "Items/Rug_Violet_TwitchCon_Description": {
+  "src": "4d7c0b77a2",
+  "ja": "ジャムのシミを隠すのに便利。"
+ },
+ "Items/Rug_Violet_TwitchCon_Name": {
+  "src": "d35e6a70af",
+  "ja": "コンベンショナル・ラグ"
+ },
+ "Items/RunningMachine_Description": {
+  "src": "9fb234cf06",
+  "ja": "ただのジム器具ではありません。"
+ },
+ "Items/RunningMachine_Name": {
+  "src": "70a8987971",
+  "ja": "ドキドキランナー"
+ },
+ "Items/RunningMachine_Upgrade_0_Description": {
+  "src": "1f8b1d6ea9",
+  "ja": "ベルト速度が向上。"
+ },
+ "Items/RunningMachine_Upgrade_0_Name": {
+  "src": "377b8a0ea0",
+  "ja": "ドキドキランナー II"
+ },
+ "Items/RunningMachine_Upgrade_1_Description": {
+  "src": "9a8420749f",
+  "ja": "ベルト速度が大幅に向上。"
+ },
+ "Items/RunningMachine_Upgrade_1_Name": {
+  "src": "a00c49aea7",
+  "ja": "ドキドキランナー III"
+ },
+ "Items/SEGA60th/DreamCatcher_Description": {
+  "src": "bd2f8b4305",
+  "ja": "ガッポリ稼げるクレーンゲーム！\nセガ（1989年）"
+ },
+ "Items/SEGA60th/DreamCatcher_Name": {
+  "src": "e1a5705335",
+  "ja": "アーケード版ドリームキャッチャー"
+ },
+ "Items/SEGA60th/OutRun_Description": {
+  "src": "417d6a20fc",
+  "ja": "スタートボタンを押してね！\nコインを入れてね！\nセガ（1986年）"
+ },
+ "Items/SEGA60th/OutRun_Name": {
+  "src": "91edc62dd1",
+  "ja": "アーケード版アウトラン"
+ },
+ "Items/SEGA60th/Periscope_Description": {
+  "src": "b34db452fa",
+  "ja": "楽しい・ハラハラ・ドキドキ\nセガ（1966年）"
+ },
+ "Items/SEGA60th/Periscope_Name": {
+  "src": "0a76eb7969",
+  "ja": "アーケード版ペリスコープ"
+ },
+ "Items/SEGA60th/SpaceHarrier_Description": {
+  "src": "bccfb8ad11",
+  "ja": "ファンタジーゾーンへようこそ。\n準備はいいか！\nセガ（1985年）"
+ },
+ "Items/SEGA60th/SpaceHarrier_Name": {
+  "src": "4719b2b0f4",
+  "ja": "スペースハリアーのマンモス"
+ },
+ "Items/Server_1_Description": {
+  "src": "4a7fe8cbf2",
+  "ja": "これが何をするものだったか、忘れてしまいました。でも、良さそうです。"
+ },
+ "Items/Server_1_Name": {
+  "src": "9aa1b03934",
+  "ja": "サーバー"
+ },
+ "Items/Server_AI_Description": {
+  "src": "dd9eaa052b",
+  "ja": "ツーポイント郡で最も賢い2台の装置の、もう1台のほう。"
+ },
+ "Items/Server_AI_Name": {
+  "src": "cbf97c1903",
+  "ja": "ディープ・ナニカ2"
+ },
+ "Items/Shop_Kiosk_Flowers_Description": {
+  "src": "564d6a272d",
+  "ja": "ご逝去のお祝いに？ご回復のお悔やみに？どんな場面にもぴったりの品がそろっています！"
+ },
+ "Items/Shop_Kiosk_Flowers_Name": {
+  "src": "850fff325d",
+  "ja": "ギフトショップ"
+ },
+ "Items/Shop_Kiosk_Food_Description": {
+  "src": "48d2112f55",
+  "ja": "色とりどりの正体不明の物体。"
+ },
+ "Items/Shop_Kiosk_Food_Name": {
+  "src": "4655bd14ee",
+  "ja": "カフェ"
+ },
+ "Items/Shop_Kiosk_Gifts_Description": {
+  "src": "a83ca230ac",
+  "ja": "最新の公式ライセンス病院グッズをお買い求めください。"
+ },
+ "Items/Shop_Kiosk_Gifts_Name": {
+  "src": "705fe0f631",
+  "ja": "ニューススタンド"
+ },
+ "Items/Shop_Kiosk_V4_Description": {
+  "src": "823de6234a",
+  "ja": "仮設ショップ"
+ },
+ "Items/Shop_Kiosk_V4_Name": {
+  "src": "1707dfa330",
+  "ja": "売店4"
+ },
+ "Items/Shop_Kiosk_V5_Description": {
+  "src": "823de6234a",
+  "ja": "仮設ショップ"
+ },
+ "Items/Shop_Kiosk_V5_Name": {
+  "src": "8932338649",
+  "ja": "売店5"
+ },
+ "Items/Shop_Kiosk_V6_Description": {
+  "src": "823de6234a",
+  "ja": "仮設ショップ"
+ },
+ "Items/Shop_Kiosk_V6_Name": {
+  "src": "6441966e07",
+  "ja": "売店6"
+ },
+ "Items/Shop_one needs to be deleted_Description": {
+  "src": "823de6234a",
+  "ja": "仮設ショップ"
+ },
+ "Items/Shop_one needs to be deleted_Name": {
+  "src": "9b3327cfa6",
+  "ja": "飲食店 - 削除予定？"
+ },
+ "Items/Snacks_Cakes_Description": {
+  "src": "9bcbf6ab8b",
+  "ja": "ほかにやることがないなら、ケーキで景気づけ。"
+ },
+ "Items/Snacks_Cakes_Name": {
+  "src": "05451fa6c3",
+  "ja": "スイーツ盛り合わせ"
+ },
+ "Items/Snacks_PickleJars_Description": {
+  "src": "de6cd528eb",
+  "ja": "時間がたつほど、すっぱさマシマシ。"
+ },
+ "Items/Snacks_PickleJars_Name": {
+  "src": "8dd55278c5",
+  "ja": "ピクルス盛り合わせ"
+ },
+ "Items/Snacks_Platter_Description": {
+  "src": "f1604b22e7",
+  "ja": "大皿だからって、おおざっぱに食べないで。ナプキンを使いましょう。"
+ },
+ "Items/Snacks_Platter_Name": {
+  "src": "a57c744948",
+  "ja": "軽食盛り合わせ"
+ },
+ "Items/Sofa_Description": {
+  "src": "15ef3cbe3f",
+  "ja": "すごく大きい椅子のようなもの。"
+ },
+ "Items/Sofa_Name": {
+  "src": "528f274c30",
+  "ja": "ソファー"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Flower_Description": {
+  "src": "4bd01bd2e1",
+  "ja": "お花の上を走らないでください。"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Flower_Name": {
+  "src": "1ded4b12c8",
+  "ja": "ソニックフラワー"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Totem_Description": {
+  "src": "43917462c5",
+  "ja": "背景にあるといい感じ。"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Totem_Name": {
+  "src": "9ea8179baf",
+  "ja": "ソニックトーテム"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Tree_Description": {
+  "src": "33bdb20571",
+  "ja": "グリーンヒルゾーンで、ゾーンに入れ。"
+ },
+ "Items/Sonic30th_Pack/GreenHill_Tree_Name": {
+  "src": "4afd34093c",
+  "ja": "ソニックツリー"
+ },
+ "Items/Sonic30th_Pack/Poster_Description": {
+  "src": "f559be0f7c",
+  "ja": "ハリネズミ本来の生息環境。"
+ },
+ "Items/Sonic30th_Pack/Poster_Name": {
+  "src": "1be27d1ec5",
+  "ja": "ソニックポスター"
+ },
+ "Items/Sonic30th_Pack/RingonPlinth_Description": {
+  "src": "0684c13234",
+  "ja": "コレクターズアイテム。"
+ },
+ "Items/Sonic30th_Pack/RingonPlinth_Name": {
+  "src": "ac6493100f",
+  "ja": "ソニックリング"
+ },
+ "Items/Sonic30th_Pack/Rug_Description": {
+  "src": "68e0f83a74",
+  "ja": "30年なんて、あっという間でした。"
+ },
+ "Items/Sonic30th_Pack/Rug_Name": {
+  "src": "5c29f7927e",
+  "ja": "ソニックラグ"
+ },
+ "Items/Sonic30th_Pack/SonicStatue_Description": {
+  "src": "7cdba88149",
+  "ja": "たまには、じっと立ち止まって。"
+ },
+ "Items/Sonic30th_Pack/SonicStatue_Name": {
+  "src": "66037a2d3a",
+  "ja": "ソニック像"
+ },
+ "Items/StaffRoom_DartBoard_Description": {
+  "src": "41c0d64959",
+  "ja": "指定の「投てきエリア」。"
+ },
+ "Items/StaffRoom_DartBoard_Name": {
+  "src": "05e142f720",
+  "ja": "ダーツボード"
+ },
+ "Items/StaffRoom_Lamp_Description": {
+  "src": "023270f0f2",
+  "ja": "電気エネルギーを光と熱に変換します。バカなの？"
+ },
+ "Items/StaffRoom_Lamp_Name": {
+  "src": "5331717d33",
+  "ja": "照明"
+ },
+ "Items/Statue_Cubism_Thinker_Description": {
+  "src": "7addcf8762",
+  "ja": "本当に考えさせられます。\nザラ・フィッツポケットの連作『生と死の瞑想』の第2作。"
+ },
+ "Items/Statue_Cubism_Thinker_Name": {
+  "src": "f773776bba",
+  "ja": "ザ・彫像"
+ },
+ "Items/Statue_Duck_Description": {
+  "src": "ce558a16cf",
+  "ja": "自分で自分を批評できる芸術作品。\nザラ・フィッツポケットの連作『生と死の瞑想』の第1作。"
+ },
+ "Items/Statue_Duck_Name": {
+  "src": "3f9f1005f7",
+  "ja": "いいね！アヒル"
+ },
+ "Items/Statue_Ero_Name": {
+  "src": "bef89c9f9c",
+  "ja": "エロス像"
+ },
+ "Items/Statue_Jasmine_Collab_Tooltip": {
+  "src": "ca407a5bae",
+  "ja": "オデッセイさんから、友人のザラ・フィッツポケットがデザインした像が贈られました。"
+ },
+ "Items/Statue_Jasmine_Description": {
+  "src": "1af6253336",
+  "ja": "オデッセイさんご本人がいない寂しいときの、よき代役。"
+ },
+ "Items/Statue_Jasmine_Name": {
+  "src": "4e113873b8",
+  "ja": "ジャスミン像"
+ },
+ "Items/Statue_Jazza_Name": {
+  "src": "4e113873b8",
+  "ja": "ジャスミン像"
+ },
+ "Items/SummerFree2021_GubbinsPlant_Description": {
+  "src": "86a8af88b5",
+  "ja": "チーズィー・ガビンズが権利を買い取ったため、改名されました。（食べられません）"
+ },
+ "Items/SummerFree2021_GubbinsPlant_Name": {
+  "src": "da14de98ab",
+  "ja": "チーズィー・ガビン・プラント"
+ },
+ "Items/SummerFree2021_IvyPlant_Description": {
+  "src": "5acfaf967f",
+  "ja": "自然界きっての、のし上がり屋。"
+ },
+ "Items/SummerFree2021_IvyPlant_Name": {
+  "src": "f372e525ec",
+  "ja": "アイビー"
+ },
+ "Items/SummerFree2021_PurplePlant_Description": {
+  "src": "82050594fe",
+  "ja": "ラテン語の「プルプルム」（意味：くさい）が語源です。"
+ },
+ "Items/SummerFree2021_PurplePlant_Name": {
+  "src": "0fcd5da597",
+  "ja": "パープルプラント"
+ },
+ "Items/SummerFree2021_SpiderPlant_Description": {
+  "src": "9e5518d24f",
+  "ja": "植物がカサカサ走り回れるとしたら、間違いなくこれでしょう。"
+ },
+ "Items/SummerFree2021_SpiderPlant_Name": {
+  "src": "57aefd44cf",
+  "ja": "スパイダープラント"
+ },
+ "Items/SummerFree_BeanBag_Hamburger_Description": {
+  "src": "cd0e6780a5",
+  "ja": "バンズにお尻をはさんで、ひと休み。"
+ },
+ "Items/SummerFree_BeanBag_Hamburger_Name": {
+  "src": "90062b267b",
+  "ja": "バーガークッション"
+ },
+ "Items/SummerFree_Kiosk_Hotdog_Description": {
+  "src": "9ddd2e5138",
+  "ja": "安定のなめらかさを、安定してご提供。"
+ },
+ "Items/SummerFree_Kiosk_Hotdog_Name": {
+  "src": "ee0d003d81",
+  "ja": "ホットドッグスタンド"
+ },
+ "Items/SummerFree_Rug_Burger_Description": {
+  "src": "7919c2c1c9",
+  "ja": "よく焼けました。よくできました。"
+ },
+ "Items/SummerFree_Rug_Burger_Name": {
+  "src": "af74d71216",
+  "ja": "バーガーラグ"
+ },
+ "Items/SummerFree_Rug_Hotdog_Description": {
+  "src": "34d569fa9c",
+  "ja": "足跡の味がしそうです。"
+ },
+ "Items/SummerFree_Rug_Hotdog_Name": {
+  "src": "e511727bab",
+  "ja": "ホットドッグラグ"
+ },
+ "Items/Sunbeam_OnFire": {
+  "src": "934f0efaad",
+  "ja": "<style=\"AdvisorHighlight\">焦げ跡</style>が病院を燃やしています！<style=\"AdvisorHighlight\">用務員</style>と<style=\"AdvisorHighlight\">消火器</style>が必要です！"
+ },
+ "Items/Super_Computer_1_Description": {
+  "src": "b3f113d22e",
+  "ja": "本当にスーパーなコンピューター。\n研究速度が上がります。"
+ },
+ "Items/Super_Computer_1_Name": {
+  "src": "7aa6532cc8",
+  "ja": "スーパーコンピューター"
+ },
+ "Items/Super_Computer_AI_Description": {
+  "src": "7d3b081224",
+  "ja": "ツーポイント郡で最も賢い2台の装置のうちの1台。"
+ },
+ "Items/Super_Computer_AI_Name": {
+  "src": "32d5690661",
+  "ja": "ディープ・ナニカ1"
+ },
+ "Items/Surgery_MedicalSink_Description": {
+  "src": "ab5effc2b1",
+  "ja": "イグナーツ衛生社製の、医療グレードの手洗い設備。"
+ },
+ "Items/Surgery_MedicalSink_Name": {
+  "src": "395ece1766",
+  "ja": "医療用洗面台"
+ },
+ "Items/Surgery_OperationMonitor_Description": {
+  "src": "939ac062d8",
+  "ja": "手術を監視するためのモニター。"
+ },
+ "Items/Surgery_OperationMonitor_Name": {
+  "src": "e319a3ee17",
+  "ja": "手術モニター"
+ },
+ "Items/Surgery_OperationTable_Description": {
+  "src": "939b98f6db",
+  "ja": "手術をするのに最適な場所。"
+ },
+ "Items/Surgery_OperationTable_Name": {
+  "src": "7f95455a8b",
+  "ja": "手術台"
+ },
+ "Items/Surgery_WallMonitor_Description": {
+  "src": "b19d18b395",
+  "ja": "患者の体内で迷子になった、こまごました物を見つけるのに便利。"
+ },
+ "Items/Surgery_WallMonitor_Name": {
+  "src": "d125bfe201",
+  "ja": "壁掛けモニター"
+ },
+ "Items/SweetDispenser_Description": {
+  "src": "72602b9678",
+  "ja": "お金で買える幸せ。"
+ },
+ "Items/SweetDispenser_Name": {
+  "src": "8c760726a5",
+  "ja": "お菓子ディスペンサー"
+ },
+ "Items/Telephone_Wall_1_Description": {
+  "src": "55b02d2554",
+  "ja": "すべての通話は、当院の娯楽のために録音されます。"
+ },
+ "Items/Telephone_Wall_1_Name": {
+  "src": "b2a1e8c4e7",
+  "ja": "電話機"
+ },
+ "Items/Television_Description": {
+  "src": "01b87d4412",
+  "ja": "まともに映るチャンネルが3つある、超低画質のテレビ受像機。"
+ },
+ "Items/Television_Name": {
+  "src": "1bf5d98412",
+  "ja": "テレビ"
+ },
+ "Items/TestObject_Description": {
+  "src": "863684c660",
+  "ja": "="
+ },
+ "Items/TestObject_Name": {
+  "src": "83ebbe1474",
+  "ja": "テスト用小物トレー"
+ },
+ "Items/ToiletCubicalGold_Description": {
+  "src": "b6c213cc9d",
+  "ja": "王様にも従者にもふさわしい玉座。"
+ },
+ "Items/ToiletCubicalGold_Name": {
+  "src": "df63962fba",
+  "ja": "黄金のトイレ"
+ },
+ "Items/ToiletCubicle_Description": {
+  "src": "edcb8e9211",
+  "ja": "「大きいほう」を済ませるのに最適な場所。\n用務員によるメンテナンスが必要です。"
+ },
+ "Items/ToiletCubicle_Name": {
+  "src": "1566acd90f",
+  "ja": "トイレ個室"
+ },
+ "Items/ToiletHandDryer_Description": {
+  "src": "5b6a1474ed",
+  "ja": "「温かい吐息」体験をお届けします。\n通常は洗面台の後に使います。衛生レベルが少し向上します。"
+ },
+ "Items/ToiletHandDryer_Gold_Description": {
+  "src": "d9808dc878",
+  "ja": "排泄プロセスを締めくくる、最も洗練された方法。"
+ },
+ "Items/ToiletHandDryer_Gold_Name": {
+  "src": "70d3c05805",
+  "ja": "黄金のハンドドライヤー"
+ },
+ "Items/ToiletHandDryer_Name": {
+  "src": "131a164056",
+  "ja": "ハンドドライヤー"
+ },
+ "Items/ToiletSinkUnit_Description": {
+  "src": "59dcceb99c",
+  "ja": "不潔さへの解毒剤。\n衛生レベルが向上します。"
+ },
+ "Items/ToiletSinkUnit_Gold_Description": {
+  "src": "76eaef964c",
+  "ja": "衛生面では化学的に安定、インテリア面ではピカピカ。"
+ },
+ "Items/ToiletSinkUnit_Gold_Name": {
+  "src": "148d802fa6",
+  "ja": "黄金の洗面台"
+ },
+ "Items/ToiletSinkUnit_Name": {
+  "src": "1eb558b5d8",
+  "ja": "洗面台"
+ },
+ "Items/ToiletSuiteGold_Description": {
+  "src": "5ba33f1326",
+  "ja": "この金ぴかセットでトイレを飾りましょう（そういう意味ではなく）。洗面台、ハンドドライヤー、そしてもちろんトイレの個室そのものもセットです。"
+ },
+ "Items/ToiletSuiteGold_Name": {
+  "src": "89927ddde1",
+  "ja": "黄金のトイレセット"
+ },
+ "Items/Training_Bookcase_1_Description": {
+  "src": "adf330a8cb",
+  "ja": "役に立つ情報が満載ですが、みんな絵ばかり見がちです…"
+ },
+ "Items/Training_Bookcase_1_Name": {
+  "src": "5f1c68f73a",
+  "ja": "百科事典の本棚 I"
+ },
+ "Items/Training_Bookcase_2_Description": {
+  "src": "83e89cea8e",
+  "ja": "余白には、失礼だけどためになる書き込みがびっしり。"
+ },
+ "Items/Training_Bookcase_2_Name": {
+  "src": "220cc292cf",
+  "ja": "百科事典の本棚 II"
+ },
+ "Items/Training_TraineeDesk_Description": {
+  "src": "88edef32f8",
+  "ja": "廃校から回収してきた机。\n研修生がここで新しい資格を学びます。"
+ },
+ "Items/Training_TraineeDesk_Name": {
+  "src": "a1e29c016a",
+  "ja": "研修生用デスク"
+ },
+ "Items/Training_TrainerLectern_Description": {
+  "src": "5edd8edf3d",
+  "ja": "なぜか突然、一時的な権威を授けてくれます。\n研修コースを始めるときに使います。"
+ },
+ "Items/Training_TrainerLectern_Name": {
+  "src": "175d4e6e1b",
+  "ja": "演台"
+ },
+ "Items/Training_Whiteboard_Description": {
+  "src": "7d30c1f42d",
+  "ja": "スタッフの皆さんへ：解剖学の授業でどうしても必要な場合を除き、ホワイトボードにお尻を描かないでください。"
+ },
+ "Items/Training_Whiteboard_Name": {
+  "src": "a709f53fba",
+  "ja": "ホワイトボード"
+ },
+ "Items/TurtleHead_Machine_Description": {
+  "src": "5de8320329",
+  "ja": "極めて高度な医療用スッポン。"
+ },
+ "Items/TurtleHead_Machine_Name": {
+  "src": "7f27c5b8f9",
+  "ja": "ターボ・スッポン"
+ },
+ "Items/TurtleHead_Machine_Upgrade_0_Description": {
+  "src": "09de6eac6f",
+  "ja": "スッポン力が向上。"
+ },
+ "Items/TurtleHead_Machine_Upgrade_0_Name": {
+  "src": "e4f216c06d",
+  "ja": "ターボ・スッポン II"
+ },
+ "Items/TurtleHead_Machine_Upgrade_1_Description": {
+  "src": "43d0f85154",
+  "ja": "スッポン力が大幅に向上。"
+ },
+ "Items/TurtleHead_Machine_Upgrade_1_Name": {
+  "src": "9fca37502b",
+  "ja": "ターボ・スッポン III"
+ },
+ "Items/VendingMachine_Coffee_Description": {
+  "src": "a13c14c259",
+  "ja": "ぬるい豆のしぼり汁を出します。\nカフェインの供給源です。"
+ },
+ "Items/VendingMachine_Coffee_Name": {
+  "src": "ac993d6fc2",
+  "ja": "コーヒー自販機"
+ },
+ "Items/VendingMachine_Drinks_Description": {
+  "src": "f22cdb2983",
+  "ja": "最新フレーバーの「ゲップ！」が全種類そろっています。"
+ },
+ "Items/VendingMachine_Drinks_Name": {
+  "src": "0e4ca67b94",
+  "ja": "ドリンク自販機"
+ },
+ "Items/VendingMachine_Energy_Description": {
+  "src": "e45808fe0c",
+  "ja": "ギリギリ合法の飲み物「ツブドキ」が入っています。"
+ },
+ "Items/VendingMachine_Energy_Name": {
+  "src": "13ca74b4e6",
+  "ja": "エナジードリンク自販機"
+ },
+ "Items/VendingMachine_LuxuryDrinks_Description": {
+  "src": "b79c9a6c50",
+  "ja": "地球上で最も濃厚なオーガニック物質「ムースジュース」が入っています。\n補充の頻度が少なくて済みます。"
+ },
+ "Items/VendingMachine_LuxuryDrinks_Name": {
+  "src": "85f3702371",
+  "ja": "高級ドリンク自販機"
+ },
+ "Items/VendingMachine_LuxurySnacks_Description": {
+  "src": "5f1d85c954",
+  "ja": "「ジャンボナッツ」が入っています。名前とは裏腹に、実はかなり小粒です。\n補充の頻度が少なくて済みます。"
+ },
+ "Items/VendingMachine_LuxurySnacks_Name": {
+  "src": "2714ad1e03",
+  "ja": "高級スナック自販機"
+ },
+ "Items/VendingMachine_SaltySnacks_Description": {
+  "src": "7513259313",
+  "ja": "1週間分の塩分を手軽な1本に凝縮した「しょっぱカリカリ」が入っています。"
+ },
+ "Items/VendingMachine_SaltySnacks_Name": {
+  "src": "37ce1128c4",
+  "ja": "塩味スナック自販機"
+ },
+ "Items/VendingMachine_Snacks_Description": {
+  "src": "3820958170",
+  "ja": "ツーポイント郡で最もよく見かけるお菓子、チーズィー・ガビンズが入っています。"
+ },
+ "Items/VendingMachine_Snacks_Name": {
+  "src": "f0dfd7323d",
+  "ja": "スナック自販機"
+ },
+ "Items/VolanicRock_Exploded": {
+  "src": "ed4bf0d10f",
+  "ja": "<style=\"AdvisorHighlight\">灼熱のマグマ</style>が病院中に飛び散りました！周辺に<style=\"AdvisorHighlight\">消火器</style>が十分にあるか確認してください。"
+ },
+ "Items/VolcanicRock_OnFire": {
+  "src": "3c25829986",
+  "ja": "<style=\"AdvisorHighlight\">灼熱のマグマ</style>が病院を燃やしています！<style=\"AdvisorHighlight\">用務員</style>と<style=\"AdvisorHighlight\">消火器</style>が必要です！"
+ },
+ "Items/Vomit_1_Description": {
+  "src": "412dc4e35b",
+  "ja": "="
+ },
+ "Items/Vomit_1_Name": {
+  "src": "93e78e411e",
+  "ja": "嘔吐物"
+ },
+ "Items/Ward_Nurse_Locker_Description": {
+  "src": "a2eb7a5a99",
+  "ja": "ささやかなプライベート空間。"
+ },
+ "Items/Ward_Nurse_Locker_Name": {
+  "src": "b846b14f23",
+  "ja": "ロッカー"
+ },
+ "Items/Ward_Nurse_Station_Description": {
+  "src": "9256e40e91",
+  "ja": "病棟を切り盛りする拠点。"
+ },
+ "Items/Ward_Nurse_Station_Name": {
+  "src": "886133bd0b",
+  "ja": "ナースステーション"
+ },
+ "Items/WaterDrinkingFountain_Description": {
+  "src": "6bca46517d",
+  "ja": "ちょっとばっちい水分補給装置。"
+ },
+ "Items/WaterDrinkingFountain_Name": {
+  "src": "62fc6abf2d",
+  "ja": "冷水機"
+ },
+ "Items/Wee_Name": {
+  "src": "0b77f4cf72",
+  "ja": "おしっこ"
+ },
+ "Items/Window_Description": {
+  "src": "98879c8c3d",
+  "ja": "プライバシー嫌いの人と、のぞき魔にぴったり。"
+ },
+ "Items/Window_Hospital_Description": {
+  "src": "98879c8c3d",
+  "ja": "プライバシー嫌いの人と、のぞき魔にぴったり。"
+ },
+ "Items/Window_Hospital_Name": {
+  "src": "f30f9baa11",
+  "ja": "病院の窓"
+ },
+ "Items/Window_Medium_Description": {
+  "src": "e4feb3af48",
+  "ja": "プライバシー嫌いの人と、のぞき魔にぴったり。NOT USED"
+ },
+ "Items/Window_Medium_Name": {
+  "src": "c89686a387",
+  "ja": "窓"
+ },
+ "Items/Window_Name": {
+  "src": "c89686a387",
+  "ja": "窓"
+ },
+ "Items/Wreckage_Description": {
+  "src": "fd0b71a71e",
+  "ja": "装置の残骸"
+ },
+ "Items/Wreckage_Name": {
+  "src": "905926eb41",
+  "ja": "残骸"
+ },
+ "Items/XRay_Machine_Description": {
+  "src": "14d5f1b928",
+  "ja": "患者の問題を、透けて見えるほど明らかにする診断装置。"
+ },
+ "Items/XRay_Machine_Name": {
+  "src": "163aa71506",
+  "ja": "X線装置"
+ },
+ "Items/XRay_Machine_Upgrade_0_Description": {
+  "src": "0b3495a175",
+  "ja": "透明度が向上。"
+ },
+ "Items/XRay_Machine_Upgrade_0_Name": {
+  "src": "0fc112ace1",
+  "ja": "X線装置 II"
+ },
+ "Items/XRay_Machine_Upgrade_1_Description": {
+  "src": "5ac2290d7a",
+  "ja": "透明度が大幅に向上。"
+ },
+ "Items/XRay_Machine_Upgrade_1_Name": {
+  "src": "8782080f10",
+  "ja": "X線装置 III"
+ },
+ "Items/XRay_Terminal_Description": {
+  "src": "8ad186c8ac",
+  "ja": "X線室の装置を操作するのに使います。"
+ },
+ "Items/XRay_Terminal_Name": {
+  "src": "1adff00d9f",
+  "ja": "X線端末"
+ },
+ "Items/_1_Description": {
+  "src": "7924a62b05",
+  "ja": "お花がいっぱいの金の花瓶"
+ }
+}

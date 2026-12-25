@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+publish/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Working data on this PC, for example texts extracted from the game (which belong to its rights holders).
+# NEVER commit this folder.
+.local/
+
+# Logs
+*.log
+
+# Downloaded third-party files (fetched by the build script)
+.cache/

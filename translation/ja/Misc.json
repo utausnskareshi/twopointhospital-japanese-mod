@@ -1,0 +1,846 @@
+{
+ "Misc/Assistants": {
+  "src": "32ffef5d9c",
+  "ja": "アシスタント"
+ },
+ "Misc/Balance_CS": {
+  "src": "99a808d8d1",
+  "ja": "残高"
+ },
+ "Misc/Bonus": {
+  "src": "3c0ee4bacc",
+  "ja": "ボーナス"
+ },
+ "Misc/ButtonAbandonChallenge": {
+  "src": "8c15b4757e",
+  "ja": "チャレンジを放棄"
+ },
+ "Misc/ButtonClose_CS": {
+  "src": "d3d2e61733",
+  "ja": "閉じる"
+ },
+ "Misc/Cancel_CS": {
+  "src": "ea4788705e",
+  "ja": "キャンセル"
+ },
+ "Misc/CantLoad_CS": {
+  "src": "9a58a54659",
+  "ja": "続行できません"
+ },
+ "Misc/CantLoad_Corrupt_Tooltip_CS": {
+  "src": "4fa440894d",
+  "ja": "申し訳ありません。このセーブファイルは破損しているようなので、ロードできません。"
+ },
+ "Misc/CantLoad_TooNew_Tooltip_CS": {
+  "src": "69107008f3",
+  "ja": "申し訳ありません。このセーブファイルは新しいバージョンのゲームで作成されたものなので、ロードできません。"
+ },
+ "Misc/ColonSeparator_CS": {
+  "src": "e265492707",
+  "ja": "："
+ },
+ "Misc/Continue_CS": {
+  "src": "a0bfb8e59e",
+  "ja": "続ける"
+ },
+ "Misc/Day_CS": {
+  "src": "628b7db042",
+  "ja": "日"
+ },
+ "Misc/Days_CS": {
+  "src": "f91cf799ca",
+  "ja": "{[DAYS]}日[i2p_One]{[DAYS]}日"
+ },
+ "Misc/Details_CS": {
+  "src": "3ec365dd53",
+  "ja": "詳細"
+ },
+ "Misc/DiagnosisRequired_CS": {
+  "src": "e0c5f97736",
+  "ja": "診断が必要"
+ },
+ "Misc/Doctors": {
+  "src": "f77ccbdb20",
+  "ja": "医師"
+ },
+ "Misc/EnterItemSearchText": {
+  "src": "014bd6f385",
+  "ja": "検索…"
+ },
+ "Misc/EnterName_CS": {
+  "src": "189c380dd7",
+  "ja": "名前を入力…"
+ },
+ "Misc/EnterText_CS": {
+  "src": "35f1a4335a",
+  "ja": "テキストを入力…"
+ },
+ "Misc/GoldenToilet_SignupDescription": {
+  "src": "4f6030e4ea",
+  "ja": "ホスピタルパスに登録すると、『ツーポイントホスピタル』の最新ニュースが届くうえ、黄金のトイレで優雅に用を足せます。"
+ },
+ "Misc/Installed": {
+  "src": "98dd43dfae",
+  "ja": "導入済み"
+ },
+ "Misc/Janitors": {
+  "src": "0fbe8ecb76",
+  "ja": "用務員"
+ },
+ "Misc/KeyCode/A": {
+  "src": "7fc56270e7",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha0": {
+  "src": "cfcd208495",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha1": {
+  "src": "c4ca4238a0",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha2": {
+  "src": "c81e728d9d",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha3": {
+  "src": "eccbc87e4b",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha4": {
+  "src": "a87ff679a2",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha5": {
+  "src": "e4da3b7fbb",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha6": {
+  "src": "1679091c5a",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha7": {
+  "src": "8f14e45fce",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha8": {
+  "src": "c9f0f895fb",
+  "ja": "="
+ },
+ "Misc/KeyCode/Alpha9": {
+  "src": "45c48cce2e",
+  "ja": "="
+ },
+ "Misc/KeyCode/AltGr": {
+  "src": "571dc3ee99",
+  "ja": "="
+ },
+ "Misc/KeyCode/Ampersand": {
+  "src": "6cff047854",
+  "ja": "="
+ },
+ "Misc/KeyCode/Asterisk": {
+  "src": "3389dae361",
+  "ja": "="
+ },
+ "Misc/KeyCode/At": {
+  "src": "518ed29525",
+  "ja": "="
+ },
+ "Misc/KeyCode/B": {
+  "src": "9d5ed678fe",
+  "ja": "="
+ },
+ "Misc/KeyCode/BackQuote": {
+  "src": "833344d5e1",
+  "ja": "="
+ },
+ "Misc/KeyCode/Backslash": {
+  "src": "28d397e873",
+  "ja": "="
+ },
+ "Misc/KeyCode/Backspace": {
+  "src": "cd7d13ceea",
+  "ja": "="
+ },
+ "Misc/KeyCode/Break": {
+  "src": "105b296a83",
+  "ja": "="
+ },
+ "Misc/KeyCode/C": {
+  "src": "0d61f8370c",
+  "ja": "="
+ },
+ "Misc/KeyCode/CapsLock": {
+  "src": "81d2b355ed",
+  "ja": "="
+ },
+ "Misc/KeyCode/Caret": {
+  "src": "7e6a2afe55",
+  "ja": "="
+ },
+ "Misc/KeyCode/Clear": {
+  "src": "dc30bc0c79",
+  "ja": "="
+ },
+ "Misc/KeyCode/Colon": {
+  "src": "853ae90f03",
+  "ja": "="
+ },
+ "Misc/KeyCode/Comma": {
+  "src": "c0cb5f0fcf",
+  "ja": "="
+ },
+ "Misc/KeyCode/D": {
+  "src": "f623e75af3",
+  "ja": "="
+ },
+ "Misc/KeyCode/Delete": {
+  "src": "f2a6c498fb",
+  "ja": "="
+ },
+ "Misc/KeyCode/Dollar": {
+  "src": "c3e97dd6e9",
+  "ja": "="
+ },
+ "Misc/KeyCode/DownArrow": {
+  "src": "08a38277b0",
+  "ja": "↓"
+ },
+ "Misc/KeyCode/E": {
+  "src": "3a3ea00cfc",
+  "ja": "="
+ },
+ "Misc/KeyCode/End": {
+  "src": "87557f1157",
+  "ja": "="
+ },
+ "Misc/KeyCode/Equals": {
+  "src": "43ec3e5dee",
+  "ja": "="
+ },
+ "Misc/KeyCode/Escape": {
+  "src": "013ec032d3",
+  "ja": "Esc"
+ },
+ "Misc/KeyCode/Exclaim": {
+  "src": "9033e0e305",
+  "ja": "="
+ },
+ "Misc/KeyCode/F": {
+  "src": "8006189430",
+  "ja": "="
+ },
+ "Misc/KeyCode/F1": {
+  "src": "e1dffc8709",
+  "ja": "="
+ },
+ "Misc/KeyCode/F10": {
+  "src": "b213ce22ca",
+  "ja": "="
+ },
+ "Misc/KeyCode/F11": {
+  "src": "643b066242",
+  "ja": "="
+ },
+ "Misc/KeyCode/F12": {
+  "src": "e902674982",
+  "ja": "="
+ },
+ "Misc/KeyCode/F13": {
+  "src": "95dfde4807",
+  "ja": "="
+ },
+ "Misc/KeyCode/F14": {
+  "src": "2468649b62",
+  "ja": "="
+ },
+ "Misc/KeyCode/F15": {
+  "src": "e53b55851b",
+  "ja": "="
+ },
+ "Misc/KeyCode/F2": {
+  "src": "fe5c3684dc",
+  "ja": "="
+ },
+ "Misc/KeyCode/F3": {
+  "src": "4b6bf4b531",
+  "ja": "="
+ },
+ "Misc/KeyCode/F4": {
+  "src": "e7e0e72401",
+  "ja": "="
+ },
+ "Misc/KeyCode/F5": {
+  "src": "37f438df6a",
+  "ja": "="
+ },
+ "Misc/KeyCode/F6": {
+  "src": "1faf42f282",
+  "ja": "="
+ },
+ "Misc/KeyCode/F7": {
+  "src": "47489eb597",
+  "ja": "="
+ },
+ "Misc/KeyCode/F8": {
+  "src": "4787509ad9",
+  "ja": "="
+ },
+ "Misc/KeyCode/F9": {
+  "src": "892a245e28",
+  "ja": "="
+ },
+ "Misc/KeyCode/G": {
+  "src": "dfcf28d073",
+  "ja": "="
+ },
+ "Misc/KeyCode/Greater": {
+  "src": "cedf8da054",
+  "ja": "="
+ },
+ "Misc/KeyCode/H": {
+  "src": "c1d9f50f86",
+  "ja": "="
+ },
+ "Misc/KeyCode/Hash": {
+  "src": "01abfc750a",
+  "ja": "="
+ },
+ "Misc/KeyCode/Help": {
+  "src": "6a26f54883",
+  "ja": "="
+ },
+ "Misc/KeyCode/Home": {
+  "src": "8cf04a9734",
+  "ja": "="
+ },
+ "Misc/KeyCode/I": {
+  "src": "dd7536794b",
+  "ja": "="
+ },
+ "Misc/KeyCode/Insert": {
+  "src": "a458be0f08",
+  "ja": "="
+ },
+ "Misc/KeyCode/J": {
+  "src": "ff44570aca",
+  "ja": "="
+ },
+ "Misc/KeyCode/K": {
+  "src": "a5f3c6a11b",
+  "ja": "="
+ },
+ "Misc/KeyCode/Keypad0": {
+  "src": "fb97baf3a9",
+  "ja": "テンキー0"
+ },
+ "Misc/KeyCode/Keypad1": {
+  "src": "7aa69f7271",
+  "ja": "テンキー1"
+ },
+ "Misc/KeyCode/Keypad2": {
+  "src": "7fc9fb33db",
+  "ja": "テンキー2"
+ },
+ "Misc/KeyCode/Keypad3": {
+  "src": "f00f7833a5",
+  "ja": "テンキー3"
+ },
+ "Misc/KeyCode/Keypad4": {
+  "src": "45776b1d01",
+  "ja": "テンキー4"
+ },
+ "Misc/KeyCode/Keypad5": {
+  "src": "68f38737c9",
+  "ja": "テンキー5"
+ },
+ "Misc/KeyCode/Keypad6": {
+  "src": "d6a9b169f4",
+  "ja": "テンキー6"
+ },
+ "Misc/KeyCode/Keypad7": {
+  "src": "7a54b9f2e7",
+  "ja": "テンキー7"
+ },
+ "Misc/KeyCode/Keypad8": {
+  "src": "575dec233d",
+  "ja": "テンキー8"
+ },
+ "Misc/KeyCode/Keypad9": {
+  "src": "96f9698e32",
+  "ja": "テンキー9"
+ },
+ "Misc/KeyCode/KeypadDivide": {
+  "src": "1f86351c89",
+  "ja": "テンキー/"
+ },
+ "Misc/KeyCode/KeypadEnter": {
+  "src": "d37b906d77",
+  "ja": "テンキーEnter"
+ },
+ "Misc/KeyCode/KeypadEquals": {
+  "src": "5e05a47656",
+  "ja": "テンキー="
+ },
+ "Misc/KeyCode/KeypadMinus": {
+  "src": "05e8e1083e",
+  "ja": "テンキー-"
+ },
+ "Misc/KeyCode/KeypadMultiply": {
+  "src": "4181559ab1",
+  "ja": "テンキー*"
+ },
+ "Misc/KeyCode/KeypadPeriod": {
+  "src": "482b61c419",
+  "ja": "テンキー."
+ },
+ "Misc/KeyCode/KeypadPlus": {
+  "src": "c354649499",
+  "ja": "テンキー+"
+ },
+ "Misc/KeyCode/L": {
+  "src": "d20caec3b4",
+  "ja": "="
+ },
+ "Misc/KeyCode/LeftAlt": {
+  "src": "358449dc9c",
+  "ja": "左Alt"
+ },
+ "Misc/KeyCode/LeftArrow": {
+  "src": "945d5e233c",
+  "ja": "←"
+ },
+ "Misc/KeyCode/LeftBracket": {
+  "src": "815417267f",
+  "ja": "="
+ },
+ "Misc/KeyCode/LeftCommand": {
+  "src": "8b24f0ca1a",
+  "ja": "左Command"
+ },
+ "Misc/KeyCode/LeftControl": {
+  "src": "c695444a7c",
+  "ja": "左Ctrl"
+ },
+ "Misc/KeyCode/LeftParen": {
+  "src": "84c4047341",
+  "ja": "="
+ },
+ "Misc/KeyCode/LeftShift": {
+  "src": "5d2cc3f950",
+  "ja": "左Shift"
+ },
+ "Misc/KeyCode/LeftWindows": {
+  "src": "80538b26d9",
+  "ja": "左Windows"
+ },
+ "Misc/KeyCode/Less": {
+  "src": "524a507821",
+  "ja": "="
+ },
+ "Misc/KeyCode/M": {
+  "src": "69691c7bdc",
+  "ja": "="
+ },
+ "Misc/KeyCode/Menu": {
+  "src": "b61541208d",
+  "ja": "="
+ },
+ "Misc/KeyCode/Minus": {
+  "src": "336d5ebc54",
+  "ja": "="
+ },
+ "Misc/KeyCode/N": {
+  "src": "8d9c307cb7",
+  "ja": "="
+ },
+ "Misc/KeyCode/Numlock": {
+  "src": "37120adc93",
+  "ja": "="
+ },
+ "Misc/KeyCode/O": {
+  "src": "f186217753",
+  "ja": "="
+ },
+ "Misc/KeyCode/P": {
+  "src": "44c29edb10",
+  "ja": "="
+ },
+ "Misc/KeyCode/PageDown": {
+  "src": "f1f1f134d8",
+  "ja": "="
+ },
+ "Misc/KeyCode/PageUp": {
+  "src": "1e166c06c1",
+  "ja": "="
+ },
+ "Misc/KeyCode/Pause": {
+  "src": "105b296a83",
+  "ja": "="
+ },
+ "Misc/KeyCode/Period": {
+  "src": "5058f1af83",
+  "ja": "="
+ },
+ "Misc/KeyCode/Plus": {
+  "src": "26b17225b6",
+  "ja": "="
+ },
+ "Misc/KeyCode/Print": {
+  "src": "8f5e26ff7b",
+  "ja": "="
+ },
+ "Misc/KeyCode/Q": {
+  "src": "f09564c9ca",
+  "ja": "="
+ },
+ "Misc/KeyCode/Question": {
+  "src": "d1457b72c3",
+  "ja": "="
+ },
+ "Misc/KeyCode/Quote": {
+  "src": "3590cb8af0",
+  "ja": "="
+ },
+ "Misc/KeyCode/R": {
+  "src": "e1e1d3d405",
+  "ja": "="
+ },
+ "Misc/KeyCode/Return": {
+  "src": "988fd738de",
+  "ja": "Enter"
+ },
+ "Misc/KeyCode/RightAlt": {
+  "src": "ef62f1d824",
+  "ja": "右Alt"
+ },
+ "Misc/KeyCode/RightArrow": {
+  "src": "92b09c7c48",
+  "ja": "→"
+ },
+ "Misc/KeyCode/RightBracket": {
+  "src": "0fbd1776e1",
+  "ja": "="
+ },
+ "Misc/KeyCode/RightCommand": {
+  "src": "84eafeca61",
+  "ja": "右Command"
+ },
+ "Misc/KeyCode/RightControl": {
+  "src": "9e53f3d243",
+  "ja": "右Ctrl"
+ },
+ "Misc/KeyCode/RightParen": {
+  "src": "9371d7a2e3",
+  "ja": "="
+ },
+ "Misc/KeyCode/RightShift": {
+  "src": "094d070704",
+  "ja": "右Shift"
+ },
+ "Misc/KeyCode/RightWindows": {
+  "src": "b68a2ee7d5",
+  "ja": "右Windows"
+ },
+ "Misc/KeyCode/S": {
+  "src": "5dbc98dcc9",
+  "ja": "="
+ },
+ "Misc/KeyCode/ScrollLock": {
+  "src": "50ac47d883",
+  "ja": "="
+ },
+ "Misc/KeyCode/Semicolon": {
+  "src": "9eecb7db59",
+  "ja": "="
+ },
+ "Misc/KeyCode/Slash": {
+  "src": "6666cd76f9",
+  "ja": "="
+ },
+ "Misc/KeyCode/Space": {
+  "src": "d511f8439e",
+  "ja": "スペース"
+ },
+ "Misc/KeyCode/SysReq": {
+  "src": "cfbfe50301",
+  "ja": "SysRq"
+ },
+ "Misc/KeyCode/T": {
+  "src": "b9ece18c95",
+  "ja": "="
+ },
+ "Misc/KeyCode/Tab": {
+  "src": "5c6ba25104",
+  "ja": "="
+ },
+ "Misc/KeyCode/U": {
+  "src": "4c614360da",
+  "ja": "="
+ },
+ "Misc/KeyCode/Underscore": {
+  "src": "b14a7b8059",
+  "ja": "="
+ },
+ "Misc/KeyCode/UpArrow": {
+  "src": "258f49887e",
+  "ja": "↑"
+ },
+ "Misc/KeyCode/V": {
+  "src": "5206560a30",
+  "ja": "="
+ },
+ "Misc/KeyCode/W": {
+  "src": "61e9c06ea9",
+  "ja": "="
+ },
+ "Misc/KeyCode/X": {
+  "src": "02129bb861",
+  "ja": "="
+ },
+ "Misc/KeyCode/Y": {
+  "src": "57cec4137b",
+  "ja": "="
+ },
+ "Misc/KeyCode/Z": {
+  "src": "21c2e59531",
+  "ja": "="
+ },
+ "Misc/Kudosh": {
+  "src": "8974f8e6d9",
+  "ja": "クドッシュ"
+ },
+ "Misc/Legal_Text": {
+  "src": "73027771e9",
+  "ja": "© Two Point Studios 2019. 発売元：SEGA Publishing Europe Limited。Two Point、Two Point Hospital、Two Point HospitalのロゴおよびTwo Point Studiosは、Two Point Studios Limitedの登録商標または商標です。SEGAおよびSEGAロゴは、株式会社セガホールディングスまたはその関連会社の登録商標または商標です。SEGAは米国特許商標庁に登録されています。その他の商標、ロゴ、著作権はすべて、それぞれの所有者に帰属します。"
+ },
+ "Misc/Legal_Text_MSStore": {
+  "src": "e582ec8bdd",
+  "ja": "© Two Point Studios 2020. All Rights Reserved. 開発：Two Point Studios。家庭用ゲーム機版共同開発：Red Kite Games Limited。発売元：SEGA Publishing Europe Limited。Two Point、Two Point Hospital、Two Point HospitalのロゴおよびTwo Point Studiosは、Two Point Studios Limitedの登録商標または商標です。SEGAおよびSEGAロゴは、株式会社セガまたはその関連会社の登録商標または商標です。SEGAは米国特許商標庁に登録されています。その他の商標、ロゴ、著作権はすべて、それぞれの所有者に帰属します。本プログラムの一部：© 2020 Microsoft Azure Playfab"
+ },
+ "Misc/Locked_CS": {
+  "src": "d0f2e53762",
+  "ja": "ロック中"
+ },
+ "Misc/MonoBeast_KillStreak_CS": {
+  "src": "bdf30c05d5",
+  "ja": "{[COUNT]}連続キル"
+ },
+ "Misc/Months/AprAbbr_CS": {
+  "src": "6d7215c4b3",
+  "ja": "4月"
+ },
+ "Misc/Months/AugAbbr_CS": {
+  "src": "22f1a46676",
+  "ja": "8月"
+ },
+ "Misc/Months/DecAbbr_CS": {
+  "src": "d207b4e0bc",
+  "ja": "12月"
+ },
+ "Misc/Months/FebAbbr_CS": {
+  "src": "ea171d540c",
+  "ja": "2月"
+ },
+ "Misc/Months/JanAbbr_CS": {
+  "src": "e68564f23e",
+  "ja": "1月"
+ },
+ "Misc/Months/JulAbbr_CS": {
+  "src": "a2866cd6ef",
+  "ja": "7月"
+ },
+ "Misc/Months/JunAbbr_CS": {
+  "src": "eb4b40c122",
+  "ja": "6月"
+ },
+ "Misc/Months/MarAbbr_CS": {
+  "src": "7ce6b2286a",
+  "ja": "3月"
+ },
+ "Misc/Months/MayAbbr_CS": {
+  "src": "195fbb57ff",
+  "ja": "5月"
+ },
+ "Misc/Months/NovAbbr_CS": {
+  "src": "343e6957be",
+  "ja": "11月"
+ },
+ "Misc/Months/OctAbbr_CS": {
+  "src": "594be08882",
+  "ja": "10月"
+ },
+ "Misc/Months/SepAbbr_CS": {
+  "src": "f04aa7019c",
+  "ja": "9月"
+ },
+ "Misc/NameSeparator_CS": {
+  "src": "7215ee9c7d",
+  "ja": "・"
+ },
+ "Misc/NotInstalled": {
+  "src": "ddd8eef6f8",
+  "ja": "未導入"
+ },
+ "Misc/Nurses": {
+  "src": "bee801c6a2",
+  "ja": "看護師"
+ },
+ "Misc/Play": {
+  "src": "de3c731be5",
+  "ja": "プレイ"
+ },
+ "Misc/PreorderNow_CS": {
+  "src": "615bf6db4d",
+  "ja": "予約購入"
+ },
+ "Misc/Prestige": {
+  "src": "6ef36e1523",
+  "ja": "格式"
+ },
+ "Misc/PrestigeLevel_CS": {
+  "src": "30a57ffeb2",
+  "ja": "レベル{0}"
+ },
+ "Misc/Prize_CS": {
+  "src": "f3c211a1ef",
+  "ja": "賞品"
+ },
+ "Misc/Purchase": {
+  "src": "76b6a47a02",
+  "ja": "購入"
+ },
+ "Misc/ReloadLastSave_CS": {
+  "src": "a67d72d6b0",
+  "ja": "最後のセーブをロード"
+ },
+ "Misc/Reputation": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Misc/ReputationShort_CS": {
+  "src": "e0bc95df82",
+  "ja": "評判{[VALUE]}"
+ },
+ "Misc/Reputation_CS": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Misc/RequiresDLC_CS": {
+  "src": "3795f9496a",
+  "ja": "必要なDLC：{0}"
+ },
+ "Misc/RequiresUGC_CS": {
+  "src": "c0b88a36e4",
+  "ja": "必要なユーザー作成コンテンツ：{0}"
+ },
+ "Misc/Requires_DLC_List_Header_CS": {
+  "src": "4d84ba14b1",
+  "ja": "必要なDLC："
+ },
+ "Misc/Requires_DLC_List_Item_CS": {
+  "src": "12eed183b9",
+  "ja": "DLC：{0}"
+ },
+ "Misc/Requires_List_Header": {
+  "src": "d530f7be70",
+  "ja": "必要なもの："
+ },
+ "Misc/Requires_Local_UGC_List_Header_CS": {
+  "src": "3b3f770f7a",
+  "ja": "必要なローカルのユーザー作成コンテンツ："
+ },
+ "Misc/Requires_Local_UGC_List_Item_CS": {
+  "src": "08aa73bfe4",
+  "ja": "ローカルのユーザー作成コンテンツ：{0}"
+ },
+ "Misc/Requires_UGC_List_Header_CS": {
+  "src": "b720454eda",
+  "ja": "必要なユーザー作成コンテンツ："
+ },
+ "Misc/Requires_UGC_List_Item_CS": {
+  "src": "b83e6c3898",
+  "ja": "ユーザー作成コンテンツ：{0}"
+ },
+ "Misc/Research": {
+  "src": "f027f27d0d",
+  "ja": "研究"
+ },
+ "Misc/RestartHospitalWarning_CS": {
+  "src": "db5e5488b3",
+  "ja": "この病院を最初からやり直してもよろしいですか？現在の進行状況は失われ、この病院のセーブファイルも削除されます。"
+ },
+ "Misc/RestartHospital_CS": {
+  "src": "3bef878954",
+  "ja": "病院をやり直す"
+ },
+ "Misc/Restart_CS": {
+  "src": "51cfbcff36",
+  "ja": "やり直す"
+ },
+ "Misc/Rewards": {
+  "src": "0d1c608c14",
+  "ja": "報酬"
+ },
+ "Misc/Score_CS": {
+  "src": "5dd135d1bc",
+  "ja": "スコア"
+ },
+ "Misc/Sell_CS": {
+  "src": "3068c5a98c",
+  "ja": "売却"
+ },
+ "Misc/Share_CS": {
+  "src": "85e47ac07a",
+  "ja": "株"
+ },
+ "Misc/Signup": {
+  "src": "d67850bd12",
+  "ja": "登録"
+ },
+ "Misc/Start_CS": {
+  "src": "a6122a65ea",
+  "ja": "開始"
+ },
+ "Misc/TotalCures": {
+  "src": "ee8db66220",
+  "ja": "総完治数"
+ },
+ "Misc/TotalDeaths": {
+  "src": "d7966c7260",
+  "ja": "総死亡数"
+ },
+ "Misc/TotalIneffectiveCures": {
+  "src": "a0fa2ef47d",
+  "ja": "総治療失敗数"
+ },
+ "Misc/TotalRageQuits": {
+  "src": "0bcdbc4f32",
+  "ja": "キレて帰った患者の総数"
+ },
+ "Misc/UnassignedKey_CS": {
+  "src": "aa3e08eb4f",
+  "ja": "キー未割り当て"
+ },
+ "Misc/Unknown_CS": {
+  "src": "88183b946c",
+  "ja": "不明"
+ },
+ "Misc/Unlocked": {
+  "src": "c76fd517e4",
+  "ja": "解放済み"
+ },
+ "Misc/UpgradedTo_CS": {
+  "src": "3fa82809bb",
+  "ja": "{0}にアップグレード済み"
+ },
+ "Misc/Value_CS": {
+  "src": "689202409e",
+  "ja": "価値"
+ },
+ "Misc/YouArePlayingThisLevel_CS": {
+  "src": "1e3c6bc37d",
+  "ja": "この病院をプレイ中です！"
+ }
+}

@@ -1,0 +1,802 @@
+{
+ "HospitalPlot/AbandonedHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/AbandonedHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/AmbulancePlot_01": {
+  "src": "89d94a4df8",
+  "ja": "救急車ステーション1"
+ },
+ "HospitalPlot/AmbulancePlot_02": {
+  "src": "7827ab390b",
+  "ja": "救急車ステーション2"
+ },
+ "HospitalPlot/AmbulancePlot_03": {
+  "src": "94c54ee837",
+  "ja": "救急車ステーション3"
+ },
+ "HospitalPlot/AmbulancePlot_04": {
+  "src": "86670b4616",
+  "ja": "救急車ステーション4"
+ },
+ "HospitalPlot/AmbulancePlot_05": {
+  "src": "331fc5fe04",
+  "ja": "救急車ステーション5"
+ },
+ "HospitalPlot/AmbulancePlot_06": {
+  "src": "b7af77bf1e",
+  "ja": "救急車ステーション6"
+ },
+ "HospitalPlot/BuyPlotSeparator_CS": {
+  "src": "8e0c4e984d",
+  "ja": "または"
+ },
+ "HospitalPlot/BuyPlot_CS": {
+  "src": "d4053de227",
+  "ja": "必要条件："
+ },
+ "HospitalPlot/Config_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/DLC/Studio_A": {
+  "src": "725a00e661",
+  "ja": "ステージA"
+ },
+ "HospitalPlot/DLC/Studio_B": {
+  "src": "709acb6cc7",
+  "ja": "ステージB"
+ },
+ "HospitalPlot/DLC/Studio_C": {
+  "src": "6c04e36cb1",
+  "ja": "ステージC"
+ },
+ "HospitalPlot/DLC/Studio_D": {
+  "src": "931a43865a",
+  "ja": "ステージD"
+ },
+ "HospitalPlot/DLC/Studio_E": {
+  "src": "e7d1f8bdf8",
+  "ja": "ステージE"
+ },
+ "HospitalPlot/DLC/Studio_F": {
+  "src": "60611c3a51",
+  "ja": "ステージF"
+ },
+ "HospitalPlot/DLC/Studio_G": {
+  "src": "ec00212a6a",
+  "ja": "ステージG"
+ },
+ "HospitalPlot/DLC/Studio_H": {
+  "src": "b91867ef5c",
+  "ja": "ステージH"
+ },
+ "HospitalPlot/DLC/Studio_I": {
+  "src": "fa514d254d",
+  "ja": "ステージI"
+ },
+ "HospitalPlot/DLC/Studio_J": {
+  "src": "7f6994aba7",
+  "ja": "ステージJ"
+ },
+ "HospitalPlot/DLC/Studio_K": {
+  "src": "2131489c18",
+  "ja": "ステージK"
+ },
+ "HospitalPlot/DLC/Studio_L": {
+  "src": "f9028af013",
+  "ja": "ステージL"
+ },
+ "HospitalPlot/DemoHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/DisasterHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/DisasterHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/DisasterHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/DisasterHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/DisasterHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/DisasterHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/DisasterHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/DisasterHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/DisasterHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/EditTestLevel_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/EditTestLevel_Plot_01_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/Electricity/Hydro": {
+  "src": "c262f03852",
+  "ja": "水力発電ダム"
+ },
+ "HospitalPlot/Electricity/Solar": {
+  "src": "e3ac32f162",
+  "ja": "ソーラーパネル"
+ },
+ "HospitalPlot/Electricity/WindTurbine": {
+  "src": "937b3badcd",
+  "ja": "風力タービン"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/EpidemicHospital_Plot_09_Name": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/Everything Level_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/Everything Level_Plot_01_Name": {
+  "src": "4e1fb58218",
+  "ja": "ムスタッシオ棟"
+ },
+ "HospitalPlot/Everything Level_Plot_02_Name": {
+  "src": "de95d0a31b",
+  "ja": "グラウンチョ別館"
+ },
+ "HospitalPlot/FailingHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/FailingHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/FailingHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/FailingHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/FailingHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/FailingHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/FailingHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/FailingHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/FailingHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/FailingHospital_Plot_09_Name": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/FinalHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/FinalHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/FinalHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/FinalHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/FinalHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/FinalHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/FinalHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/FinalHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/FinalHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/FinalHospital_Plot_09_Name": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/FinalHospital_Plot_10_Name": {
+  "src": "543858296a",
+  "ja": "区画11"
+ },
+ "HospitalPlot/FinalHospital_Plot_11_Name": {
+  "src": "6a932ffdb8",
+  "ja": "区画12"
+ },
+ "HospitalPlot/FinalHospital_Plot_12_Name": {
+  "src": "52c8cd8cf4",
+  "ja": "区画13"
+ },
+ "HospitalPlot/HarryTestLevel_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/HarryTestLevel_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/HarryTestLevel_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/HarryTestLevel_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/HighTechHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/HighTechHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/HighTechHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/HighTechHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/HighTechHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/HighTechHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/HighTechHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/HighTechHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/HighTechHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/HighTechHospital_Plot_09_Name": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/HotSeatLevel_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/InjuriesHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/InjuriesHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/InjuriesHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/InjuriesHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/InjuriesHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/IntroHospital2_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/IntroHospital2_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/IntroHospital2_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/IntroHospital2_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/IntroHospital3_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/IntroHospital3_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/IntroHospital3_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/IntroHospital3_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/IntroHospital3_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/NewDemoLevel_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/NewDemoLevel_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/NewDemoLevel_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/Plot16": {
+  "src": "7744e0cecf",
+  "ja": "区画16"
+ },
+ "HospitalPlot/Plot17": {
+  "src": "52056c45e1",
+  "ja": "区画17"
+ },
+ "HospitalPlot/Plot18": {
+  "src": "1435d0f3ce",
+  "ja": "区画18"
+ },
+ "HospitalPlot/Plot19": {
+  "src": "3c780705b9",
+  "ja": "区画19"
+ },
+ "HospitalPlot/Plot_01": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/Plot_02": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/Plot_03": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/Plot_04": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/Plot_05": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/Plot_06": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/Plot_07": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/Plot_08": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/Plot_09": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/Plot_10": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/Plot_11": {
+  "src": "543858296a",
+  "ja": "区画11"
+ },
+ "HospitalPlot/Plot_12": {
+  "src": "6a932ffdb8",
+  "ja": "区画12"
+ },
+ "HospitalPlot/Plot_13": {
+  "src": "52c8cd8cf4",
+  "ja": "区画13"
+ },
+ "HospitalPlot/Plot_14": {
+  "src": "e6aec6cf2f",
+  "ja": "区画14"
+ },
+ "HospitalPlot/Plot_15": {
+  "src": "b181a87be3",
+  "ja": "区画15"
+ },
+ "HospitalPlot/Plot_20": {
+  "src": "76528b7c1d",
+  "ja": "区画20"
+ },
+ "HospitalPlot/Plot_21": {
+  "src": "03746cfc72",
+  "ja": "区画21"
+ },
+ "HospitalPlot/Plot_22": {
+  "src": "ded41708e3",
+  "ja": "区画22"
+ },
+ "HospitalPlot/Plot_23": {
+  "src": "fd134ee85e",
+  "ja": "区画23"
+ },
+ "HospitalPlot/Plot_24": {
+  "src": "c2ca19e19a",
+  "ja": "区画24"
+ },
+ "HospitalPlot/Plot_25": {
+  "src": "04a0a009dd",
+  "ja": "区画25"
+ },
+ "HospitalPlot/Plot_26": {
+  "src": "3a5d5c94ca",
+  "ja": "区画26"
+ },
+ "HospitalPlot/Plot_27": {
+  "src": "be9187b167",
+  "ja": "区画27"
+ },
+ "HospitalPlot/Plot_28": {
+  "src": "c82a01f9e2",
+  "ja": "区画28"
+ },
+ "HospitalPlot/Plot_29": {
+  "src": "d70105470f",
+  "ja": "区画29"
+ },
+ "HospitalPlot/Plot_30": {
+  "src": "d097034502",
+  "ja": "区画30"
+ },
+ "HospitalPlot/Plot_31": {
+  "src": "bc7c203330",
+  "ja": "区画31"
+ },
+ "HospitalPlot/Plot_32": {
+  "src": "fee7e4edcc",
+  "ja": "区画32"
+ },
+ "HospitalPlot/Plot_33": {
+  "src": "1385d594b4",
+  "ja": "区画33"
+ },
+ "HospitalPlot/PrerequisiteSeperator_CS": {
+  "src": "0239476f4a",
+  "ja": "\\nおよび\\n"
+ },
+ "HospitalPlot/PublicHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/PublicHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/PublicHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/PublicHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/PublicHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/PublicHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/PublicHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/PublicHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/PublicHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/ResearchHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/ResearchHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/ResearchHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/ResearchHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/ResearchHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/ResearchHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/ResearchHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/ResearchHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/SamTestLevel_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/SamTestLevel_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/SandboxHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/SandboxHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/SandboxHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/SandboxHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/SandboxHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/SandboxHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/SandboxHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/SandboxHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/SandboxHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/SandboxHospital_Plot_09_Name": {
+  "src": "8e6f6207ee",
+  "ja": "区画10"
+ },
+ "HospitalPlot/TeachingHospital_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/TeachingHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/TeachingHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/TeachingHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/TeachingHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/TeachingHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/TeachingHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/TestLevel_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/TouristHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/TouristHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/TouristHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/TouristHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/TouristHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/TouristHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/TouristHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ },
+ "HospitalPlot/TouristHospital_Plot_07_Name": {
+  "src": "53a85bb56e",
+  "ja": "区画8"
+ },
+ "HospitalPlot/TouristHospital_Plot_08_Name": {
+  "src": "5dad526587",
+  "ja": "区画9"
+ },
+ "HospitalPlot/TutorialHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/VSLevel_Plot_00_Name": {
+  "src": "1428ff7abf",
+  "ja": "区画0"
+ },
+ "HospitalPlot/WealthyHospital_Plot_00_Name": {
+  "src": "2e47bd9907",
+  "ja": "区画1"
+ },
+ "HospitalPlot/WealthyHospital_Plot_01_Name": {
+  "src": "820ff10bd9",
+  "ja": "区画2"
+ },
+ "HospitalPlot/WealthyHospital_Plot_02_Name": {
+  "src": "2a774f6006",
+  "ja": "区画3"
+ },
+ "HospitalPlot/WealthyHospital_Plot_03_Name": {
+  "src": "f80357957e",
+  "ja": "区画4"
+ },
+ "HospitalPlot/WealthyHospital_Plot_04_Name": {
+  "src": "5d15f63c92",
+  "ja": "区画5"
+ },
+ "HospitalPlot/WealthyHospital_Plot_05_Name": {
+  "src": "98ae46343b",
+  "ja": "区画6"
+ },
+ "HospitalPlot/WealthyHospital_Plot_06_Name": {
+  "src": "6628fc03a0",
+  "ja": "区画7"
+ }
+}

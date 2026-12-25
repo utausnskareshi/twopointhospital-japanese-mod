@@ -1,0 +1,2586 @@
+{
+ "Illness/8Bit_Description": {
+  "src": "ad6c8f7cf6",
+  "ja": "患者はピクセル密度が危険なほど低下し、そう遠くない昔を病的なまでに懐かしむようになります。原因は、低解像度のクモに数バイトほどかじられることです。"
+ },
+ "Illness/8Bit_Name": {
+  "src": "f0dbbfc5bf",
+  "ja": "ドット絵症"
+ },
+ "Illness/AnimalMagnetism_Description": {
+  "src": "23c7d0799a",
+  "ja": "突然変異したフェロモンか安物のデオドラント、あるいはその両方が原因です。"
+ },
+ "Illness/AnimalMagnetism_Name": {
+  "src": "782c7fe625",
+  "ja": "野獣系フェロモン"
+ },
+ "Illness/BardFlu_Name": {
+  "src": "ee59d994b1",
+  "ja": "吟遊インフル"
+ },
+ "Illness/BarkingMad_Description": {
+  "src": "db507d3476",
+  "ja": "お尻の嗅ぎすぎが原因の精神疾患です。"
+ },
+ "Illness/BarkingMad_Name": {
+  "src": "e1c41ed62a",
+  "ja": "ワンワン錯乱"
+ },
+ "Illness/BedFace_Description": {
+  "src": "3e280ccb1b",
+  "ja": "変な角度で寝たせいで、顔がぎょっとするほどゆがんでしまう病気です。医師は、寝るときの角度を確認するために、常にベッド用分度器を使うよう勧めています。"
+ },
+ "Illness/BedFace_Name": {
+  "src": "f806b38e66",
+  "ja": "寝ぐせ顔"
+ },
+ "Illness/BlownMind_Description": {
+  "src": "0840ea99e9",
+  "ja": "深刻な頭の混乱状態です。新しい情報、ときには世界観を一変させるような情報に触れて起こることがよくあります。この病気を入念に分析した結果、科学者たちは「脳みそ＝ドカーン」という方程式を導き出しました。残念ながら、この方程式はまったく役に立たないことが判明しています。"
+ },
+ "Illness/BlownMind_Name": {
+  "src": "c5df94f4a5",
+  "ja": "ぶっ飛び脳"
+ },
+ "Illness/BoggledMind_Name": {
+  "src": "f07cfce3a6",
+  "ja": "こんがらがり脳"
+ },
+ "Illness/Bogwarts_Description": {
+  "src": "fba8c3c591",
+  "ja": "不潔なトイレが原因の、かなり気持ちの悪い皮膚病です。薬局で慎重に調合した、高価な薬のカクテルで治療できます。あるいは、魔法で。"
+ },
+ "Illness/Bogwarts_Name": {
+  "src": "79e4f8fbac",
+  "ja": "イボワーツ"
+ },
+ "Illness/BrokenFace_Description": {
+  "src": "d7b238d369",
+  "ja": "顔が不良品になってしまう病気です。主な原因として、白昼夢、欠陥のあるラディッシュ、高速で飛んでくるクリケットボールなどが挙げられます。"
+ },
+ "Illness/BrokenFace_Name": {
+  "src": "3b6fdd8e89",
+  "ja": "顔面崩壊"
+ },
+ "Illness/BumRush_Description": {
+  "src": "815816e64b",
+  "ja": "別名「トイレ熱中症」。患者は、一番近いトイレがどこにあるのかを常に知りたがっているようです。"
+ },
+ "Illness/BumRush_Name": {
+  "src": "816ea8b7ce",
+  "ja": "おしりラッシュ"
+ },
+ "Illness/BurpingFever_Description": {
+  "src": "fee10a72b3",
+  "ja": "注射が必要です。"
+ },
+ "Illness/BurpingFever_Name": {
+  "src": "1d297d06ce",
+  "ja": "ゲップ熱"
+ },
+ "Illness/ChronicFlatulence_Description": {
+  "src": "fee10a72b3",
+  "ja": "注射が必要です。"
+ },
+ "Illness/ChronicFlatulence_Name": {
+  "src": "c0ebd2facb",
+  "ja": "慢性おなら"
+ },
+ "Illness/Clamp_Description": {
+  "src": "663e047f95",
+  "ja": "一度患者をつかんだら、決して離しません。銅像パフォーマーや、自撮りばかりしているおバカさんの多くがかかります。"
+ },
+ "Illness/Clamp_Name": {
+  "src": "08825280e3",
+  "ja": "ガッチリ症"
+ },
+ "Illness/ClownDisorder_Description": {
+  "src": "de10b5b682",
+  "ja": "悪ふざけや、おどけた振る舞い全般を引き起こす病気です。逃げ出したピエロからは、再発を防ぐため、ユーモアのセンスを完全に切除しなければなりません。"
+ },
+ "Illness/ClownDisorder_Name": {
+  "src": "ec56915139",
+  "ja": "ピエロ気取り"
+ },
+ "Illness/CrossBones_Description": {
+  "src": "77684d17ae",
+  "ja": "骨の髄まで怒り狂う病気で、海賊行為が引き金になることもあります。骨折病棟が必要です。"
+ },
+ "Illness/CrossBones_Name": {
+  "src": "65a38a3d25",
+  "ja": "激おこドクロ"
+ },
+ "Illness/Cubism_Description": {
+  "src": "d2229c0f84",
+  "ja": "キュビズムは美術館を訪れる人によく見られる病気で、キャンバスに触れることで感染します。興味深いことに、印象派の画家は遺伝的に免疫を持っていると考えられています。"
+ },
+ "Illness/Cubism_Name": {
+  "src": "597818d2a7",
+  "ja": "キュビズム"
+ },
+ "Illness/DLC_1/Anomalitis_Description": {
+  "src": "dced1d4e4d",
+  "ja": "ときどき、原因のよくわからない奇妙なことが起こります。運のいいことに、このあいまいで謎めいた病気は病棟で治療できます。\nそれにしても、そんな都合のいい話ってあります？…"
+ },
+ "Illness/DLC_1/Anomalitis_Name": {
+  "src": "63a40dc8c3",
+  "ja": "ヘンテコ炎"
+ },
+ "Illness/DLC_1/AuroraSnorealis_Description": {
+  "src": "854bd212b5",
+  "ja": "患者は鮮やかでカラフルな夢を見て、そのせいで騒々しいいびきをかきます。音量を抑えるために、この最高にポジティブな体験を治療で取り除かなければなりません。"
+ },
+ "Illness/DLC_1/AuroraSnorealis_Name": {
+  "src": "0a1d899bbb",
+  "ja": "オーロラいびき"
+ },
+ "Illness/DLC_1/BardFlu_Description": {
+  "src": "283451b3a8",
+  "ja": "患者はエリザベス朝時代の言葉づかいを、間違った意味で、しかも文脈を無視して使い始めるうえ、体にもある種の時代錯誤が現れます。原因は、ガチョウの脂を詰め込んだズボン、腐った果物、そしてクマに追いかけられることです。"
+ },
+ "Illness/DLC_1/BardFlu_Name": {
+  "src": "ee59d994b1",
+  "ja": "吟遊インフル"
+ },
+ "Illness/DLC_1/BarkingMad_Description": {
+  "src": "6c1e559995",
+  "ja": "患者は自分が犬だと信じ込んでいます。よくある原因は、ドッグビスケットを試しに食べてみることや、なし崩し的に外で用を足すようになることです。"
+ },
+ "Illness/DLC_1/BarkingMad_Name": {
+  "src": "e1c41ed62a",
+  "ja": "ワンワン錯乱"
+ },
+ "Illness/DLC_1/Basic_Description": {
+  "src": "129bbcabd5",
+  "ja": "酸の少ない食生活が原因で、単純で文化的に二番煎じな振る舞いをするようになります。人気の治療法では、レモン汁と、個性を引き出す化学物質を混ぜ合わせたものを使います。"
+ },
+ "Illness/DLC_1/Basic_Name": {
+  "src": "972e73b7a8",
+  "ja": "ミーハー性"
+ },
+ "Illness/DLC_1/Blaggis_Description": {
+  "src": "03c5577c2a",
+  "ja": "長年のでまかせと準備不足がたたり、胃の中にオートミール、タマネギ、各種スパイスが溜まってしまいました。心臓や肺などの臓器が外れて胃の中に入り込み、致命的ながらも無駄のないレシピが完成してしまう前に、外科医がこの混合物を取り除かなければなりません。"
+ },
+ "Illness/DLC_1/Blaggis_Name": {
+  "src": "b693a850e2",
+  "ja": "ホラギス"
+ },
+ "Illness/DLC_1/BloatyDread_Description": {
+  "src": "89efdf3b93",
+  "ja": "重荷を抱えすぎた精神をいったん破裂させ、とても巧妙なセラピーで再構築しなければなりません。"
+ },
+ "Illness/DLC_1/BloatyDread_Name": {
+  "src": "ac3bb47a6a",
+  "ja": "パンパン不安症"
+ },
+ "Illness/DLC_1/BonelessThighs_Description": {
+  "src": "bee981c29e",
+  "ja": "太ももが柔らかくなり、ゼラチン状になってしまいました。骨を再生させ、骨折病棟で固定する必要があります。"
+ },
+ "Illness/DLC_1/BonelessThighs_Name": {
+  "src": "5521cea480",
+  "ja": "骨なしもも"
+ },
+ "Illness/DLC_1/BrainFarts_Description": {
+  "src": "8f84b59889",
+  "ja": "考えを押し殺す不健康な習慣のせいで、思考を鈍らせるガスが溜まってしまいました。うっかりミス、顔面からのおなら、見当違いの発言の原因になります。"
+ },
+ "Illness/DLC_1/BrainFarts_Name": {
+  "src": "3fa95a5e85",
+  "ja": "脳内おなら"
+ },
+ "Illness/DLC_1/BrainFreeze_Description": {
+  "src": "95b7da90ff",
+  "ja": "フラッシュバックとアイスクリーム頭痛が特徴の病気で、黄色い雪にまつわる嫌な体験が原因であることが多いです。精神科医がうまく言いくるめて、その記憶を永遠に忘れさせれば、すべて丸く収まります。"
+ },
+ "Illness/DLC_1/BrainFreeze_Name": {
+  "src": "71f71c5db9",
+  "ja": "頭キーン"
+ },
+ "Illness/DLC_1/CheeseBored_Description": {
+  "src": "dc856a1b5c",
+  "ja": "体内のチーズ過剰によって起こる無気力と、まな板のような全身のこわばりです。この余分なチーズを、今すぐ取り除かなければなりません。"
+ },
+ "Illness/DLC_1/CheeseBored_Name": {
+  "src": "7af4d3b0e8",
+  "ja": "チーズ盛り下がり"
+ },
+ "Illness/DLC_1/ColdShoulder_Description": {
+  "src": "f3b3778ca7",
+  "ja": "温度的、あるいは感情的な冷たさによる、肩の痛みや違和感です。目を合わせてもらえない、セーターを貸してもらえない、返信がそっけない、といったことが原因になります。最善の薬は、咳止めシロップ5に対して不凍液1の割合で混ぜたものだと考えられています。"
+ },
+ "Illness/DLC_1/ColdShoulder_Name": {
+  "src": "10edb9b551",
+  "ja": "塩対応肩こり"
+ },
+ "Illness/DLC_1/CurdledBlood_Description": {
+  "src": "b3f8a6291c",
+  "ja": "血液が成分ごとに分離してダマになり、危険なほど役に立たなくなっています。生き延びるには、乳化作用のある注射を受けなければなりません。"
+ },
+ "Illness/DLC_1/CurdledBlood_Name": {
+  "src": "741c07bbf5",
+  "ja": "ダマダマ血液"
+ },
+ "Illness/DLC_1/DeadArm_Description": {
+  "src": "852d3a9fc2",
+  "ja": "骨折病棟で、患者の腕を再構築して蘇生させる必要があります。"
+ },
+ "Illness/DLC_1/DeadArm_Name": {
+  "src": "0ec9b1b1d5",
+  "ja": "腕だけご臨終"
+ },
+ "Illness/DLC_1/DisplacedGlands_Description": {
+  "src": "458b65b386",
+  "ja": "体中のさまざまな腺が暴走して勝手に席替えをした結果、案の定、まともに機能しなくなっています。これ以上の被害を防ぐため、外科医がメスを入れて、すべてを元の席に戻さなければなりません。"
+ },
+ "Illness/DLC_1/DisplacedGlands_Name": {
+  "src": "1244742d14",
+  "ja": "腺の席替え"
+ },
+ "Illness/DLC_1/Evergreen_Description": {
+  "src": "f77c5e32eb",
+  "ja": "体内に松の香りのさわやかさが過剰に溜まり、DNAが変化してしまいました。患者は森や車用芳香剤から離れ、DNAラボで治療を受ける必要があります。"
+ },
+ "Illness/DLC_1/Evergreen_Name": {
+  "src": "c272fbb9db",
+  "ja": "常緑人間"
+ },
+ "Illness/DLC_1/EyeCandy_Description": {
+  "src": "f0e35ad495",
+  "ja": "目から硬くて甘い物質が分泌されるようになりました。目の保養のしすぎと、ファッジの食べすぎが原因です。"
+ },
+ "Illness/DLC_1/EyeCandy_Name": {
+  "src": "f9074bfcaf",
+  "ja": "アメ玉目玉"
+ },
+ "Illness/DLC_1/FacePlant_Description": {
+  "src": "3e1d99aca7",
+  "ja": "何度も地面に顔から激突したせいで、顔に微細なコケが生えてしまいました。"
+ },
+ "Illness/DLC_1/FacePlant_Name": {
+  "src": "4ce8b55d82",
+  "ja": "顔面コケ"
+ },
+ "Illness/DLC_1/Frankenstein_Description": {
+  "src": "b8a01893e1",
+  "ja": "患者は普段よりうめき声が大きくなり、呼びかけにも反応しなくなります。しかも大きくなるのは声だけではなく、身長も一時的に最大8フィート（約2.4m）に達します。完治した患者の何人かは、発症中は体のあちこちが自分のものではないような気がしたと語っています。原因は、古いホラー映画の鑑賞、ゴシック文学、そしてアイデンティティの危機です。"
+ },
+ "Illness/DLC_1/Frankenstein_Name": {
+  "src": "02ccfe5878",
+  "ja": "ツギハギモンスター"
+ },
+ "Illness/DLC_1/Godzilla_Description": {
+  "src": "ee3dc76f07",
+  "ja": "ツーポイント郡の外れの地域で最もよく見られる病気です。「大都会」暮らしへの憧れが原因と考えられており、患者は、典型的な都会暮らしとはこういうものだと無邪気に信じ込んで、そのとおりに振る舞ってしまいます。メトロポリズムには主に2つの型があり、こちらは「爬虫類型」です。"
+ },
+ "Illness/DLC_1/Godzilla_Name": {
+  "src": "441eac5638",
+  "ja": "爬虫類型メトロポリズム"
+ },
+ "Illness/DLC_1/Goobris_Description": {
+  "src": "7040eeedaa",
+  "ja": "自分を甘やかしすぎた結果、実体化した自己肯定感が体内に溜まってあちこちを詰まらせ、本人よりも周りの人のほうが苦しむ羽目になっています。みんなのためにも、このスライムを体内から、ついでに本人が醸し出す空気からも取り除かなければなりません。"
+ },
+ "Illness/DLC_1/Goobris_Name": {
+  "src": "425110483b",
+  "ja": "ヌメぼれ"
+ },
+ "Illness/DLC_1/HalfPipe_Description": {
+  "src": "49aeb79296",
+  "ja": "この病気の患者を検査すると、遺伝的に半分が人間、半分がパイプであることが判明します。しかし、それ以外には、命に関わりかねないこの病気の兆候は一切見られません。それどころか、症状がないことがきっかけで画期的な研究が行われ、人間とパイプは遺伝的に99.1%同一であることが明らかになりました。原因は、決まらなかった着地と、見当違いな配管いじりです。"
+ },
+ "Illness/DLC_1/HalfPipe_Name": {
+  "src": "7e0c064e70",
+  "ja": "ハーフパイプ"
+ },
+ "Illness/DLC_1/Hyperrealty_Description": {
+  "src": "89f5a89217",
+  "ja": "不動産市場にどっぷり浸かりすぎた結果、縄張りに対して不健全な執着を抱くようになり、さらに水圧とカーテンにも異様にこだわるようになってしまいました。"
+ },
+ "Illness/DLC_1/Hyperrealty_Name": {
+  "src": "b1790ce771",
+  "ja": "ハイパー不動産"
+ },
+ "Illness/DLC_1/Inverted1080_Description": {
+  "src": "6ad36b1736",
+  "ja": "体の一部が逆を向いており、本来の位置から90度、場合によっては180度もずれています。スノーボードで空中回転に挑んで失敗し、体の「1080」が反転してしまったのが原因です。"
+ },
+ "Illness/DLC_1/Inverted1080_Name": {
+  "src": "b91b060cad",
+  "ja": "逆さま1080"
+ },
+ "Illness/DLC_1/Knightmare_Description": {
+  "src": "dbfd7d0851",
+  "ja": "患者は悪夢から、そしてその原因となった悩みから逃れようと、鎖かたびらやガントレット、やたらとガシャガシャうるさい靴に救いを求めます。意外と着痩せして見えるとしても、この「現実逃避」という名のブリキのよろいから、なんとか説得して出してあげなければなりません。"
+ },
+ "Illness/DLC_1/Knightmare_Name": {
+  "src": "886243ebd6",
+  "ja": "ナイトメア"
+ },
+ "Illness/DLC_1/LogicProblem_Description": {
+  "src": "88e4e8ac44",
+  "ja": "言い回しのおかしな質問や、聞き間違えたテレビのクイズが原因の病気です。患者は基本的な因果関係が理解できません。したがって、治療が必要です。ほら、今の「したがって」みたいな…ああいうのが理解できないんです。"
+ },
+ "Illness/DLC_1/LogicProblem_Name": {
+  "src": "e569ce53b6",
+  "ja": "論理破綻"
+ },
+ "Illness/DLC_1/MenaceElbow_Description": {
+  "src": "5465de64c9",
+  "ja": "割れた鏡のように、肘が粉々に砕けています。なんとも不吉ですね。"
+ },
+ "Illness/DLC_1/MenaceElbow_Name": {
+  "src": "fc722ff208",
+  "ja": "不吉肘"
+ },
+ "Illness/DLC_1/Paranoyance_Description": {
+  "src": "a8917f4758",
+  "ja": "患者は、あの世から来た霊たちに付きまとわれていると信じ込んでおり、すっかりうんざりしています。精神科医が一種の高度なカップルカウンセリングを行い、霊と患者がもっとうまく付き合えるようにします。"
+ },
+ "Illness/DLC_1/Paranoyance_Name": {
+  "src": "2ae4341f98",
+  "ja": "パラノイライラ"
+ },
+ "Illness/DLC_1/PathalogicalTediousness_Description": {
+  "src": "b805507f98",
+  "ja": "刺激不足で運動機能と言語機能がきりもみ状態に陥り、患者の言動はどんどん退屈になっていきます。自分の退屈さで死んでしまう前に、助けてあげなければなりません。"
+ },
+ "Illness/DLC_1/PathalogicalTediousness_Name": {
+  "src": "ec1374ce46",
+  "ja": "病的つまらなさ"
+ },
+ "Illness/DLC_1/Rantlers_Description": {
+  "src": "d6e7110780",
+  "ja": "シカの角の小さなかけらが水道に混入して起こるといわれる、古くからの病気です。患者は発作的に激怒し、時には文字どおり角を突き合わせることもありますが、たいていはひたすら文句を言って怒鳴り散らすだけです。"
+ },
+ "Illness/DLC_1/Rantlers_Name": {
+  "src": "04dd122cc8",
+  "ja": "ガミガミヅノ"
+ },
+ "Illness/DLC_1/Robot_Description": {
+  "src": "f11609240a",
+  "ja": "ツーポイント郡の外れの地域で最もよく見られる病気です。「大都会」暮らしへの憧れが原因と考えられており、患者は、典型的な都会暮らしとはこういうものだと無邪気に信じ込んで、そのとおりに振る舞ってしまいます。メトロポリズムには主に2つの型があり、こちらは「機械型」です。"
+ },
+ "Illness/DLC_1/Robot_Name": {
+  "src": "cde9c45dbc",
+  "ja": "機械型メトロポリズム"
+ },
+ "Illness/DLC_1/ShinBlintz_Description": {
+  "src": "1884090735",
+  "ja": "症状：食事を始めると両すねに不快感が生じるほか、膝の皿からほのかにチーズのような匂いが漂います。"
+ },
+ "Illness/DLC_1/ShinBlintz_Name": {
+  "src": "7aeccb565a",
+  "ja": "すねクレープ"
+ },
+ "Illness/DLC_1/SkullChutney_Description": {
+  "src": "24e74ed87d",
+  "ja": "脳のあちこちがピクルスのように漬かり始めています。多くの場合、ツーポイント郡の山あいの町で祭りの際に振る舞われる、原始的で強烈な飲み物を飲んだことが原因です。"
+ },
+ "Illness/DLC_1/SkullChutney_Name": {
+  "src": "6d1d07bc7b",
+  "ja": "脳みそ浅漬け"
+ },
+ "Illness/DLC_1/SoreJudgement_Description": {
+  "src": "03ed055bde",
+  "ja": "かつては「雪だるま効果」と呼ばれていた病気です。最初の誤った判断によって患者の判断力が損なわれ、さらにまずい判断を重ねるたびに被害がどんどん大きくなっていきます。これ以上「雪だるま式」に悪化させないよう、判断力のリハビリと、病院のベッドでの療養が必要です。"
+ },
+ "Illness/DLC_1/SoreJudgement_Name": {
+  "src": "e3e877c568",
+  "ja": "イタい判断"
+ },
+ "Illness/DLC_1/SweetTeeth_Description": {
+  "src": "ddd31adbc5",
+  "ja": "歯の一部がヌガーでできているのが特徴の病気です。患者には、世界最強のマウスウォッシュを使わせなければなりません。"
+ },
+ "Illness/DLC_1/SweetTeeth_Name": {
+  "src": "cb159df39f",
+  "ja": "スイーツ歯"
+ },
+ "Illness/DLC_1/TartanTelemores_Description": {
+  "src": "de08fa9242",
+  "ja": "何年も潜伏した末に発症する病気ですが、そのまま一生発症しないことも珍しくありません。この太古の遺伝子はポインティ山脈周辺の出身者に多く見られ、皮膚に柄を浮かび上がらせたうえ、ウールのような質感に変えてしまいます。"
+ },
+ "Illness/DLC_1/TartanTelemores_Name": {
+  "src": "629c7d1fc4",
+  "ja": "タータン・テロメア"
+ },
+ "Illness/DLC_1/ThinSkinned_Description": {
+  "src": "9402d5d70f",
+  "ja": "悪いニュースと凍てつく風にさらされることで発症します。患者は寒さに敏感になり、ときどき液漏れも起こすため、皮膚を強化する注射を打ったうえで、何か本人のいいところを褒めてあげる必要があります。"
+ },
+ "Illness/DLC_1/ThinSkinned_Name": {
+  "src": "1407138dab",
+  "ja": "薄皮メンタル"
+ },
+ "Illness/DLC_1/TongueSplinters_Description": {
+  "src": "fdf6e6ec8d",
+  "ja": "どうしてこうなったのかは一目瞭然です。患者には病棟での治療が必要です。"
+ },
+ "Illness/DLC_1/TongueSplinters_Name": {
+  "src": "c5be5d8550",
+  "ja": "舌のトゲ"
+ },
+ "Illness/DLC_2/8Ball_Description": {
+  "src": "186f32f14c",
+  "ja": "何度も途方に暮れた結果、極めて高密度の負の感情が溜まってしまいました。患者がまだその重さを支えられるうちに、重たい頭を取り外し、もっと軽くて悩みの少ない代わりの頭を取り付けなければなりません。"
+ },
+ "Illness/DLC_2/8Ball_Name": {
+  "src": "879250b3da",
+  "ja": "ネジ外れボール"
+ },
+ "Illness/DLC_2/BeachWail_Description": {
+  "src": "46fb55951d",
+  "ja": "主な原因は、砂浜でうたた寝して悪夢を見てしまうことです。患者には、喉の奥から響くような震えるメロディーが聞こえ、時にはそれを真似し始めます。"
+ },
+ "Illness/DLC_2/BeachWail_Name": {
+  "src": "3909e7bf1b",
+  "ja": "クジラ鳴き"
+ },
+ "Illness/DLC_2/BlankLooks_Description": {
+  "src": "4ede2d6708",
+  "ja": "患者の目鼻立ちが引っ込んで消えてしまったため、繊細な油圧式の機械で優しく引き出してあげなければなりません。残念ながら、八方美人やイエスマン、群衆に紛れたがる人によく見られます。"
+ },
+ "Illness/DLC_2/BlankLooks_Name": {
+  "src": "cb6b1ecbed",
+  "ja": "のっぺらぼう"
+ },
+ "Illness/DLC_2/Boxer_Name": {
+  "src": "dcc9b3685a",
+  "ja": "ボクサー"
+ },
+ "Illness/DLC_2/BrainFarts_Description": {
+  "src": "ab727f0c9a",
+  "ja": "抑え込んだ考えと、こらえた「おなら」が溜まって頭をボーッとさせるガスとなり、うっかりミスや顔からのおなら、的外れな発言を引き起こしています。圧力が高まりすぎて頭が爆発する前に、ガスを体内の別ルートへ流してやらなければなりません。"
+ },
+ "Illness/DLC_2/BrainFarts_Name": {
+  "src": "3fa95a5e85",
+  "ja": "脳内おなら"
+ },
+ "Illness/DLC_2/Buccanear_Description": {
+  "src": "721c7c81db",
+  "ja": "海での暮らしの経験も縁もまったくないにもかかわらず、患者は「海の呼び声」に取り憑かれています。原因は、貝殻に耳を当てることと、中古のイヤリングです。"
+ },
+ "Illness/DLC_2/Buccanear_Name": {
+  "src": "c2609ff786",
+  "ja": "海賊耳"
+ },
+ "Illness/DLC_2/BudgieStruggler_Description": {
+  "src": "652eea6da8",
+  "ja": "この地域特有の、鳥にまつわる錯乱の一種です。患者はまず派手な服装をするようになり、次に羽根飾りのついた服へと移行し、最終的には羽の生えそろった本格的な鳥の着ぐるみを着るようになります。高い所から飛び立とうとしたり、卵を温め始めたりする前に治療が必要です。"
+ },
+ "Illness/DLC_2/BudgieStruggler_Name": {
+  "src": "53c8bb21c3",
+  "ja": "インコかぶれ"
+ },
+ "Illness/DLC_2/CamelToe_Description": {
+  "src": "b5bc3f3275",
+  "ja": "患者の足の指がくっついて2つのかたまりに分かれています。砂丘を移動するにはうってつけですが、それ以外ではほぼあらゆる点で不便です。ラクダがうようよいる砂から感染します。"
+ },
+ "Illness/DLC_2/CamelToe_Name": {
+  "src": "daef477140",
+  "ja": "ラクダ足"
+ },
+ "Illness/DLC_2/CauliflowerEars_Description": {
+  "src": "525f0df5fc",
+  "ja": "島の土壌にいる微小な菌が原因で、患者の耳が植物質のかさぶたに覆われてしまっています。聴覚と見た目を元どおりにするには、人体に優しい特殊な除草剤を投与する必要があります。"
+ },
+ "Illness/DLC_2/CauliflowerEars_Name": {
+  "src": "61d17c3be3",
+  "ja": "カリフラワー耳"
+ },
+ "Illness/DLC_2/CrispySkin_Description": {
+  "src": "e7a3c47295",
+  "ja": "患者の表面がところどころパリパリになっています。日焼け止めの代わりに漬けダレを塗ったことが原因です。"
+ },
+ "Illness/DLC_2/CrispySkin_Name": {
+  "src": "ac2fa80b4d",
+  "ja": "パリパリ肌"
+ },
+ "Illness/DLC_2/Desserted_Description": {
+  "src": "91c5c46035",
+  "ja": "患者の体はデザートで満杯になっています。お腹がはち切れる前に治療しなければなりません。島のアイスクリームが絶品なせいで、この地域では特に蔓延している病気です。午後を自由に過ごせる行楽客は、ついフローズンカスタードに癒やしを求めてしまうのです。"
+ },
+ "Illness/DLC_2/Desserted_Name": {
+  "src": "ac60b73df2",
+  "ja": "別腹パンク"
+ },
+ "Illness/DLC_2/Explorer_Description": {
+  "src": "0b7b82237c",
+  "ja": "変わり映えのしない日々が長く続いたせいで、鈍くうんざりするような痛みと、冒険への渇望が生まれています。患者は、極めて危なっかしいうえに独創性のかけらもない行動に救いを求めがちで、何らかの手応えを得るまで、本人も周りの人も大きな危険にさらされます。"
+ },
+ "Illness/DLC_2/Explorer_Name": {
+  "src": "4fca56d2ac",
+  "ja": "サビつき冒険心"
+ },
+ "Illness/DLC_2/FalseTan_Description": {
+  "src": "1cdc11b828",
+  "ja": "肌がけばけばしい色に染まるのが特徴の突然変異です。邪悪な風習、古代の儀式、あるいは強力な美容スプレーが原因です。心臓がしなびて、こんがり焼けたオレンジ色に染まってしまう前に、この偽りの異常を体から祓わなければなりません。"
+ },
+ "Illness/DLC_2/FalseTan_Name": {
+  "src": "d89c521838",
+  "ja": "ニセ日焼け"
+ },
+ "Illness/DLC_2/FoolsMould_Description": {
+  "src": "bb7ceb6503",
+  "ja": "偽物の宝石や魔法の豆からうつることが多い、カビの感染症です。かつてはカビと戦うことだけを目的とした治療が主流でしたが、近年では、常識をつかさどる体の機能も刺激する配合薬に取って代わられています。"
+ },
+ "Illness/DLC_2/FoolsMould_Name": {
+  "src": "bc47046fdd",
+  "ja": "おバカビ"
+ },
+ "Illness/DLC_2/FootballCrazy_Description": {
+  "src": "0bbc32c3e8",
+  "ja": "サッカーの本筋からどんどん外れた部分にまで目が向くようになった結果、サッカーへの情熱が執着に変わってしまいました。患者は何よりもまず、セットプレーの有効性を異様なほど高く評価するようになります。頭の中がスポーツの細かい知識に完全に支配される前に、セラピーを受けさせなければなりません。"
+ },
+ "Illness/DLC_2/FootballCrazy_Name": {
+  "src": "6024265cd9",
+  "ja": "サッカー狂"
+ },
+ "Illness/DLC_2/HeatWave_Description": {
+  "src": "ad40ddff70",
+  "ja": "晴天の下で長く過ごしすぎたせいで、のぼせ上がったように、やたらと人懐っこくなってしまいました。気を失ったり、オーバーヒートしたり、手に負えないほど友達を作ったりする前に、治療を受けさせなければなりません。"
+ },
+ "Illness/DLC_2/HeatWave_Name": {
+  "src": "d362791255",
+  "ja": "暑苦し症"
+ },
+ "Illness/DLC_2/Hermitism_Description": {
+  "src": "d20ee203b9",
+  "ja": "ビーチタオルへの偏愛がよからぬ方向へ進み、自分をすっぽり包み込める、もっと大きな別のビーチタオルを探し求めるようになってしまいました。患者同士のタオル争奪戦は激しくなりがちなので、タオルにありつけなかった者は、灯台などで世捨て人のようにひっそりと暮らしていることがあります。"
+ },
+ "Illness/DLC_2/Hermitism_Name": {
+  "src": "dd85b70dd3",
+  "ja": "ヤドカリ症"
+ },
+ "Illness/DLC_2/JelliedFeels_Description": {
+  "src": "8723e01b76",
+  "ja": "心を強く揺さぶる刺激によって感情が凝固し、体の感覚の循環を妨げています。この感情の煮こごりを体内から取り除かない限り、ひどい無感覚から過敏状態まで、激しい気分の浮き沈みが続きます。"
+ },
+ "Illness/DLC_2/JelliedFeels_Name": {
+  "src": "210afe2557",
+  "ja": "感情の煮こごり"
+ },
+ "Illness/DLC_2/JetLeg_Description": {
+  "src": "f7e3df449c",
+  "ja": "何年も気づかれないことが多いのですが、この病気の人は、実は体の一部が飛行機なのです。振り返ってみれば、子供の頃にやけに足が速かったことを思い出して、大いに納得がいくことでしょう。将来エンジン故障やオイルのトラブルに悩まされないよう、治療しておくべきです。"
+ },
+ "Illness/DLC_2/JetLeg_Name": {
+  "src": "169cc80343",
+  "ja": "ジェット脚"
+ },
+ "Illness/DLC_2/KnobblyKnee_Description": {
+  "src": "6178cc0288",
+  "ja": "むき出しの膝が風雨に屈し始め、とがって変形してしまっています。短パンのはきすぎが原因です。"
+ },
+ "Illness/DLC_2/KnobblyKnee_Name": {
+  "src": "b888ce14cc",
+  "ja": "ゴツゴツひざ"
+ },
+ "Illness/DLC_2/LemonSoul_Description": {
+  "src": "448b8e01ca",
+  "ja": "柑橘類たっぷりの食生活によって、体の中でも特に謎めいた部分が「しめられ」始めています。あ、「しめる」といっても体を引き締めるほうではなく、〆サバの「〆る」です。念のため言っておくと、これは病気です。いいことではありません。"
+ },
+ "Illness/DLC_2/LemonSoul_Name": {
+  "src": "cb56b3d832",
+  "ja": "魂のレモンじめ"
+ },
+ "Illness/DLC_2/LimbEmpathy_Description": {
+  "src": "8d859a4f14",
+  "ja": "島にたくさんある果樹のどれかに登っているときに起こりうる現象です。枝が折れると、木への純粋な同情心から、その人も手足を1本、あるいは何本も折ってしまうことがあります。あるいは、単に地面に落ちたときに折れているのかもしれません。医学的な見解はまだ一致していません。"
+ },
+ "Illness/DLC_2/LimbEmpathy_Name": {
+  "src": "ad5283c8fa",
+  "ja": "もらい骨折"
+ },
+ "Illness/DLC_2/Limpette_Description": {
+  "src": "81101d1953",
+  "ja": "軟体動物を踏んで足を滑らせ、軽く足を痛めたせいで、患者はほんの少しだけ足を引きずって歩いています。"
+ },
+ "Illness/DLC_2/Limpette_Name": {
+  "src": "363c35940e",
+  "ja": "ひょこひょこ貝"
+ },
+ "Illness/DLC_2/LogicProblem_Description": {
+  "src": "463517b804",
+  "ja": "言い回しのおかしな質問や、聞き間違えたテレビのクイズが原因の病気です。患者は基本的な因果関係が理解できません。したがって、治療が必要です。ほら、今の「したがって」みたいな…ああいうのが理解できないんです。"
+ },
+ "Illness/DLC_2/LogicProblem_Name": {
+  "src": "e569ce53b6",
+  "ja": "論理破綻"
+ },
+ "Illness/DLC_2/LooseJowels_Description": {
+  "src": "a745c56ce6",
+  "ja": "首と顔の下半分がゆるんでしまっています。取れて落ちてしまう前に、薬で引き締め直さなければなりません。原因は、たわごとばかり言うこと、プルーンの噛みすぎ、あるいは「はっ」と息をのんでばかりの毎日です。"
+ },
+ "Illness/DLC_2/LooseJowels_Name": {
+  "src": "21e742d74a",
+  "ja": "ゆるゆるアゴ"
+ },
+ "Illness/DLC_2/NerologicalImbalance_Description": {
+  "src": "ec88aeda69",
+  "ja": "人生の方向性を深刻なまでに見失った結果、絶対的な権力者に指図されたいという、常軌を逸した（しかも仮装を伴う）欲求を抱くようになりました。自分は古代文明の人間ではないと納得させたら、次は現代社会のプレッシャーに向き合えるよう手助けする必要があります。"
+ },
+ "Illness/DLC_2/NerologicalImbalance_Name": {
+  "src": "fd1a805327",
+  "ja": "自律ネロ失調症"
+ },
+ "Illness/DLC_2/Oozmosis_Description": {
+  "src": "1387787df4",
+  "ja": "体の一番外側の膜が、通すものをあまり選ばなくなってしまいました。初期症状は、体表の湿り気、軽いしたたり、そして水たまりの形成などです。内側にあるべきものが全部外側へ出てしまう前に、治さなければなりません。"
+ },
+ "Illness/DLC_2/Oozmosis_Name": {
+  "src": "a3cd60b997",
+  "ja": "ダダ漏れ浸透圧"
+ },
+ "Illness/DLC_2/Painapple_Description": {
+  "src": "032caf847a",
+  "ja": "果物の本当にトゲトゲした部分は、食べるものではありません。というか、どんなものでもトゲトゲした部分は食べるものではありません。言うまでもないことです。食べてしまうと、こうなります。オーガニックな細かい破片が、この果物特有の酸味と相まって、かなりの苦痛をもたらします。"
+ },
+ "Illness/DLC_2/Painapple_Name": {
+  "src": "1c758775d7",
+  "ja": "イタイナップル"
+ },
+ "Illness/DLC_2/Parakeet_Name": {
+  "src": "6639158789",
+  "ja": "インコ"
+ },
+ "Illness/DLC_2/PlacidReflux_Description": {
+  "src": "fe68788516",
+  "ja": "本土から離れた暮らしがあまりにも穏やかなことに圧倒され、体がショック状態に陥り、化学的なバランスが完全に崩れてしまっています。機能が停止してしまう前に、患者の容体を安定させなければなりません。"
+ },
+ "Illness/DLC_2/PlacidReflux_Name": {
+  "src": "6654bd9ac4",
+  "ja": "まったり逆流"
+ },
+ "Illness/DLC_2/Roman_Name": {
+  "src": "ce6e440451",
+  "ja": "亀甲陣くずれ"
+ },
+ "Illness/DLC_2/SandyCrack_Description": {
+  "src": "7cc5999bbc",
+  "ja": "砂ですっかり乾ききった体の一部が、ひび割れ、崩れ、完全にバラバラになり始めています。患者には化学的な水分補給が必要です。使うのは…まあ、ほとんど水です。"
+ },
+ "Illness/DLC_2/SandyCrack_Name": {
+  "src": "4dbb48da7a",
+  "ja": "砂ひび割れ"
+ },
+ "Illness/DLC_2/ShadowBoxer_Description": {
+  "src": "1669b7f801",
+  "ja": "被害妄想と人間不信が原因です。患者は自分の影を警戒し、急な動きや光の変化に対して、巧みなフットワークと、おっかなびっくりのパンチで反応します。「大一番」を控えたアスリートによく見られます。ベッドに寝かせて、患者の足を「影の足」から切り離してやると、治療の助けになります。本当に効くんですよ。"
+ },
+ "Illness/DLC_2/ShadowBoxer_Name": {
+  "src": "09b7bd9030",
+  "ja": "シャドーボクサー"
+ },
+ "Illness/DLC_2/ToothMutiny_Description": {
+  "src": "f697dfa223",
+  "ja": "歯の衛生管理を怠ったせいで、見るからにムカつく歯が、持ち主にムカついて反乱を起こしがちになっています。"
+ },
+ "Illness/DLC_2/ToothMutiny_Name": {
+  "src": "fa203b9485",
+  "ja": "歯向かい症"
+ },
+ "Illness/DLC_2/Trumidity_Description": {
+  "src": "874d896a87",
+  "ja": "大気中の湿度の高さによってパニックに陥り、患者は墓場まで持っていくはずの秘密を洗いざらい告白してしまっています。人生を台無しにする前に、精神科医が説得して口を閉じさせ、頭を冷やさせなければなりません。"
+ },
+ "Illness/DLC_2/Trumidity_Name": {
+  "src": "437dae6f20",
+  "ja": "ぶっちゃけ湿度"
+ },
+ "Illness/DLC_2/VestedInsects_Description": {
+  "src": "25fdef87d7",
+  "ja": "ありふれたノミの上流階級の親戚とされる、ベストでびしっとめかし込んだ小さな虫たちが、患者の体の上、もしくは体内で、顕微鏡サイズの夜会を開いています。"
+ },
+ "Illness/DLC_2/VestedInsects_Name": {
+  "src": "45aee6011f",
+  "ja": "おめかし虫"
+ },
+ "Illness/DLC_2/WildSpore_Description": {
+  "src": "df11b30f5f",
+  "ja": "島に生える、特に人を酔わせる植物から空気感染する病気です。患者はちょっと…様子がおかしくなり、無謀な行動をとったり、最悪の場合は完全に野生化したりします。"
+ },
+ "Illness/DLC_2/WildSpore_Name": {
+  "src": "77a6fdc0d4",
+  "ja": "胞子猛進"
+ },
+ "Illness/DLC_3/Ant_Description": {
+  "src": "d2a44be343",
+  "ja": "最大の特徴は、自分の頭の代わりに大きなアリのような頭がついていることです。虫よけとマッシュポテトを混ぜたもので治療する必要があります。放射能を帯びたアリに噛まれたり、使用前にテレポーターの中を空にし忘れたりすることが原因です。"
+ },
+ "Illness/DLC_3/Ant_Name": {
+  "src": "f212349e5a",
+  "ja": "アントマター"
+ },
+ "Illness/DLC_3/Asterrhoids_Description": {
+  "src": "a275e549ff",
+  "ja": "患者には、敏感で蛍光色に光る炎症部位が見られます。作物が宇宙のチリに汚染され、食用には不安定すぎる状態になったことが原因です。抗炎症作用のあるお尻用軟膏での治療が必要です。"
+ },
+ "Illness/DLC_3/Asterrhoids_Name": {
+  "src": "cbd6b1da0b",
+  "ja": "流れ痔"
+ },
+ "Illness/DLC_3/Astro_Description": {
+  "src": "060ab3a4f3",
+  "ja": "よその惑星に住む宇宙人たちが、ツーポイント郡の噂を聞きつけて、乗り遅れまいとやって来ました。私たちが当たり前だと思っているもののために、何光年もの旅をしてきたのです。厳密には病気ではありませんが、銀河を越えて夢見た地球らしい暮らしを送れるよう、治療してあげる必要があります。"
+ },
+ "Illness/DLC_3/Astro_Name": {
+  "src": "57ef252973",
+  "ja": "人間味不足"
+ },
+ "Illness/DLC_3/Astroknot_Description": {
+  "src": "3fa976c795",
+  "ja": "体の内部構造の一部が絡み合って複雑な軌道構造を形成しており、ほどく必要があります。傷んだ宇宙食や、宇宙物理学を理解しようとしたことが原因です。"
+ },
+ "Illness/DLC_3/Astroknot_Name": {
+  "src": "19976127a0",
+  "ja": "宇宙こま結び"
+ },
+ "Illness/DLC_3/Cardboard_Description": {
+  "src": "64dbfdc87e",
+  "ja": "窮屈な乗り物での移動や、「簡単組み立て」の洋服ダンスとの戦いに敗れたことが原因の病気です。この簡略化・圧縮された状態から、患者を組み立て直す必要があります。"
+ },
+ "Illness/DLC_3/Cardboard_Name": {
+  "src": "b2ca8e1491",
+  "ja": "ぺちゃんこ梱包"
+ },
+ "Illness/DLC_3/Confidentures_Description": {
+  "src": "e3c7e1e854",
+  "ja": "知りたくもなかった機密情報を知ってしまったせいで、歯を食いしばったり、舌を噛んで言葉をこらえたりする頻度が危険なレベルに達しています。緊張しきった歯は体のほかの部分と疎遠になり、まるで別個の、ひょっとすると取り外せるかもしれない存在のように感じられます。患者には、自分の口と改めて打ち解けるためのセラピーが必要です。"
+ },
+ "Illness/DLC_3/Confidentures_Name": {
+  "src": "8b931ad06e",
+  "ja": "マル秘入れ歯"
+ },
+ "Illness/DLC_3/Continuthumb_Description": {
+  "src": "63c6ce846f",
+  "ja": "患者の親指は、信じられないほど自在に動きます。もしかすると、指折りの便利な存在になるかもしれません（指だけに、指折り。わかります？）。とはいえ、実際はただひたすら痛いだけなので、治療が必要です。"
+ },
+ "Illness/DLC_3/Continuthumb_Name": {
+  "src": "7035effe9a",
+  "ja": "フル可動親指"
+ },
+ "Illness/DLC_3/Cosmoss_Description": {
+  "src": "f3c743277e",
+  "ja": "患者の体内に、寄生性の宇宙ゴケが生えています。苦しみながら死に至るまでの間、時折、宇宙的な安らぎのひとときを味わうことになります。治療には、古代の月の木の樹液か、家庭用の除草剤のどちらかが必要です。"
+ },
+ "Illness/DLC_3/Cosmoss_Name": {
+  "src": "fb3c591262",
+  "ja": "コスモゴケ"
+ },
+ "Illness/DLC_3/Cow_Description": {
+  "src": "156a02bbc9",
+  "ja": "患者は人間でいることに、モーうんざりしています。自分の問題に向き合う代わりに、野原でたむろして牛のふりをしています。牛を集めている宇宙人にさらわれる前に、急いで治療しなければなりません。"
+ },
+ "Illness/DLC_3/Cow_Name": {
+  "src": "e0526a8097",
+  "ja": "モーやだ病"
+ },
+ "Illness/DLC_3/CrapDalek_Description": {
+  "src": "0cae26d2c5",
+  "ja": "「SF」への不健全な熱中が高じて、患者は一応人気があるらしいキャラクターの、間に合わせのコスチュームに閉じこもってしまいました。残された人間らしさまで失って、永遠にあの姿のままになってしまう前に、治療が必要です。だって、ほら、見てくださいよ、あれ。"
+ },
+ "Illness/DLC_3/CrapDalek_Name": {
+  "src": "399345e229",
+  "ja": "SFどハマり"
+ },
+ "Illness/DLC_3/DeepSeaDiver_Description": {
+  "src": "d720d21e39",
+  "ja": "患者はツーポイント郡では「場違い」な存在のため、防護服を着ていなければなりません。薬物療法を一通り受けて、ゆっくり横になって休めば、この地に順応できます。深海級の場違いの患者は、郡の大気を遮断するため、水も漏らさぬ密閉環境に包まれています。"
+ },
+ "Illness/DLC_3/DeepSeaDiver_Name": {
+  "src": "2eec38150f",
+  "ja": "深海級の場違い"
+ },
+ "Illness/DLC_3/Extraterrestical_Description": {
+  "src": "6ecbfc4f2f",
+  "ja": "体内に、小さくて余分な天体器官が1つ紛れ込んでいます。将来、意図せぬ重力崩壊などの合併症を起こさないよう、この「天体タマ」は摘出しておくべきです。"
+ },
+ "Illness/DLC_3/Extraterrestical_Name": {
+  "src": "6e0b1d9712",
+  "ja": "地球外タマ"
+ },
+ "Illness/DLC_3/FlackHole_Description": {
+  "src": "da8d419b1e",
+  "ja": "患者の口には異常な高密度化の兆候が見られ、病的でとてつもなくうっとうしいペースで言葉を生み出し続けます。治療するまで、平穏や静けさなど望むべくもありません。考えさせられる短編ドラマシリーズや、頭がねじ曲がりそうな宇宙フルーツが原因です。"
+ },
+ "Illness/DLC_3/FlackHole_Name": {
+  "src": "3b08614ed6",
+  "ja": "ペラックホール"
+ },
+ "Illness/DLC_3/Frog_Description": {
+  "src": "49b5926057",
+  "ja": "何年も前、ある異星生命体が、遺伝的に最も近い親戚を求めて宇宙をくまなくスキャンしたところ、見つかったのは地球のカエルでした。彼らは誰も驚かせないようカエルの姿になって親戚を訪ねる計画を立てましたが、脱出の手立ても用意せず、ごく普通のカエルの社会的地位や工学的能力も調べないままやって来てしまいました。それから何世代も経った今、地球に足止めされっぱなしでうんざりした宇宙人たちは、人間そっくりの外殻をこしらえ、それに乗り込んで研究所や病院を訪れています。本来の姿に戻って、故郷へカエルためです。"
+ },
+ "Illness/DLC_3/Frog_Name": {
+  "src": "6df1f2f24d",
+  "ja": "帰れないカエル"
+ },
+ "Illness/DLC_3/GormDeficiency_Description": {
+  "src": "ab0716e0eb",
+  "ja": "患者の遺伝的な常識が揺らぎはじめています。新たに作られる細胞からは、「間（ま）」の遺伝子がすっかり抜けてしまっています。取り返しのつかない間抜けになる前に、治療を受けなければなりません。"
+ },
+ "Illness/DLC_3/GormDeficiency_Name": {
+  "src": "940f58fcf2",
+  "ja": "おつむ欠乏症"
+ },
+ "Illness/DLC_3/Grunt_Description": {
+  "src": "a5eb603243",
+  "ja": "別名「手下現象」。DNAの欠陥により、患者の行動原理がひたすら単純で薄っぺらなものになってしまっています。よからぬことを企む誰かにつけ込まれる前に、治療を受けなければなりません。"
+ },
+ "Illness/DLC_3/Grunt_Name": {
+  "src": "8a65d1df60",
+  "ja": "下っ端症"
+ },
+ "Illness/DLC_3/HGSwells_Description": {
+  "src": "15a7c319a8",
+  "ja": "H.G.は何かの略です。宇宙人の侵略を病的なまでに恐れたり、ラジオを真に受けすぎたりすることで起こる腫れです。"
+ },
+ "Illness/DLC_3/HGSwells_Name": {
+  "src": "e7281d7131",
+  "ja": "H・G・ハレルズ"
+ },
+ "Illness/DLC_3/HomeSick_Description": {
+  "src": "25851db86f",
+  "ja": "故郷から遠く離れたことで起こる吐き気です。ツーポイント郡の住宅に対するアレルギー反応であることもあります。患者には、「家」の概念をリセットし、石膏ボードの壁や飾りクッションに慣れさせる治療が必要です。"
+ },
+ "Illness/DLC_3/HomeSick_Name": {
+  "src": "e93c24ae73",
+  "ja": "家酔い"
+ },
+ "Illness/DLC_3/Horrorscope_Description": {
+  "src": "d4c446c6bc",
+  "ja": "汚れた望遠鏡や双眼鏡、宇宙ゴーグルが原因で起こる目の感染症です。患者は気の滅入る出来事を予言したり、見るに堪えないものを目にしたりします。"
+ },
+ "Illness/DLC_3/Horrorscope_Name": {
+  "src": "2e687ea2e9",
+  "ja": "ホラースコープ"
+ },
+ "Illness/DLC_3/Hyperrealty_Description": {
+  "src": "2c5cef01b1",
+  "ja": "不動産市場にどっぷり浸かりすぎたせいで、患者は縄張りに不健全な執着を抱くようになり、さらに水圧やカーテンにもこだわるようになりました。布地への執着が人格にまで織り込まれてしまっているので、きれいにほどいて取り除かなければなりません。"
+ },
+ "Illness/DLC_3/Hyperrealty_Name": {
+  "src": "b1790ce771",
+  "ja": "ハイパー不動産"
+ },
+ "Illness/DLC_3/Isotrope_Description": {
+  "src": "e87c08bccc",
+  "ja": "患者は、自分自身とほとんど区別のつかない「同位体」になりつつあります。流行りものや決まり文句にさらされ、それを吸収してしまうことが原因です。うっとうしくなりすぎたり、危険な放射能を帯びたりする前に治療が必要です。"
+ },
+ "Illness/DLC_3/Isotrope_Name": {
+  "src": "d82d1d19fd",
+  "ja": "テンプレ同位体"
+ },
+ "Illness/DLC_3/Meteormites_Description": {
+  "src": "9cd57c16be",
+  "ja": "微小な宇宙寄生虫が、患者の体を新天地として占拠しています。このダニたちは早送りのような速さで発展するため、その文明が「終末時代」を迎える前に、体を住みにくい宿主に変える薬で治療しなければなりません。"
+ },
+ "Illness/DLC_3/Meteormites_Name": {
+  "src": "6d20cafd3d",
+  "ja": "メテオダニ"
+ },
+ "Illness/DLC_3/Neutrainers_Description": {
+  "src": "ef60b5ab0a",
+  "ja": "新しい靴を靴下なしで履いたり、足首のまわりで素粒子が不規則に活動したりすることで起こる水ぶくれです。新しい太陽系の履物の常識に慣れようとしている人に、やけに多く見られます。"
+ },
+ "Illness/DLC_3/Neutrainers_Name": {
+  "src": "41ad7055f9",
+  "ja": "中性子靴ずれ"
+ },
+ "Illness/DLC_3/PlanetaryRing_Description": {
+  "src": "21718c12fa",
+  "ja": "とてつもない密度の一点が体内に生じ、パンくずと宇宙の岩石でできた輪となって、あちこちをぐるぐると回っています。患者が裏返しになる前に、外科医がその密度を吸い出し、内臓にしっかり掃除機をかけなければなりません。密造ジェリービーンズと、ワープ速度での消化不良が原因です。"
+ },
+ "Illness/DLC_3/PlanetaryRing_Name": {
+  "src": "0ea1544452",
+  "ja": "惑星リング"
+ },
+ "Illness/DLC_3/PropellerHead_Description": {
+  "src": "8378ee0130",
+  "ja": "空中を漂う宇宙ダニの大量寄生によって起こる病気です。宿主はダニの飛行好きを受け継いでしまい、間抜けなプロペラ帽子をかぶったり、「滑空の練習中」だと信じて、ちょっとした高さから希望に満ちて飛び降りたりする姿が見られます。"
+ },
+ "Illness/DLC_3/PropellerHead_Name": {
+  "src": "4981005025",
+  "ja": "熱狂ダニ"
+ },
+ "Illness/DLC_3/Respirator_Description": {
+  "src": "acad9615d7",
+  "ja": "G（重力加速度）に対するアレルギー反応により、患者は周囲の環境を受けつけなくなっています。花粉の季節にジェットコースターに乗ったり、大気圏再突入の最中に間の悪いくしゃみをしたりすることが原因です。"
+ },
+ "Illness/DLC_3/Respirator_Name": {
+  "src": "e441e52f7a",
+  "ja": "アレルG"
+ },
+ "Illness/DLC_3/SilverSpandex_Description": {
+  "src": "3f1652f005",
+  "ja": "患者は体にぴったりした銀色のスーツに閉じ込められています。擦れてすり減ってしまう前に治療しなければなりません。「ファッションを未来へ、それも今日から！」という、見上げた心意気ながら浅はかな願望が原因です。"
+ },
+ "Illness/DLC_3/SilverSpandex_Name": {
+  "src": "f1f148e931",
+  "ja": "サイエンス・フリクション"
+ },
+ "Illness/DLC_3/SituationalGravity_Description": {
+  "src": "5487de8a45",
+  "ja": "体内に局所的な微小重力環境を生み出す病気です。臓器が体の中を自由に、のどかにふわふわと漂います。とんでもなく危険な状態です。エアロックを破り、大気をリセットしなければなりません。宇宙しゃっくりと、事の重さを受け止められないことが原因です。"
+ },
+ "Illness/DLC_3/SituationalGravity_Name": {
+  "src": "6ebe379bf0",
+  "ja": "局地的無重力"
+ },
+ "Illness/DLC_3/Spacesuit_Description": {
+  "src": "96294d48d7",
+  "ja": "患者はツーポイント郡では「場違い」な存在のため、防護服を着ていなければなりません。薬物療法を一通り受けて、ゆっくり横になって休めば、この地に順応できます。宇宙級の場違いの患者は、郡の大気を遮断するため、空気も漏らさぬ密閉環境に包まれています。"
+ },
+ "Illness/DLC_3/Spacesuit_Name": {
+  "src": "427542d83a",
+  "ja": "宇宙級の場違い"
+ },
+ "Illness/DLC_3/Sputnek_Description": {
+  "src": "5c7530574c",
+  "ja": "首が固まって動かなくなる症状で、固まる角度は月の満ち欠けとともに変化します。星や惑星、人工衛星を真上に見上げることが原因です。"
+ },
+ "Illness/DLC_3/Sputnek_Name": {
+  "src": "15f24abcfe",
+  "ja": "スプートネック"
+ },
+ "Illness/DLC_3/StarStruck_Description": {
+  "src": "f59e337b90",
+  "ja": "はぐれ星のかけらと衝突して、体のあちこちを骨折しています。次の日食がいつかを知っているようなタイプの人に、最も多く見られます。"
+ },
+ "Illness/DLC_3/StarStruck_Name": {
+  "src": "41d07b2832",
+  "ja": "星くず骨折"
+ },
+ "Illness/DLC_3/SuperHero_Description": {
+  "src": "d9d66c5ea6",
+  "ja": "患者は、リサイクルやドアを押さえてあげること以上のレベルで社会の役に立てると信じています（あるいは、信じたがっています）。商業映画と、単調な毎日の繰り返しが原因です。悪との戦いに敗れる前に（ええ、必ず敗れます）、治療しなければなりません。"
+ },
+ "Illness/DLC_3/SuperHero_Name": {
+  "src": "a0884d6533",
+  "ja": "ヒーロー気取り"
+ },
+ "Illness/DLC_3/Telemutation_Description": {
+  "src": "bf811bdd95",
+  "ja": "銀河をまたぐテレポーテーションの最中に、患者の体の一部が失われてしまいました。残っている体は、旅立つ前の本人の、いわばエラー状態の仮バージョンにすぎません。残った部分から元の姿を割り出せるよう、DNAの復元を受けなければなりません。"
+ },
+ "Illness/DLC_3/Telemutation_Name": {
+  "src": "d3eb7a52ce",
+  "ja": "テレポ変異"
+ },
+ "Illness/DLC_3/Warped_Description": {
+  "src": "c8089a8b8c",
+  "ja": "患者の内臓が、湿った木材のように反り返っています。不具合だらけの宇宙旅行と、季節外れに雨の多い秋が原因です。"
+ },
+ "Illness/DLC_3/Warped_Name": {
+  "src": "ee000b52ba",
+  "ja": "ワープゆがみ"
+ },
+ "Illness/DLC_3/ZodiacArrest_Description": {
+  "src": "4e4c596893",
+  "ja": "体が天体のリズムから外れてしまっています（とか何とか）。最近何をやってもうまくいかないのは、そのせいだったのです。月との交信が途絶えること、赤身肉、そしてフォーチュンクッキーを3つ横並びで吸い込むことが原因です。"
+ },
+ "Illness/DLC_3/ZodiacArrest_Name": {
+  "src": "b7450e8467",
+  "ja": "星座停止"
+ },
+ "Illness/DLC_4/AvocadoHands_Description": {
+  "src": "e1538a57de",
+  "ja": "患者の手がアボカドの果肉のように柔らかくぐにゃぐにゃになり、ぐにゃぐにゃでもこなせそうな作業でさえ、崩れてバラバラになってしまいます。朝っぱらから街をおしゃれにしすぎることと、アボカドを「アボ」と略すことが原因です。"
+ },
+ "Illness/DLC_4/AvocadoHands_Name": {
+  "src": "5e1e1d9470",
+  "ja": "アボカドハンド"
+ },
+ "Illness/DLC_4/Bioweasel_Description": {
+  "src": "1d33bb9190",
+  "ja": "イタチが媒介する凶暴な細菌です。オーガニックの果物や野菜の中で眠りについたのち、何も知らないサラダ好きの体を襲います。植物の洗浄に使うおぞましい化学薬品で、DNAを治療しなければなりません。残念ながら、その薬品さえ使っていれば、そもそもこんなことにはならなかったのですが。"
+ },
+ "Illness/DLC_4/Bioweasel_Name": {
+  "src": "5fefab174e",
+  "ja": "バイオイタチ"
+ },
+ "Illness/DLC_4/BodilyDruids_Description": {
+  "src": "c67f8cfb27",
+  "ja": "体内のいくつかの腺が、小さな石を分泌しはじめています。どうやってそこに運ばれたのか？何のためにあるのか？それは、科学が今も自問し続けている謎です。一年のうち特定の時期に自然をめでることが原因です。"
+ },
+ "Illness/DLC_4/BodilyDruids_Name": {
+  "src": "65c6fc2ac1",
+  "ja": "ドルイド結石"
+ },
+ "Illness/DLC_4/BurningDesire_Description": {
+  "src": "135666cb96",
+  "ja": "よくある話ですが、ちょっとした火花が、大きな炎へと燃え上がってしまいました。何か（あるいは誰か）への深い情熱、枯れ草をかむこと、そして自分のお腹をふいごのように押して遊ぶことが原因です。"
+ },
+ "Illness/DLC_4/BurningDesire_Name": {
+  "src": "97f74edc7a",
+  "ja": "情熱炎上"
+ },
+ "Illness/DLC_4/CarbonFootprint_Description": {
+  "src": "eb2d35373d",
+  "ja": "かつては「すす虫」と呼ばれていた病気で、足や足首のまわりから煙っぽい残留物がにじみ出ます。患者のDNAを調べ、問題をその鎖から永久に取り除かなければなりません。焦げたトーストを食べること、マッチで遊ぶこと、そして環境のために自分の役目を果たさないことが原因です。"
+ },
+ "Illness/DLC_4/CarbonFootprint_Name": {
+  "src": "a6ec0f1694",
+  "ja": "炭素の足あと"
+ },
+ "Illness/DLC_4/ChocolateShorts_Description": {
+  "src": "285fac84a9",
+  "ja": "長時間のドライブ、特大のくしゃみ、キャンプで食べた生焼けの肉が原因で起こる粗相です。患者には、着替えと、「誰にでもあることだよ」と言ってくれる人が必要です。"
+ },
+ "Illness/DLC_4/ChocolateShorts_Name": {
+  "src": "d66a44052c",
+  "ja": "チョコパンツ"
+ },
+ "Illness/DLC_4/Colander_Description": {
+  "src": "9337c05496",
+  "ja": "患者は一つの考えを追い続けることすらできません。スキャンすると思考が穴だらけのザル状態になっているのがわかり、あれほどたわごとばかり口にしていた理由にも説明がつきます。患者が頭にザルをかぶるのは心の状態を表現しているためだと考えられていますが、単にちょっと頭のネジが外れているだけかもしれません。"
+ },
+ "Illness/DLC_4/Colander_Name": {
+  "src": "a515620166",
+  "ja": "ザル思考"
+ },
+ "Illness/DLC_4/CraftAilment_Description": {
+  "src": "c20dcb5872",
+  "ja": "複雑でほろ苦い状況にうまく対処できない患者は、感情を瓶詰めにして溜め込んできました。それを外科手術で取り出し、その手の品を扱う人たちに卸さなければなりません。"
+ },
+ "Illness/DLC_4/CraftAilment_Name": {
+  "src": "c792c7b743",
+  "ja": "感情の自家醸造"
+ },
+ "Illness/DLC_4/CrystalBalls_Description": {
+  "src": "d50aaf495f",
+  "ja": "ガラスのような謎の球体が体内に出現しました。これにはいくつかの意味が考えられます。商売や恋愛での成功か、重大な危険か、あるいは驚きの激安価格か。割れてひどい不運と計り知れない身体的ダメージをもたらす前に、外科医に取り除いてもらう必要があります。"
+ },
+ "Illness/DLC_4/CrystalBalls_Name": {
+  "src": "51f9aec7d1",
+  "ja": "水晶玉"
+ },
+ "Illness/DLC_4/DilutedPupils_Description": {
+  "src": "a2926a9fc0",
+  "ja": "かつては小さな扇風機をずらりと並べて治療されていた病気ですが、現在では、ラムネ味の目薬と「くらくらし粉」を薬用にブレンドしたものを服用するのが最善とされています。"
+ },
+ "Illness/DLC_4/DilutedPupils_Name": {
+  "src": "547ccc81ff",
+  "ja": "水割り瞳孔"
+ },
+ "Illness/DLC_4/EcoWorrier_Description": {
+  "src": "51585c2f86",
+  "ja": "気候にまつわる恐怖があちこちに溜まり、自分自身を攻撃しはじめています。患者に必要なのは、しばらくのあいだ精神科医に嘘をついてもらうことだけ。そうすれば、すべて大丈夫になるはずです。いや、大丈夫ではないんですが、まあ、ね。"
+ },
+ "Illness/DLC_4/EcoWorrier_Name": {
+  "src": "80f296a2ad",
+  "ja": "エコ心配症"
+ },
+ "Illness/DLC_4/FlappyHamper_Description": {
+  "src": "9c1fed8b58",
+  "ja": "古い言い回し（「ちょっとしたパタパタバスケット」）に由来する用語で、医療現場では主に、手足の先が編みかごに挟まれて起こるさまざまなけがを指して使われます。風の強い日のピクニックと、間の悪さが原因です。"
+ },
+ "Illness/DLC_4/FlappyHamper_Name": {
+  "src": "242b08997e",
+  "ja": "パタパタバスケット"
+ },
+ "Illness/DLC_4/FlowerPot_Description": {
+  "src": "6332972e23",
+  "ja": "患者は環境への不安を家庭の庭いじりにぶつけ、自分ではどうにもならないことの埋め合わせとして、カーネーションや菊を取りつかれたように世話します。病名の由来である頭の植木鉢のほかに、夜中の草むしり、肥料でふくらんだポケット、血走った目などがよく見られる症状です。"
+ },
+ "Illness/DLC_4/FlowerPot_Name": {
+  "src": "735f7c54cd",
+  "ja": "鉢植え頭"
+ },
+ "Illness/DLC_4/FootInMouth_Description": {
+  "src": "5b4d5e8f05",
+  "ja": "判断腺の感染症で、黄身が2つ入った卵と、グループチャットのやりすぎが原因です。患者は失言を連発するので、決定的にやらかして自分を丸ごと飲み込んでしまう前に治さなければなりません。"
+ },
+ "Illness/DLC_4/FootInMouth_Name": {
+  "src": "df30b723de",
+  "ja": "足口病"
+ },
+ "Illness/DLC_4/GreenFingers_Description": {
+  "src": "7e403717d1",
+  "ja": "園芸上手な人を指す「緑の指」という比喩とは違い、この病気では手が文字どおり緑色になります。患者は取りつかれたように園芸関連の活動に没頭するため、熊手や種の袋、そしてついには土に埋もれてしまう前に治さなければなりません。"
+ },
+ "Illness/DLC_4/GreenFingers_Name": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Illness/DLC_4/HareHead_Description": {
+  "src": "7df23969bc",
+  "ja": "奇妙な行動と浅はかな決断を繰り返し、さらにウサギのような頭になるのがこの病気の特徴です。野ウサギアレルギー、悪魔のレタス、そして夜通しのお茶会が原因です。"
+ },
+ "Illness/DLC_4/HareHead_Name": {
+  "src": "a91ec1f243",
+  "ja": "ウサギ脳"
+ },
+ "Illness/DLC_4/HeavyHanded_Description": {
+  "src": "ff7368e906",
+  "ja": "慢性的な繊細さの欠如により、患者の手の肉が腫れ上がって密度が増すことがあります。議論を単純化しすぎたり、小さじを大さじと読み間違えたりした結果です。この問題と、あのずっしり重い「手引き」を持ち歩く負担を和らげるには、体内の感度を調整し直す必要があります。"
+ },
+ "Illness/DLC_4/HeavyHanded_Name": {
+  "src": "fa30af578f",
+  "ja": "手加減知らず"
+ },
+ "Illness/DLC_4/Incensed_Description": {
+  "src": "27988f1e4d",
+  "ja": "お香の煙に拒否反応を起こした患者は、リラックスどころかカッカしています。本人に合わせて特別に調合した、洗練されたアロマのブレンドで落ち着かせる必要があります。"
+ },
+ "Illness/DLC_4/Incensed_Name": {
+  "src": "cd227db5a5",
+  "ja": "ぷんぷんお香"
+ },
+ "Illness/DLC_4/MageFright_Description": {
+  "src": "c017a69e62",
+  "ja": "ファンタジーRPGのせいで、患者は自分が魔法に無防備なのではないかと被害妄想に陥っています。痕跡も残らないほど微量の何かを投与して、「これは魔法だよ」と言ってあげましょう。"
+ },
+ "Illness/DLC_4/MageFright_Name": {
+  "src": "ae3128f03e",
+  "ja": "魔法びびり"
+ },
+ "Illness/DLC_4/Mulch_Description": {
+  "src": "6858dc9e9b",
+  "ja": "胃の内側が、落ち葉とウッドチップの層で覆われています。症状は、妙なカサカサ音や、森の地面のようなにおいなど。表土や草木全般を口にすることが原因です。患者には、野菜やキノコは食べた後ではなく、食べる前に洗うよう伝えましょう。"
+ },
+ "Illness/DLC_4/Mulch_Name": {
+  "src": "110aeff9de",
+  "ja": "おなか腐葉土"
+ },
+ "Illness/DLC_4/NastyTrip_Description": {
+  "src": "e616e67677",
+  "ja": "ひどいつまずき（トリップ）による骨折であることから、こう呼ばれています。運動神経の鈍さ、見えない木の根、そしてだまし絵のポスターに気を取られることが原因です。"
+ },
+ "Illness/DLC_4/NastyTrip_Name": {
+  "src": "32f2077339",
+  "ja": "痛恨のつまずき"
+ },
+ "Illness/DLC_4/Pesticitis_Description": {
+  "src": "e31b9e4408",
+  "ja": "患者が本物の厄介者になってしまう病気です。その迷惑ぶりは千差万別で、わざと変なタイミングで拍手することから、まだ食べられるパンを捨てることまで、さまざまな形をとります。主にアブラムシやハタネズミから感染しますが、病的にうっとうしく、うっとうしいほど病的な人から直接うつることもあります。"
+ },
+ "Illness/DLC_4/Pesticitis_Name": {
+  "src": "78d6253d67",
+  "ja": "害虫炎"
+ },
+ "Illness/DLC_4/PineDented_Description": {
+  "src": "3fb11c924c",
+  "ja": "森の一部にぶつかって跳ね返された患者は、体も心もすっかりへこんでいます。皆さん、木には絶対に勝てませんよ。"
+ },
+ "Illness/DLC_4/PineDented_Name": {
+  "src": "766c97f966",
+  "ja": "松ヘコみ"
+ },
+ "Illness/DLC_4/Pinocchio_Description": {
+  "src": "e257442647",
+  "ja": "U.S.O.菌（虚偽誘発菌）をたっぷり抱えたウソつき虫が、油断している人間の体に住みつきます。宿主は体がこわばって木のようになり、聞いてくれる人なら誰にでも嘘をつき、自分の良心を体の外に住まわせてしまいます。また「本物」になれたと実感するには、治療が必要です。"
+ },
+ "Illness/DLC_4/Pinocchio_Name": {
+  "src": "2f0979d1ca",
+  "ja": "ウソつき虫"
+ },
+ "Illness/DLC_4/Puck_Description": {
+  "src": "5dfce880f8",
+  "ja": "患者は、牧神っぽさの増したおかしな姿のまま抜け出せず、いわば「つながれた」状態になっており、普段の本人らしからぬいたずらや、角の立つ振る舞いを見せることがあります。「ヤギ消し」と呼ばれる、とびきりまずい薬で治療する必要があります。幸い、患者はたいていのものなら食べられます…"
+ },
+ "Illness/DLC_4/Puck_Name": {
+  "src": "536fd6d524",
+  "ja": "やんちゃヤギ"
+ },
+ "Illness/DLC_4/Retrogaze_Description": {
+  "src": "b424b7ac49",
+  "ja": "没入感たっぷりの幻覚的なノスタルジーの一種で、患者には物事が「昔はこうだったはず」という姿で、しばしば温かみのあるセピア色に見えてしまいます。新しい（たいていは昔ほどひどくない）問題と、天体の不規則な動きが原因です。あの頃だって大して良くなかったのだと教えるセラピーを、ひと通り受ける必要があります。"
+ },
+ "Illness/DLC_4/Retrogaze_Name": {
+  "src": "cd288037d7",
+  "ja": "レトロ目線"
+ },
+ "Illness/DLC_4/Roadstool_Description": {
+  "src": "ad11aeac10",
+  "ja": "旅のしすぎで、患者のお腹の調子が乱れています。体に「我が家にいるような」安心感を与える薬を飲ませて、再び快適に、身軽に旅ができるようにしてあげる必要があります。"
+ },
+ "Illness/DLC_4/Roadstool_Name": {
+  "src": "97b8156189",
+  "ja": "旅のお便り"
+ },
+ "Illness/DLC_4/Scarecrow_Description": {
+  "src": "ba41f0850b",
+  "ja": "極度の花粉症で、患者はかゆくてイライラし、鳥たちのあらゆる悪だくみから作物を守れる体になってしまいます。あ、そうそう、それと体がワラになっちゃうんでした…いつもそこを言い忘れるんですよね。"
+ },
+ "Illness/DLC_4/Scarecrow_Name": {
+  "src": "f58f2544c6",
+  "ja": "わら乱し"
+ },
+ "Illness/DLC_4/Spellbound_Description": {
+  "src": "a6772bfbe1",
+  "ja": "便秘の呪文をかけられてしまった患者は、トイレ方面でお困りです。闇の魔法ほど、お日さまの当たらない場所を直撃するといいますからね。"
+ },
+ "Illness/DLC_4/Spellbound_Name": {
+  "src": "da191bf08a",
+  "ja": "便秘の呪縛"
+ },
+ "Illness/DLC_4/Sproutrage_Description": {
+  "src": "72ed68d024",
+  "ja": "つつましいミニキャベツ、芽キャベツをめぐる白熱した論争が原因の病気です。患者は、あまりに膨大な意見に延々とさらされ続けて、すっかり疲れ果てています。治療はできますが、この騒ぎが本当に終わるのは、もっと面白い話題があると人々が気づいたときです。"
+ },
+ "Illness/DLC_4/Sproutrage_Name": {
+  "src": "90c30cad15",
+  "ja": "芽キレベツ"
+ },
+ "Illness/DLC_4/Stumblebum_Description": {
+  "src": "44d02165ed",
+  "ja": "見ているこっちが恥ずかしくなるようなドジっぷりと愚かさを、発作的に繰り返すのが特徴です。明らかに手に負えない状況なのに、何年も「わかってますよ」という顔をし続けてきたせいで、患者のDNAが変化してしまいました。私たち全員を道連れにする前に、その無能っぷりを遺伝子レベルで取り除かなければなりません。"
+ },
+ "Illness/DLC_4/Stumblebum_Name": {
+  "src": "2953a39fe2",
+  "ja": "知ったかドジ"
+ },
+ "Illness/DLC_4/Tech_Description": {
+  "src": "e1b656bf34",
+  "ja": "患者は、欠陥があったり、時代遅れだったり、マルウェアまみれだったりするテクノロジーのせいでデータが破損しており、ソフトウェアの緊急アップデートで治療する必要があります。ネットにつながりすぎることと、トイレでスマホをいじることが原因です。"
+ },
+ "Illness/DLC_4/Tech_Name": {
+  "src": "f222ff4d0e",
+  "ja": "バグパッチ"
+ },
+ "Illness/DLC_4/TenderBox_Description": {
+  "src": "63adfffb35",
+  "ja": "息が詰まるようなヒリヒリした痛みと、かすかな火打ち石のにおいが特徴です。主な原因は、火をおこそうと悪戦苦闘して過ごす長いキャンプ旅行です。"
+ },
+ "Illness/DLC_4/TenderBox_Name": {
+  "src": "d8e3941895",
+  "ja": "ヒリヒリ火種"
+ },
+ "Illness/DLC_4/VegNose_Description": {
+  "src": "fa510b4278",
+  "ja": "鼻を変形させ、患者をでっかいカブ顔にしてしまう感染症です。患者には、頭を土に突っ込んだり、みんなが大好きなあのトリュフ探しの豚のモノマネをしたりしないよう注意しておきましょう。"
+ },
+ "Illness/DLC_4/VegNose_Name": {
+  "src": "62b688afdc",
+  "ja": "カブ鼻"
+ },
+ "Illness/DLC_4/WeepingIris_Description": {
+  "src": "def8ff98f8",
+  "ja": "泣き続けたせいで、患者の目の蛇口が一つ、いや二つ、ゆるんで水漏れしています。元気づけてあげることと、体の配管を締め直す薬が必要です。"
+ },
+ "Illness/DLC_4/WeepingIris_Name": {
+  "src": "07eb00a64a",
+  "ja": "しだれアイリス"
+ },
+ "Illness/DLC_5/ActionHero_Description": {
+  "src": "bf9b8d9538",
+  "ja": "患者は、何の根拠もないのに、自分の重要性と能力をとんでもなく過大評価しています。病的なほど鼻持ちならない人から、神経質なほど普通の人へと戻すために、軽めの精神科的お説教をひと通り受けさせなければなりません。1枚分の値段で2枚もらえる映画チケットと、ちょっとほめられただけで天狗になることが原因です。"
+ },
+ "Illness/DLC_5/ActionHero_Name": {
+  "src": "83a4bd907e",
+  "ja": "主人公病"
+ },
+ "Illness/DLC_5/ArtSick_Description": {
+  "src": "fe327977bc",
+  "ja": "軽いアンニュイから激しい実存的絶望まで、重症度に幅のある病気です。絵の具の揮発ガス、薄めていない水彩絵の具、そして線からはみ出して色を塗ることが原因です。"
+ },
+ "Illness/DLC_5/ArtSick_Name": {
+  "src": "d45782407a",
+  "ja": "アート病み"
+ },
+ "Illness/DLC_5/Blooper_Description": {
+  "src": "b597ab06a9",
+  "ja": "体内のコードに、根本的で、しばしば笑えるエラー（NG）が入り込んでいます。このプロ意識に欠ける配列をDNAの本編から切り取り、体のボーナスDNA（いわば特典映像）へ移さなければなりません。患者は笑いが止まらなくなったり、「セリフ何でしたっけ？」と聞いてきたりすることがあります。"
+ },
+ "Illness/DLC_5/Blooper_Name": {
+  "src": "4fd7caef9d",
+  "ja": "NG連発"
+ },
+ "Illness/DLC_5/BlueBlood_Description": {
+  "src": "5350692dc7",
+  "ja": "患者の体液が、けばけばしく、どこか得意げな青色に染まっています。出しっぱなしにされたお金（多くは何世代にもわたって放置されたもの）から感染する病気で、ただちに血液を監査し、厄介な富を取り上げなければなりません。"
+ },
+ "Illness/DLC_5/BlueBlood_Name": {
+  "src": "d1036514eb",
+  "ja": "青い血統"
+ },
+ "Illness/DLC_5/BrokenLeg_Description": {
+  "src": "f3d5a4af06",
+  "ja": "舞台のベテランも医療のプロも、役者に「幸運を祈る」と声をかけることの危険性をよく理解しています。実際、ツーポイント郡で毎年発生する脚の骨折のうち1.5%以上は、応援する人がずっと安全なおまじない「脚を折れ（ブレイク・ア・レッグ）」を言い忘れたことによる、直接的かつ皮肉な結果なのです。善意かどうかは関係ありません。人の幸運を祈る前に、よく考えましょう。"
+ },
+ "Illness/DLC_5/BrokenLeg_Name": {
+  "src": "28188bc554",
+  "ja": "脚の骨折"
+ },
+ "Illness/DLC_5/Canapains_Description": {
+  "src": "ddd45d936c",
+  "ja": "患者は、ひと口サイズの腸の不快感に見舞われます。怪しいフィンガーフードと、洗い方の雑な銀食器が原因です。治療のコースは、まず前菜（オードブル）から。体内をかき回して、珍しい卵だか、高価な調味料だか、何かの燻製だか、とにかく不快感の原因になっているものを取り除きましょう。"
+ },
+ "Illness/DLC_5/Canapains_Name": {
+  "src": "7b45c32bfb",
+  "ja": "カナッペイン"
+ },
+ "Illness/DLC_5/Concertoes_Description": {
+  "src": "a375af481c",
+  "ja": "映画のせいで、ピアノは人の頭の上にしか落ちてこないものだと思われがちですが、ときには足の上に落ちることもあり、それはそれでまったくもって望ましくありません。つま先がひどく骨折しているため、患者が歩くと、かすかにクラシック音楽のような音がします。"
+ },
+ "Illness/DLC_5/Concertoes_Name": {
+  "src": "e3690da056",
+  "ja": "足指協奏曲"
+ },
+ "Illness/DLC_5/CorruptFootage_Description": {
+  "src": "6285b5675a",
+  "ja": "足の骨に穴があいてしまい、「編集」が必要な状態です。慎重に修復したうえで、保護用のアナログフィルムで包まなければなりません。原因は、撮影現場でつまずくこと、フィルムのリールをかかとに落とすこと、そして誰かがチェーン店のコーヒーカップを画面に映り込ませたまま放置すること…"
+ },
+ "Illness/DLC_5/CorruptFootage_Name": {
+  "src": "85a99de37a",
+  "ja": "足のコマ落ち"
+ },
+ "Illness/DLC_5/CrossFrayed_Description": {
+  "src": "e113c566a2",
+  "ja": "映画業界で古くから使われている場面転換の技法「クロスフェード」に対する、アレルギー反応の一種です。肉眼ではわかりませんが、クロスほつれの人の細胞を顕微鏡で観察すると、「フェードアウト」しかけているように見えます。この技法はあらゆる場所で使われているため、遺伝子コードから不耐性そのものを取り除いてしまうのが最も安全です。"
+ },
+ "Illness/DLC_5/CrossFrayed_Name": {
+  "src": "6e19eb8dfc",
+  "ja": "クロスほつれ"
+ },
+ "Illness/DLC_5/DirectorsGut_Description": {
+  "src": "201474a07e",
+  "ja": "決断の下しすぎと、カビの生えたベーグルが原因の慢性的な腹痛です。"
+ },
+ "Illness/DLC_5/DirectorsGut_Name": {
+  "src": "4036515a4b",
+  "ja": "監督の胃痛"
+ },
+ "Illness/DLC_5/DramaticPaws_Description": {
+  "src": "20f34302c0",
+  "ja": "患者の手が、あるものの味をしめてしまいました。それは…ドラマです！手はまるで意思を持ったかのように、ただ「物語」のためだけに行動し、しばしば本人を不利な状況や危険に追い込みます。いわゆる「劇的おてて」には、ケンカを始めたり、飲み物を人にぶっかけたり、さらには…なんと…倒してはいけないものを倒したりした例が知られています。"
+ },
+ "Illness/DLC_5/DramaticPaws_Name": {
+  "src": "729e678c55",
+  "ja": "劇的おてて"
+ },
+ "Illness/DLC_5/Dressage_Description": {
+  "src": "e65f30eb6d",
+  "ja": "馬や馬小屋、キルティングのベストから感染するウイルス性の疾患です。ほとんどの場合は無症状で、内臓が整然と、優雅に体内を練り歩き始めるだけですが、周辺視野が狭くなったり、ときおり「ヒヒーン」といなないたりする症例を報告する医師もいます。"
+ },
+ "Illness/DLC_5/Dressage_Name": {
+  "src": "49180c6c46",
+  "ja": "内臓馬術"
+ },
+ "Illness/DLC_5/Extrasensory_Description": {
+  "src": "0300c76f4d",
+  "ja": "セリフもなく、役名は「くたびれた老人」や「バレリーナその4」程度という俳優がかかる病気です。カフェの場面の背景で会話するふりを続けてきた人生が、患者の社交性をすり減らしてしまいました。今では身ぶり手ぶりを交えてもごもごとつぶやき、ときおり笑い声を上げます。「フガ、ヌファ、バ・ダ・ラ・ダ・ダーッ！ハハ。…あ」まさに「モブの人生はモブの芸術を模倣する」というわけです…"
+ },
+ "Illness/DLC_5/Extrasensory_Name": {
+  "src": "faa3df2f90",
+  "ja": "モブパシー"
+ },
+ "Illness/DLC_5/FlashBack_Description": {
+  "src": "9a605a04ae",
+  "ja": "強烈なデジャヴに伴う幻覚が原因で、突然、背中に激痛が走ります。患者は、自分自身を（背中の痛みから）救うために未来から「バック」してきたのだと思い込むことがあります。ケガをしたり、何かの拍子に未来を変えてしまったりする前に、そうではないと納得させる必要があります。"
+ },
+ "Illness/DLC_5/FlashBack_Name": {
+  "src": "157a857b35",
+  "ja": "ギックリバック"
+ },
+ "Illness/DLC_5/FourthwallProblem_Description": {
+  "src": "6d070e194c",
+  "ja": "かつては称賛され、今や悪名高い精神科医、エベニーザー・フォースウォールが最初に発見した疾患です。患者は現実と空想の区別がつかず、舞台の上手と下手の区別もつきません。原因は、隠しカメラや「ドッキリ」、そして自分の現実を粉々に打ち砕かれることです。重症になると、自分は何やら大がかりなシミュレーションの中にいるのだと思い込んでしまうこともあります。"
+ },
+ "Illness/DLC_5/FourthwallProblem_Name": {
+  "src": "141cee33df",
+  "ja": "第四の壁問題"
+ },
+ "Illness/DLC_5/Foxtrodden_Description": {
+  "src": "2a5f95ecb6",
+  "ja": "体の内外にできたごく微細な打ち身のせいで、全身がつややかに輝いていますが、残念ながら今にも破裂しそうな状態です。体の構造的な強度を回復させ、「パン！」とはじけてしまうのを防ぐため、手術を受けなければなりません。原因は、ダンスフロアで過ごす長い夜、違法なスパ施術、そしてキツネの大群の暴走です。"
+ },
+ "Illness/DLC_5/Foxtrodden_Name": {
+  "src": "7d0ba21bfb",
+  "ja": "踊ったり踏まれたり"
+ },
+ "Illness/DLC_5/GuestCist_Description": {
+  "src": "36b168daba",
+  "ja": "主催者にもプロデューサーにもケータリング業者にも、等しくよく見られる病気です。イベントの企画というのは、ストレスの多い仕事なのです。パーティーというものが生まれたばかりの頃、このでこぼこしたふくらみの中には、招かれなかった者たちの霊が宿っていると言われていました。伝統的に、パーティーの終わりには、ふくらみが破裂するまで主催者を棒で叩き、欠席者たちの魂を解放していたのです。この風習はのちに、危険なうえに、かなり気持ち悪いとみなされるようになりました。"
+ },
+ "Illness/DLC_5/GuestCist_Name": {
+  "src": "0c05eb8225",
+  "ja": "招かれざるコブ"
+ },
+ "Illness/DLC_5/HeadBanger_Description": {
+  "src": "a03a19a722",
+  "ja": "頭が硬くなってしまう重度の頭痛で、頭にほんのりとした（たいていは気づかないほどの）メタルな質感をもたらします。しばらく頭を振るのをやめて安静にし、まったりとしたバイブスを注射してもらう必要があります。原因は、パワーコード、ロックおよび／またはロール、そして水分不足です。"
+ },
+ "Illness/DLC_5/HeadBanger_Name": {
+  "src": "86909a464f",
+  "ja": "ヘドバン頭痛"
+ },
+ "Illness/DLC_5/Hotdog_Description": {
+  "src": "17a80cbe6f",
+  "ja": "キャリアのためには（長い目で見れば）それが一番だと信じ込み、ホットドッグの格好をしてしまう妄想性の疾患です。マスタード・プラセボを1クール投与し、ソーセージの格好をしなければならなかった有名俳優などほとんどいない、と安心させてあげる必要があります。原因は、オーディションの機会が少ないことと、ホットドッグ屋台のおじさんの言うことを真に受けたことです。"
+ },
+ "Illness/DLC_5/Hotdog_Name": {
+  "src": "a13b0e4cb8",
+  "ja": "ウインナー志望"
+ },
+ "Illness/DLC_5/Limelit_Description": {
+  "src": "0c77bce10a",
+  "ja": "患者の体内が、黄緑色の光に照らされているように見えます。本人が燃え尽きてしまう前に、外科医がメスを入れて問題を正さなければなりません。原因は、突然メディアの脚光を浴びることと、舞台照明を飲み込むことです。"
+ },
+ "Illness/DLC_5/Limelit_Name": {
+  "src": "4a7d6aaeaf",
+  "ja": "ライムライト症"
+ },
+ "Illness/DLC_5/Listless_Description": {
+  "src": "3fd4cff81c",
+  "ja": "自分の重要度を不健全なまでに気にすることで起こる、仲間外れによるトラウマの一種です。要するに、自分が重要人物として扱われないことが、とてもとても悲しいのです。「超」重要人物（VIP）どころか、ただの重要人物ですらないのですから。自尊心を取り戻させるには、リストなんてただの紙切れだ、重要かどうかなんて主観の問題だ、といった極悪なウソの数々を信じ込ませる必要があります。"
+ },
+ "Illness/DLC_5/Listless_Name": {
+  "src": "f3769784bd",
+  "ja": "リスト漏れ"
+ },
+ "Illness/DLC_5/Metrognomic_Description": {
+  "src": "0797068171",
+  "ja": "患者には、規則正しく繰り返すビートが聞こえています。患者はそれを、小さな魔法の生き物、いわゆる「耳ノーム」が奏でているのだと信じています。聴覚の治療（ノームとはまったく関係ありません）を受けたあとも、患者は魔法を信じていたり、マブダチのノームのために何かしらのクエストを成し遂げようとしたりすることがあります。悲しいかな、医療関係者の間では、好きにさせておくのが一番だという結論に至っています。"
+ },
+ "Illness/DLC_5/Metrognomic_Name": {
+  "src": "aa81f8e6c4",
+  "ja": "メトロノーム耳"
+ },
+ "Illness/DLC_5/MintyCondition_Description": {
+  "src": "3e9874f112",
+  "ja": "その名前とは裏腹に、患者は（ほのかにペパーミントの香りを漂わせていることもありますが）「ミントコンディション（新品同様）」とはほど遠い状態にあります。原因となる奇妙な細菌は、高価なハーブティーや、ものすごく古いコミック本を介して感染するのが一般的です。"
+ },
+ "Illness/DLC_5/MintyCondition_Name": {
+  "src": "310e4715dc",
+  "ja": "ミントコンディション"
+ },
+ "Illness/DLC_5/MoCap_Description": {
+  "src": "989674778d",
+  "ja": "特殊効果に過剰にさらされたことが原因で、患者の体は、自動生成された世界と私たちの世界との狭間に閉じ込められています。永遠に消えてしまう前に治療して、ピンポン玉をひとつ残らず取り除かなければなりません。"
+ },
+ "Illness/DLC_5/MoCap_Name": {
+  "src": "c9cfedb7db",
+  "ja": "モーション酔い"
+ },
+ "Illness/DLC_5/Monopoly_Description": {
+  "src": "49971d1dc9",
+  "ja": "患者は、自分が裕福に見えるかどうかを危険なほど気にしています。大金持ちに見せようと、レーシングカーやシルクハット、指ぬきに有り金をすべてつぎ込んでしまいます。破産を避けるには、ウソをつくのは悪者のすることで、本当の豊かさは内面から生まれるのだと納得させてくれる、甘ったるい何かを注射する必要があります。患者は病院へ行かなければなりません。直接、病院へ行くこと。「GO」を通過しても…まあ、おわかりですよね。"
+ },
+ "Illness/DLC_5/Monopoly_Name": {
+  "src": "8c7cecfd65",
+  "ja": "モノポリー症"
+ },
+ "Illness/DLC_5/MudPerson_Name": {
+  "src": "4ab500052b",
+  "ja": "泥人間"
+ },
+ "Illness/DLC_5/Mud_Description": {
+  "src": "c2ac3d68c1",
+  "ja": "患者は、誤って土を口にしてしまったことで「泥中毒」になっています。確かに、しばらくは踊ったり、大地との一体感を味わったりして楽しいかもしれませんが、やがて身も心もすっかり泥くさくなってしまいます。内側も外側も、徹底的に洗浄する必要があります。"
+ },
+ "Illness/DLC_5/Mud_Name": {
+  "src": "054a7894aa",
+  "ja": "土に還りかけ"
+ },
+ "Illness/DLC_5/PaperBag_Description": {
+  "src": "f3fd9ca417",
+  "ja": "患者は、スパイや海外メディアに監視されていると思い込んでいます。その疑念に対抗し、身元を守るため、二番煎じで効果ゼロの変装に手を出しました。これ以上シャイになる前に治療が必要です。また、誰も患者の正体なんて気にしていないと安心させてあげなければなりません。それに、どうせバレバレですしね…"
+ },
+ "Illness/DLC_5/PaperBag_Name": {
+  "src": "5736beb86f",
+  "ja": "お忍び紙袋"
+ },
+ "Illness/DLC_5/Scream_Description": {
+  "src": "54f2306c8c",
+  "ja": "患者は、見るからに極度のショックを受けた顔をしています。それも四六時中です。呪われた絵の具から感染することが多いのですが、画廊で気に入った作品の値段を見たとたん、「ただの複製なのに！？」と自然発症することもあります。"
+ },
+ "Illness/DLC_5/Scream_Name": {
+  "src": "0a6f69a7a0",
+  "ja": "カルチャーショック"
+ },
+ "Illness/DLC_5/ShiftingPerspective_Description": {
+  "src": "3a73d20fa3",
+  "ja": "奥行きの知覚を狙い撃ちする疾患です。患者は平らな面をうまく認識できなかったり、ある物体が実際に小さいのか、それともただすごく遠くにあるだけなのかを見分けられなかったりします。原因は、目の錯覚への拒絶反応と、島で過ごす日曜日の午後です。"
+ },
+ "Illness/DLC_5/ShiftingPerspective_Name": {
+  "src": "9aa634a432",
+  "ja": "遠近法ずれ"
+ },
+ "Illness/DLC_5/Sinewment_Description": {
+  "src": "4d170e68e6",
+  "ja": "体の「筋」に生じる痛みと張りです。原因は、ハッピーエンド、物語を最後まで読み終えること、そしてエンドロールの見すぎです。"
+ },
+ "Illness/DLC_5/Sinewment_Name": {
+  "src": "7cd50692e1",
+  "ja": "筋書き痛"
+ },
+ "Illness/DLC_5/SnotTwist_Description": {
+  "src": "1e491ebeef",
+  "ja": "鼻水が複雑にねじれて、患者の気道に影響を及ぼします。原因は、物語の急展開と、すべてが夢オチだったと判明することです。"
+ },
+ "Illness/DLC_5/SnotTwist_Name": {
+  "src": "a34488f704",
+  "ja": "鼻水どんでん返し"
+ },
+ "Illness/DLC_5/SquareEyes_Description": {
+  "src": "baed43ad13",
+  "ja": "患者の目が、冗談抜きで四角くなり、おまけにバックライトまで点灯しています。抗ピクセル薬を投与し、画面からもう少し離れて座るよう言い聞かせる必要があります。"
+ },
+ "Illness/DLC_5/SquareEyes_Name": {
+  "src": "35069b8a32",
+  "ja": "四角い目"
+ },
+ "Illness/DLC_5/StageHand_Description": {
+  "src": "f5d1795f74",
+  "ja": "映画・演劇・テレビ業界の裏方スタッフがかかる、多種多様な手の病気をまとめて呼ぶために作られた総称です。よくある原因としては、ドライアイス、人食い俳優、そして無責任なほど鋭い「作り物」の武器を、刃のほうからつかんでしまうことなどが挙げられます。"
+ },
+ "Illness/DLC_5/StageHand_Name": {
+  "src": "00969309d1",
+  "ja": "裏方の手"
+ },
+ "Illness/DLC_5/Stuntman_Description": {
+  "src": "da94fcb6b8",
+  "ja": "患者は、何が退屈で、何がワクワクして、何が危険なのか区別がつかなくなっており、ごくありふれた作業にさえ大きな喜びを感じてしまいます。華麗だけど命取りなことをしでかす前に、感覚を再調整してあげなければなりません。何もかもがエキサイティングなんてことはありえませんし、そんなのは健康的でも現実的でもないのです。原因は、階段の手すりを滑り降りること、ぴったりの小銭を持っていること、そして撮影現場で転げ回ることです。"
+ },
+ "Illness/DLC_5/Stuntman_Name": {
+  "src": "f9b88bdf1e",
+  "ja": "スタントラブル"
+ },
+ "Illness/DLC_5/ToySoldier_Description": {
+  "src": "3be67b31e6",
+  "ja": "体が、敵意を持つ一部ポリマー製の寄生体に侵略されています。患者の外見は緑一色になり、柔軟性が極端に失われます。ポーズを決めたまま固まってしまうまで、兵隊よろしく黙々と前進を続けますが、人並みの硬さを取り戻したいなら、溶かして、こして、型に流し直す必要があります。"
+ },
+ "Illness/DLC_5/ToySoldier_Name": {
+  "src": "1ae6c9c5c2",
+  "ja": "二等兵パーツ"
+ },
+ "Illness/DLC_5/WardrobeMalfunction_Description": {
+  "src": "fe0a7a8ee5",
+  "ja": "衣装ダンス、あるいはそれに負けないくらい重い衣装箱や小道具箱にぶつかったり、押しつぶされたりすることで起こる、さまざまな骨の疾患です。たいていは、間の悪いときに集中力が途切れたことが原因です。よくある引き金は、白昼夢、サンドイッチに気を取られること、そして社会の窓が開いていないか確認することです。"
+ },
+ "Illness/DLC_5/WardrobeMalfunction_Name": {
+  "src": "16aacedca9",
+  "ja": "衣装ダンス事故"
+ },
+ "Illness/DLC_5/WritersBlock_Description": {
+  "src": "f4cdf815be",
+  "ja": "髪に絵筆を挿しているのはごく普通のことですが、頭に鉛筆が刺さっているのは普通ではありません。この招かれざる文房具が、脳の…ええと、何て言うんでしたっけ…そう、「文章」をつかさどる部分をふさいでいるのです。とにかく、いい文章が書けるようになりたいなら、それを取り除かないといけないと思いました。"
+ },
+ "Illness/DLC_5/WritersBlock_Name": {
+  "src": "dd47be28c1",
+  "ja": "えんぴつ詰まり"
+ },
+ "Illness/DLC_6/AgeFright_Description": {
+  "src": "5f41c727aa",
+  "ja": "時の流れに対する不合理な恐怖です。タイムトラベルが存在するせいで、症状はいっそう深刻になっています。"
+ },
+ "Illness/DLC_6/AgeFright_Name": {
+  "src": "e2e135ca53",
+  "ja": "加齢恐怖症"
+ },
+ "Illness/DLC_6/Beheaded_Description": {
+  "src": "9abc2adbe5",
+  "ja": "文字どおり「合わせる顔がない」この症例も、デ・ルクス装置を使えば簡単に元どおりにできます。その者の首をつなげよ！"
+ },
+ "Illness/DLC_6/Beheaded_Name": {
+  "src": "4176cd9ecb",
+  "ja": "首なし症"
+ },
+ "Illness/DLC_6/BionicPlague_Description": {
+  "src": "47ac53b8d1",
+  "ja": "患者は、当のロボット部品に何の相談もなく、その部品で自分の体を強化してしまいました。その結果、周りは大爆笑、本人は深刻な健康問題を抱えることになりました。"
+ },
+ "Illness/DLC_6/BionicPlague_Name": {
+  "src": "cbd1e400fc",
+  "ja": "バイオニックペスト"
+ },
+ "Illness/DLC_6/BloatOfArms_Description": {
+  "src": "cbfc8b4f03",
+  "ja": "俗に「従者ひじ」とも呼ばれます。騎士の重たい装備一式を運ぶのは、前腕にとてもこたえるのです。"
+ },
+ "Illness/DLC_6/BloatOfArms_Name": {
+  "src": "26bf8dbfbb",
+  "ja": "むくみ紋章"
+ },
+ "Illness/DLC_6/BlueTeeth_Description": {
+  "src": "edf1b4f93c",
+  "ja": "ワイヤレス・デンタルフロスの使いすぎによって生じる、歯のエナメル質の変色です。"
+ },
+ "Illness/DLC_6/BlueTeeth_Name": {
+  "src": "4ed5b54a76",
+  "ja": "ブルートゥース"
+ },
+ "Illness/DLC_6/BoneHead_Description": {
+  "src": "318ec3fe95",
+  "ja": "原始的な道具で耳の穴を掃除しようとした、浅はかな試みの結果です。患者は「驚くほど手応えがなかった」と報告しています。"
+ },
+ "Illness/DLC_6/BoneHead_Name": {
+  "src": "ead31eba1b",
+  "ja": "ホネ頭"
+ },
+ "Illness/DLC_6/Byteheaded_Description": {
+  "src": "0c1c75ef28",
+  "ja": "記憶（メモリー）の破損を防ぐため、医師は「ハードウェアの安全な取り外し」を慎重に行わなければなりません。"
+ },
+ "Illness/DLC_6/Byteheaded_Name": {
+  "src": "1fa47ba308",
+  "ja": "電脳頭"
+ },
+ "Illness/DLC_6/Byteheadedness_Description": {
+  "src": "df1a46e9bb",
+  "ja": "ヘッドライト症の超高度な変異株です。記憶（メモリー）の破損を防ぐため、医師は「ハードウェアの安全な取り外し」を慎重に行わなければなりません。"
+ },
+ "Illness/DLC_6/ChewedRose_Description": {
+  "src": "12ba8f5c60",
+  "ja": "トゲにまつわる病気の一種で、たいていは、カッコつけたり色っぽく見せたりしようとする見当違いな試みの結果です。"
+ },
+ "Illness/DLC_6/ChewedRose_Name": {
+  "src": "705aa606c1",
+  "ja": "バラくわえ症"
+ },
+ "Illness/DLC_6/Clockjaw_Description": {
+  "src": "9f8a394e39",
+  "ja": "あごの骨折によって、およそ1秒に1回、本人の意思とは関係なく「チック、タック」と音が鳴ってしまいます。"
+ },
+ "Illness/DLC_6/Clockjaw_Name": {
+  "src": "326e839e83",
+  "ja": "チクタクあご"
+ },
+ "Illness/DLC_6/Codpiece_Description": {
+  "src": "59abb4eb2f",
+  "ja": "患者は、漁船で作業中に「はまってしまった」と言い張りますが、それ以上のことはたいてい話したがりません。安静にして、ふさわしいエサを用意すれば、つるりと抜け出てくるはずです。ただし、それまでの間の生臭さ（と話のうさんくささ）ばかりはどうしようもありません。"
+ },
+ "Illness/DLC_6/Codpiece_Name": {
+  "src": "b0489ea5fe",
+  "ja": "タラピース"
+ },
+ "Illness/DLC_6/DinoSores_Description": {
+  "src": "a07b7f0915",
+  "ja": "巨大な先史時代のトカゲにかまれたあとに起こりうる後遺症です。患者は軽い腫れと炎症に加え、どうやらあまりおいしくなかったらしいと告げられたことで、プライドまで傷ついたと訴えています。"
+ },
+ "Illness/DLC_6/DinoSores_Name": {
+  "src": "b8d41ccbe2",
+  "ja": "恐竜ただれ"
+ },
+ "Illness/DLC_6/Dragon_Description": {
+  "src": "709988a0b1",
+  "ja": "二次的な症状として、金貨をため込む、ときどき空を飛ぶ、ロバに恋心を抱くようになる、などがあります。"
+ },
+ "Illness/DLC_6/Dragon_Name": {
+  "src": "9e3e06750e",
+  "ja": "爬虫類機能不全"
+ },
+ "Illness/DLC_6/FomoSapiens_Description": {
+  "src": "022efe7d5d",
+  "ja": "患者は、近頃の若者たちの間で人類の進化があまりに速く進んでいることに不安を抱いています。わしらの若い頃はウロコと、だらんとした大きな尻尾があったもんじゃ。それの何がいかんというんじゃ？"
+ },
+ "Illness/DLC_6/FomoSapiens_Name": {
+  "src": "e78d45c7f4",
+  "ja": "アセリ・サピエンス"
+ },
+ "Illness/DLC_6/Forefraught_Description": {
+  "src": "99bb082707",
+  "ja": "患者は、何をするのも怖くて身がすくんでしまいます。どんなことであっても、です。行動には、ぞっとするような、しかも十分に起こりうる結果が伴うのだと気づいたことで発症します。"
+ },
+ "Illness/DLC_6/Forefraught_Name": {
+  "src": "869847c244",
+  "ja": "取り越し苦労症"
+ },
+ "Illness/DLC_6/FossilEyes_Description": {
+  "src": "c86b2e8b9c",
+  "ja": "患者は、フラクタル模様をまじまじと見つめ、どこを見ても黄金比を見いだしてしまう傾向があります。患者のDNAが、ちょっとばかりらせん状になりすぎたことが原因です。"
+ },
+ "Illness/DLC_6/FossilEyes_Name": {
+  "src": "1722f73b20",
+  "ja": "化石の目"
+ },
+ "Illness/DLC_6/FracturedTimeline_Description": {
+  "src": "aa02d50588",
+  "ja": "患者は、自らの起源と運命から外れてしまっています。原因としては、新しい人格を「お試し」すること、次元転移装置でのお遊び、閉まりかけのスライディング・ドアの前に立ちふさがることなどが挙げられます。物語の展開としては最高ですが、存在としてのまとまりを保つうえでは、あまりよろしくありません。"
+ },
+ "Illness/DLC_6/FracturedTimeline_Name": {
+  "src": "5d8762d58c",
+  "ja": "時間軸骨折"
+ },
+ "Illness/DLC_6/Futurism_Description": {
+  "src": "0b85adf280",
+  "ja": "キュビズムが何世紀もかけて変異したもので、この新しい株はデジタル画像を介して感染できます。私はどうも好きになれませんね…"
+ },
+ "Illness/DLC_6/Futurism_Name": {
+  "src": "e4088d9858",
+  "ja": "フューチャリズム"
+ },
+ "Illness/DLC_6/GlassDome_Description": {
+  "src": "9f8e05f2dc",
+  "ja": "頭がもろくなるのが特徴の病気で、紫外線に長時間さらされることが原因ですが、晴れた日に雲がなかったり、凸面ガラスがあったりすると、問題はさらに「拡大」されます。"
+ },
+ "Illness/DLC_6/GlassDome_Name": {
+  "src": "0eb399a551",
+  "ja": "ガラス頭"
+ },
+ "Illness/DLC_6/HackingCough_Description": {
+  "src": "9e643b2b02",
+  "ja": "コンピューターウイルスの一種で、発作的に猛烈な勢いでタイピングしてしまうのが特徴です。よくある原因は、不正なプロモコード、パスワードを忘れること、そして「侵入成功」というセリフの多用です。"
+ },
+ "Illness/DLC_6/HackingCough_Name": {
+  "src": "f1d30232b2",
+  "ja": "ハッキング咳"
+ },
+ "Illness/DLC_6/HistoricalLaughter_Description": {
+  "src": "df7fd55f36",
+  "ja": "患者は、数時間前、数日前、ときには何年も前に聞いた冗談で、抑えきれない笑いの発作を起こします。その場にいた人にしかわからない面白さなんです。"
+ },
+ "Illness/DLC_6/HistoricalLaughter_Name": {
+  "src": "7a5a44a969",
+  "ja": "歴史的爆笑"
+ },
+ "Illness/DLC_6/Hologlands_Description": {
+  "src": "fa6aa32f84",
+  "ja": "早期の診断をすり抜ける、人を欺く病気です。困ったことに、ちょうどいい角度から見ると、分泌腺がまったく正常に見えてしまうのです。"
+ },
+ "Illness/DLC_6/Hologlands_Name": {
+  "src": "e21ccae83a",
+  "ja": "ホログラム腺"
+ },
+ "Illness/DLC_6/Hotheaded_Description": {
+  "src": "fef52f40b4",
+  "ja": "ウイルスの進化を示す興味深い例です。産業革命以前の社会では、ヘッドライト症はたいてい、技術的には劣るものの、より時代に合ったこの形で現れていました。原因は、炉端でのうたた寝と、棒きれ遊びです。"
+ },
+ "Illness/DLC_6/Hotheaded_Name": {
+  "src": "281720713f",
+  "ja": "カッカ頭"
+ },
+ "Illness/DLC_6/Jester_Description": {
+  "src": "36797c5955",
+  "ja": "道化には豊かで由緒ある伝統がありますが、それは元から断たねばなりません。原因は、無理難題を言う君主、火を飲み込むこと、そしてジャグリングの発明です。"
+ },
+ "Illness/DLC_6/Jester_Name": {
+  "src": "55a823e994",
+  "ja": "道化感染症"
+ },
+ "Illness/DLC_6/KnightMites_Description": {
+  "src": "42ce0d8547",
+  "ja": "この寄生虫たちは、騎士道の名誉を重んじる厳格な掟に従っています。治療では、顕微鏡サイズの手袋を投げつけて、塗り薬とローションによる決闘を申し込みます。"
+ },
+ "Illness/DLC_6/KnightMites_Name": {
+  "src": "6b2ad6dbfb",
+  "ja": "騎士道ダニ"
+ },
+ "Illness/DLC_6/LiveryDisease_Description": {
+  "src": "599d0e289f",
+  "ja": "サイズの合わない衛兵の制服をしょっちゅう着ていると、擦れ、けいれん、そしてお尻への食い込みが起こることがあります。"
+ },
+ "Illness/DLC_6/LiveryDisease_Name": {
+  "src": "dfb47e60cc",
+  "ja": "制服ずれ"
+ },
+ "Illness/DLC_6/Loopy_Description": {
+  "src": "54af4faf14",
+  "ja": "患者は、自分が来たところなのか、行くところなのかもわからなくなっています。あれだけタイムトラベルをすれば、誰だってそうなるでしょう。二度と元には戻れません（基本的な治療を受けない限りは）。"
+ },
+ "Illness/DLC_6/Loopy_Name": {
+  "src": "e9741b3a23",
+  "ja": "ループぼけ"
+ },
+ "Illness/DLC_6/MadScientist_Description": {
+  "src": "48ec3457dd",
+  "ja": "反証となる物的証拠（とケガ）が山ほどあるにもかかわらず、患者は自分に科学の才能があると完全に信じ込んでいます。現実を見る目をたっぷり処方し、ついでに散髪もすれば、きっとうまくいくでしょう。"
+ },
+ "Illness/DLC_6/MadScientist_Name": {
+  "src": "5cd2adc9e2",
+  "ja": "人工知能"
+ },
+ "Illness/DLC_6/MissingLink_Description": {
+  "src": "ce82e310f7",
+  "ja": "脊椎の損傷で、問題を起こしている、ずれた骨のかけらを交換する手術で治療します。不快感、ひどい猫背、そして森での迷子を引き起こすことがあります。"
+ },
+ "Illness/DLC_6/MissingLink_Name": {
+  "src": "bf87aff093",
+  "ja": "ミッシングリンク"
+ },
+ "Illness/DLC_6/Parapox_Description": {
+  "src": "20e155c7b1",
+  "ja": "通称「パラドックス病」というウイルス感染症によって引き起こされ、同時にその原因でもあります。治療にあたるスタッフは、あまり深く考えないようにしてください。"
+ },
+ "Illness/DLC_6/Parapox_Name": {
+  "src": "22d98fbbaa",
+  "ja": "パラドックス病"
+ },
+ "Illness/DLC_6/PneumaticTubes_Description": {
+  "src": "7f0b07aa7d",
+  "ja": "脳が、丸めてカプセルに詰めた紙のメモを使い、神経系を通じてメッセージをやり取りしています。治療には、手術でイントラネットを導入し、脳のメールを設定するのが一番です。"
+ },
+ "Illness/DLC_6/PneumaticTubes_Name": {
+  "src": "6c66637160",
+  "ja": "脳内気送管"
+ },
+ "Illness/DLC_6/Predestinitis_Description": {
+  "src": "7dd1d9c622",
+  "ja": "予定調和炎の発症は、避けようがないのと同じくらい予測もしやすいものです。なんとも皮肉なことに、それを防ごうとする努力が原因となることが多いのです。"
+ },
+ "Illness/DLC_6/Predestinitis_Name": {
+  "src": "2904dba709",
+  "ja": "予定調和炎"
+ },
+ "Illness/DLC_6/RockStar_Description": {
+  "src": "ada0f11ab0",
+  "ja": "ロックスター気取りの重症型です。患者は、その前提となる数千年分の音楽の伝統がまだ生まれてもいないというのに、妄想を抱き続けています。"
+ },
+ "Illness/DLC_6/RockStar_Name": {
+  "src": "84a435af0b",
+  "ja": "ロックスター"
+ },
+ "Illness/DLC_6/RollingStones_Description": {
+  "src": "6549f96065",
+  "ja": "この鉱物っぽい病気の初期症状には、唇と舌の腫れや赤み、そして指のベタつき（スティッキー・フィンガーズ）などがあります。"
+ },
+ "Illness/DLC_6/RollingStones_Name": {
+  "src": "3dea0370a3",
+  "ja": "ローリング結石"
+ },
+ "Illness/DLC_6/Slackbladder_Description": {
+  "src": "22a7f2e6d3",
+  "ja": "患者は政治権力への飽くなき欲望に取りつかれますが、トイレがやたらと近くなるせいで、その野望にはしょっちゅう水を差されています。"
+ },
+ "Illness/DLC_6/Slackbladder_Name": {
+  "src": "f938c382a8",
+  "ja": "野心頻尿"
+ },
+ "Illness/DLC_6/Talknology_Description": {
+  "src": "1cbcd959cd",
+  "ja": "異常な量子エネルギー波長のゆらぎによってシナプス結合が乱れ、患者はもっともらしいだけで意味のない科学用語をまくし立てるようになります。感染力が非常に強い病気です。"
+ },
+ "Illness/DLC_6/Talknology_Name": {
+  "src": "d3ed708a26",
+  "ja": "トークノロジー"
+ },
+ "Illness/DLC_6/TarredPits_Description": {
+  "src": "e5e030ab38",
+  "ja": "わきの下に黒くドロドロした物質がたまる病気で、たいていは患者が「遊泳禁止」の看板を無視したことが原因です。あれは「お願い」じゃなかったんですよ…"
+ },
+ "Illness/DLC_6/TarredPits_Name": {
+  "src": "090135ade0",
+  "ja": "わきタール沼"
+ },
+ "Illness/DLC_6/TimeWarts_Description": {
+  "src": "683b4cb297",
+  "ja": "左にポツンとできたコブが、右へジワリとにじんでいくだけ。またまた時空イボです。"
+ },
+ "Illness/DLC_6/TimeWarts_Name": {
+  "src": "5b6060a01e",
+  "ja": "時空イボ"
+ },
+ "Illness/DLC_6/WoolyManMouth_Description": {
+  "src": "131b56a06a",
+  "ja": "顔の毛が過剰に伸びる病気で、治療せずに放っておくと、深刻な感覚障害や、狩りの最中の悲劇的な勘違いを招くことがあります。"
+ },
+ "Illness/DLC_6/WoolyManMouth_Name": {
+  "src": "87c8bc8082",
+  "ja": "毛長マンマウス"
+ },
+ "Illness/DLC_7/Alarmed_Description": {
+  "src": "c3453074d3",
+  "ja": "ツーポイント郡の住民並みの頻度で、救急車が駆けつけるような事態を目撃したり、それに巻き込まれたりするのは、大きなストレスになりえます。"
+ },
+ "Illness/DLC_7/Alarmed_Name": {
+  "src": "753e5f4ce8",
+  "ja": "警報過敏症"
+ },
+ "Illness/DLC_7/BusyBody_Description": {
+  "src": "2f6708177c",
+  "ja": "働きすぎによる症状で、都市部のビジネス街でよく見られます。患者は、やめどきというものを知りません。"
+ },
+ "Illness/DLC_7/BusyBody_Name": {
+  "src": "741246e5c1",
+  "ja": "社畜体質"
+ },
+ "Illness/DLC_7/Cyclonic_Description": {
+  "src": "c481dee86d",
+  "ja": "つむじ風によって引き起こされる吐き気とめまいです。患者いわく、すっかりつむじを曲げてしまうそうです。"
+ },
+ "Illness/DLC_7/Cyclonic_Name": {
+  "src": "4c0ea2cbbd",
+  "ja": "サイクロン式イライラ"
+ },
+ "Illness/DLC_7/FrostedTips_Description": {
+  "src": "08d793fe43",
+  "ja": "極度の「クール」に長時間さらされることで発症します。"
+ },
+ "Illness/DLC_7/FrostedTips_Name": {
+  "src": "a5d0a7a69d",
+  "ja": "しもやけ毛先"
+ },
+ "Illness/DLC_7/HairlineFracture_Description": {
+  "src": "f3c448f3e8",
+  "ja": "頭のケガが原因で、患者の生え際が後退してしまいました。まさに危機一髪でした。"
+ },
+ "Illness/DLC_7/HairlineFracture_Name": {
+  "src": "36685cf4f5",
+  "ja": "生え際骨折"
+ },
+ "Illness/DLC_7/HazardousWaist_Description": {
+  "src": "baebf01f08",
+  "ja": "危険な工業用化学物質にさらされると、今度は患者自身が、その化学物質と同じ危険な性質を示すようになることがあります。人は食べたものでできている、というわけです。"
+ },
+ "Illness/DLC_7/HazardousWaist_Name": {
+  "src": "db642a42c2",
+  "ja": "有害ウエスト"
+ },
+ "Illness/DLC_7/Hives_Description": {
+  "src": "fcf92cdd6b",
+  "ja": "巣はただちに撤去することをおすすめします。ハチたちに不法侵入で訴えられても文句は言えませんので。"
+ },
+ "Illness/DLC_7/Hives_Name": {
+  "src": "4f62c2ff7a",
+  "ja": "ハチの巣頭"
+ },
+ "Illness/DLC_7/MeanFeet_Description": {
+  "src": "3349468239",
+  "ja": "患者のほかの部分の振る舞いがどうであれ、ひざから下だけは悪意むき出しで、遠慮というものをまるで知りません。"
+ },
+ "Illness/DLC_7/MeanFeet_Name": {
+  "src": "9bc5f740c8",
+  "ja": "ガラの悪い足"
+ },
+ "Illness/DLC_7/Peaky_Description": {
+  "src": "c397fe4b1d",
+  "ja": "下を見たせいで起こる極度のめまい。だから見るなって今言ったばかりでしょ、テリー！まったくもう、どこにも連れて行けないんだから。"
+ },
+ "Illness/DLC_7/Peaky_Name": {
+  "src": "850bd2a75d",
+  "ja": "山頂蒼白"
+ },
+ "Illness/DLC_7/PelvicCrust_Description": {
+  "src": "460f01ae10",
+  "ja": "患者の腰骨のまわりを、石灰化した皮が覆ってしまう症状。焦げたところさえこそげ落とせば、問題ありません。"
+ },
+ "Illness/DLC_7/PelvicCrust_Name": {
+  "src": "762fbd579c",
+  "ja": "骨盤おこげ"
+ },
+ "Illness/DLC_7/PisteOff_Description": {
+  "src": "18e08843b2",
+  "ja": "スキーヤーたちの間では、「空中より雪の上のほうがいい」という点でおおむね意見が一致しています。"
+ },
+ "Illness/DLC_7/PisteOff_Name": {
+  "src": "c5f573f156",
+  "ja": "ゲレンデぶちギレ"
+ },
+ "Illness/DLC_7/ScrambledLegs_Description": {
+  "src": "ba2ed85bf7",
+  "ja": "脚の骨はすべてそろっていますが、正しい順番で並んでいるとは限りません。"
+ },
+ "Illness/DLC_7/ScrambledLegs_Name": {
+  "src": "e46f51907f",
+  "ja": "スクランブルレッグ"
+ },
+ "Illness/DLC_7/ShakenKidneys_Description": {
+  "src": "2e9c2f1cab",
+  "ja": "何らかの揺れを経験した患者の内臓が、その後も長いこと振動し続ける症状。この振動で手術器具が共鳴して音を立てることがありますが、医師の皆さんは「ジャムセッション」を控えるようお願いします。"
+ },
+ "Illness/DLC_7/ShakenKidneys_Name": {
+  "src": "f58240cecc",
+  "ja": "腎臓シェイク"
+ },
+ "Illness/DLC_7/Snowballed_Description": {
+  "src": "7bb5ef6e48",
+  "ja": "ゲレンデでよくある事故。雪だるま式に大きな問題へと発展することもしばしば。"
+ },
+ "Illness/DLC_7/Snowballed_Name": {
+  "src": "8def01da8a",
+  "ja": "スノープロブレム"
+ },
+ "Illness/DLC_7/Sticky_Description": {
+  "src": "da31e42e82",
+  "ja": "患者いわく、靴底にガムがくっついたまま歩いているような感覚が、全身で起きているそうです。"
+ },
+ "Illness/DLC_7/Sticky_Name": {
+  "src": "d8f6d391ba",
+  "ja": "ベタベタ症"
+ },
+ "Illness/DLC_7/TrafficJam_Description": {
+  "src": "6cf8d70378",
+  "ja": "空気の悪い都会で座りっぱなしの時間が長すぎたせいで、体のあちこちのすき間に汚れがたまる症状。いわば、渋滞が招く体内渋滞です。"
+ },
+ "Illness/DLC_7/TrafficJam_Name": {
+  "src": "74afdec361",
+  "ja": "渋滞づまり"
+ },
+ "Illness/DLC_7/UnderTheWeather_Description": {
+  "src": "a5f3510334",
+  "ja": "局地的な気象現象。歌手フラン・ヒーリィの頭上で初めて観測されました。"
+ },
+ "Illness/DLC_7/UnderTheWeather_Name": {
+  "src": "9b27d9c035",
+  "ja": "どんより気分"
+ },
+ "Illness/DLC_7/WeatheredVeins_Description": {
+  "src": "4b2728cc23",
+  "ja": "強風や過酷な環境のせいで、患者の血管系が摩耗してしまう症状。体内がなんとも味わい深い素朴な風合いに仕上がりますが、本人の体には実はあまりよくありません。"
+ },
+ "Illness/DLC_7/WeatheredVeins_Name": {
+  "src": "5af24435a3",
+  "ja": "風化血管"
+ },
+ "Illness/DLC_7/WetBehindTheEars_Description": {
+  "src": "1036088580",
+  "ja": "耳の炎症。たいていは海水やアレルゲン、ダブステップなど、耳を刺激するものに長時間浸かっていたことが原因です。"
+ },
+ "Illness/DLC_7/WetBehindTheEars_Name": {
+  "src": "3070fdafcd",
+  "ja": "ジメジメ耳"
+ },
+ "Illness/DecisionRash_Description": {
+  "src": "4637125c8c",
+  "ja": "あまりに急いで決断を迫られたときに出る、不快な発疹。"
+ },
+ "Illness/DecisionRash_Name": {
+  "src": "cc0ffc0f78",
+  "ja": "即決じんましん"
+ },
+ "Illness/DenimGenes_Description": {
+  "src": "aa30cad874",
+  "ja": "肌がデニムのような見た目になる症状。強いイライラを引き起こしますが、その主な理由はシャワーの後なかなか乾かないことです。原因はバングル社の遺伝子組み換えジーンズだと考えられており、同製品はすでにリコールされています。"
+ },
+ "Illness/DenimGenes_Name": {
+  "src": "e20110b7eb",
+  "ja": "デニム遺伝子"
+ },
+ "Illness/Electrified_Description": {
+  "src": "6366323fba",
+  "ja": "トースターにナイフを、コンセントにフォークを同時に突っ込むと、こうなります。"
+ },
+ "Illness/Electrified_Name": {
+  "src": "6053eb8a63",
+  "ja": "ビリビリショック"
+ },
+ "Illness/Emperor sSyndrome_Description": {
+  "src": "40f5992da2",
+  "ja": "患者は自分が服を着ていると思い込んでいます。いずれ「むき出しの現実」を突きつけられることでしょう。"
+ },
+ "Illness/Emperor sSyndrome_Name": {
+  "src": "ebb055f134",
+  "ja": "裸の王様症"
+ },
+ "Illness/EmperorComplex_Name": {
+  "src": "b774a05908",
+  "ja": "皇帝気取り"
+ },
+ "Illness/FlatulentDNA_Description": {
+  "src": "754fd9e6a9",
+  "ja": "遺伝性の疾患。"
+ },
+ "Illness/FlatulentDNA_Name": {
+  "src": "9571cf2759",
+  "ja": "おならDNA"
+ },
+ "Illness/FloatyHead_Description": {
+  "src": "4f638d6091",
+  "ja": "膨らみすぎたエゴが原因です。"
+ },
+ "Illness/FloatyHead_Name": {
+  "src": "afc3c1f1ac",
+  "ja": "浮かれ頭"
+ },
+ "Illness/FloppyArm_Description": {
+  "src": "f290541d6a",
+  "ja": "過度な運動が原因。骨折病棟が必要です。"
+ },
+ "Illness/FloppyArm_Name": {
+  "src": "b922873d87",
+  "ja": "ぶらぶら腕"
+ },
+ "Illness/FloppyDiscs_Description": {
+  "src": "220981e305",
+  "ja": "脊椎の椎間板（ディスク）がしっちゃかめっちゃかになり、記憶容量がごくわずかになってしまう症状。"
+ },
+ "Illness/FloppyDiscs_Name": {
+  "src": "5974c81342",
+  "ja": "フロッピー椎間板"
+ },
+ "Illness/Flumps_Description": {
+  "src": "72f57c03d5",
+  "ja": "なんとも不運な遺伝性の疾患。できものは取り除けますが、またすぐに生えてくることがよくあります。たいていは遺伝子を組み直すしか手がありません。"
+ },
+ "Illness/Flumps_Name": {
+  "src": "dc2217fcbc",
+  "ja": "ふにゃこぶ"
+ },
+ "Illness/Frankenstein_Name": {
+  "src": "2752fdce78",
+  "ja": "フランケンシュタイン"
+ },
+ "Illness/FreudianLips_Description": {
+  "src": "f1ab82fe17",
+  "ja": "カメラを向けられると、過剰にアヒル口をしてしまう症状。大脳皮質にみだらな考えがたまることで起こります。精神科医が潜在意識の栓を開けて余分な考えをビーカーに抜き取る必要があり、抜き取った考えは焼却炉で安全に処分できます。"
+ },
+ "Illness/FreudianLips_Name": {
+  "src": "e9e7795e90",
+  "ja": "フロイト的アヒル口"
+ },
+ "Illness/FrightHeaded_Description": {
+  "src": "3bfe732aa9",
+  "ja": "不気味な考えが、顔の内側の大事なドロドロした部分をすっかりくり抜いて、取って代わってしまった症状。目・鼻・口から光が漏れていますが、その光は患者本人と同じく、かなりぼんやりしています。「ぺちゃんこ頭」と混同しないように。"
+ },
+ "Illness/FrightHeaded_Name": {
+  "src": "9c93b3e994",
+  "ja": "おばけカボチャ頭"
+ },
+ "Illness/GeneticGurning_Description": {
+  "src": "754fd9e6a9",
+  "ja": "遺伝性の疾患。"
+ },
+ "Illness/GeneticGurning_Name": {
+  "src": "3934f8732a",
+  "ja": "遺伝性変顔"
+ },
+ "Illness/GeneticMumps_Description": {
+  "src": "754fd9e6a9",
+  "ja": "遺伝性の疾患。"
+ },
+ "Illness/GeneticMumps_Name": {
+  "src": "3b585ce6b9",
+  "ja": "遺伝性おたふく"
+ },
+ "Illness/GreyAnatomy_Description": {
+  "src": "323a587e3d",
+  "ja": "実存的な絶望から、しばしば色が抜け落ちてしまう症状。色彩療法室が必要です。"
+ },
+ "Illness/GreyAnatomy_Name": {
+  "src": "e13d259e29",
+  "ja": "グレイ・アナトミー"
+ },
+ "Illness/Grout_Description": {
+  "src": "4f4e968da4",
+  "ja": "目地痛風は浴室でうつることが多い病気ですが、現代の薬はよく効きます。昔はドライバーで痛い思いをしながらほじくり出すしかなかったのです。"
+ },
+ "Illness/Grout_Name": {
+  "src": "6747a2b08a",
+  "ja": "目地痛風"
+ },
+ "Illness/GurningLoins_Description": {
+  "src": "87457b86b3",
+  "ja": "見ないと信じられないほど気の毒な症状。でも一度見たら、もう忘れられません。とにかく見ないことです。悪いことは言いませんから。"
+ },
+ "Illness/GurningLoins_Name": {
+  "src": "2d92884e51",
+  "ja": "変顔股間"
+ },
+ "Illness/HeartThrob_Description": {
+  "src": "b649f0f055",
+  "ja": "痛いほど魅力的な状態。しばしば胸の痛みを招きます。外科手術で患者をできる限り見るに堪えない姿にする必要があります。"
+ },
+ "Illness/HeartThrob_Name": {
+  "src": "3510d63c6a",
+  "ja": "モテすぎ症"
+ },
+ "Illness/HopHip_Description": {
+  "src": "6696265d4e",
+  "ja": "若者の音楽に合わせてヒップしたりホップしたりしすぎたことで起こるケガ。骨折病棟での治療が必要です。"
+ },
+ "Illness/HopHip_Name": {
+  "src": "79512edbaf",
+  "ja": "ホップヒップ"
+ },
+ "Illness/HumerusInjury_Description": {
+  "src": "e79f25e499",
+  "ja": "患者たちにとって、この上腕のケガはまったく冗談じゃありません。"
+ },
+ "Illness/HumerusInjury_Name": {
+  "src": "b5487df3a5",
+  "ja": "冗談骨折"
+ },
+ "Illness/HurtyLeg_Description": {
+  "src": "f290541d6a",
+  "ja": "過度な運動が原因。骨折病棟が必要です。"
+ },
+ "Illness/HurtyLeg_Name": {
+  "src": "427b41208d",
+  "ja": "ズキズキ脚"
+ },
+ "Illness/Hyper_Description": {
+  "src": "87f161974d",
+  "ja": "娯楽や食べ物、飲み物を常に探し求めてしまう精神疾患。"
+ },
+ "Illness/Hyper_Name": {
+  "src": "2b7074e8ec",
+  "ja": "ハイテンション症"
+ },
+ "Illness/InflatedEgo_Description": {
+  "src": "001ba81d51",
+  "ja": "ナルシスト的な考えが危険なほど蓄積した状態。放っておくと、エゴの一部が体中の穴という穴からはみ出し始め、周囲の人をひどく不快にさせます。精神科医が巨大な針を使って、慎重にエゴをしぼませる必要があります。"
+ },
+ "Illness/InflatedEgo_Name": {
+  "src": "984154b36c",
+  "ja": "うぬぼれ風船"
+ },
+ "Illness/JazzHand_Description": {
+  "src": "1538725bf8",
+  "ja": "熱心すぎる指パッチンや手振り、そしてアシッドジャズを長時間浴び続けたことによる化学やけどが原因の、手のケガ。"
+ },
+ "Illness/JazzHand_Name": {
+  "src": "dfcbe271b0",
+  "ja": "ジャズハンド"
+ },
+ "Illness/JestInfection_Name": {
+  "src": "45aa151776",
+  "ja": "道化師炎"
+ },
+ "Illness/JumboDNA_Description": {
+  "src": "12ed728e96",
+  "ja": "この症状のルーツは、ジャンボ・メガコープのDNA研究所にさかのぼります。社長のジャンボ・マクナリーが自分の2倍の大きさのクローンを作ろうとしたところ、うっかり、普通サイズの体に特大のDNA分子が詰め込まれた人々を何百人も生み出してしまったのです。"
+ },
+ "Illness/JumboDNA_Name": {
+  "src": "89c70ade2c",
+  "ja": "ジャンボDNA"
+ },
+ "Illness/LazyBones_Description": {
+  "src": "3c3c8eb074",
+  "ja": "食事のカルシウム不足による骨格の疲労。診断がついたら患者をただちに病棟へ運び込み、看護師にミルクとクッキーを食べさせてもらいながら、数日間眠らせる必要があります。"
+ },
+ "Illness/LazyBones_Name": {
+  "src": "91e7f93d74",
+  "ja": "骨惜しみ症"
+ },
+ "Illness/LeopardSkin_Description": {
+  "src": "e742fb69a4",
+  "ja": "近年なかなかおしゃれだと人気の皮膚異常。この変異は、グロックル・ベイ動物園の研究所で、ある科学者が人間とネコの交配種を作ろうとしたことに端を発しています。関連疾患の「ライオン頭」を生んだのも、この同じ事件です。"
+ },
+ "Illness/LeopardSkin_Name": {
+  "src": "7cef776f45",
+  "ja": "ヒョウ柄肌"
+ },
+ "Illness/LightHeaded_Description": {
+  "src": "39eb4ddadf",
+  "ja": "この病気の患者は、ぷっくりと丸い電球のような頭でひときわ目立ちます。"
+ },
+ "Illness/LightHeaded_Name": {
+  "src": "af0d0f8fc5",
+  "ja": "ヘッドライト症"
+ },
+ "Illness/LitterBug_Description": {
+  "src": "8f2defe5db",
+  "ja": "患者が手当たり次第に物をポイ捨てしてしまう細菌感染症。"
+ },
+ "Illness/LitterBug_Name": {
+  "src": "8453fa70cd",
+  "ja": "ゴミポイ菌"
+ },
+ "Illness/Lycanthropy_Description": {
+  "src": "a52296d354",
+  "ja": "かつては絶滅したと考えられていた人狼症が、各地の危険な森で復活を遂げつつあります。満月の光を直接浴びることで感染します。あるいはドアノブからかもしれません。どちらなのかは目下研究中です。"
+ },
+ "Illness/Lycanthropy_Name": {
+  "src": "25eaadfe35",
+  "ja": "人狼症"
+ },
+ "Illness/MarkTestIllness_Description": {
+  "src": "e3c77961ad",
+  "ja": "テスト用の病気1"
+ },
+ "Illness/MarkTestIllness_Name": {
+  "src": "2d18949ada",
+  "ja": "マークのテスト病"
+ },
+ "Illness/Mime_Description": {
+  "src": "12d759193e",
+  "ja": "存在しないもの（たいていは自分を閉じ込める箱）が見えてしまう精神疾患。その箱は存在すると同時に存在しないのではないか、と推測する科学者もおり、これが有名な思考実験「シュレディンガーのパントマイム」を生みました。"
+ },
+ "Illness/Mime_Name": {
+  "src": "75d3971772",
+  "ja": "パントマイム症候群"
+ },
+ "Illness/MiseryGuts_Description": {
+  "src": "7ff1d320d5",
+  "ja": "ニヒリズムに目覚めた腸のせいで、慢性的に虫の居所が悪い状態。"
+ },
+ "Illness/MiseryGuts_Name": {
+  "src": "d05dbe2b1f",
+  "ja": "ふてくされ腸"
+ },
+ "Illness/MonoBrow_Description": {
+  "src": "7614b05d8c",
+  "ja": "高尚な娯楽も、眉をひそめるような低俗な娯楽も摂りすぎたことで起こる、極端な毛の成長。つながり眉毛は逃げ出さないよう慎重に取り除き、厳重な容器に収める必要があります。"
+ },
+ "Illness/MonoBrow_Name": {
+  "src": "155460c060",
+  "ja": "眉毛合体症"
+ },
+ "Illness/MoodPoisoning_Description": {
+  "src": "e291b6d278",
+  "ja": "患者の健康を急速に悪化させる危険な症状。他人の目や空気を気にしすぎることが原因です。"
+ },
+ "Illness/MoodPoisoning_Name": {
+  "src": "63b24ab69c",
+  "ja": "空気あたり"
+ },
+ "Illness/MuckyFeet_Description": {
+  "src": "b6f70d2adc",
+  "ja": "汚れが二度と落ちないほど汚れた足。病原菌をあっという間にまき散らします。"
+ },
+ "Illness/MuckyFeet_Name": {
+  "src": "78975d48ab",
+  "ja": "ばっちい足"
+ },
+ "Illness/Mummified_Description": {
+  "src": "d30fd1c11c",
+  "ja": "患者は家族の手で来世への旅支度として包帯を巻かれてしまいましたが、実はただ昼寝をしていただけでした。儀式や防腐処理の初期段階を元に戻さなければなりません。"
+ },
+ "Illness/Mummified_Name": {
+  "src": "0133cc8801",
+  "ja": "早すぎたミイラ化"
+ },
+ "Illness/NightFever_Description": {
+  "src": "5640137d60",
+  "ja": "突然踊り出す発作に見舞われる精神疾患。ミラーボールの光を長時間浴びたことが原因です。"
+ },
+ "Illness/NightFever_Name": {
+  "src": "c40b357085",
+  "ja": "ディスコ熱"
+ },
+ "Illness/Pandemic_Description": {
+  "src": "f424b2cac5",
+  "ja": "料理の腕が壊滅的に低いせいで、調理器具が体にくっついて離れなくなる症状。巨大な磁石を使い、慎重にフライパンを取り外す必要があります。"
+ },
+ "Illness/Pandemic_Name": {
+  "src": "d5380d3b56",
+  "ja": "フライパンデミック"
+ },
+ "Illness/PelvicGurning_Description": {
+  "src": "bd7e4ff92d",
+  "ja": "外科での手術が必要です。"
+ },
+ "Illness/PelvicGurning_Name": {
+  "src": "c3547da508",
+  "ja": "骨盤変顔症"
+ },
+ "Illness/PipeOrgans_Description": {
+  "src": "248cbabcd1",
+  "ja": "内臓の配置のせいで、患者が歩くたびにドラマチックな音楽が鳴り響く症状。外科手術で臓器を並べ替える必要があります。"
+ },
+ "Illness/PipeOrgans_Name": {
+  "src": "a22f25ad85",
+  "ja": "内臓オルガン"
+ },
+ "Illness/Poisoned_Description": {
+  "src": "f2b065621c",
+  "ja": "健康状態が急速に悪化しています。注射が必要です。"
+ },
+ "Illness/Poisoned_Name": {
+  "src": "a3bdbf2434",
+  "ja": "中毒"
+ },
+ "Illness/Portishead_Description": {
+  "src": "ff5bda3b2b",
+  "ja": "ポーティスヘッドは心と体の両方に影響を及ぼします。かつては潮風の近くにいることが原因と考えられていましたが、現在では主にポーティスヘッドに住んでいることが原因だとわかっています。"
+ },
+ "Illness/Portishead_Name": {
+  "src": "d7bb728b6e",
+  "ja": "ポーティスヘッド"
+ },
+ "Illness/PottyMouth_Description": {
+  "src": "919d7cac77",
+  "ja": "患者が口を開くと、恐ろしいことが起こります。トイレの洗面台の水、あるいはトイレそのものの水を飲んだことが原因です。"
+ },
+ "Illness/PottyMouth_Name": {
+  "src": "2c236e8812",
+  "ja": "放送禁止口"
+ },
+ "Illness/Promo/FM_DrawingBoard_Description": {
+  "src": "1ca18ecc8c",
+  "ja": "サッカーの「答え」をめぐる思索。"
+ },
+ "Illness/Promo/FM_DrawingBoard_Name": {
+  "src": "f04a2917ef",
+  "ja": "戦術ボード"
+ },
+ "Illness/Promo/Va_HeadCrab_Description": {
+  "src": "1f2397714f",
+  "ja": "患者の頭が、珍しい寄生性の甲殻類に乗っ取られています。幸い、この生き物を患者から引っぺがし、頭を健康で寄生のない状態に戻す治療法があります。"
+ },
+ "Illness/Promo/Va_HeadCrab_Name": {
+  "src": "d62b3edc37",
+  "ja": "ヘッドクラブ症"
+ },
+ "Illness/PuddingBlood_Description": {
+  "src": "643cefb70e",
+  "ja": "デザートが血流に逃げ込んだことで起こる皮膚疾患。患者に抗プリンジェルを注射する必要があります。"
+ },
+ "Illness/PuddingBlood_Name": {
+  "src": "60ec928029",
+  "ja": "高プリン血症"
+ },
+ "Illness/QueenComplex_Description": {
+  "src": "729fa731c9",
+  "ja": "患者は自分を史上最高のロックスターの一人だと思い込んでいますが、残念ながら頭の中は「ボケミアン・ラプソディ」状態です。"
+ },
+ "Illness/QueenComplex_Name": {
+  "src": "969f77406f",
+  "ja": "ロックスター気取り"
+ },
+ "Illness/RockBottom_Description": {
+  "src": "62d56051e4",
+  "ja": "お尻が石化し、風化した灰色の見た目になる症状。質の悪い椅子が原因です。"
+ },
+ "Illness/RockBottom_Name": {
+  "src": "9f7785380a",
+  "ja": "化石尻"
+ },
+ "Illness/RupturedHelix_Description": {
+  "src": "754fd9e6a9",
+  "ja": "遺伝性の疾患。"
+ },
+ "Illness/RupturedHelix_Name": {
+  "src": "301f2159e2",
+  "ja": "らせん破裂症"
+ },
+ "Illness/SeveredArmpits_Description": {
+  "src": "bd7e4ff92d",
+  "ja": "外科での手術が必要です。"
+ },
+ "Illness/SeveredArmpits_Name": {
+  "src": "7bf2be8f7c",
+  "ja": "脇の下切断症"
+ },
+ "Illness/ShatteredCheeks_Description": {
+  "src": "9a4880490d",
+  "ja": "骨折病棟が必要です。"
+ },
+ "Illness/ShatteredCheeks_Name": {
+  "src": "d76904e89f",
+  "ja": "粉砕ほっぺ"
+ },
+ "Illness/Shattered_Description": {
+  "src": "abd354d645",
+  "ja": "症状は極度の疲労、痛み、ときに全身を襲う激痛など。原因は不明ですが、記録されている症例の99%は崖から落ちた直後に発症しています。"
+ },
+ "Illness/Shattered_Name": {
+  "src": "623c468df7",
+  "ja": "ボロボロ症"
+ },
+ "Illness/SickSense_Description": {
+  "src": "6ddf5dab77",
+  "ja": "病気の発症が迫っていることを予知する不思議な能力。日曜日の夕方が原因です。"
+ },
+ "Illness/SickSense_Name": {
+  "src": "59c7afd7cb",
+  "ja": "第六患"
+ },
+ "Illness/SlothSyndrome_Description": {
+  "src": "e07c145fc5",
+  "ja": "病棟が必要です。治療に長い時間がかかります。"
+ },
+ "Illness/SlothSyndrome_Name": {
+  "src": "09d8b5f1af",
+  "ja": "ナマケモノ症候群"
+ },
+ "Illness/Somnambulance_Description": {
+  "src": "ce748ae47d",
+  "ja": "白昼夢をこじらせた状態。病棟が必要です。"
+ },
+ "Illness/Somnambulance_Name": {
+  "src": "256b88e8cb",
+  "ja": "白昼夢遊病"
+ },
+ "Illness/SpinalBap_Description": {
+  "src": "710dc2c6f6",
+  "ja": "椎骨がパン生地に包み込まれてしまった症状。庭仕事中の事故で起こることもありますが、最も多い原因はパンの食べすぎで、1日の推奨量を何斤も上回っていることがよくあります。"
+ },
+ "Illness/SpinalBap_Name": {
+  "src": "94255676d3",
+  "ja": "背骨パンパン症"
+ },
+ "Illness/SpontaneousCombustion_Description": {
+  "src": "161ab79d62",
+  "ja": "患者は何の前触れもなく、筋の通った理由もないまま、突然烈火のごとく怒り出す傾向があります。そのせいで同僚や通行人、愛する人たちが泣き出したり、漏らしたり（あるいはその両方）してしまいます。"
+ },
+ "Illness/SpontaneousCombustion_Name": {
+  "src": "84a7e1070f",
+  "ja": "瞬間湯沸かし症"
+ },
+ "Illness/SpontaneousCustard_Description": {
+  "src": "fee10a72b3",
+  "ja": "注射が必要です。"
+ },
+ "Illness/SpontaneousCustard_Name": {
+  "src": "3c5981a0f3",
+  "ja": "突発性カスタード"
+ },
+ "Illness/StomachCake_Description": {
+  "src": "d61d7458db",
+  "ja": "メインの食事より先にデザートを食べたせいで、胃にデザートが危険なほどたまってしまう症状。外科手術で詰まりを取り除く必要があります。"
+ },
+ "Illness/StomachCake_Name": {
+  "src": "64bd24dab9",
+  "ja": "別腹ケーキ"
+ },
+ "Illness/SuperbugX01_Description": {
+  "src": "20df833e53",
+  "ja": "テスト用のスーパーバグ病。最初は正体不明で、治療法もありません。"
+ },
+ "Illness/SuperbugX01_Name": {
+  "src": "00a1ead104",
+  "ja": "スーパーバグX01"
+ },
+ "Illness/TempName": {
+  "src": "62e4dd43ef",
+  "ja": "新しい病気（見た目の変化なし）"
+ },
+ "Illness/TempName Description": {
+  "src": "0d38e7f899",
+  "ja": "新しい病気の説明（見た目の変化なし）"
+ },
+ "Illness/TouchOfMidas_Description": {
+  "src": "e8587a0603",
+  "ja": "皮膚が金属のようになる遺伝性の疾患。この変異の起源は、オーブ財団の悪名高きミダス先生にまでさかのぼります。"
+ },
+ "Illness/TouchOfMidas_Name": {
+  "src": "03029fb388",
+  "ja": "成金症"
+ },
+ "Illness/TromBones_Description": {
+  "src": "bd7e4ff92d",
+  "ja": "外科での手術が必要です。"
+ },
+ "Illness/TromBones_Name": {
+  "src": "f22c634289",
+  "ja": "トロンボーン骨"
+ },
+ "Illness/TurtleHead_Description": {
+  "src": "c58a89c1ba",
+  "ja": "内向的な背骨のせいで、頭が引っ込んでしまう症状。カメ化防止装置で、過剰なほどの力を加える必要があります。"
+ },
+ "Illness/TurtleHead_Name": {
+  "src": "51b9153e7e",
+  "ja": "首ひっこみ思案"
+ },
+ "Illness/TutorialIllness1Temp Name": {
+  "src": "df41eaa6c2",
+  "ja": "おしゃべり下痢 バージョン0"
+ },
+ "Illness/TutorialIllness2Temp Name": {
+  "src": "b5e8ad6e2d",
+  "ja": "ガッチリ症 ver 0"
+ },
+ "Illness/VerbalDiarrhoea_Description": {
+  "src": "dae7d9c825",
+  "ja": "誰もが話題にせずにはいられない病気、おしゃべり下痢。あっという間に広がり、何キロも先まで聞こえます。"
+ },
+ "Illness/VerbalDiarrhoea_Name": {
+  "src": "92e3240d72",
+  "ja": "おしゃべり下痢"
+ },
+ "Illness/VirtualInsanity_Description": {
+  "src": "5f0bd9bf33",
+  "ja": "VRの世界で迷子になった状態。精神科医は患者に赤い薬と青い薬を差し出しますが、どちらもプラセボです。"
+ },
+ "Illness/VirtualInsanity_Name": {
+  "src": "d234352495",
+  "ja": "VRボケ"
+ },
+ "Illness/WeakBladder_Description": {
+  "src": "b8a3f887b8",
+  "ja": "水滴がしたたる蛇口の近くにいると、この病気がよく誘発されます。患者は自分のことを「トイレ愛好家」と呼びたがり、問題があることを認めません。"
+ },
+ "Illness/WeakBladder_Name": {
+  "src": "53de4d0c9e",
+  "ja": "ゆるゆる膀胱"
+ }
+}

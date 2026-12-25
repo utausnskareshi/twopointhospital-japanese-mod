@@ -1,0 +1,1394 @@
+{
+ "StatusEffects/AwardWinner_Description": {
+  "src": "42e74a4e98",
+  "ja": "最近、表彰された"
+ },
+ "StatusEffects/AwardWinner_Description_F": {
+  "src": "42e74a4e98",
+  "ja": "最近、表彰された"
+ },
+ "StatusEffects/AwardWinner_Description_M": {
+  "src": "42e74a4e98",
+  "ja": "最近、表彰された"
+ },
+ "StatusEffects/AwardWinner_Name": {
+  "src": "5741170c5b",
+  "ja": "表彰された"
+ },
+ "StatusEffects/AwardWinner_Name_F": {
+  "src": "5741170c5b",
+  "ja": "表彰された"
+ },
+ "StatusEffects/AwardWinner_Name_M": {
+  "src": "5741170c5b",
+  "ja": "表彰された"
+ },
+ "StatusEffects/BitSick_Description": {
+  "src": "14d373e2e8",
+  "ja": "吐くかも"
+ },
+ "StatusEffects/BitSick_Description_F": {
+  "src": "14d373e2e8",
+  "ja": "吐くかも"
+ },
+ "StatusEffects/BitSick_Description_M": {
+  "src": "14d373e2e8",
+  "ja": "吐くかも"
+ },
+ "StatusEffects/BitSick_Name": {
+  "src": "4da8c2a279",
+  "ja": "気分が悪い"
+ },
+ "StatusEffects/BitSick_Name_F": {
+  "src": "4da8c2a279",
+  "ja": "気分が悪い"
+ },
+ "StatusEffects/BitSick_Name_M": {
+  "src": "4da8c2a279",
+  "ja": "気分が悪い"
+ },
+ "StatusEffects/Boredom_High_Description": {
+  "src": "ccfdb8c1ab",
+  "ja": "何か娯楽が欲しい。"
+ },
+ "StatusEffects/Boredom_High_Description_F": {
+  "src": "ccfdb8c1ab",
+  "ja": "何か娯楽が欲しい。"
+ },
+ "StatusEffects/Boredom_High_Description_M": {
+  "src": "ccfdb8c1ab",
+  "ja": "何か娯楽が欲しい。"
+ },
+ "StatusEffects/Boredom_High_Name": {
+  "src": "a517a3ab66",
+  "ja": "退屈"
+ },
+ "StatusEffects/Boredom_High_Name_F": {
+  "src": "a517a3ab66",
+  "ja": "退屈"
+ },
+ "StatusEffects/Boredom_High_Name_M": {
+  "src": "a517a3ab66",
+  "ja": "退屈"
+ },
+ "StatusEffects/BrainWashed_Description": {
+  "src": "c0475cfa60",
+  "ja": "オーブ財団に洗脳済み"
+ },
+ "StatusEffects/BrainWashed_Description_F": {
+  "src": "c0475cfa60",
+  "ja": "オーブ財団に洗脳済み"
+ },
+ "StatusEffects/BrainWashed_Description_M": {
+  "src": "c0475cfa60",
+  "ja": "オーブ財団に洗脳済み"
+ },
+ "StatusEffects/BrainWashed_Name": {
+  "src": "d81272ac89",
+  "ja": "洗脳済み"
+ },
+ "StatusEffects/BrainWashed_Name_F": {
+  "src": "d81272ac89",
+  "ja": "洗脳済み"
+ },
+ "StatusEffects/BrainWashed_Name_M": {
+  "src": "d81272ac89",
+  "ja": "洗脳済み"
+ },
+ "StatusEffects/Cafe_Holding_Tray_Name": {
+  "src": "98803651c0",
+  "ja": "カフェのトレー運搬中"
+ },
+ "StatusEffects/Cafe_Holding_Tray_Name_F": {
+  "src": "98803651c0",
+  "ja": "カフェのトレー運搬中"
+ },
+ "StatusEffects/Cafe_Holding_Tray_Name_M": {
+  "src": "98803651c0",
+  "ja": "カフェのトレー運搬中"
+ },
+ "StatusEffects/Cafe_Satisfied_Description": {
+  "src": "731ee92d64",
+  "ja": "カフェでおいしい食事をした。"
+ },
+ "StatusEffects/Cafe_Satisfied_Description_F": {
+  "src": "731ee92d64",
+  "ja": "カフェでおいしい食事をした。"
+ },
+ "StatusEffects/Cafe_Satisfied_Description_M": {
+  "src": "731ee92d64",
+  "ja": "カフェでおいしい食事をした。"
+ },
+ "StatusEffects/Cafe_Satisfied_Name": {
+  "src": "e2365a5d69",
+  "ja": "おいしい食事"
+ },
+ "StatusEffects/Cafe_Satisfied_Name_F": {
+  "src": "e2365a5d69",
+  "ja": "おいしい食事"
+ },
+ "StatusEffects/Cafe_Satisfied_Name_M": {
+  "src": "e2365a5d69",
+  "ja": "おいしい食事"
+ },
+ "StatusEffects/CaffeineBuzz_Description": {
+  "src": "2991a5b5cf",
+  "ja": "睡眠なんて、そもそも要る？"
+ },
+ "StatusEffects/CaffeineBuzz_Description_F": {
+  "src": "2991a5b5cf",
+  "ja": "睡眠なんて、そもそも要る？"
+ },
+ "StatusEffects/CaffeineBuzz_Description_M": {
+  "src": "2991a5b5cf",
+  "ja": "睡眠なんて、そもそも要る？"
+ },
+ "StatusEffects/CaffeineBuzz_Name": {
+  "src": "b057f4dc0f",
+  "ja": "カフェインでハイ"
+ },
+ "StatusEffects/CaffeineBuzz_Name_F": {
+  "src": "b057f4dc0f",
+  "ja": "カフェインでハイ"
+ },
+ "StatusEffects/CaffeineBuzz_Name_M": {
+  "src": "b057f4dc0f",
+  "ja": "カフェインでハイ"
+ },
+ "StatusEffects/DLC_6/Anachronistic_Patient_Description_F": {
+  "src": "dfb64fd7fc",
+  "ja": "そもそも場違い…いや、時代違い。"
+ },
+ "StatusEffects/DLC_6/Anachronistic_Patient_Description_M": {
+  "src": "dfb64fd7fc",
+  "ja": "そもそも場違い…いや、時代違い。"
+ },
+ "StatusEffects/DLC_6/Anachronistic_Patient_Name_F": {
+  "src": "04c52efe0b",
+  "ja": "時代迷子"
+ },
+ "StatusEffects/DLC_6/Anachronistic_Patient_Name_M": {
+  "src": "04c52efe0b",
+  "ja": "時代迷子"
+ },
+ "StatusEffects/DLC_6/Time_Portal_Patient_Description_F": {
+  "src": "57821316bb",
+  "ja": "タイムポータルを通ってやって来た。"
+ },
+ "StatusEffects/DLC_6/Time_Portal_Patient_Description_M": {
+  "src": "57821316bb",
+  "ja": "タイムポータルを通ってやって来た。"
+ },
+ "StatusEffects/DLC_6/Time_Portal_Patient_Name_F": {
+  "src": "c87c68d4cd",
+  "ja": "時空酔い"
+ },
+ "StatusEffects/DLC_6/Time_Portal_Patient_Name_M": {
+  "src": "c87c68d4cd",
+  "ja": "時空酔い"
+ },
+ "StatusEffects/Disgusted_Description_F": {
+  "src": "b01b6d7759",
+  "ja": "おぞましいものを見た"
+ },
+ "StatusEffects/Disgusted_Description_M": {
+  "src": "b01b6d7759",
+  "ja": "おぞましいものを見た"
+ },
+ "StatusEffects/Disgusted_Name_F": {
+  "src": "f0045546e9",
+  "ja": "ドン引き"
+ },
+ "StatusEffects/Disgusted_Name_M": {
+  "src": "f0045546e9",
+  "ja": "ドン引き"
+ },
+ "StatusEffects/Dizzy_Description": {
+  "src": "00b50673ee",
+  "ja": "足元がふらふら。"
+ },
+ "StatusEffects/Dizzy_Description_F": {
+  "src": "00b50673ee",
+  "ja": "足元がふらふら。"
+ },
+ "StatusEffects/Dizzy_Description_M": {
+  "src": "00b50673ee",
+  "ja": "足元がふらふら。"
+ },
+ "StatusEffects/Dizzy_Name": {
+  "src": "f07a2c3112",
+  "ja": "めまい"
+ },
+ "StatusEffects/Dizzy_Name_F": {
+  "src": "f07a2c3112",
+  "ja": "めまい"
+ },
+ "StatusEffects/Dizzy_Name_M": {
+  "src": "f07a2c3112",
+  "ja": "めまい"
+ },
+ "StatusEffects/DropLitter_Name": {
+  "src": "ecffb5b073",
+  "ja": "ゴミ捨て中"
+ },
+ "StatusEffects/DropLitter_Name_F": {
+  "src": "ecffb5b073",
+  "ja": "ゴミ捨て中"
+ },
+ "StatusEffects/DropLitter_Name_M": {
+  "src": "ecffb5b073",
+  "ja": "ゴミ捨て中"
+ },
+ "StatusEffects/Earthquake_Reaction_Description": {
+  "src": "9c1da5d66c",
+  "ja": "地震で怖い思いをした。"
+ },
+ "StatusEffects/Earthquake_Reaction_Description_F": {
+  "src": "9c1da5d66c",
+  "ja": "地震で怖い思いをした。"
+ },
+ "StatusEffects/Earthquake_Reaction_Description_M": {
+  "src": "9c1da5d66c",
+  "ja": "地震で怖い思いをした。"
+ },
+ "StatusEffects/Earthquake_Reaction_Name": {
+  "src": "58ab988155",
+  "ja": "ブルブル"
+ },
+ "StatusEffects/Earthquake_Reaction_Name_F": {
+  "src": "58ab988155",
+  "ja": "ブルブル"
+ },
+ "StatusEffects/Earthquake_Reaction_Name_M": {
+  "src": "58ab988155",
+  "ja": "ブルブル"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Description": {
+  "src": "8fcd15af76",
+  "ja": "動悸がガチでヤバい。"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Description_F": {
+  "src": "8fcd15af76",
+  "ja": "動悸がガチでヤバい。"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Description_M": {
+  "src": "8fcd15af76",
+  "ja": "動悸がガチでヤバい。"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Name": {
+  "src": "8886bcd701",
+  "ja": "エナジーでハイ"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Name_F": {
+  "src": "8886bcd701",
+  "ja": "エナジーでハイ"
+ },
+ "StatusEffects/EnergyDrinkBuzz_Name_M": {
+  "src": "8886bcd701",
+  "ja": "エナジーでハイ"
+ },
+ "StatusEffects/Energy_Energised_Description": {
+  "src": "e6d191cf5c",
+  "ja": "気分すっきり。"
+ },
+ "StatusEffects/Energy_Energised_Description_F": {
+  "src": "e6d191cf5c",
+  "ja": "気分すっきり。"
+ },
+ "StatusEffects/Energy_Energised_Description_M": {
+  "src": "e6d191cf5c",
+  "ja": "気分すっきり。"
+ },
+ "StatusEffects/Energy_Energised_Name": {
+  "src": "fa38731d42",
+  "ja": "元気いっぱい"
+ },
+ "StatusEffects/Energy_Energised_Name_F": {
+  "src": "fa38731d42",
+  "ja": "元気いっぱい"
+ },
+ "StatusEffects/Energy_Energised_Name_M": {
+  "src": "fa38731d42",
+  "ja": "元気いっぱい"
+ },
+ "StatusEffects/Energy_Exhausted_Description": {
+  "src": "16da9f2068",
+  "ja": "休憩がどうしても必要。"
+ },
+ "StatusEffects/Energy_Exhausted_Description_F": {
+  "src": "16da9f2068",
+  "ja": "休憩がどうしても必要。"
+ },
+ "StatusEffects/Energy_Exhausted_Description_M": {
+  "src": "16da9f2068",
+  "ja": "休憩がどうしても必要。"
+ },
+ "StatusEffects/Energy_Exhausted_Name": {
+  "src": "a1a698ed9b",
+  "ja": "ヘトヘト"
+ },
+ "StatusEffects/Energy_Exhausted_Name_F": {
+  "src": "a1a698ed9b",
+  "ja": "ヘトヘト"
+ },
+ "StatusEffects/Energy_Exhausted_Name_M": {
+  "src": "a1a698ed9b",
+  "ja": "ヘトヘト"
+ },
+ "StatusEffects/Energy_Tired_Description": {
+  "src": "e45dbc0e1f",
+  "ja": "そろそろ休憩したい。"
+ },
+ "StatusEffects/Energy_Tired_Description_F": {
+  "src": "e45dbc0e1f",
+  "ja": "そろそろ休憩したい。"
+ },
+ "StatusEffects/Energy_Tired_Description_M": {
+  "src": "e45dbc0e1f",
+  "ja": "そろそろ休憩したい。"
+ },
+ "StatusEffects/Energy_Tired_Name": {
+  "src": "4634cc34b3",
+  "ja": "疲れ気味"
+ },
+ "StatusEffects/Energy_Tired_Name_F": {
+  "src": "4634cc34b3",
+  "ja": "疲れ気味"
+ },
+ "StatusEffects/Energy_Tired_Name_M": {
+  "src": "4634cc34b3",
+  "ja": "疲れ気味"
+ },
+ "StatusEffects/FastRun_Name": {
+  "src": "883c2cc60e",
+  "ja": "猛ダッシュ"
+ },
+ "StatusEffects/FastRun_Name_F": {
+  "src": "883c2cc60e",
+  "ja": "猛ダッシュ"
+ },
+ "StatusEffects/FastRun_Name_M": {
+  "src": "883c2cc60e",
+  "ja": "猛ダッシュ"
+ },
+ "StatusEffects/Fire_Panic_Description": {
+  "src": "c95be90d54",
+  "ja": "誰か消火器を！"
+ },
+ "StatusEffects/Fire_Panic_Description_F": {
+  "src": "c95be90d54",
+  "ja": "誰か消火器を！"
+ },
+ "StatusEffects/Fire_Panic_Description_M": {
+  "src": "c95be90d54",
+  "ja": "誰か消火器を！"
+ },
+ "StatusEffects/Fire_Panic_Name": {
+  "src": "c2aba6404e",
+  "ja": "パニック中"
+ },
+ "StatusEffects/Fire_Panic_Name_F": {
+  "src": "c2aba6404e",
+  "ja": "パニック中"
+ },
+ "StatusEffects/Fire_Panic_Name_M": {
+  "src": "c2aba6404e",
+  "ja": "パニック中"
+ },
+ "StatusEffects/Ghost_Fear_Description": {
+  "src": "82778fce8c",
+  "ja": "誰かあの幽霊を捕まえて！"
+ },
+ "StatusEffects/Ghost_Fear_Description_F": {
+  "src": "82778fce8c",
+  "ja": "誰かあの幽霊を捕まえて！"
+ },
+ "StatusEffects/Ghost_Fear_Description_M": {
+  "src": "82778fce8c",
+  "ja": "誰かあの幽霊を捕まえて！"
+ },
+ "StatusEffects/Ghost_Fear_Name": {
+  "src": "f12b2465c9",
+  "ja": "幽霊が怖い"
+ },
+ "StatusEffects/Ghost_Fear_Name_F": {
+  "src": "f12b2465c9",
+  "ja": "幽霊が怖い"
+ },
+ "StatusEffects/Ghost_Fear_Name_M": {
+  "src": "f12b2465c9",
+  "ja": "幽霊が怖い"
+ },
+ "StatusEffects/Happy_Name": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Happy_Name_F": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Happy_Name_M": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Health_Low_Description": {
+  "src": "0d6a81fb13",
+  "ja": "死の一歩手前！"
+ },
+ "StatusEffects/Health_Low_Description_F": {
+  "src": "0d6a81fb13",
+  "ja": "死の一歩手前！"
+ },
+ "StatusEffects/Health_Low_Description_M": {
+  "src": "0d6a81fb13",
+  "ja": "死の一歩手前！"
+ },
+ "StatusEffects/Health_Low_Name": {
+  "src": "b0523439ed",
+  "ja": "体調悪化"
+ },
+ "StatusEffects/Health_Low_Name_F": {
+  "src": "b0523439ed",
+  "ja": "体調悪化"
+ },
+ "StatusEffects/Health_Low_Name_M": {
+  "src": "b0523439ed",
+  "ja": "体調悪化"
+ },
+ "StatusEffects/HeartThrob_Crush_Description": {
+  "src": "9e7380bae6",
+  "ja": "地元の人気者に恋をした"
+ },
+ "StatusEffects/HeartThrob_Crush_Description_F": {
+  "src": "9e7380bae6",
+  "ja": "地元の人気者に恋をした"
+ },
+ "StatusEffects/HeartThrob_Crush_Description_M": {
+  "src": "9e7380bae6",
+  "ja": "地元の人気者に恋をした"
+ },
+ "StatusEffects/HeartThrob_Crush_Name": {
+  "src": "8d33de3ea1",
+  "ja": "片思い中"
+ },
+ "StatusEffects/HeartThrob_Crush_Name_F": {
+  "src": "8d33de3ea1",
+  "ja": "片思い中"
+ },
+ "StatusEffects/HeartThrob_Crush_Name_M": {
+  "src": "8d33de3ea1",
+  "ja": "片思い中"
+ },
+ "StatusEffects/Hunger_High_Description": {
+  "src": "7dde90d574",
+  "ja": "小腹がすいた。"
+ },
+ "StatusEffects/Hunger_High_Description_F": {
+  "src": "7dde90d574",
+  "ja": "小腹がすいた。"
+ },
+ "StatusEffects/Hunger_High_Description_M": {
+  "src": "7dde90d574",
+  "ja": "小腹がすいた。"
+ },
+ "StatusEffects/Hunger_High_Name": {
+  "src": "3263c2c152",
+  "ja": "空腹"
+ },
+ "StatusEffects/Hunger_High_Name_F": {
+  "src": "3263c2c152",
+  "ja": "空腹"
+ },
+ "StatusEffects/Hunger_High_Name_M": {
+  "src": "3263c2c152",
+  "ja": "空腹"
+ },
+ "StatusEffects/Hygiene_Low_Description": {
+  "src": "e14597254d",
+  "ja": "全身ばい菌だらけ。うえっ。"
+ },
+ "StatusEffects/Hygiene_Low_Description_F": {
+  "src": "e14597254d",
+  "ja": "全身ばい菌だらけ。うえっ。"
+ },
+ "StatusEffects/Hygiene_Low_Description_M": {
+  "src": "e14597254d",
+  "ja": "全身ばい菌だらけ。うえっ。"
+ },
+ "StatusEffects/Hygiene_Low_Name": {
+  "src": "5d0c1fe407",
+  "ja": "衛生状態が悪い"
+ },
+ "StatusEffects/Hygiene_Low_Name_F": {
+  "src": "5d0c1fe407",
+  "ja": "衛生状態が悪い"
+ },
+ "StatusEffects/Hygiene_Low_Name_M": {
+  "src": "5d0c1fe407",
+  "ja": "衛生状態が悪い"
+ },
+ "StatusEffects/Illness_Epidemic_Test1_Name": {
+  "src": "62eff626cf",
+  "ja": "伝染病"
+ },
+ "StatusEffects/Illness_Epidemic_Test1_Name_F": {
+  "src": "62eff626cf",
+  "ja": "伝染病"
+ },
+ "StatusEffects/Illness_Epidemic_Test1_Name_M": {
+  "src": "62eff626cf",
+  "ja": "伝染病"
+ },
+ "StatusEffects/Illness_Sniffles_Description": {
+  "src": "ff44015fd2",
+  "ja": "衛生状態の悪さが原因の風邪。"
+ },
+ "StatusEffects/Illness_Sniffles_Description_F": {
+  "src": "ff44015fd2",
+  "ja": "衛生状態の悪さが原因の風邪。"
+ },
+ "StatusEffects/Illness_Sniffles_Description_M": {
+  "src": "ff44015fd2",
+  "ja": "衛生状態の悪さが原因の風邪。"
+ },
+ "StatusEffects/Illness_Sniffles_Name": {
+  "src": "d93b26a351",
+  "ja": "鼻かぜ"
+ },
+ "StatusEffects/Illness_Sniffles_Name_F": {
+  "src": "d93b26a351",
+  "ja": "鼻かぜ"
+ },
+ "StatusEffects/Illness_Sniffles_Name_M": {
+  "src": "d93b26a351",
+  "ja": "鼻かぜ"
+ },
+ "StatusEffects/Injured_Description": {
+  "src": "129e2df286",
+  "ja": "痛かった！"
+ },
+ "StatusEffects/Injured_Description_F": {
+  "src": "129e2df286",
+  "ja": "痛かった！"
+ },
+ "StatusEffects/Injured_Description_M": {
+  "src": "129e2df286",
+  "ja": "痛かった！"
+ },
+ "StatusEffects/Injured_Name": {
+  "src": "a3d6f367c5",
+  "ja": "ケガ"
+ },
+ "StatusEffects/Injured_Name_F": {
+  "src": "a3d6f367c5",
+  "ja": "ケガ"
+ },
+ "StatusEffects/Injured_Name_M": {
+  "src": "a3d6f367c5",
+  "ja": "ケガ"
+ },
+ "StatusEffects/LaughingGas_Description_F": {
+  "src": "eaf800e4d4",
+  "ja": "クスクスポンプをひと吸いして、ちょっと笑い上戸。"
+ },
+ "StatusEffects/LaughingGas_Description_M": {
+  "src": "eaf800e4d4",
+  "ja": "クスクスポンプをひと吸いして、ちょっと笑い上戸。"
+ },
+ "StatusEffects/LaughingGas_Name_F": {
+  "src": "54dda769a7",
+  "ja": "クスクス笑い"
+ },
+ "StatusEffects/LaughingGas_Name_M": {
+  "src": "54dda769a7",
+  "ja": "クスクス笑い"
+ },
+ "StatusEffects/Nausea_High_Description": {
+  "src": "e4c839023c",
+  "ja": "ちょっと吐き気がする。"
+ },
+ "StatusEffects/Nausea_High_Description_F": {
+  "src": "e4c839023c",
+  "ja": "ちょっと吐き気がする。"
+ },
+ "StatusEffects/Nausea_High_Description_M": {
+  "src": "e4c839023c",
+  "ja": "ちょっと吐き気がする。"
+ },
+ "StatusEffects/Nausea_High_Name": {
+  "src": "8fc59141b4",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_High_Name_F": {
+  "src": "8fc59141b4",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_High_Name_M": {
+  "src": "8fc59141b4",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_Name": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_Name_F": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_Name_M": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "StatusEffects/Nausea_Urgent_Description": {
+  "src": "a581eebad7",
+  "ja": "吐きそう！"
+ },
+ "StatusEffects/Nausea_Urgent_Description_F": {
+  "src": "a581eebad7",
+  "ja": "吐きそう！"
+ },
+ "StatusEffects/Nausea_Urgent_Description_M": {
+  "src": "a581eebad7",
+  "ja": "吐きそう！"
+ },
+ "StatusEffects/Nausea_Urgent_Name": {
+  "src": "dd8fc0c1ea",
+  "ja": "嘔吐寸前"
+ },
+ "StatusEffects/Nausea_Urgent_Name_F": {
+  "src": "dd8fc0c1ea",
+  "ja": "嘔吐寸前"
+ },
+ "StatusEffects/Nausea_Urgent_Name_M": {
+  "src": "dd8fc0c1ea",
+  "ja": "嘔吐寸前"
+ },
+ "StatusEffects/NavBlocked_Name": {
+  "src": "5aa1034e2d",
+  "ja": "道に迷った"
+ },
+ "StatusEffects/NavBlocked_Name_F": {
+  "src": "5aa1034e2d",
+  "ja": "道に迷った"
+ },
+ "StatusEffects/NavBlocked_Name_M": {
+  "src": "5aa1034e2d",
+  "ja": "道に迷った"
+ },
+ "StatusEffects/NiceSmelling_Description_F": {
+  "src": "06966826f2",
+  "ja": "ジャスミンの香り。"
+ },
+ "StatusEffects/NiceSmelling_Description_M": {
+  "src": "06966826f2",
+  "ja": "ジャスミンの香り。"
+ },
+ "StatusEffects/NiceSmelling_Name_F": {
+  "src": "327b3c0d8b",
+  "ja": "いい香り"
+ },
+ "StatusEffects/NiceSmelling_Name_M": {
+  "src": "327b3c0d8b",
+  "ja": "いい香り"
+ },
+ "StatusEffects/Offended_Description_F": {
+  "src": "86b5399e67",
+  "ja": "傷つき、ないがしろにされた気分"
+ },
+ "StatusEffects/Offended_Description_M": {
+  "src": "86b5399e67",
+  "ja": "傷つき、ないがしろにされた気分"
+ },
+ "StatusEffects/Offended_Name_F": {
+  "src": "9232dab7dd",
+  "ja": "気分を害した"
+ },
+ "StatusEffects/Offended_Name_M": {
+  "src": "9232dab7dd",
+  "ja": "気分を害した"
+ },
+ "StatusEffects/Patient_Unhappy_Description": {
+  "src": "d98a21f904",
+  "ja": "ブチギレて帰る寸前。"
+ },
+ "StatusEffects/Patient_Unhappy_Description_F": {
+  "src": "d98a21f904",
+  "ja": "ブチギレて帰る寸前。"
+ },
+ "StatusEffects/Patient_Unhappy_Description_M": {
+  "src": "d98a21f904",
+  "ja": "ブチギレて帰る寸前。"
+ },
+ "StatusEffects/Patient_Unhappy_Name": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Patient_Unhappy_Name_F": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Patient_Unhappy_Name_M": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Reaction_Cheer_Name": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Cheer_Name_F": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Cheer_Name_M": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Dance_Name": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Dance_Name_F": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Dance_Name_M": {
+  "src": "a87198fb6a",
+  "ja": "リアクション"
+ },
+ "StatusEffects/Reaction_Death_Description": {
+  "src": "0fae64eabb",
+  "ja": "人が死ぬのを見た！"
+ },
+ "StatusEffects/Reaction_Death_Description_F": {
+  "src": "0fae64eabb",
+  "ja": "人が死ぬのを見た！"
+ },
+ "StatusEffects/Reaction_Death_Description_M": {
+  "src": "0fae64eabb",
+  "ja": "人が死ぬのを見た！"
+ },
+ "StatusEffects/Reaction_Death_Name": {
+  "src": "a7692c9f81",
+  "ja": "誰かが死んだ"
+ },
+ "StatusEffects/Reaction_Death_Name_F": {
+  "src": "a7692c9f81",
+  "ja": "誰かが死んだ"
+ },
+ "StatusEffects/Reaction_Death_Name_M": {
+  "src": "a7692c9f81",
+  "ja": "誰かが死んだ"
+ },
+ "StatusEffects/Reaction_Electrified_Description": {
+  "src": "b75ca0b427",
+  "ja": "誰かが感電してる！"
+ },
+ "StatusEffects/Reaction_Electrified_Description_F": {
+  "src": "b75ca0b427",
+  "ja": "誰かが感電してる！"
+ },
+ "StatusEffects/Reaction_Electrified_Description_M": {
+  "src": "b75ca0b427",
+  "ja": "誰かが感電してる！"
+ },
+ "StatusEffects/Reaction_Electrified_Name": {
+  "src": "76728b0cf2",
+  "ja": "ショック"
+ },
+ "StatusEffects/Reaction_Electrified_Name_F": {
+  "src": "76728b0cf2",
+  "ja": "ショック"
+ },
+ "StatusEffects/Reaction_Electrified_Name_M": {
+  "src": "76728b0cf2",
+  "ja": "ショック"
+ },
+ "StatusEffects/Reaction_EmperorsNewClothes_Name": {
+  "src": "03a468b1aa",
+  "ja": "裸への反応"
+ },
+ "StatusEffects/Reaction_EmperorsNewClothes_Name_F": {
+  "src": "03a468b1aa",
+  "ja": "裸への反応"
+ },
+ "StatusEffects/Reaction_EmperorsNewClothes_Name_M": {
+  "src": "03a468b1aa",
+  "ja": "裸への反応"
+ },
+ "StatusEffects/Reaction_Nasty_Description": {
+  "src": "091f082d67",
+  "ja": "ひどい暴言に動揺した"
+ },
+ "StatusEffects/Reaction_Nasty_Description_F": {
+  "src": "091f082d67",
+  "ja": "ひどい暴言に動揺した"
+ },
+ "StatusEffects/Reaction_Nasty_Description_M": {
+  "src": "091f082d67",
+  "ja": "ひどい暴言に動揺した"
+ },
+ "StatusEffects/Reaction_Nasty_Name": {
+  "src": "cf83d6949e",
+  "ja": "イラッとした"
+ },
+ "StatusEffects/Reaction_Nasty_Name_F": {
+  "src": "cf83d6949e",
+  "ja": "イラッとした"
+ },
+ "StatusEffects/Reaction_Nasty_Name_M": {
+  "src": "cf83d6949e",
+  "ja": "イラッとした"
+ },
+ "StatusEffects/Reaction_Scared_Name": {
+  "src": "fce94cfcc2",
+  "ja": "恐怖反応"
+ },
+ "StatusEffects/Reaction_Scared_Name_F": {
+  "src": "fce94cfcc2",
+  "ja": "恐怖反応"
+ },
+ "StatusEffects/Reaction_Scared_Name_M": {
+  "src": "fce94cfcc2",
+  "ja": "恐怖反応"
+ },
+ "StatusEffects/RisingStar_Name": {
+  "src": "4f5d3e9662",
+  "ja": "期待の新星"
+ },
+ "StatusEffects/RisingStar_Name_F": {
+  "src": "4f5d3e9662",
+  "ja": "期待の新星"
+ },
+ "StatusEffects/RisingStar_Name_M": {
+  "src": "4f5d3e9662",
+  "ja": "期待の新星"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Description": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Description_F": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Description_M": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Name": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Name_F": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_FlirtingFail_Name_M": {
+  "src": "c9d6557ee2",
+  "ja": "口説き失敗"
+ },
+ "StatusEffects/Romantic_InLove_Description": {
+  "src": "9b1c6f91e2",
+  "ja": "意中の人と話せてご機嫌"
+ },
+ "StatusEffects/Romantic_InLove_Description_F": {
+  "src": "9b1c6f91e2",
+  "ja": "意中の人と話せてご機嫌"
+ },
+ "StatusEffects/Romantic_InLove_Description_M": {
+  "src": "9b1c6f91e2",
+  "ja": "意中の人と話せてご機嫌"
+ },
+ "StatusEffects/Romantic_InLove_Name": {
+  "src": "6bac001e6e",
+  "ja": "恋してる"
+ },
+ "StatusEffects/Romantic_InLove_Name_F": {
+  "src": "6bac001e6e",
+  "ja": "恋してる"
+ },
+ "StatusEffects/Romantic_InLove_Name_M": {
+  "src": "6bac001e6e",
+  "ja": "恋してる"
+ },
+ "StatusEffects/Salty_Description": {
+  "src": "fff153fae8",
+  "ja": "あのお菓子のせいで喉が渇いた。"
+ },
+ "StatusEffects/Salty_Description_F": {
+  "src": "fff153fae8",
+  "ja": "あのお菓子のせいで喉が渇いた。"
+ },
+ "StatusEffects/Salty_Description_M": {
+  "src": "fff153fae8",
+  "ja": "あのお菓子のせいで喉が渇いた。"
+ },
+ "StatusEffects/Salty_Name": {
+  "src": "1ac5aed9c1",
+  "ja": "しょっぱい後味"
+ },
+ "StatusEffects/Salty_Name_F": {
+  "src": "1ac5aed9c1",
+  "ja": "しょっぱい後味"
+ },
+ "StatusEffects/Salty_Name_M": {
+  "src": "1ac5aed9c1",
+  "ja": "しょっぱい後味"
+ },
+ "StatusEffects/Saw_HealthMinister_Description": {
+  "src": "751873003b",
+  "ja": "ターキン・フォックスブリッジ保健大臣を見た"
+ },
+ "StatusEffects/Saw_HealthMinister_Name": {
+  "src": "85500083d2",
+  "ja": "保健大臣を見た"
+ },
+ "StatusEffects/Saw_Jasmine_Description": {
+  "src": "8dce4f3130",
+  "ja": "ポップスターのジャスミン・オデッセイを見た"
+ },
+ "StatusEffects/Saw_Jasmine_Name": {
+  "src": "6d96e1c1fc",
+  "ja": "スターに感激"
+ },
+ "StatusEffects/Saw_Mayor_Description": {
+  "src": "6394826683",
+  "ja": "タビサ・ウィンドソック市長を見た"
+ },
+ "StatusEffects/Saw_Mayor_Name": {
+  "src": "e146bc69e2",
+  "ja": "市長を見た"
+ },
+ "StatusEffects/Saw_RivalBoss_Description": {
+  "src": "d59c556967",
+  "ja": "大企業の社長を見た"
+ },
+ "StatusEffects/Saw_RivalBoss_Name": {
+  "src": "aa4b7e2694",
+  "ja": "社長を見た"
+ },
+ "StatusEffects/Saw_Rodrick_Description": {
+  "src": "d69c9c4300",
+  "ja": "映画スターのロデリック・クッションを見た"
+ },
+ "StatusEffects/Saw_Rodrick_Name": {
+  "src": "6d96e1c1fc",
+  "ja": "スターに感激"
+ },
+ "StatusEffects/SentHome_Description": {
+  "src": "04b5c82f8e",
+  "ja": "別の病院へ向かう"
+ },
+ "StatusEffects/SentHome_Description_F": {
+  "src": "04b5c82f8e",
+  "ja": "別の病院へ向かう"
+ },
+ "StatusEffects/SentHome_Description_M": {
+  "src": "04b5c82f8e",
+  "ja": "別の病院へ向かう"
+ },
+ "StatusEffects/SentHome_Name": {
+  "src": "3cf9e7190b",
+  "ja": "帰宅させた"
+ },
+ "StatusEffects/SentHome_Name_F": {
+  "src": "3cf9e7190b",
+  "ja": "帰宅させた"
+ },
+ "StatusEffects/SentHome_Name_M": {
+  "src": "3cf9e7190b",
+  "ja": "帰宅させた"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Description": {
+  "src": "2e3ae15592",
+  "ja": "人を死なせてしまい、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Description_F": {
+  "src": "2e3ae15592",
+  "ja": "人を死なせてしまい、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Description_M": {
+  "src": "2e3ae15592",
+  "ja": "人を死なせてしまい、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Name": {
+  "src": "8fe8095d0c",
+  "ja": "人を死なせた"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Name_F": {
+  "src": "8fe8095d0c",
+  "ja": "人を死なせた"
+ },
+ "StatusEffects/StaffTreatmentFailedDeath_Name_M": {
+  "src": "8fe8095d0c",
+  "ja": "人を死なせた"
+ },
+ "StatusEffects/StaffTreatmentFailed_Description": {
+  "src": "e150cb44e5",
+  "ja": "治療がうまくいかず、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailed_Description_F": {
+  "src": "e150cb44e5",
+  "ja": "治療がうまくいかず、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailed_Description_M": {
+  "src": "e150cb44e5",
+  "ja": "治療がうまくいかず、落ち込んでいる。"
+ },
+ "StatusEffects/StaffTreatmentFailed_Name": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/StaffTreatmentFailed_Name_F": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/StaffTreatmentFailed_Name_M": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Description": {
+  "src": "0f9f5ee8df",
+  "ja": "人を治せてご機嫌。"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Description_F": {
+  "src": "0f9f5ee8df",
+  "ja": "人を治せてご機嫌。"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Description_M": {
+  "src": "0f9f5ee8df",
+  "ja": "人を治せてご機嫌。"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Name": {
+  "src": "4331e36a9f",
+  "ja": "患者を治した"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Name_F": {
+  "src": "4331e36a9f",
+  "ja": "患者を治した"
+ },
+ "StatusEffects/StaffTreatmentSuccess_Name_M": {
+  "src": "4331e36a9f",
+  "ja": "患者を治した"
+ },
+ "StatusEffects/Staff_BrainSensor_Description_F": {
+  "src": "0ee9430d3c",
+  "ja": "一時的かつ人工的に、脳の処理能力が高められている。"
+ },
+ "StatusEffects/Staff_BrainSensor_Description_M": {
+  "src": "0ee9430d3c",
+  "ja": "一時的かつ人工的に、脳の処理能力が高められている。"
+ },
+ "StatusEffects/Staff_BrainSensor_Name_F": {
+  "src": "f5c95587ee",
+  "ja": "頭脳ブースト"
+ },
+ "StatusEffects/Staff_BrainSensor_Name_M": {
+  "src": "f5c95587ee",
+  "ja": "頭脳ブースト"
+ },
+ "StatusEffects/Staff_Happy_Description": {
+  "src": "45ff54f044",
+  "ja": "この仕事が大好き！"
+ },
+ "StatusEffects/Staff_Happy_Description_F": {
+  "src": "45ff54f044",
+  "ja": "この仕事が大好き！"
+ },
+ "StatusEffects/Staff_Happy_Description_M": {
+  "src": "45ff54f044",
+  "ja": "この仕事が大好き！"
+ },
+ "StatusEffects/Staff_Happy_Name": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Staff_Happy_Name_F": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Staff_Happy_Name_M": {
+  "src": "ef97b40b22",
+  "ja": "ご機嫌"
+ },
+ "StatusEffects/Staff_Promoted_Description": {
+  "src": "08d600c2e3",
+  "ja": "昇進できてうれしい。"
+ },
+ "StatusEffects/Staff_Promoted_Description_F": {
+  "src": "08d600c2e3",
+  "ja": "昇進できてうれしい。"
+ },
+ "StatusEffects/Staff_Promoted_Description_M": {
+  "src": "08d600c2e3",
+  "ja": "昇進できてうれしい。"
+ },
+ "StatusEffects/Staff_Promoted_Name": {
+  "src": "2c42d7d277",
+  "ja": "昇進した"
+ },
+ "StatusEffects/Staff_Promoted_Name_F": {
+  "src": "2c42d7d277",
+  "ja": "昇進した"
+ },
+ "StatusEffects/Staff_Promoted_Name_M": {
+  "src": "2c42d7d277",
+  "ja": "昇進した"
+ },
+ "StatusEffects/Staff_Unhappy_Description": {
+  "src": "c6dc2b1260",
+  "ja": "こんな仕事、大嫌い！"
+ },
+ "StatusEffects/Staff_Unhappy_Description_F": {
+  "src": "c6dc2b1260",
+  "ja": "こんな仕事、大嫌い！"
+ },
+ "StatusEffects/Staff_Unhappy_Description_M": {
+  "src": "c6dc2b1260",
+  "ja": "こんな仕事、大嫌い！"
+ },
+ "StatusEffects/Staff_Unhappy_Name": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Staff_Unhappy_Name_F": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Staff_Unhappy_Name_M": {
+  "src": "65572a364d",
+  "ja": "不機嫌"
+ },
+ "StatusEffects/Temperature_Cold_Description": {
+  "src": "3c3b69a175",
+  "ja": "暖房があるといいのに。"
+ },
+ "StatusEffects/Temperature_Cold_Description_F": {
+  "src": "3c3b69a175",
+  "ja": "暖房があるといいのに。"
+ },
+ "StatusEffects/Temperature_Cold_Description_M": {
+  "src": "3c3b69a175",
+  "ja": "暖房があるといいのに。"
+ },
+ "StatusEffects/Temperature_Cold_Name": {
+  "src": "6cc2620377",
+  "ja": "寒すぎる"
+ },
+ "StatusEffects/Temperature_Cold_Name_F": {
+  "src": "6cc2620377",
+  "ja": "寒すぎる"
+ },
+ "StatusEffects/Temperature_Cold_Name_M": {
+  "src": "6cc2620377",
+  "ja": "寒すぎる"
+ },
+ "StatusEffects/Temperature_Hot_Description": {
+  "src": "474c1efe34",
+  "ja": "エアコンがあるといいのに。"
+ },
+ "StatusEffects/Temperature_Hot_Description_F": {
+  "src": "474c1efe34",
+  "ja": "エアコンがあるといいのに。"
+ },
+ "StatusEffects/Temperature_Hot_Description_M": {
+  "src": "474c1efe34",
+  "ja": "エアコンがあるといいのに。"
+ },
+ "StatusEffects/Temperature_Hot_Name": {
+  "src": "faad2d6fb0",
+  "ja": "暑すぎる"
+ },
+ "StatusEffects/Temperature_Hot_Name_F": {
+  "src": "faad2d6fb0",
+  "ja": "暑すぎる"
+ },
+ "StatusEffects/Temperature_Hot_Name_M": {
+  "src": "faad2d6fb0",
+  "ja": "暑すぎる"
+ },
+ "StatusEffects/Thirst_High_Description": {
+  "src": "71fac6e0da",
+  "ja": "何か飲みたい。"
+ },
+ "StatusEffects/Thirst_High_Description_F": {
+  "src": "71fac6e0da",
+  "ja": "何か飲みたい。"
+ },
+ "StatusEffects/Thirst_High_Description_M": {
+  "src": "71fac6e0da",
+  "ja": "何か飲みたい。"
+ },
+ "StatusEffects/Thirst_High_Name": {
+  "src": "2d3750fefc",
+  "ja": "喉が渇いた"
+ },
+ "StatusEffects/Thirst_High_Name_F": {
+  "src": "2d3750fefc",
+  "ja": "喉が渇いた"
+ },
+ "StatusEffects/Thirst_High_Name_M": {
+  "src": "2d3750fefc",
+  "ja": "喉が渇いた"
+ },
+ "StatusEffects/Toilet_Accident_Description": {
+  "src": "4ede8f7958",
+  "ja": "粗相をしてしまった…"
+ },
+ "StatusEffects/Toilet_Accident_Description_F": {
+  "src": "4ede8f7958",
+  "ja": "粗相をしてしまった…"
+ },
+ "StatusEffects/Toilet_Accident_Description_M": {
+  "src": "4ede8f7958",
+  "ja": "粗相をしてしまった…"
+ },
+ "StatusEffects/Toilet_Accident_Name": {
+  "src": "f6d2c0b034",
+  "ja": "盛大におもらし"
+ },
+ "StatusEffects/Toilet_Accident_Name_F": {
+  "src": "f6d2c0b034",
+  "ja": "盛大におもらし"
+ },
+ "StatusEffects/Toilet_Accident_Name_M": {
+  "src": "f6d2c0b034",
+  "ja": "盛大におもらし"
+ },
+ "StatusEffects/Toilet_Need_High_Description": {
+  "src": "9e273a0056",
+  "ja": "小か大か。そこまではわかりません。"
+ },
+ "StatusEffects/Toilet_Need_High_Description_F": {
+  "src": "9e273a0056",
+  "ja": "小か大か。そこまではわかりません。"
+ },
+ "StatusEffects/Toilet_Need_High_Description_M": {
+  "src": "9e273a0056",
+  "ja": "小か大か。そこまではわかりません。"
+ },
+ "StatusEffects/Toilet_Need_High_Name": {
+  "src": "aaa453035c",
+  "ja": "トイレに行きたい"
+ },
+ "StatusEffects/Toilet_Need_High_Name_F": {
+  "src": "aaa453035c",
+  "ja": "トイレに行きたい"
+ },
+ "StatusEffects/Toilet_Need_High_Name_M": {
+  "src": "aaa453035c",
+  "ja": "トイレに行きたい"
+ },
+ "StatusEffects/Toilet_Urgent_Description": {
+  "src": "e108aa1a5a",
+  "ja": "もう出かかってる！"
+ },
+ "StatusEffects/Toilet_Urgent_Description_F": {
+  "src": "e108aa1a5a",
+  "ja": "もう出かかってる！"
+ },
+ "StatusEffects/Toilet_Urgent_Description_M": {
+  "src": "e108aa1a5a",
+  "ja": "もう出かかってる！"
+ },
+ "StatusEffects/Toilet_Urgent_Name": {
+  "src": "13204963ac",
+  "ja": "トイレ我慢の限界"
+ },
+ "StatusEffects/Toilet_Urgent_Name_F": {
+  "src": "13204963ac",
+  "ja": "トイレ我慢の限界"
+ },
+ "StatusEffects/Toilet_Urgent_Name_M": {
+  "src": "13204963ac",
+  "ja": "トイレ我慢の限界"
+ },
+ "StatusEffects/Treatment_Death_Description": {
+  "src": "a7b36f448a",
+  "ja": "治療失敗で死にかけ！"
+ },
+ "StatusEffects/Treatment_Death_Description_F": {
+  "src": "a7b36f448a",
+  "ja": "治療失敗で死にかけ！"
+ },
+ "StatusEffects/Treatment_Death_Description_M": {
+  "src": "a7b36f448a",
+  "ja": "治療失敗で死にかけ！"
+ },
+ "StatusEffects/Treatment_Death_Name": {
+  "src": "2ef54119c1",
+  "ja": "死にかけ"
+ },
+ "StatusEffects/Treatment_Death_Name_F": {
+  "src": "2ef54119c1",
+  "ja": "死にかけ"
+ },
+ "StatusEffects/Treatment_Death_Name_M": {
+  "src": "2ef54119c1",
+  "ja": "死にかけ"
+ },
+ "StatusEffects/Treatment_Effective_Description": {
+  "src": "5cfb6386d5",
+  "ja": "治療は成功した"
+ },
+ "StatusEffects/Treatment_Effective_Description_F": {
+  "src": "5cfb6386d5",
+  "ja": "治療は成功した"
+ },
+ "StatusEffects/Treatment_Effective_Description_M": {
+  "src": "5cfb6386d5",
+  "ja": "治療は成功した"
+ },
+ "StatusEffects/Treatment_Effective_Name": {
+  "src": "31ee96e0e0",
+  "ja": "完治"
+ },
+ "StatusEffects/Treatment_Effective_Name_F": {
+  "src": "31ee96e0e0",
+  "ja": "完治"
+ },
+ "StatusEffects/Treatment_Effective_Name_M": {
+  "src": "31ee96e0e0",
+  "ja": "完治"
+ },
+ "StatusEffects/Treatment_Ineffective_Description": {
+  "src": "76884fd4e7",
+  "ja": "治療はうまくいかなかった"
+ },
+ "StatusEffects/Treatment_Ineffective_Description_F": {
+  "src": "76884fd4e7",
+  "ja": "治療はうまくいかなかった"
+ },
+ "StatusEffects/Treatment_Ineffective_Description_M": {
+  "src": "76884fd4e7",
+  "ja": "治療はうまくいかなかった"
+ },
+ "StatusEffects/Treatment_Ineffective_Name": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/Treatment_Ineffective_Name_F": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/Treatment_Ineffective_Name_M": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "StatusEffects/WardPatients_Visited_Description_F": {
+  "src": "6ebd6e80f8",
+  "ja": "看護師が来て、手当てしてくれた！"
+ },
+ "StatusEffects/WardPatients_Visited_Description_M": {
+  "src": "0e6b01030b",
+  "ja": "少し前に看護師が来て、手当てしてくれた！"
+ },
+ "StatusEffects/WardPatients_Visited_Name_F": {
+  "src": "f02004b615",
+  "ja": "看護師が来た"
+ },
+ "StatusEffects/WardPatients_Visited_Name_M": {
+  "src": "f02004b615",
+  "ja": "看護師が来た"
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "Staff/DLC_3/Staff_RoboJanitor_Model_LitterBin": {
+  "src": "c9eb1782fc",
+  "ja": "ロボ用務員：ゴミ箱ボーイ"
+ },
+ "Staff/DLC_3/Staff_RoboJanitor_Model_Maintenance": {
+  "src": "4c967dca4e",
+  "ja": "ロボ用務員：メンテ友"
+ },
+ "Staff/DLC_3/Staff_RoboJanitor_Model_PlantGhosts": {
+  "src": "09212e3bd8",
+  "ja": "ロボ用務員：ライフ＆デス"
+ },
+ "Staff/DLC_3/Staff_RoboJanitor_Model_ToiletVending": {
+  "src": "ded22051e8",
+  "ja": "ロボ用務員：イン＆アウト"
+ },
+ "Staff/DLC_3/Staff_RoboJanitor_Model_UpgradeFire": {
+  "src": "db36e586b5",
+  "ja": "ロボ用務員：ビルド＆リペア"
+ },
+ "Staff/DropResult_InvalidNav_CS": {
+  "src": "a70c7ef3d4",
+  "ja": "到達できない場所"
+ },
+ "Staff/DropResult_InvalidRoomJanitor_CS": {
+  "src": "47d706e720",
+  "ja": "{[ROOM]}に{[STAFF]}の仕事はありません"
+ },
+ "Staff/DropResult_InvalidRoom_CS": {
+  "src": "0274a4c11b",
+  "ja": "{[STAFF]}は{[ROOM]}で働けません"
+ },
+ "Staff/DropResult_InvalidRoom_CS_F": {
+  "src": "0274a4c11b",
+  "ja": "{[STAFF]}は{[ROOM]}で働けません"
+ },
+ "Staff/DropResult_InvalidRoom_CS_M": {
+  "src": "0274a4c11b",
+  "ja": "{[STAFF]}は{[ROOM]}で働けません"
+ },
+ "Staff/DropResult_ReplaceStaffWait_CS": {
+  "src": "4e448e36d9",
+  "ja": "{[JOB]}\n（{[STAFF]}との交代待ち）"
+ },
+ "Staff/DropResult_ReplaceStaff_CS": {
+  "src": "6807eafc47",
+  "ja": "{[JOB]}\n（{[STAFF]}と交代）"
+ },
+ "Staff/DropResult_RequiresQualification_CS": {
+  "src": "ac0bed3abd",
+  "ja": "{[ROOM]}で働くには{[QUALIFICATION]}の資格が必要"
+ },
+ "Staff/DropResult_StartMarketingProject_CS": {
+  "src": "cfb6267058",
+  "ja": "マーケティングキャンペーンを開始"
+ },
+ "Staff/DropResult_StartResearchProject_CS": {
+  "src": "c9704288fb",
+  "ja": "研究プロジェクトを開始"
+ },
+ "Staff/DropResult_TakeBreak_CS": {
+  "src": "19f8608e1d",
+  "ja": "休憩を取る"
+ },
+ "Staff/DropResult_Training_InvalidCourse_CS": {
+  "src": "1874b8f794",
+  "ja": "{[QUALIFICATION]}を習得できません"
+ },
+ "Staff/DropResult_Training_LearnQualification_CS": {
+  "src": "387e8d63e7",
+  "ja": "{[QUALIFICATION]}を習得する"
+ },
+ "Staff/DropResult_Training_Learn_CS": {
+  "src": "fd6a86050f",
+  "ja": "資格を学ぶ"
+ },
+ "Staff/DropResult_Training_MaxCapacity_CS": {
+  "src": "27b9fb5962",
+  "ja": "部屋が定員に達しています"
+ },
+ "Staff/DropResult_Training_NoQualificationsToTeach_CS": {
+  "src": "b056d5ddb4",
+  "ja": "教えられる資格がありません"
+ },
+ "Staff/DropResult_Training_NoSlots_CS": {
+  "src": "73fc3a93d7",
+  "ja": "研修枠に空きがありません"
+ },
+ "Staff/DropResult_Training_TeachQualification_CS": {
+  "src": "0cc61368aa",
+  "ja": "{[QUALIFICATION]}を教える"
+ },
+ "Staff/DropResult_Training_Teach_CS": {
+  "src": "57b9daaaa6",
+  "ja": "資格を教える"
+ },
+ "Staff/JobAction_BlockedToilet_CS": {
+  "src": "d156b97277",
+  "ja": "{[ITEM]}の詰まりを解消"
+ },
+ "Staff/JobAction_BrokenMachine_CS": {
+  "src": "24af27ce02",
+  "ja": "{[ITEM]}を修理"
+ },
+ "Staff/JobAction_Litter_CS": {
+  "src": "321b09f65a",
+  "ja": "{[ITEM]}を掃除"
+ },
+ "Staff/JobAction_MedicalWaste_CS": {
+  "src": "321b09f65a",
+  "ja": "{[ITEM]}を掃除"
+ },
+ "Staff/JobAction_OutOfStock_CS": {
+  "src": "f0985af458",
+  "ja": "{[ITEM]}を補充"
+ },
+ "Staff/JobAction_WiltedPlant_CS": {
+  "src": "5231825946",
+  "ja": "{[ITEM]}に水やり"
+ },
+ "Staff/JobDescription_AmbulanceDrop_CS": {
+  "src": "39a5e2c584",
+  "ja": "{[ITEM]}に配属"
+ },
+ "Staff/JobDescription_AmbulanceEmbark_CS": {
+  "src": "20734a8bba",
+  "ja": "{[ITEM]}で出動中"
+ },
+ "Staff/JobDescription_BlockedToilet_CS": {
+  "src": "4f61300399",
+  "ja": "{[ITEM]}の詰まりを解消中"
+ },
+ "Staff/JobDescription_BrokenMachine_CS": {
+  "src": "2eee8ee219",
+  "ja": "{[ITEM]}を修理中"
+ },
+ "Staff/JobDescription_Litter_CS": {
+  "src": "b547731c34",
+  "ja": "{[ITEM]}を掃除中"
+ },
+ "Staff/JobDescription_MedicalWaste_CS": {
+  "src": "b547731c34",
+  "ja": "{[ITEM]}を掃除中"
+ },
+ "Staff/JobDescription_OutOfStock_CS": {
+  "src": "6651dd8430",
+  "ja": "{[ITEM]}を補充中"
+ },
+ "Staff/JobDescription_WiltedPlant_CS": {
+  "src": "df116c7d4c",
+  "ja": "{[ITEM]}に水やり中"
+ },
+ "Staff/Pay_Happy_CS": {
+  "src": "fee880137a",
+  "ja": "給料に満足"
+ },
+ "Staff/Pay_Happy_CS_F": {
+  "src": "fee880137a",
+  "ja": "給料に満足"
+ },
+ "Staff/Pay_Happy_CS_M": {
+  "src": "fee880137a",
+  "ja": "給料に満足"
+ },
+ "Staff/Pay_Satisfied_CS": {
+  "src": "81e20e6135",
+  "ja": "給料に納得"
+ },
+ "Staff/Pay_Satisfied_CS_F": {
+  "src": "81e20e6135",
+  "ja": "給料に納得"
+ },
+ "Staff/Pay_Satisfied_CS_M": {
+  "src": "81e20e6135",
+  "ja": "給料に納得"
+ },
+ "Staff/Pay_Unhappy_CS": {
+  "src": "18e2d4e5eb",
+  "ja": "給料に不満"
+ },
+ "Staff/Pay_Unhappy_CS_F": {
+  "src": "18e2d4e5eb",
+  "ja": "給料に不満"
+ },
+ "Staff/Pay_Unhappy_CS_M": {
+  "src": "18e2d4e5eb",
+  "ja": "給料に不満"
+ },
+ "Staff/Pay_VeryHappy_CS": {
+  "src": "b76d1d74e2",
+  "ja": "給料に大満足"
+ },
+ "Staff/Pay_VeryHappy_CS_F": {
+  "src": "b76d1d74e2",
+  "ja": "給料に大満足"
+ },
+ "Staff/Pay_VeryHappy_CS_M": {
+  "src": "b76d1d74e2",
+  "ja": "給料に大満足"
+ },
+ "Staff/Pay_VeryUnhappy_CS": {
+  "src": "d80b30cd83",
+  "ja": "給料に強い不満"
+ },
+ "Staff/Pay_VeryUnhappy_CS_F": {
+  "src": "d80b30cd83",
+  "ja": "給料に強い不満"
+ },
+ "Staff/Pay_VeryUnhappy_CS_M": {
+  "src": "d80b30cd83",
+  "ja": "給料に強い不満"
+ },
+ "Staff/Rank_Benefit_DiagnosisSkill_CS": {
+  "src": "1bf9fa451e",
+  "ja": "診断スキル {[SKILL]}"
+ },
+ "Staff/Rank_Benefit_MaintenanceSkill_CS": {
+  "src": "cd47acd90b",
+  "ja": "メンテナンススキル {[SKILL]}"
+ },
+ "Staff/Rank_Benefit_MarketingSkill_CS": {
+  "src": "99876ae4e6",
+  "ja": "マーケティングスキル {[SKILL]}"
+ },
+ "Staff/Rank_Benefit_MovementSpeed_CS": {
+  "src": "c47a3075c3",
+  "ja": "移動速度 {[SPEED]}"
+ },
+ "Staff/Rank_Benefit_TrainingSlot_CS": {
+  "src": "569caf0910",
+  "ja": "研修枠 +1"
+ },
+ "Staff/Rank_Benefit_TreatmentSkill_CS": {
+  "src": "5770bec14f",
+  "ja": "治療スキル {[SKILL]}"
+ },
+ "Staff/Rank_Benefit_UpgradeSkill_CS": {
+  "src": "fccf9df2b6",
+  "ja": "アップグレードスキル {[SKILL]}"
+ },
+ "Staff/RecordText/Assistant_CS": {
+  "src": "fc98d4f498",
+  "ja": "その間に{[PEOPLE]}人に対応し、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RecordText/Assistant_F_CS": {
+  "src": "fc98d4f498",
+  "ja": "その間に{[PEOPLE]}人に対応し、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RecordText/DoctorNurse_CS": {
+  "src": "b7ba202a16",
+  "ja": "その間に{[PATIENTS]}人の患者を担当し、{[KILLED]}人を死なせ、{[CURED]}人を治し、病院に{[EARNED]}の収益をもたらし、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RecordText/DoctorNurse_F_CS": {
+  "src": "b7ba202a16",
+  "ja": "その間に{[PATIENTS]}人の患者を担当し、{[KILLED]}人を死なせ、{[CURED]}人を治し、病院に{[EARNED]}の収益をもたらし、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RecordText/EmployedTime_CS": {
+  "src": "5615299d42",
+  "ja": "勤続{[TIME]}になります。"
+ },
+ "Staff/RecordText/EmployedTime_F_CS": {
+  "src": "5615299d42",
+  "ja": "勤続{[TIME]}になります。"
+ },
+ "Staff/RecordText/Janitor_CS": {
+  "src": "56ae4b1196",
+  "ja": "その間に{[JOBS]}件の仕事をこなし、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RecordText/Janitor_F_CS": {
+  "src": "56ae4b1196",
+  "ja": "その間に{[JOBS]}件の仕事をこなし、{[PAID]}の給料を受け取っています。"
+ },
+ "Staff/RoboJanitor/LitterBin_Description": {
+  "src": "23c61e795d",
+  "ja": "ゴミ箱ボーイ：ゴミを片付け、ゴミ箱を空にするようプログラムされています。"
+ },
+ "Staff/RoboJanitor/LitterBin_FirstName": {
+  "src": "ed6d137e01",
+  "ja": "スウィーピー"
+ },
+ "Staff/RoboJanitor/LitterBin_LastName": {
+  "src": "6cf16b474d",
+  "ja": "ルルー"
+ },
+ "Staff/RoboJanitor/Maintenance_Description": {
+  "src": "5be5efd85f",
+  "ja": "メンテ友：装置をメンテナンスするようプログラムされています。"
+ },
+ "Staff/RoboJanitor/Maintenance_FirstName": {
+  "src": "cc2f410031",
+  "ja": "オードリー"
+ },
+ "Staff/RoboJanitor/Maintenance_LastName": {
+  "src": "61895b0056",
+  "ja": "フィックスシモンズ"
+ },
+ "Staff/RoboJanitor/PlantGhost_Description": {
+  "src": "ac06df0a62",
+  "ja": "ライフ＆デス：植物に水をやり、幽霊を捕獲するようプログラムされています。"
+ },
+ "Staff/RoboJanitor/PlantGhost_FirstName": {
+  "src": "495f76acfd",
+  "ja": "スプリンクル"
+ },
+ "Staff/RoboJanitor/PlantGhost_LastName": {
+  "src": "74b462906e",
+  "ja": "スペクター"
+ },
+ "Staff/RoboJanitor/ToiletVending_Description": {
+  "src": "f6555ceada",
+  "ja": "イン＆アウト：自動販売機の補充とトイレの手入れをするようプログラムされています。"
+ },
+ "Staff/RoboJanitor/ToiletVending_FirstName": {
+  "src": "f0681364a0",
+  "ja": "フィルアップ"
+ },
+ "Staff/RoboJanitor/ToiletVending_LastName": {
+  "src": "45adf3a638",
+  "ja": "プランジ"
+ },
+ "Staff/RoboJanitor/UpgradeFire_Description": {
+  "src": "880478f940",
+  "ja": "ビルド＆リペア：装置をアップグレードし、火事を消し止めるようプログラムされています。"
+ },
+ "Staff/RoboJanitor/UpgradeFire_FirstName": {
+  "src": "bec1963103",
+  "ja": "コガリー"
+ },
+ "Staff/RoboJanitor/UpgradeFire_LastName": {
+  "src": "dc5c8af9b5",
+  "ja": "ダウス"
+ },
+ "Staff/StaffFormattedTitleAndName_CS": {
+  "src": "07f461663c",
+  "ja": "{[FIRST_NAME]}{[NAME_SEPARATOR]}{[LAST_NAME]}{[TITLE]}"
+ },
+ "Staff/Staff_Assistant_Rank_Assistant": {
+  "src": "9b1363da95",
+  "ja": "アシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Assistant_F": {
+  "src": "9b1363da95",
+  "ja": "アシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Head_Assistant": {
+  "src": "7d3b02031a",
+  "ja": "アシスタント長"
+ },
+ "Staff/Staff_Assistant_Rank_Head_Assistant_F": {
+  "src": "7d3b02031a",
+  "ja": "アシスタント長"
+ },
+ "Staff/Staff_Assistant_Rank_Junior_Assistant": {
+  "src": "973d320e39",
+  "ja": "見習いアシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Junior_Assistant_F": {
+  "src": "973d320e39",
+  "ja": "見習いアシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Senior_Assistant": {
+  "src": "bb25781bce",
+  "ja": "上級アシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Senior_Assistant_F": {
+  "src": "bb25781bce",
+  "ja": "上級アシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Work Ex_Assistant": {
+  "src": "d191ed5cab",
+  "ja": "実習生アシスタント"
+ },
+ "Staff/Staff_Assistant_Rank_Work Ex_Assistant_F": {
+  "src": "d191ed5cab",
+  "ja": "実習生アシスタント"
+ },
+ "Staff/Staff_Doctor_Rank_Consultant": {
+  "src": "47464a2431",
+  "ja": "専門医"
+ },
+ "Staff/Staff_Doctor_Rank_Consultant_F": {
+  "src": "47464a2431",
+  "ja": "専門医"
+ },
+ "Staff/Staff_Doctor_Rank_Doctor": {
+  "src": "cbb67c65f2",
+  "ja": "医師"
+ },
+ "Staff/Staff_Doctor_Rank_Doctor_F": {
+  "src": "cbb67c65f2",
+  "ja": "医師"
+ },
+ "Staff/Staff_Doctor_Rank_Junior_Doctor": {
+  "src": "e4428aa8fb",
+  "ja": "研修医"
+ },
+ "Staff/Staff_Doctor_Rank_Junior_Doctor_F": {
+  "src": "e4428aa8fb",
+  "ja": "研修医"
+ },
+ "Staff/Staff_Doctor_Rank_Senior_Consultant": {
+  "src": "22cf8a4d7e",
+  "ja": "上級専門医"
+ },
+ "Staff/Staff_Doctor_Rank_Senior_Consultant_F": {
+  "src": "22cf8a4d7e",
+  "ja": "上級専門医"
+ },
+ "Staff/Staff_Doctor_Rank_Student_Doctor": {
+  "src": "07055fb535",
+  "ja": "医学生"
+ },
+ "Staff/Staff_Doctor_Rank_Student_Doctor_F": {
+  "src": "07055fb535",
+  "ja": "医学生"
+ },
+ "Staff/Staff_GuestTrainer": {
+  "src": "7acc71d2de",
+  "ja": "ゲスト講師"
+ },
+ "Staff/Staff_GuestTrainer_F": {
+  "src": "7acc71d2de",
+  "ja": "ゲスト講師"
+ },
+ "Staff/Staff_Janitor_Rank_Head_Janitor": {
+  "src": "bae5f3ca21",
+  "ja": "用務員長"
+ },
+ "Staff/Staff_Janitor_Rank_Head_Janitor_F": {
+  "src": "bae5f3ca21",
+  "ja": "用務員長"
+ },
+ "Staff/Staff_Janitor_Rank_Janitor": {
+  "src": "efc4e6cf59",
+  "ja": "用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Janitor_F": {
+  "src": "efc4e6cf59",
+  "ja": "用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Junior_Janitor": {
+  "src": "7c5567e365",
+  "ja": "見習い用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Junior_Janitor_F": {
+  "src": "7c5567e365",
+  "ja": "見習い用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Senior_Janitor": {
+  "src": "7a7b1bd7f5",
+  "ja": "上級用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Senior_Janitor_F": {
+  "src": "7a7b1bd7f5",
+  "ja": "上級用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Work Ex_Janitor": {
+  "src": "e383b2d965",
+  "ja": "実習生用務員"
+ },
+ "Staff/Staff_Janitor_Rank_Work Ex_Janitor_F": {
+  "src": "e383b2d965",
+  "ja": "実習生用務員"
+ },
+ "Staff/Staff_Nurse_Rank_Chief_Nurse": {
+  "src": "f5605c0631",
+  "ja": "看護師長"
+ },
+ "Staff/Staff_Nurse_Rank_Chief_Nurse_F": {
+  "src": "f5605c0631",
+  "ja": "看護師長"
+ },
+ "Staff/Staff_Nurse_Rank_Junior_Nurse": {
+  "src": "7a157858ca",
+  "ja": "見習い看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Junior_Nurse_F": {
+  "src": "7a157858ca",
+  "ja": "見習い看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Nurse": {
+  "src": "51202d248e",
+  "ja": "看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Nurse_F": {
+  "src": "51202d248e",
+  "ja": "看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Senior_Nurse": {
+  "src": "eb46f0d56b",
+  "ja": "上級看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Senior_Nurse_F": {
+  "src": "eb46f0d56b",
+  "ja": "上級看護師"
+ },
+ "Staff/Staff_Nurse_Rank_Student_Nurse": {
+  "src": "a018b72d37",
+  "ja": "看護学生"
+ },
+ "Staff/Staff_Nurse_Rank_Student_Nurse_F": {
+  "src": "a018b72d37",
+  "ja": "看護学生"
+ },
+ "Staff/Status_FireFight_CS_F": {
+  "src": "91543d1632",
+  "ja": "{[ITEM]}を消火"
+ },
+ "Staff/Status_FireFight_CS_M": {
+  "src": "91543d1632",
+  "ja": "{[ITEM]}を消火"
+ },
+ "Staff/Status_FireFighting_CS_F": {
+  "src": "4184d7c6c5",
+  "ja": "{[ITEM]}を消火中"
+ },
+ "Staff/Status_FireFighting_CS_M": {
+  "src": "4184d7c6c5",
+  "ja": "{[ITEM]}を消火中"
+ },
+ "Staff/Status_Fired_CS_F": {
+  "src": "b6f9e3541e",
+  "ja": "解雇！"
+ },
+ "Staff/Status_Fired_CS_M": {
+  "src": "b6f9e3541e",
+  "ja": "解雇！"
+ },
+ "Staff/Status_Ghostbust_CS_F": {
+  "src": "77f8a23aee",
+  "ja": "幽霊を捕獲"
+ },
+ "Staff/Status_Ghostbust_CS_M": {
+  "src": "77f8a23aee",
+  "ja": "幽霊を捕獲"
+ },
+ "Staff/Status_Ghostbusting_CS_F": {
+  "src": "130115f987",
+  "ja": "幽霊を捕獲中"
+ },
+ "Staff/Status_Ghostbusting_CS_M": {
+  "src": "130115f987",
+  "ja": "幽霊を捕獲中"
+ },
+ "Staff/Status_GoingToRoom_CS_F": {
+  "src": "5817a3ebbb",
+  "ja": "{[ROOM]}へ移動中"
+ },
+ "Staff/Status_GoingToRoom_CS_M": {
+  "src": "5817a3ebbb",
+  "ja": "{[ROOM]}へ移動中"
+ },
+ "Staff/Status_LookingForWork_CS_F": {
+  "src": "89ca60340c",
+  "ja": "仕事探し中"
+ },
+ "Staff/Status_LookingForWork_CS_M": {
+  "src": "89ca60340c",
+  "ja": "仕事探し中"
+ },
+ "Staff/Status_Maintain_CS_F": {
+  "src": "831c48bb32",
+  "ja": "{[ITEM]}をメンテナンス（{[DESC]}）"
+ },
+ "Staff/Status_Maintain_CS_M": {
+  "src": "831c48bb32",
+  "ja": "{[ITEM]}をメンテナンス（{[DESC]}）"
+ },
+ "Staff/Status_Maintaining_CS_F": {
+  "src": "02ff6edcb1",
+  "ja": "{[ITEM]}をメンテナンス中（{[DESC]}）"
+ },
+ "Staff/Status_Maintaining_CS_M": {
+  "src": "02ff6edcb1",
+  "ja": "{[ITEM]}をメンテナンス中（{[DESC]}）"
+ },
+ "Staff/Status_OnBreakOnCall_CS_F": {
+  "src": "1e2be0f2f4",
+  "ja": "休憩中（呼び出し可）"
+ },
+ "Staff/Status_OnBreakOnCall_CS_M": {
+  "src": "1e2be0f2f4",
+  "ja": "休憩中（呼び出し可）"
+ },
+ "Staff/Status_OnBreak_CS_F": {
+  "src": "5ce0e96366",
+  "ja": "休憩中"
+ },
+ "Staff/Status_OnBreak_CS_M": {
+  "src": "5ce0e96366",
+  "ja": "休憩中"
+ },
+ "Staff/Status_Resigned_CS_F": {
+  "src": "c38b729152",
+  "ja": "退職！"
+ },
+ "Staff/Status_Resigned_CS_M": {
+  "src": "c38b729152",
+  "ja": "退職！"
+ },
+ "Staff/Status_Service_CS_F": {
+  "src": "1a9b7c333d",
+  "ja": "{[ITEM]}を担当"
+ },
+ "Staff/Status_Service_CS_M": {
+  "src": "1a9b7c333d",
+  "ja": "{[ITEM]}を担当"
+ },
+ "Staff/Status_Servicing_CS_F": {
+  "src": "5697c04c02",
+  "ja": "{[ITEM]}を担当中"
+ },
+ "Staff/Status_Servicing_CS_M": {
+  "src": "5697c04c02",
+  "ja": "{[ITEM]}を担当中"
+ },
+ "Staff/Status_Trained_CS_F": {
+  "src": "32f7ea6191",
+  "ja": "{[QUALIFICATION]}を習得中（{[PERCENT]}）"
+ },
+ "Staff/Status_Trained_CS_M": {
+  "src": "32f7ea6191",
+  "ja": "{[QUALIFICATION]}を習得中（{[PERCENT]}）"
+ },
+ "Staff/Status_TrainingNoCourse_CS_F": {
+  "src": "1fbafaa0a9",
+  "ja": "研修コースを実施中"
+ },
+ "Staff/Status_TrainingNoCourse_CS_M": {
+  "src": "1fbafaa0a9",
+  "ja": "研修コースを実施中"
+ },
+ "Staff/Status_Training_CS_F": {
+  "src": "dc50f7757d",
+  "ja": "{[QUALIFICATION]}を指導中"
+ },
+ "Staff/Status_Training_CS_M": {
+  "src": "dc50f7757d",
+  "ja": "{[QUALIFICATION]}を指導中"
+ },
+ "Staff/Status_Upgrade_CS_F": {
+  "src": "c9acf77410",
+  "ja": "{[ITEM]}をアップグレード"
+ },
+ "Staff/Status_Upgrade_CS_M": {
+  "src": "c9acf77410",
+  "ja": "{[ITEM]}をアップグレード"
+ },
+ "Staff/Status_Upgrading_CS_F": {
+  "src": "7b5fd4e642",
+  "ja": "{[ITEM]}をアップグレード中"
+ },
+ "Staff/Status_Upgrading_CS_M": {
+  "src": "7b5fd4e642",
+  "ja": "{[ITEM]}をアップグレード中"
+ },
+ "Staff/Status_WorkIn_CS_F": {
+  "src": "abf77d9dbe",
+  "ja": "{[ROOM]}で勤務"
+ },
+ "Staff/Status_WorkIn_CS_M": {
+  "src": "abf77d9dbe",
+  "ja": "{[ROOM]}で勤務"
+ },
+ "Staff/Status_WorkingIn_CS_F": {
+  "src": "ff12f733a7",
+  "ja": "{[ROOM]}で勤務中"
+ },
+ "Staff/Status_WorkingIn_CS_M": {
+  "src": "ff12f733a7",
+  "ja": "{[ROOM]}で勤務中"
+ },
+ "Staff/Title_Doctor_F_CS": {
+  "src": "611e23eaf4",
+  "ja": "先生"
+ },
+ "Staff/Title_Doctor_M_CS": {
+  "src": "611e23eaf4",
+  "ja": "先生"
+ },
+ "Staff/Title_Nurse_F_CS": {
+  "src": "51202d248e",
+  "ja": "看護師"
+ },
+ "Staff/Title_Nurse_M_CS": {
+  "src": "51202d248e",
+  "ja": "看護師"
+ },
+ "Staff/UnhappyFlavour/EnergyEnergised_CS_F": {
+  "src": "fa38731d42",
+  "ja": "元気いっぱい"
+ },
+ "Staff/UnhappyFlavour/EnergyEnergised_CS_M": {
+  "src": "fa38731d42",
+  "ja": "元気いっぱい"
+ },
+ "Staff/UnhappyFlavour/EnergyExhausted_CS_F": {
+  "src": "a1a698ed9b",
+  "ja": "ヘトヘト"
+ },
+ "Staff/UnhappyFlavour/EnergyExhausted_CS_M": {
+  "src": "a1a698ed9b",
+  "ja": "ヘトヘト"
+ },
+ "Staff/UnhappyFlavour/EnergyTired_CS_F": {
+  "src": "4634cc34b3",
+  "ja": "疲れ気味"
+ },
+ "Staff/UnhappyFlavour/EnergyTired_CS_M": {
+  "src": "4634cc34b3",
+  "ja": "疲れ気味"
+ },
+ "Staff/UnhappyFlavour/EnvironmentAttractive_CS_F": {
+  "src": "70bde8c868",
+  "ja": "魅力的な環境"
+ },
+ "Staff/UnhappyFlavour/EnvironmentAttractive_CS_M": {
+  "src": "70bde8c868",
+  "ja": "魅力的な環境"
+ },
+ "Staff/UnhappyFlavour/EnvironmentCold_CS_F": {
+  "src": "6cc2620377",
+  "ja": "寒すぎる"
+ },
+ "Staff/UnhappyFlavour/EnvironmentCold_CS_M": {
+  "src": "6cc2620377",
+  "ja": "寒すぎる"
+ },
+ "Staff/UnhappyFlavour/EnvironmentHot_CS_F": {
+  "src": "faad2d6fb0",
+  "ja": "暑すぎる"
+ },
+ "Staff/UnhappyFlavour/EnvironmentHot_CS_M": {
+  "src": "faad2d6fb0",
+  "ja": "暑すぎる"
+ },
+ "Staff/UnhappyFlavour/EnvironmentUgly_CS_F": {
+  "src": "7ff25feac2",
+  "ja": "見苦しい環境"
+ },
+ "Staff/UnhappyFlavour/EnvironmentUgly_CS_M": {
+  "src": "7ff25feac2",
+  "ja": "見苦しい環境"
+ },
+ "Staff/UnhappyFlavour/LevelIsNice_CS_F": {
+  "src": "acd75b9c0f",
+  "ja": "{[LEVELNAME]}は素敵な所"
+ },
+ "Staff/UnhappyFlavour/LevelIsNice_CS_M": {
+  "src": "acd75b9c0f",
+  "ja": "{[LEVELNAME]}は素敵な所"
+ },
+ "Staff/UnhappyFlavour/Level_CS_F": {
+  "src": "67c865d500",
+  "ja": "{[LEVELNAME]}はひどい所"
+ },
+ "Staff/UnhappyFlavour/Level_CS_M": {
+  "src": "67c865d500",
+  "ja": "{[LEVELNAME]}はひどい所"
+ },
+ "Staff/UnhappyFlavour/Needs_Boredom_CS_F": {
+  "src": "a517a3ab66",
+  "ja": "退屈"
+ },
+ "Staff/UnhappyFlavour/Needs_Boredom_CS_M": {
+  "src": "a517a3ab66",
+  "ja": "退屈"
+ },
+ "Staff/UnhappyFlavour/Needs_Boredom_Urgent_CS_F": {
+  "src": "73bedefa3f",
+  "ja": "とても退屈"
+ },
+ "Staff/UnhappyFlavour/Needs_Boredom_Urgent_CS_M": {
+  "src": "73bedefa3f",
+  "ja": "とても退屈"
+ },
+ "Staff/UnhappyFlavour/Needs_Hunger_CS_F": {
+  "src": "3263c2c152",
+  "ja": "空腹"
+ },
+ "Staff/UnhappyFlavour/Needs_Hunger_CS_M": {
+  "src": "3263c2c152",
+  "ja": "空腹"
+ },
+ "Staff/UnhappyFlavour/Needs_Hunger_Urgent_CS_F": {
+  "src": "ce4fb3bb4f",
+  "ja": "とても空腹"
+ },
+ "Staff/UnhappyFlavour/Needs_Hunger_Urgent_CS_M": {
+  "src": "ce4fb3bb4f",
+  "ja": "とても空腹"
+ },
+ "Staff/UnhappyFlavour/Needs_Hygiene_CS_F": {
+  "src": "da8bac0563",
+  "ja": "不衛生"
+ },
+ "Staff/UnhappyFlavour/Needs_Hygiene_CS_M": {
+  "src": "da8bac0563",
+  "ja": "不衛生"
+ },
+ "Staff/UnhappyFlavour/Needs_Hygiene_Urgent_CS_F": {
+  "src": "1e89585953",
+  "ja": "とても不衛生"
+ },
+ "Staff/UnhappyFlavour/Needs_Hygiene_Urgent_CS_M": {
+  "src": "1e89585953",
+  "ja": "とても不衛生"
+ },
+ "Staff/UnhappyFlavour/Needs_Litter_CS_F": {
+  "src": "888147940b",
+  "ja": "ゴミ"
+ },
+ "Staff/UnhappyFlavour/Needs_Litter_CS_M": {
+  "src": "888147940b",
+  "ja": "ゴミ"
+ },
+ "Staff/UnhappyFlavour/Needs_Litter_Urgent_CS_F": {
+  "src": "fb30c83c7d",
+  "ja": "ゴミだらけ"
+ },
+ "Staff/UnhappyFlavour/Needs_Litter_Urgent_CS_M": {
+  "src": "fb30c83c7d",
+  "ja": "ゴミだらけ"
+ },
+ "Staff/UnhappyFlavour/Needs_Nausea_CS_F": {
+  "src": "19e6419d6c",
+  "ja": "吐き気がする"
+ },
+ "Staff/UnhappyFlavour/Needs_Nausea_CS_M": {
+  "src": "19e6419d6c",
+  "ja": "吐き気がする"
+ },
+ "Staff/UnhappyFlavour/Needs_Nausea_Urgent_CS_F": {
+  "src": "ff805876d9",
+  "ja": "ひどい吐き気がする"
+ },
+ "Staff/UnhappyFlavour/Needs_Nausea_Urgent_CS_M": {
+  "src": "ff805876d9",
+  "ja": "ひどい吐き気がする"
+ },
+ "Staff/UnhappyFlavour/Needs_Thirst_CS_F": {
+  "src": "2d3750fefc",
+  "ja": "喉が渇いた"
+ },
+ "Staff/UnhappyFlavour/Needs_Thirst_CS_M": {
+  "src": "2d3750fefc",
+  "ja": "喉が渇いた"
+ },
+ "Staff/UnhappyFlavour/Needs_Thirst_Urgent_CS_F": {
+  "src": "e00643bc0f",
+  "ja": "とても喉が渇いた"
+ },
+ "Staff/UnhappyFlavour/Needs_Thirst_Urgent_CS_M": {
+  "src": "e00643bc0f",
+  "ja": "とても喉が渇いた"
+ },
+ "Staff/UnhappyFlavour/Needs_Toilet_CS_F": {
+  "src": "aaa453035c",
+  "ja": "トイレに行きたい"
+ },
+ "Staff/UnhappyFlavour/Needs_Toilet_CS_M": {
+  "src": "aaa453035c",
+  "ja": "トイレに行きたい"
+ },
+ "Staff/UnhappyFlavour/Needs_Toilet_Urgent_CS_F": {
+  "src": "13204963ac",
+  "ja": "トイレ我慢の限界"
+ },
+ "Staff/UnhappyFlavour/Needs_Toilet_Urgent_CS_M": {
+  "src": "13204963ac",
+  "ja": "トイレ我慢の限界"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Happy_CS_F": {
+  "src": "9b1c39037b",
+  "ja": "給料が良い"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Happy_CS_M": {
+  "src": "9b1c39037b",
+  "ja": "給料が良い"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Satisfied_CS_F": {
+  "src": "031c260cfc",
+  "ja": "給料はまずまず"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Satisfied_CS_M": {
+  "src": "031c260cfc",
+  "ja": "給料はまずまず"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Unhappy_CS_F": {
+  "src": "c7a7ef3966",
+  "ja": "給料が安い"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_Unhappy_CS_M": {
+  "src": "c7a7ef3966",
+  "ja": "給料が安い"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_VeryHappy_CS_F": {
+  "src": "e7ade1b030",
+  "ja": "給料をもらいすぎ"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_VeryHappy_CS_M": {
+  "src": "e7ade1b030",
+  "ja": "給料をもらいすぎ"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_VeryUnhappy_CS_F": {
+  "src": "59454af377",
+  "ja": "給料に怒り心頭"
+ },
+ "Staff/UnhappyFlavour/PaySatisfaction_VeryUnhappy_CS_M": {
+  "src": "59454af377",
+  "ja": "給料に怒り心頭"
+ },
+ "Staff/UnhappyFlavour/PromotionWanted_CS": {
+  "src": "bca21ce006",
+  "ja": "昇進したい"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_0_F": {
+  "src": "c061d5242a",
+  "ja": "まずまずの部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_0_M": {
+  "src": "c061d5242a",
+  "ja": "まずまずの部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_1_F": {
+  "src": "9bf139ed5e",
+  "ja": "なかなかの部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_1_M": {
+  "src": "9bf139ed5e",
+  "ja": "なかなかの部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_2_F": {
+  "src": "6618408deb",
+  "ja": "良い部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_2_M": {
+  "src": "6618408deb",
+  "ja": "良い部屋"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_3_F": {
+  "src": "11ba0e3e78",
+  "ja": "素晴らしい部屋！"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_3_M": {
+  "src": "11ba0e3e78",
+  "ja": "素晴らしい部屋！"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_4_F": {
+  "src": "fba4fd48af",
+  "ja": "最高の部屋！"
+ },
+ "Staff/UnhappyFlavour/RoomPrestige_4_M": {
+  "src": "fba4fd48af",
+  "ja": "最高の部屋！"
+ },
+ "Staff/UnhappyFlavour/StaffRankAssistant1_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankAssistant2_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankAssistant3_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankAssistant4_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankAssistant5_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankDoctor1_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankDoctor2_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankDoctor3_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankDoctor4_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankDoctor5_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankJanitor1_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankJanitor2_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankJanitor3_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankJanitor4_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankJanitor5_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankNurse1_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankNurse2_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankNurse3_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankNurse4_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/StaffRankNurse5_CS": {
+  "src": "021da1b20f",
+  "ja": "ランク"
+ },
+ "Staff/UnhappyFlavour/TrainingSlots_CS_F": {
+  "src": "2ffb17d052",
+  "ja": "研修を受けたい"
+ },
+ "Staff/UnhappyFlavour/TrainingSlots_CS_M": {
+  "src": "2ffb17d052",
+  "ja": "研修を受けたい"
+ },
+ "Staff/ViewModeJobAssignment_CS": {
+  "src": "0a485009f0",
+  "ja": "業務割り当て"
+ },
+ "Staff/ViewModePayReview_CS": {
+  "src": "c520a7cdf5",
+  "ja": "給与査定"
+ },
+ "Staff/ViewModeStaffList_CS": {
+  "src": "6b9100ee21",
+  "ja": "スタッフ一覧"
+ }
+}

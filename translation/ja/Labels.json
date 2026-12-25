@@ -1,0 +1,86 @@
+{
+ "Labels/AssignAmbulancesTab/AssignText": {
+  "src": "4b760c4cfa",
+  "ja": "救急車の割り当て"
+ },
+ "Labels/CancelButton/Text": {
+  "src": "ea4788705e",
+  "ja": "キャンセル"
+ },
+ "Labels/Content/Big Title: Final Message": {
+  "src": "62e4457063",
+  "ja": "みなさんのことが大好きです。"
+ },
+ "Labels/Content/Big Title: Thanks for playing": {
+  "src": "03b55d8ed6",
+  "ja": "ありがとう\nございました！"
+ },
+ "Labels/Content/Department: Credits/Sofia": {
+  "src": "4a6a416205",
+  "ja": "SOE QAソフィア"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Compliance QA": {
+  "src": "3b63935859",
+  "ja": "コンプライアンスQAテスター"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Compliance and mastering Manager": {
+  "src": "9404f5ae16",
+  "ja": "コンプライアンス・マスタリングマネージャー"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Director Development Services": {
+  "src": "d8a50eda64",
+  "ja": "開発サービス担当ディレクター\n"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Functional QAs:": {
+  "src": "4b1bc2a01d",
+  "ja": "機能QAテスター"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Lead FQA": {
+  "src": "ee7eb9e47f",
+  "ja": "機能QAリード"
+ },
+ "Labels/Content/Job Title: Credits/Sofia QA Manager": {
+  "src": "ed7295d543",
+  "ja": "QAマネージャー"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Resource Manager": {
+  "src": "7b6d050902",
+  "ja": "リソースマネージャー"
+ },
+ "Labels/Content/Job Title: Credits/Sofia Senior Functional QAs": {
+  "src": "50251e4f69",
+  "ja": "機能QAシニアテスター"
+ },
+ "Labels/Content/Job Title: Development Team": {
+  "src": "5b31523398",
+  "ja": "開発チーム"
+ },
+ "Labels/DeleteButton/Text": {
+  "src": "f2a6c498fb",
+  "ja": "削除"
+ },
+ "Labels/EditButton/Text": {
+  "src": "7dce122004",
+  "ja": "編集"
+ },
+ "Labels/ErrorResponseButton/Text": {
+  "src": "6327b4e59f",
+  "ja": "再試行"
+ },
+ "Labels/NoDataPanel/Text": {
+  "src": "36c62c3c22",
+  "ja": "共同研究データベースを準備しています…"
+ },
+ "Labels/ObjectiveItemCollaborative/ProjectInfoBanner": {
+  "src": "b2fc9bae2b",
+  "ja": "追放されました"
+ },
+ "Labels/Qualifications/Text": {
+  "src": "8bd6220848",
+  "ja": "現在の資格"
+ },
+ "Labels/RewardHolder/RewardsText": {
+  "src": "0d1c608c14",
+  "ja": "報酬"
+ }
+}

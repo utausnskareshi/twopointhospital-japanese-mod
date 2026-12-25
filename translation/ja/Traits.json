@@ -1,0 +1,3942 @@
+{
+ "Traits/DLC_1/Trait_IllnessBarkingMad_ShortName_F": {
+  "src": "e1c41ed62a",
+  "ja": "ワンワン錯乱"
+ },
+ "Traits/DLC_1/Trait_IllnessBarkingMad_ShortName_M": {
+  "src": "e1c41ed62a",
+  "ja": "ワンワン錯乱"
+ },
+ "Traits/DLC_1/Trait_IllnessFrankenstein_ShortName_F": {
+  "src": "2752fdce78",
+  "ja": "フランケンシュタイン"
+ },
+ "Traits/DLC_1/Trait_IllnessFrankenstein_ShortName_M": {
+  "src": "2752fdce78",
+  "ja": "フランケンシュタイン"
+ },
+ "Traits/Trait_000_F": {
+  "src": "614aae3bf7",
+  "ja": "ボードゲームでズルをする"
+ },
+ "Traits/Trait_000_M": {
+  "src": "614aae3bf7",
+  "ja": "ボードゲームでズルをする"
+ },
+ "Traits/Trait_001_F": {
+  "src": "650d11cf9a",
+  "ja": "スプーンやフォークをため込む"
+ },
+ "Traits/Trait_001_M": {
+  "src": "650d11cf9a",
+  "ja": "スプーンやフォークをため込む"
+ },
+ "Traits/Trait_002_F": {
+  "src": "39c214abff",
+  "ja": "褒め言葉がウソっぽい"
+ },
+ "Traits/Trait_002_M": {
+  "src": "39c214abff",
+  "ja": "褒め言葉がウソっぽい"
+ },
+ "Traits/Trait_003_F": {
+  "src": "20dacf6266",
+  "ja": "ガムを飲み込む"
+ },
+ "Traits/Trait_003_M": {
+  "src": "20dacf6266",
+  "ja": "ガムを飲み込む"
+ },
+ "Traits/Trait_004_F": {
+  "src": "369cb05495",
+  "ja": "めったに帽子をかぶらない"
+ },
+ "Traits/Trait_004_M": {
+  "src": "369cb05495",
+  "ja": "めったに帽子をかぶらない"
+ },
+ "Traits/Trait_005_F": {
+  "src": "1fee2eac8e",
+  "ja": "スペイン語は話せない"
+ },
+ "Traits/Trait_005_M": {
+  "src": "1fee2eac8e",
+  "ja": "スペイン語は話せない"
+ },
+ "Traits/Trait_006_F": {
+  "src": "fddb454a7a",
+  "ja": "自分の名前のつづりを書けない"
+ },
+ "Traits/Trait_006_M": {
+  "src": "fddb454a7a",
+  "ja": "自分の名前のつづりを書けない"
+ },
+ "Traits/Trait_007_F": {
+  "src": "fc50bda5e8",
+  "ja": "文房具が大好き"
+ },
+ "Traits/Trait_007_M": {
+  "src": "fc50bda5e8",
+  "ja": "文房具が大好き"
+ },
+ "Traits/Trait_008_F": {
+  "src": "a3663b5fc3",
+  "ja": "超能力があると信じている（ない）"
+ },
+ "Traits/Trait_008_M": {
+  "src": "a3663b5fc3",
+  "ja": "超能力があると信じている（ない）"
+ },
+ "Traits/Trait_009_F": {
+  "src": "beac7b7fef",
+  "ja": "宇宙に行ったことがない"
+ },
+ "Traits/Trait_009_M": {
+  "src": "beac7b7fef",
+  "ja": "宇宙に行ったことがない"
+ },
+ "Traits/Trait_010_F": {
+  "src": "8e84b198cc",
+  "ja": "よくお釣りを落とす"
+ },
+ "Traits/Trait_010_M": {
+  "src": "8e84b198cc",
+  "ja": "よくお釣りを落とす"
+ },
+ "Traits/Trait_011_F": {
+  "src": "d4dd0d6993",
+  "ja": "雲にもたぶん感情があると思っている"
+ },
+ "Traits/Trait_011_M": {
+  "src": "d4dd0d6993",
+  "ja": "雲にもたぶん感情があると思っている"
+ },
+ "Traits/Trait_012_F": {
+  "src": "c8e863305a",
+  "ja": "口笛が下手"
+ },
+ "Traits/Trait_012_M": {
+  "src": "c8e863305a",
+  "ja": "口笛が下手"
+ },
+ "Traits/Trait_013_F": {
+  "src": "2b1c915a6e",
+  "ja": "借りを返したためしがない"
+ },
+ "Traits/Trait_013_M": {
+  "src": "2b1c915a6e",
+  "ja": "借りを返したためしがない"
+ },
+ "Traits/Trait_014_F": {
+  "src": "c4d1d7e734",
+  "ja": "子どもをよく見失う"
+ },
+ "Traits/Trait_014_M": {
+  "src": "c4d1d7e734",
+  "ja": "子どもをよく見失う"
+ },
+ "Traits/Trait_015_F": {
+  "src": "0754832210",
+  "ja": "知らない人とうっかり目が合う"
+ },
+ "Traits/Trait_015_M": {
+  "src": "0754832210",
+  "ja": "知らない人とうっかり目が合う"
+ },
+ "Traits/Trait_016_F": {
+  "src": "e4037c1a26",
+  "ja": "握手の力加減が絶妙"
+ },
+ "Traits/Trait_016_M": {
+  "src": "e4037c1a26",
+  "ja": "握手の力加減が絶妙"
+ },
+ "Traits/Trait_017_F": {
+  "src": "2baa78b33a",
+  "ja": "寝かしつけのお話が得意"
+ },
+ "Traits/Trait_017_M": {
+  "src": "2baa78b33a",
+  "ja": "寝かしつけのお話が得意"
+ },
+ "Traits/Trait_018_F": {
+  "src": "d61f4a2009",
+  "ja": "鉛筆を持っていたことがない"
+ },
+ "Traits/Trait_018_M": {
+  "src": "d61f4a2009",
+  "ja": "鉛筆を持っていたことがない"
+ },
+ "Traits/Trait_019_F": {
+  "src": "032851746a",
+  "ja": "車の運転ができない"
+ },
+ "Traits/Trait_019_M": {
+  "src": "032851746a",
+  "ja": "車の運転ができない"
+ },
+ "Traits/Trait_020_F": {
+  "src": "ad90591ecf",
+  "ja": "ファッションセンスがほんのちょっと高め"
+ },
+ "Traits/Trait_020_M": {
+  "src": "ad90591ecf",
+  "ja": "ファッションセンスがほんのちょっと高め"
+ },
+ "Traits/Trait_021_F": {
+  "src": "c234a7981d",
+  "ja": "壊れていない物に「故障中」の貼り紙をする"
+ },
+ "Traits/Trait_021_M": {
+  "src": "c234a7981d",
+  "ja": "壊れていない物に「故障中」の貼り紙をする"
+ },
+ "Traits/Trait_022_F": {
+  "src": "dc009d5f93",
+  "ja": "正真正銘のお荷物"
+ },
+ "Traits/Trait_022_M": {
+  "src": "dc009d5f93",
+  "ja": "正真正銘のお荷物"
+ },
+ "Traits/Trait_023_F": {
+  "src": "a4140b9123",
+  "ja": "ちょうどいい声量で話す"
+ },
+ "Traits/Trait_023_M": {
+  "src": "a4140b9123",
+  "ja": "ちょうどいい声量で話す"
+ },
+ "Traits/Trait_024_F": {
+  "src": "4008c33c67",
+  "ja": "ホッチキスについての本を書いた"
+ },
+ "Traits/Trait_024_M": {
+  "src": "4008c33c67",
+  "ja": "ホッチキスについての本を書いた"
+ },
+ "Traits/Trait_025_F": {
+  "src": "2486906ec3",
+  "ja": "週末の引っ越しを手伝ってくれる"
+ },
+ "Traits/Trait_025_M": {
+  "src": "2486906ec3",
+  "ja": "週末の引っ越しを手伝ってくれる"
+ },
+ "Traits/Trait_026_F": {
+  "src": "1f8126fe2b",
+  "ja": "ケーブルの整理が得意"
+ },
+ "Traits/Trait_026_M": {
+  "src": "1f8126fe2b",
+  "ja": "ケーブルの整理が得意"
+ },
+ "Traits/Trait_027_F": {
+  "src": "2a1423361f",
+  "ja": "左足のキックが強烈"
+ },
+ "Traits/Trait_027_M": {
+  "src": "2a1423361f",
+  "ja": "左足のキックが強烈"
+ },
+ "Traits/Trait_028_F": {
+  "src": "70aebbc3f5",
+  "ja": "ネットで検索しても出てこない"
+ },
+ "Traits/Trait_028_M": {
+  "src": "70aebbc3f5",
+  "ja": "ネットで検索しても出てこない"
+ },
+ "Traits/Trait_029_F": {
+  "src": "0544fba406",
+  "ja": "セミプロのジャグラー"
+ },
+ "Traits/Trait_029_M": {
+  "src": "0544fba406",
+  "ja": "セミプロのジャグラー"
+ },
+ "Traits/Trait_030_F": {
+  "src": "babb875734",
+  "ja": "ボウリングで一度「73」を出した"
+ },
+ "Traits/Trait_030_M": {
+  "src": "babb875734",
+  "ja": "ボウリングで一度「73」を出した"
+ },
+ "Traits/Trait_031_F": {
+  "src": "8b4a0c3cc9",
+  "ja": "忙しく見せるため、わざと遅刻する"
+ },
+ "Traits/Trait_031_M": {
+  "src": "8b4a0c3cc9",
+  "ja": "忙しく見せるため、わざと遅刻する"
+ },
+ "Traits/Trait_032_F": {
+  "src": "8a9c8a1272",
+  "ja": "いい加減、人生設計を立てるべき"
+ },
+ "Traits/Trait_032_M": {
+  "src": "8a9c8a1272",
+  "ja": "いい加減、人生設計を立てるべき"
+ },
+ "Traits/Trait_033_F": {
+  "src": "37c47c1808",
+  "ja": "まだ筆記体をマスターしていない"
+ },
+ "Traits/Trait_033_M": {
+  "src": "37c47c1808",
+  "ja": "まだ筆記体をマスターしていない"
+ },
+ "Traits/Trait_034_F": {
+  "src": "3d738dd9e6",
+  "ja": "子どもの頃は釣りをしていたが、それ以来していない"
+ },
+ "Traits/Trait_034_M": {
+  "src": "3d738dd9e6",
+  "ja": "子どもの頃は釣りをしていたが、それ以来していない"
+ },
+ "Traits/Trait_035_F": {
+  "src": "bf2c4d22a1",
+  "ja": "熱気球に乗る予約をしたが、怖じ気づいてやめた"
+ },
+ "Traits/Trait_035_M": {
+  "src": "bf2c4d22a1",
+  "ja": "熱気球に乗る予約をしたが、怖じ気づいてやめた"
+ },
+ "Traits/Trait_036_F": {
+  "src": "20aec521bd",
+  "ja": "水生哺乳類の大ファン"
+ },
+ "Traits/Trait_036_M": {
+  "src": "20aec521bd",
+  "ja": "水生哺乳類の大ファン"
+ },
+ "Traits/Trait_037_F": {
+  "src": "7357211052",
+  "ja": "クロスボウを持っている"
+ },
+ "Traits/Trait_037_M": {
+  "src": "7357211052",
+  "ja": "クロスボウを持っている"
+ },
+ "Traits/Trait_038_F": {
+  "src": "ea469ad213",
+  "ja": "意外と編み物が上手"
+ },
+ "Traits/Trait_038_M": {
+  "src": "ea469ad213",
+  "ja": "意外と編み物が上手"
+ },
+ "Traits/Trait_039_F": {
+  "src": "5cd6db069e",
+  "ja": "マフラーを買い続けるが、使わない"
+ },
+ "Traits/Trait_039_M": {
+  "src": "5cd6db069e",
+  "ja": "マフラーを買い続けるが、使わない"
+ },
+ "Traits/Trait_040_F": {
+  "src": "d2bd956741",
+  "ja": "電話だと背が高そうに聞こえる"
+ },
+ "Traits/Trait_040_M": {
+  "src": "d2bd956741",
+  "ja": "電話だと背が高そうに聞こえる"
+ },
+ "Traits/Trait_041_F": {
+  "src": "d5998b82a1",
+  "ja": "心はハト"
+ },
+ "Traits/Trait_041_M": {
+  "src": "d5998b82a1",
+  "ja": "心はハト"
+ },
+ "Traits/Trait_042_F": {
+  "src": "3a9751b215",
+  "ja": "沈黙を埋めるために冗談を言う"
+ },
+ "Traits/Trait_042_M": {
+  "src": "3a9751b215",
+  "ja": "沈黙を埋めるために冗談を言う"
+ },
+ "Traits/Trait_043_F": {
+  "src": "3a7c4ffa41",
+  "ja": "高い所から落ちるときに本領を発揮する"
+ },
+ "Traits/Trait_043_M": {
+  "src": "3a7c4ffa41",
+  "ja": "高い所から落ちるときに本領を発揮する"
+ },
+ "Traits/Trait_044_F": {
+  "src": "5f07a93d5f",
+  "ja": "何があっても歩みを止めない"
+ },
+ "Traits/Trait_044_M": {
+  "src": "5f07a93d5f",
+  "ja": "何があっても歩みを止めない"
+ },
+ "Traits/Trait_045_F": {
+  "src": "026745e40c",
+  "ja": "暗闇と、それが暗に示すものが怖い"
+ },
+ "Traits/Trait_045_M": {
+  "src": "026745e40c",
+  "ja": "暗闇と、それが暗に示すものが怖い"
+ },
+ "Traits/Trait_046_F": {
+  "src": "2ffe9deadc",
+  "ja": "人を笑うのではなく、人と一緒に笑う"
+ },
+ "Traits/Trait_046_M": {
+  "src": "2ffe9deadc",
+  "ja": "人を笑うのではなく、人と一緒に笑う"
+ },
+ "Traits/Trait_047_F": {
+  "src": "6a7a1a0b96",
+  "ja": "抜群に夜目が利く"
+ },
+ "Traits/Trait_047_M": {
+  "src": "6a7a1a0b96",
+  "ja": "抜群に夜目が利く"
+ },
+ "Traits/Trait_048_F": {
+  "src": "a903a71718",
+  "ja": "果樹園と戦ったことがある"
+ },
+ "Traits/Trait_048_M": {
+  "src": "a903a71718",
+  "ja": "果樹園と戦ったことがある"
+ },
+ "Traits/Trait_049_F": {
+  "src": "d5a2ec0986",
+  "ja": "ジャスミン・オデッセイと同じ学校に通っていた"
+ },
+ "Traits/Trait_049_M": {
+  "src": "d5a2ec0986",
+  "ja": "ジャスミン・オデッセイと同じ学校に通っていた"
+ },
+ "Traits/Trait_050_F": {
+  "src": "850198d803",
+  "ja": "愛する人たちに恨まれている"
+ },
+ "Traits/Trait_050_M": {
+  "src": "850198d803",
+  "ja": "愛する人たちに恨まれている"
+ },
+ "Traits/Trait_051_F": {
+  "src": "2b5be69488",
+  "ja": "赤いジャムは過大評価されていると思う"
+ },
+ "Traits/Trait_051_M": {
+  "src": "2b5be69488",
+  "ja": "赤いジャムは過大評価されていると思う"
+ },
+ "Traits/Trait_052_F": {
+  "src": "1e29c16801",
+  "ja": "静けさが欠かせない"
+ },
+ "Traits/Trait_052_M": {
+  "src": "1e29c16801",
+  "ja": "静けさが欠かせない"
+ },
+ "Traits/Trait_053_F": {
+  "src": "837d8fefc1",
+  "ja": "郵便を信頼している"
+ },
+ "Traits/Trait_053_M": {
+  "src": "837d8fefc1",
+  "ja": "郵便を信頼している"
+ },
+ "Traits/Trait_054_F": {
+  "src": "998fd86da1",
+  "ja": "パン屋に行くと謎の恥ずかしさに襲われる"
+ },
+ "Traits/Trait_054_M": {
+  "src": "998fd86da1",
+  "ja": "パン屋に行くと謎の恥ずかしさに襲われる"
+ },
+ "Traits/Trait_055_F": {
+  "src": "8600a0b467",
+  "ja": "飼っていた魚を失くした"
+ },
+ "Traits/Trait_055_M": {
+  "src": "8600a0b467",
+  "ja": "飼っていた魚を失くした"
+ },
+ "Traits/Trait_056_F": {
+  "src": "1430d2c0a7",
+  "ja": "字のせいでつまらない人だと思われる"
+ },
+ "Traits/Trait_056_M": {
+  "src": "1430d2c0a7",
+  "ja": "字のせいでつまらない人だと思われる"
+ },
+ "Traits/Trait_057_F": {
+  "src": "294646849d",
+  "ja": "人の名前を忘れる"
+ },
+ "Traits/Trait_057_M": {
+  "src": "294646849d",
+  "ja": "人の名前を忘れる"
+ },
+ "Traits/Trait_058_F": {
+  "src": "4ce6e3ca5b",
+  "ja": "促されるとガチョウのように鳴く"
+ },
+ "Traits/Trait_058_M": {
+  "src": "4ce6e3ca5b",
+  "ja": "促されるとガチョウのように鳴く"
+ },
+ "Traits/Trait_059_F": {
+  "src": "c6c6928da4",
+  "ja": "カレンダーを思いどおりに使えたためしがない"
+ },
+ "Traits/Trait_059_M": {
+  "src": "c6c6928da4",
+  "ja": "カレンダーを思いどおりに使えたためしがない"
+ },
+ "Traits/Trait_060_F": {
+  "src": "18517754f5",
+  "ja": "食べ物を埋めて後に取っておく"
+ },
+ "Traits/Trait_060_M": {
+  "src": "18517754f5",
+  "ja": "食べ物を埋めて後に取っておく"
+ },
+ "Traits/Trait_061_F": {
+  "src": "7d4470c62c",
+  "ja": "目的のための手段にすぎない"
+ },
+ "Traits/Trait_061_M": {
+  "src": "7d4470c62c",
+  "ja": "目的のための手段にすぎない"
+ },
+ "Traits/Trait_062_F": {
+  "src": "494103a92e",
+  "ja": "デジタルの記憶装置をある程度理解している"
+ },
+ "Traits/Trait_062_M": {
+  "src": "494103a92e",
+  "ja": "デジタルの記憶装置をある程度理解している"
+ },
+ "Traits/Trait_063_F": {
+  "src": "c8b2599e95",
+  "ja": "本当のところは誰にもわからないと思っている"
+ },
+ "Traits/Trait_063_M": {
+  "src": "c8b2599e95",
+  "ja": "本当のところは誰にもわからないと思っている"
+ },
+ "Traits/Trait_064_F": {
+  "src": "a00882ccf4",
+  "ja": "どうしようもなくめちゃくちゃ"
+ },
+ "Traits/Trait_064_M": {
+  "src": "a00882ccf4",
+  "ja": "どうしようもなくめちゃくちゃ"
+ },
+ "Traits/Trait_065_F": {
+  "src": "4270aaafd6",
+  "ja": "ほくろがひとつもない"
+ },
+ "Traits/Trait_065_M": {
+  "src": "4270aaafd6",
+  "ja": "ほくろがひとつもない"
+ },
+ "Traits/Trait_066_F": {
+  "src": "932d1a290c",
+  "ja": "たぶんまた罪を犯す"
+ },
+ "Traits/Trait_066_M": {
+  "src": "932d1a290c",
+  "ja": "たぶんまた罪を犯す"
+ },
+ "Traits/Trait_067_F": {
+  "src": "664251c656",
+  "ja": "道徳的にグレー"
+ },
+ "Traits/Trait_067_M": {
+  "src": "664251c656",
+  "ja": "道徳的にグレー"
+ },
+ "Traits/Trait_068_F": {
+  "src": "af221e084a",
+  "ja": "品評会レベルのアーティチョークを育てている"
+ },
+ "Traits/Trait_068_M": {
+  "src": "af221e084a",
+  "ja": "品評会レベルのアーティチョークを育てている"
+ },
+ "Traits/Trait_069_F": {
+  "src": "a1fd896c2d",
+  "ja": "ほかのみんなとまったく同じ"
+ },
+ "Traits/Trait_069_M": {
+  "src": "a1fd896c2d",
+  "ja": "ほかのみんなとまったく同じ"
+ },
+ "Traits/Trait_070_F": {
+  "src": "76a1644b7f",
+  "ja": "好きな味は黄色"
+ },
+ "Traits/Trait_070_M": {
+  "src": "76a1644b7f",
+  "ja": "好きな味は黄色"
+ },
+ "Traits/Trait_071_F": {
+  "src": "1f276f962c",
+  "ja": "トロンボーンの音でクスクス笑う"
+ },
+ "Traits/Trait_071_M": {
+  "src": "1f276f962c",
+  "ja": "トロンボーンの音でクスクス笑う"
+ },
+ "Traits/Trait_072_F": {
+  "src": "e5656d09a3",
+  "ja": "明日もちゃんと来る前提で踊る"
+ },
+ "Traits/Trait_072_M": {
+  "src": "e5656d09a3",
+  "ja": "明日もちゃんと来る前提で踊る"
+ },
+ "Traits/Trait_073_F": {
+  "src": "066a98138f",
+  "ja": "「～番目」という言い方が大嫌い"
+ },
+ "Traits/Trait_073_M": {
+  "src": "066a98138f",
+  "ja": "「～番目」という言い方が大嫌い"
+ },
+ "Traits/Trait_074_F": {
+  "src": "75b23011f7",
+  "ja": "ゴール下で創造的なプレーをする"
+ },
+ "Traits/Trait_074_M": {
+  "src": "75b23011f7",
+  "ja": "ゴール下で創造的なプレーをする"
+ },
+ "Traits/Trait_075_F": {
+  "src": "e95ed422db",
+  "ja": "変化球をそつなく打てる"
+ },
+ "Traits/Trait_075_M": {
+  "src": "e95ed422db",
+  "ja": "変化球をそつなく打てる"
+ },
+ "Traits/Trait_076_F": {
+  "src": "bfa031c2ee",
+  "ja": "手が柔らかい"
+ },
+ "Traits/Trait_076_M": {
+  "src": "bfa031c2ee",
+  "ja": "手が柔らかい"
+ },
+ "Traits/Trait_077_F": {
+  "src": "32a7d3f177",
+  "ja": "アルファベットを巧みに使いこなす"
+ },
+ "Traits/Trait_077_M": {
+  "src": "32a7d3f177",
+  "ja": "アルファベットを巧みに使いこなす"
+ },
+ "Traits/Trait_078_F": {
+  "src": "7ad72d54c4",
+  "ja": "木から降りられなくなる"
+ },
+ "Traits/Trait_078_M": {
+  "src": "7ad72d54c4",
+  "ja": "木から降りられなくなる"
+ },
+ "Traits/Trait_079_F": {
+  "src": "afb42b6eaf",
+  "ja": "泳ぎ方を知っている"
+ },
+ "Traits/Trait_079_M": {
+  "src": "afb42b6eaf",
+  "ja": "泳ぎ方を知っている"
+ },
+ "Traits/Trait_080_F": {
+  "src": "a3a371d79e",
+  "ja": "皮をむいた食べ物が大好き"
+ },
+ "Traits/Trait_080_M": {
+  "src": "a3a371d79e",
+  "ja": "皮をむいた食べ物が大好き"
+ },
+ "Traits/Trait_081_F": {
+  "src": "de85b4338f",
+  "ja": "飼い犬に鼻がない"
+ },
+ "Traits/Trait_081_M": {
+  "src": "de85b4338f",
+  "ja": "飼い犬に鼻がない"
+ },
+ "Traits/Trait_082_F": {
+  "src": "b337bc175a",
+  "ja": "効果的なミドルレンジのプレーを身につける素質がある"
+ },
+ "Traits/Trait_082_M": {
+  "src": "b337bc175a",
+  "ja": "効果的なミドルレンジのプレーを身につける素質がある"
+ },
+ "Traits/Trait_083_F": {
+  "src": "05308942d2",
+  "ja": "もうマジ無理"
+ },
+ "Traits/Trait_083_M": {
+  "src": "05308942d2",
+  "ja": "もうマジ無理"
+ },
+ "Traits/Trait_084_F": {
+  "src": "edbd5fa445",
+  "ja": "一度だけ本を読んだことがある"
+ },
+ "Traits/Trait_084_M": {
+  "src": "edbd5fa445",
+  "ja": "一度だけ本を読んだことがある"
+ },
+ "Traits/Trait_085_F": {
+  "src": "ab7f928e3f",
+  "ja": "遠近感が完璧"
+ },
+ "Traits/Trait_085_M": {
+  "src": "ab7f928e3f",
+  "ja": "遠近感が完璧"
+ },
+ "Traits/Trait_086_F": {
+  "src": "6aab062064",
+  "ja": "バジルを使いすぎる"
+ },
+ "Traits/Trait_086_M": {
+  "src": "6aab062064",
+  "ja": "バジルを使いすぎる"
+ },
+ "Traits/Trait_087_F": {
+  "src": "c2ee37a786",
+  "ja": "シールをもらうと大喜びする"
+ },
+ "Traits/Trait_087_M": {
+  "src": "c2ee37a786",
+  "ja": "シールをもらうと大喜びする"
+ },
+ "Traits/Trait_088_F": {
+  "src": "670edbbeb3",
+  "ja": "それなりに器用"
+ },
+ "Traits/Trait_088_M": {
+  "src": "670edbbeb3",
+  "ja": "それなりに器用"
+ },
+ "Traits/Trait_089_F": {
+  "src": "0c3a238ac0",
+  "ja": "木を削って物を作れる人なら誰でも尊敬する"
+ },
+ "Traits/Trait_089_M": {
+  "src": "0c3a238ac0",
+  "ja": "木を削って物を作れる人なら誰でも尊敬する"
+ },
+ "Traits/Trait_090_F": {
+  "src": "db58b0c545",
+  "ja": "ゴミの分別に一切妥協しない"
+ },
+ "Traits/Trait_090_M": {
+  "src": "db58b0c545",
+  "ja": "ゴミの分別に一切妥協しない"
+ },
+ "Traits/Trait_091_F": {
+  "src": "08dd3ebfb0",
+  "ja": "日曜大工に情熱を注いでいる"
+ },
+ "Traits/Trait_091_M": {
+  "src": "08dd3ebfb0",
+  "ja": "日曜大工に情熱を注いでいる"
+ },
+ "Traits/Trait_092_F": {
+  "src": "c60a600745",
+  "ja": "魚屋を信用していない"
+ },
+ "Traits/Trait_092_M": {
+  "src": "c60a600745",
+  "ja": "魚屋を信用していない"
+ },
+ "Traits/Trait_093_F": {
+  "src": "b08c14bf2c",
+  "ja": "唯一無二ではない"
+ },
+ "Traits/Trait_093_M": {
+  "src": "b08c14bf2c",
+  "ja": "唯一無二ではない"
+ },
+ "Traits/Trait_094_F": {
+  "src": "830c4e7705",
+  "ja": "木の床が好き"
+ },
+ "Traits/Trait_094_M": {
+  "src": "830c4e7705",
+  "ja": "木の床が好き"
+ },
+ "Traits/Trait_095_F": {
+  "src": "cdb73581f4",
+  "ja": "鼻で呼吸する"
+ },
+ "Traits/Trait_095_M": {
+  "src": "cdb73581f4",
+  "ja": "鼻で呼吸する"
+ },
+ "Traits/Trait_096_F": {
+  "src": "227c3f06ab",
+  "ja": "公園で動物を追いかけ回す"
+ },
+ "Traits/Trait_096_M": {
+  "src": "227c3f06ab",
+  "ja": "公園で動物を追いかけ回す"
+ },
+ "Traits/Trait_097_F": {
+  "src": "84bc526200",
+  "ja": "靴を一足しか持っていない"
+ },
+ "Traits/Trait_097_M": {
+  "src": "84bc526200",
+  "ja": "靴を一足しか持っていない"
+ },
+ "Traits/Trait_098_F": {
+  "src": "9c77a47474",
+  "ja": "手拍子がずれる"
+ },
+ "Traits/Trait_098_M": {
+  "src": "9c77a47474",
+  "ja": "手拍子がずれる"
+ },
+ "Traits/Trait_099_F": {
+  "src": "c4bd3c4be5",
+  "ja": "ナス科の植物に懐疑的"
+ },
+ "Traits/Trait_099_M": {
+  "src": "c4bd3c4be5",
+  "ja": "ナス科の植物に懐疑的"
+ },
+ "Traits/Trait_100_F": {
+  "src": "fc279bc1cc",
+  "ja": "意見が客観的にひどい"
+ },
+ "Traits/Trait_100_M": {
+  "src": "fc279bc1cc",
+  "ja": "意見が客観的にひどい"
+ },
+ "Traits/Trait_101_F": {
+  "src": "32566d073f",
+  "ja": "サンドイッチよりスープ寄り"
+ },
+ "Traits/Trait_101_M": {
+  "src": "32566d073f",
+  "ja": "サンドイッチよりスープ寄り"
+ },
+ "Traits/Trait_102_F": {
+  "src": "894af251e9",
+  "ja": "売れなかった音楽ばかり集めている"
+ },
+ "Traits/Trait_102_M": {
+  "src": "894af251e9",
+  "ja": "売れなかった音楽ばかり集めている"
+ },
+ "Traits/Trait_103_F": {
+  "src": "3a71d56591",
+  "ja": "パスタの食べ方がみっともない"
+ },
+ "Traits/Trait_103_M": {
+  "src": "3a71d56591",
+  "ja": "パスタの食べ方がみっともない"
+ },
+ "Traits/Trait_104_F": {
+  "src": "4b358a512b",
+  "ja": "元・料理番組のシェフ"
+ },
+ "Traits/Trait_104_M": {
+  "src": "4b358a512b",
+  "ja": "元・料理番組のシェフ"
+ },
+ "Traits/Trait_105_F": {
+  "src": "356412c484",
+  "ja": "学校の隠し芸大会で一度優勝した"
+ },
+ "Traits/Trait_105_M": {
+  "src": "356412c484",
+  "ja": "学校の隠し芸大会で一度優勝した"
+ },
+ "Traits/Trait_106_F": {
+  "src": "27d416804a",
+  "ja": "剣で斬り合ったことがある"
+ },
+ "Traits/Trait_106_M": {
+  "src": "27d416804a",
+  "ja": "剣で斬り合ったことがある"
+ },
+ "Traits/Trait_107_F": {
+  "src": "e9db197a16",
+  "ja": "贈り物用にカブを育てている"
+ },
+ "Traits/Trait_107_M": {
+  "src": "e9db197a16",
+  "ja": "贈り物用にカブを育てている"
+ },
+ "Traits/Trait_108_F": {
+  "src": "26430194c4",
+  "ja": "肉切り包丁で鉛筆を削る"
+ },
+ "Traits/Trait_108_M": {
+  "src": "26430194c4",
+  "ja": "肉切り包丁で鉛筆を削る"
+ },
+ "Traits/Trait_109_F": {
+  "src": "5ae89c1901",
+  "ja": "ラムネ菓子がやめられない"
+ },
+ "Traits/Trait_109_M": {
+  "src": "5ae89c1901",
+  "ja": "ラムネ菓子がやめられない"
+ },
+ "Traits/Trait_110_F": {
+  "src": "79632d2b68",
+  "ja": "床で寝る"
+ },
+ "Traits/Trait_110_M": {
+  "src": "79632d2b68",
+  "ja": "床で寝る"
+ },
+ "Traits/Trait_111_F": {
+  "src": "15554acf3c",
+  "ja": "いつもスプーンを持ち歩いている"
+ },
+ "Traits/Trait_111_M": {
+  "src": "15554acf3c",
+  "ja": "いつもスプーンを持ち歩いている"
+ },
+ "Traits/Trait_112_F": {
+  "src": "0a43b4d403",
+  "ja": "「針葉樹」を定義できる"
+ },
+ "Traits/Trait_112_M": {
+  "src": "0a43b4d403",
+  "ja": "「針葉樹」を定義できる"
+ },
+ "Traits/Trait_113_F": {
+  "src": "22f8000f5b",
+  "ja": "昔は結べたロープの結び方を全部忘れた"
+ },
+ "Traits/Trait_113_M": {
+  "src": "22f8000f5b",
+  "ja": "昔は結べたロープの結び方を全部忘れた"
+ },
+ "Traits/Trait_114_F": {
+  "src": "4406e16794",
+  "ja": "ずっと提督に憧れていた"
+ },
+ "Traits/Trait_114_M": {
+  "src": "4406e16794",
+  "ja": "ずっと提督に憧れていた"
+ },
+ "Traits/Trait_115_F": {
+  "src": "40192fd88a",
+  "ja": "もらった望遠鏡を使いこなせない"
+ },
+ "Traits/Trait_115_M": {
+  "src": "40192fd88a",
+  "ja": "もらった望遠鏡を使いこなせない"
+ },
+ "Traits/Trait_116_F": {
+  "src": "a5012f35c7",
+  "ja": "寝ながら馬のように駆け回る"
+ },
+ "Traits/Trait_116_M": {
+  "src": "a5012f35c7",
+  "ja": "寝ながら馬のように駆け回る"
+ },
+ "Traits/Trait_117_F": {
+  "src": "f017cf350a",
+  "ja": "階段を使うのが好き"
+ },
+ "Traits/Trait_117_M": {
+  "src": "f017cf350a",
+  "ja": "階段を使うのが好き"
+ },
+ "Traits/Trait_118_F": {
+  "src": "e174457db3",
+  "ja": "衝撃を受けると吐く"
+ },
+ "Traits/Trait_118_M": {
+  "src": "e174457db3",
+  "ja": "衝撃を受けると吐く"
+ },
+ "Traits/Trait_119_F": {
+  "src": "bbada730b8",
+  "ja": "我々に勝ち目はないと思っている"
+ },
+ "Traits/Trait_119_M": {
+  "src": "bbada730b8",
+  "ja": "我々に勝ち目はないと思っている"
+ },
+ "Traits/Trait_120_F": {
+  "src": "8131a4084e",
+  "ja": "1日1回カスタードを食べる"
+ },
+ "Traits/Trait_120_M": {
+  "src": "8131a4084e",
+  "ja": "1日1回カスタードを食べる"
+ },
+ "Traits/Trait_121_F": {
+  "src": "ad00aa6855",
+  "ja": "マジパンは有毒だと信じている"
+ },
+ "Traits/Trait_121_M": {
+  "src": "ad00aa6855",
+  "ja": "マジパンは有毒だと信じている"
+ },
+ "Traits/Trait_122_F": {
+  "src": "f2ceee9195",
+  "ja": "我を忘れて縄跳びをする"
+ },
+ "Traits/Trait_122_M": {
+  "src": "f2ceee9195",
+  "ja": "我を忘れて縄跳びをする"
+ },
+ "Traits/Trait_123_F": {
+  "src": "285d5d5165",
+  "ja": "夜明けに目覚める"
+ },
+ "Traits/Trait_123_M": {
+  "src": "285d5d5165",
+  "ja": "夜明けに目覚める"
+ },
+ "Traits/Trait_124_F": {
+  "src": "8e8da491b2",
+  "ja": "剥製作りに興味がある"
+ },
+ "Traits/Trait_124_M": {
+  "src": "8e8da491b2",
+  "ja": "剥製作りに興味がある"
+ },
+ "Traits/Trait_125_F": {
+  "src": "b4005caad6",
+  "ja": "アザラシが怖い"
+ },
+ "Traits/Trait_125_M": {
+  "src": "b4005caad6",
+  "ja": "アザラシが怖い"
+ },
+ "Traits/Trait_126_F": {
+  "src": "0504109599",
+  "ja": "冗談であなたを置き去りにするタイプ"
+ },
+ "Traits/Trait_126_M": {
+  "src": "0504109599",
+  "ja": "冗談であなたを置き去りにするタイプ"
+ },
+ "Traits/Trait_127_F": {
+  "src": "c7a9bc5df2",
+  "ja": "パスワードはいつも忘れている"
+ },
+ "Traits/Trait_127_M": {
+  "src": "c7a9bc5df2",
+  "ja": "パスワードはいつも忘れている"
+ },
+ "Traits/Trait_128_F": {
+  "src": "b8391942f5",
+  "ja": "時間操作（スケジュール管理で）"
+ },
+ "Traits/Trait_128_M": {
+  "src": "b8391942f5",
+  "ja": "時間操作（スケジュール管理で）"
+ },
+ "Traits/Trait_129_F": {
+  "src": "bbfcccf97d",
+  "ja": "おたまが怖い"
+ },
+ "Traits/Trait_129_M": {
+  "src": "bbfcccf97d",
+  "ja": "おたまが怖い"
+ },
+ "Traits/Trait_130_F": {
+  "src": "a04e136a2f",
+  "ja": "ナプキンさばきが見事"
+ },
+ "Traits/Trait_130_M": {
+  "src": "a04e136a2f",
+  "ja": "ナプキンさばきが見事"
+ },
+ "Traits/Trait_131_F": {
+  "src": "10d2df1ad9",
+  "ja": "あなたよりプレゼントの包装が上手"
+ },
+ "Traits/Trait_131_M": {
+  "src": "10d2df1ad9",
+  "ja": "あなたよりプレゼントの包装が上手"
+ },
+ "Traits/Trait_132_F": {
+  "src": "ca2c58874d",
+  "ja": "弦楽セクションにうんざりしている"
+ },
+ "Traits/Trait_132_M": {
+  "src": "ca2c58874d",
+  "ja": "弦楽セクションにうんざりしている"
+ },
+ "Traits/Trait_133_F": {
+  "src": "26a5d6f813",
+  "ja": "マントを再流行させようとした"
+ },
+ "Traits/Trait_133_M": {
+  "src": "26a5d6f813",
+  "ja": "マントを再流行させようとした"
+ },
+ "Traits/Trait_134_F": {
+  "src": "3c2a996df8",
+  "ja": "おすすめはしない"
+ },
+ "Traits/Trait_134_M": {
+  "src": "3c2a996df8",
+  "ja": "おすすめはしない"
+ },
+ "Traits/Trait_135_F": {
+  "src": "2369f77876",
+  "ja": "半ズボンを買うのに飽き飽きしている"
+ },
+ "Traits/Trait_135_M": {
+  "src": "2369f77876",
+  "ja": "半ズボンを買うのに飽き飽きしている"
+ },
+ "Traits/Trait_136_F": {
+  "src": "73f5e57560",
+  "ja": "「あの」番組を見たことがある"
+ },
+ "Traits/Trait_136_M": {
+  "src": "73f5e57560",
+  "ja": "「あの」番組を見たことがある"
+ },
+ "Traits/Trait_137_F": {
+  "src": "ce2f73c053",
+  "ja": "上着を絶対に忘れない"
+ },
+ "Traits/Trait_137_M": {
+  "src": "ce2f73c053",
+  "ja": "上着を絶対に忘れない"
+ },
+ "Traits/Trait_138_F": {
+  "src": "2825c8e6e2",
+  "ja": "農場育ち"
+ },
+ "Traits/Trait_138_M": {
+  "src": "2825c8e6e2",
+  "ja": "農場育ち"
+ },
+ "Traits/Trait_139_F": {
+  "src": "f44d5c5824",
+  "ja": "いろいろ抱えている"
+ },
+ "Traits/Trait_139_M": {
+  "src": "f44d5c5824",
+  "ja": "いろいろ抱えている"
+ },
+ "Traits/Trait_140_F": {
+  "src": "9854795b18",
+  "ja": "親友はダチョウ"
+ },
+ "Traits/Trait_140_M": {
+  "src": "9854795b18",
+  "ja": "親友はダチョウ"
+ },
+ "Traits/Trait_141_F": {
+  "src": "dcc7857c1f",
+  "ja": "自分は写真写りが悪いと思っている"
+ },
+ "Traits/Trait_141_M": {
+  "src": "dcc7857c1f",
+  "ja": "自分は写真写りが悪いと思っている"
+ },
+ "Traits/Trait_142_F": {
+  "src": "ab511ffb9e",
+  "ja": "Wi-FiのことをBluetoothと言う"
+ },
+ "Traits/Trait_142_M": {
+  "src": "ab511ffb9e",
+  "ja": "Wi-FiのことをBluetoothと言う"
+ },
+ "Traits/Trait_143_F": {
+  "src": "124063465f",
+  "ja": "失うものがある"
+ },
+ "Traits/Trait_143_M": {
+  "src": "124063465f",
+  "ja": "失うものがある"
+ },
+ "Traits/Trait_144_F": {
+  "src": "be65882e75",
+  "ja": "出欠の返事をしない"
+ },
+ "Traits/Trait_144_M": {
+  "src": "be65882e75",
+  "ja": "出欠の返事をしない"
+ },
+ "Traits/Trait_145_F": {
+  "src": "0179a440c6",
+  "ja": "何もかも、いつも、犯罪級に味付けが薄い"
+ },
+ "Traits/Trait_145_M": {
+  "src": "0179a440c6",
+  "ja": "何もかも、いつも、犯罪級に味付けが薄い"
+ },
+ "Traits/Trait_146_F": {
+  "src": "a6b80b4abb",
+  "ja": "自分という存在が恥ずかしい"
+ },
+ "Traits/Trait_146_M": {
+  "src": "a6b80b4abb",
+  "ja": "自分という存在が恥ずかしい"
+ },
+ "Traits/Trait_147_F": {
+  "src": "bef139d3e6",
+  "ja": "U14走り幅跳びの記録保持者"
+ },
+ "Traits/Trait_147_M": {
+  "src": "bef139d3e6",
+  "ja": "U14走り幅跳びの記録保持者"
+ },
+ "Traits/Trait_148_F": {
+  "src": "9166462351",
+  "ja": "槍に貫かれたことがある"
+ },
+ "Traits/Trait_148_M": {
+  "src": "9166462351",
+  "ja": "槍に貫かれたことがある"
+ },
+ "Traits/Trait_149_F": {
+  "src": "1a8f88af72",
+  "ja": "チャイルドロック付きの物には歯が立たない"
+ },
+ "Traits/Trait_149_M": {
+  "src": "1a8f88af72",
+  "ja": "チャイルドロック付きの物には歯が立たない"
+ },
+ "Traits/Trait_150_F": {
+  "src": "21649f325f",
+  "ja": "イエティを見て、さらに「一緒にランチした」と信じている"
+ },
+ "Traits/Trait_150_M": {
+  "src": "21649f325f",
+  "ja": "イエティを見て、さらに「一緒にランチした」と信じている"
+ },
+ "Traits/Trait_151_F": {
+  "src": "e09b978069",
+  "ja": "リブランディングに動揺する"
+ },
+ "Traits/Trait_151_M": {
+  "src": "e09b978069",
+  "ja": "リブランディングに動揺する"
+ },
+ "Traits/Trait_152_F": {
+  "src": "f48b0caec0",
+  "ja": "方向感覚を失っている"
+ },
+ "Traits/Trait_152_M": {
+  "src": "f48b0caec0",
+  "ja": "方向感覚を失っている"
+ },
+ "Traits/Trait_153_F": {
+  "src": "11d46c231b",
+  "ja": "形而上学的にご機嫌ななめ"
+ },
+ "Traits/Trait_153_M": {
+  "src": "11d46c231b",
+  "ja": "形而上学的にご機嫌ななめ"
+ },
+ "Traits/Trait_154_F": {
+  "src": "f4f1daaa20",
+  "ja": "「あの」本を読んだふりをしすぎて、本当に読んだ気がしてきた"
+ },
+ "Traits/Trait_154_M": {
+  "src": "f4f1daaa20",
+  "ja": "「あの」本を読んだふりをしすぎて、本当に読んだ気がしてきた"
+ },
+ "Traits/Trait_155_F": {
+  "src": "d8eb95e082",
+  "ja": "ポインティ山脈の頂上まであと一歩だった"
+ },
+ "Traits/Trait_155_M": {
+  "src": "d8eb95e082",
+  "ja": "ポインティ山脈の頂上まであと一歩だった"
+ },
+ "Traits/Trait_156_F": {
+  "src": "b705ed59d0",
+  "ja": "一度鏡を見たほうがいい"
+ },
+ "Traits/Trait_156_M": {
+  "src": "b705ed59d0",
+  "ja": "一度鏡を見たほうがいい"
+ },
+ "Traits/Trait_157_F": {
+  "src": "576b64a8d8",
+  "ja": "鉛筆の硬さにうるさい"
+ },
+ "Traits/Trait_157_M": {
+  "src": "576b64a8d8",
+  "ja": "鉛筆の硬さにうるさい"
+ },
+ "Traits/Trait_158_F": {
+  "src": "a779fa2bfb",
+  "ja": "後悔していることがいくつかある"
+ },
+ "Traits/Trait_158_M": {
+  "src": "a779fa2bfb",
+  "ja": "後悔していることがいくつかある"
+ },
+ "Traits/Trait_159_F": {
+  "src": "9058987e7a",
+  "ja": "マンガは良いものだと思っている"
+ },
+ "Traits/Trait_159_M": {
+  "src": "9058987e7a",
+  "ja": "マンガは良いものだと思っている"
+ },
+ "Traits/Trait_160_F": {
+  "src": "baebf3bef8",
+  "ja": "マンガンは悪いものだと思っている"
+ },
+ "Traits/Trait_160_M": {
+  "src": "baebf3bef8",
+  "ja": "マンガンは悪いものだと思っている"
+ },
+ "Traits/Trait_161_F": {
+  "src": "54f116bddf",
+  "ja": "何かしら一杯やるのが好き"
+ },
+ "Traits/Trait_161_M": {
+  "src": "54f116bddf",
+  "ja": "何かしら一杯やるのが好き"
+ },
+ "Traits/Trait_162_F": {
+  "src": "a7da67111c",
+  "ja": "ちょっと横になるのが好き"
+ },
+ "Traits/Trait_162_M": {
+  "src": "a7da67111c",
+  "ja": "ちょっと横になるのが好き"
+ },
+ "Traits/Trait_163_F": {
+  "src": "1f4737272e",
+  "ja": "夕食に招くと楽しいお客"
+ },
+ "Traits/Trait_163_M": {
+  "src": "1f4737272e",
+  "ja": "夕食に招くと楽しいお客"
+ },
+ "Traits/Trait_164_F": {
+  "src": "d18a27420c",
+  "ja": "霧にびっくりする"
+ },
+ "Traits/Trait_164_M": {
+  "src": "d18a27420c",
+  "ja": "霧にびっくりする"
+ },
+ "Traits/Trait_165_F": {
+  "src": "b175e43392",
+  "ja": "なんだか嫌な予感がしている"
+ },
+ "Traits/Trait_165_M": {
+  "src": "b175e43392",
+  "ja": "なんだか嫌な予感がしている"
+ },
+ "Traits/Trait_166_F": {
+  "src": "2be297aabe",
+  "ja": "友達が登場する4コマ漫画を描いて、友達に配っている"
+ },
+ "Traits/Trait_166_M": {
+  "src": "2be297aabe",
+  "ja": "友達が登場する4コマ漫画を描いて、友達に配っている"
+ },
+ "Traits/Trait_167_F": {
+  "src": "e162a43389",
+  "ja": "パイをこよなく愛する"
+ },
+ "Traits/Trait_167_M": {
+  "src": "e162a43389",
+  "ja": "パイをこよなく愛する"
+ },
+ "Traits/Trait_168_F": {
+  "src": "aa3dc12409",
+  "ja": "遠目にはすごそうに見える"
+ },
+ "Traits/Trait_168_M": {
+  "src": "aa3dc12409",
+  "ja": "遠目にはすごそうに見える"
+ },
+ "Traits/Trait_169_F": {
+  "src": "84b59584df",
+  "ja": "ほんの少しだけ良い明日を夢見ている"
+ },
+ "Traits/Trait_169_M": {
+  "src": "84b59584df",
+  "ja": "ほんの少しだけ良い明日を夢見ている"
+ },
+ "Traits/Trait_170_F": {
+  "src": "262065ab73",
+  "ja": "この世のすべてに意味があるのか疑問に思っている"
+ },
+ "Traits/Trait_170_M": {
+  "src": "262065ab73",
+  "ja": "この世のすべてに意味があるのか疑問に思っている"
+ },
+ "Traits/Trait_171_F": {
+  "src": "6d33e9c682",
+  "ja": "息を止めて待つほどの期待はしていない"
+ },
+ "Traits/Trait_171_M": {
+  "src": "6d33e9c682",
+  "ja": "息を止めて待つほどの期待はしていない"
+ },
+ "Traits/Trait_172_F": {
+  "src": "197e661ab0",
+  "ja": "どうせあなたは気にしてないと思っている"
+ },
+ "Traits/Trait_172_M": {
+  "src": "197e661ab0",
+  "ja": "どうせあなたは気にしてないと思っている"
+ },
+ "Traits/Trait_173_F": {
+  "src": "6bc9f13c30",
+  "ja": "前線を見渡す視野が広い"
+ },
+ "Traits/Trait_173_M": {
+  "src": "6bc9f13c30",
+  "ja": "前線を見渡す視野が広い"
+ },
+ "Traits/Trait_174_F": {
+  "src": "5e99c72a34",
+  "ja": "大したことじゃないと思っている"
+ },
+ "Traits/Trait_174_M": {
+  "src": "5e99c72a34",
+  "ja": "大したことじゃないと思っている"
+ },
+ "Traits/Trait_175_F": {
+  "src": "ce8f32ee3a",
+  "ja": "浴室のタイル選びを後悔している"
+ },
+ "Traits/Trait_175_M": {
+  "src": "ce8f32ee3a",
+  "ja": "浴室のタイル選びを後悔している"
+ },
+ "Traits/Trait_176_F": {
+  "src": "e9431fc6d5",
+  "ja": "壁紙の良さがわかる"
+ },
+ "Traits/Trait_176_M": {
+  "src": "e9431fc6d5",
+  "ja": "壁紙の良さがわかる"
+ },
+ "Traits/Trait_177_F": {
+  "src": "94538e7070",
+  "ja": "どうでもいい物を皮肉で額に入れて飾る"
+ },
+ "Traits/Trait_177_M": {
+  "src": "94538e7070",
+  "ja": "どうでもいい物を皮肉で額に入れて飾る"
+ },
+ "Traits/Trait_178_F": {
+  "src": "8aa77884cb",
+  "ja": "独自の泡立て方を持っている"
+ },
+ "Traits/Trait_178_M": {
+  "src": "8aa77884cb",
+  "ja": "独自の泡立て方を持っている"
+ },
+ "Traits/Trait_179_F": {
+  "src": "bee94030dc",
+  "ja": "気分転換にくるくる回る"
+ },
+ "Traits/Trait_179_M": {
+  "src": "bee94030dc",
+  "ja": "気分転換にくるくる回る"
+ },
+ "Traits/Trait_180_F": {
+  "src": "9a4e3ecb11",
+  "ja": "コメディドラマで泣く"
+ },
+ "Traits/Trait_180_M": {
+  "src": "9a4e3ecb11",
+  "ja": "コメディドラマで泣く"
+ },
+ "Traits/Trait_181_F": {
+  "src": "3ec751644f",
+  "ja": "同乗者としては超一流"
+ },
+ "Traits/Trait_181_M": {
+  "src": "3ec751644f",
+  "ja": "同乗者としては超一流"
+ },
+ "Traits/Trait_182_F": {
+  "src": "0c8181913d",
+  "ja": "グロックル滝から落ちた"
+ },
+ "Traits/Trait_182_M": {
+  "src": "0c8181913d",
+  "ja": "グロックル滝から落ちた"
+ },
+ "Traits/Trait_183_F": {
+  "src": "925955f727",
+  "ja": "本人の努力もむなしく、へそ曲がり"
+ },
+ "Traits/Trait_183_M": {
+  "src": "925955f727",
+  "ja": "本人の努力もむなしく、へそ曲がり"
+ },
+ "Traits/Trait_184_F": {
+  "src": "47d309e701",
+  "ja": "右投げの中速球派"
+ },
+ "Traits/Trait_184_M": {
+  "src": "47d309e701",
+  "ja": "右投げの中速球派"
+ },
+ "Traits/Trait_185_F": {
+  "src": "00e9a42c8a",
+  "ja": "良い思い出がある"
+ },
+ "Traits/Trait_185_M": {
+  "src": "00e9a42c8a",
+  "ja": "良い思い出がある"
+ },
+ "Traits/Trait_186_F": {
+  "src": "eb82bd3330",
+  "ja": "スイッチヒッター"
+ },
+ "Traits/Trait_186_M": {
+  "src": "eb82bd3330",
+  "ja": "スイッチヒッター"
+ },
+ "Traits/Trait_187_F": {
+  "src": "3fe9dbfd9b",
+  "ja": "おおむね胡散臭い"
+ },
+ "Traits/Trait_187_M": {
+  "src": "3fe9dbfd9b",
+  "ja": "おおむね胡散臭い"
+ },
+ "Traits/Trait_188_F": {
+  "src": "d5fa338177",
+  "ja": "パーティーでは手に負えない"
+ },
+ "Traits/Trait_188_M": {
+  "src": "d5fa338177",
+  "ja": "パーティーでは手に負えない"
+ },
+ "Traits/Trait_189_F": {
+  "src": "bf41883d1b",
+  "ja": "花火に気づきがち"
+ },
+ "Traits/Trait_189_M": {
+  "src": "bf41883d1b",
+  "ja": "花火に気づきがち"
+ },
+ "Traits/Trait_190_F": {
+  "src": "61d1466f7e",
+  "ja": "ボス戦で詰まる"
+ },
+ "Traits/Trait_190_M": {
+  "src": "61d1466f7e",
+  "ja": "ボス戦で詰まる"
+ },
+ "Traits/Trait_191_F": {
+  "src": "8a0d87b6e8",
+  "ja": "四足動物と仲良くなる"
+ },
+ "Traits/Trait_191_M": {
+  "src": "8a0d87b6e8",
+  "ja": "四足動物と仲良くなる"
+ },
+ "Traits/Trait_192_F": {
+  "src": "05e0aee2a0",
+  "ja": "ステーキは「よく焼き」で頼む。下手に焼かれたくないから"
+ },
+ "Traits/Trait_192_M": {
+  "src": "05e0aee2a0",
+  "ja": "ステーキは「よく焼き」で頼む。下手に焼かれたくないから"
+ },
+ "Traits/Trait_193_F": {
+  "src": "3e88883bbb",
+  "ja": "途中で数がわからなくなった"
+ },
+ "Traits/Trait_193_M": {
+  "src": "3e88883bbb",
+  "ja": "途中で数がわからなくなった"
+ },
+ "Traits/Trait_194_F": {
+  "src": "cf254d1f41",
+  "ja": "もう以前とは違う"
+ },
+ "Traits/Trait_194_M": {
+  "src": "cf254d1f41",
+  "ja": "もう以前とは違う"
+ },
+ "Traits/Trait_195_F": {
+  "src": "af97c28d8f",
+  "ja": "「ささいなこと」に気づくのが苦手"
+ },
+ "Traits/Trait_195_M": {
+  "src": "af97c28d8f",
+  "ja": "「ささいなこと」に気づくのが苦手"
+ },
+ "Traits/Trait_196_F": {
+  "src": "32cebd458a",
+  "ja": "黄金の心の持ち主"
+ },
+ "Traits/Trait_196_M": {
+  "src": "32cebd458a",
+  "ja": "黄金の心の持ち主"
+ },
+ "Traits/Trait_197_F": {
+  "src": "d8700b5ff8",
+  "ja": "湯船 > シャワー"
+ },
+ "Traits/Trait_197_M": {
+  "src": "d8700b5ff8",
+  "ja": "湯船 > シャワー"
+ },
+ "Traits/Trait_198_F": {
+  "src": "09a089039a",
+  "ja": "自分が何をしているのかわかっていない"
+ },
+ "Traits/Trait_198_M": {
+  "src": "09a089039a",
+  "ja": "自分が何をしているのかわかっていない"
+ },
+ "Traits/Trait_199_F": {
+  "src": "bb96e8482e",
+  "ja": "旅行中にふらっといなくなる"
+ },
+ "Traits/Trait_199_M": {
+  "src": "bb96e8482e",
+  "ja": "旅行中にふらっといなくなる"
+ },
+ "Traits/Trait_200_F": {
+  "src": "40188d749c",
+  "ja": "学者にして紳士淑女"
+ },
+ "Traits/Trait_200_M": {
+  "src": "40188d749c",
+  "ja": "学者にして紳士淑女"
+ },
+ "Traits/Trait_201_F": {
+  "src": "5917892d67",
+  "ja": "ただの統計上の数字"
+ },
+ "Traits/Trait_201_M": {
+  "src": "5917892d67",
+  "ja": "ただの統計上の数字"
+ },
+ "Traits/Trait_202_F": {
+  "src": "8db1659cc0",
+  "ja": "どうしたって替えがきく"
+ },
+ "Traits/Trait_202_M": {
+  "src": "8db1659cc0",
+  "ja": "どうしたって替えがきく"
+ },
+ "Traits/Trait_203_F": {
+  "src": "87fda58a68",
+  "ja": "アヒルと「わかり合えている」と信じている"
+ },
+ "Traits/Trait_203_M": {
+  "src": "87fda58a68",
+  "ja": "アヒルと「わかり合えている」と信じている"
+ },
+ "Traits/Trait_204_F": {
+  "src": "145ab0b026",
+  "ja": "卵よりベーコン寄り"
+ },
+ "Traits/Trait_204_M": {
+  "src": "145ab0b026",
+  "ja": "卵よりベーコン寄り"
+ },
+ "Traits/Trait_205_F": {
+  "src": "4678c701e9",
+  "ja": "出世株"
+ },
+ "Traits/Trait_205_M": {
+  "src": "4678c701e9",
+  "ja": "出世株"
+ },
+ "Traits/Trait_206_F": {
+  "src": "35452555bd",
+  "ja": "出会い系サイトでプロフィールを盛る"
+ },
+ "Traits/Trait_206_M": {
+  "src": "35452555bd",
+  "ja": "出会い系サイトでプロフィールを盛る"
+ },
+ "Traits/Trait_207_F": {
+  "src": "09e4192d3f",
+  "ja": "うっかりタビサ・ウィンドソックに投票した"
+ },
+ "Traits/Trait_207_M": {
+  "src": "09e4192d3f",
+  "ja": "うっかりタビサ・ウィンドソックに投票した"
+ },
+ "Traits/Trait_208_F": {
+  "src": "fb6037a08d",
+  "ja": "自滅するほど優柔不断"
+ },
+ "Traits/Trait_208_M": {
+  "src": "fb6037a08d",
+  "ja": "自滅するほど優柔不断"
+ },
+ "Traits/Trait_209_F": {
+  "src": "f122970196",
+  "ja": "しょせんは人間"
+ },
+ "Traits/Trait_209_M": {
+  "src": "f122970196",
+  "ja": "しょせんは人間"
+ },
+ "Traits/Trait_210_F": {
+  "src": "aa6baad91c",
+  "ja": "真っ先に石を投げる"
+ },
+ "Traits/Trait_210_M": {
+  "src": "aa6baad91c",
+  "ja": "真っ先に石を投げる"
+ },
+ "Traits/Trait_211_F": {
+  "src": "3ac9d31316",
+  "ja": "基本的には大丈夫"
+ },
+ "Traits/Trait_211_M": {
+  "src": "3ac9d31316",
+  "ja": "基本的には大丈夫"
+ },
+ "Traits/Trait_212_F": {
+  "src": "b88bf04cf1",
+  "ja": "生活のために9時から5時まで働く"
+ },
+ "Traits/Trait_212_M": {
+  "src": "b88bf04cf1",
+  "ja": "生活のために9時から5時まで働く"
+ },
+ "Traits/Trait_213_F": {
+  "src": "49bc7fdc53",
+  "ja": "得意の宴会芸がある"
+ },
+ "Traits/Trait_213_M": {
+  "src": "49bc7fdc53",
+  "ja": "得意の宴会芸がある"
+ },
+ "Traits/Trait_214_F": {
+  "src": "249f4e05dd",
+  "ja": "肺まで吸い込んだことはない"
+ },
+ "Traits/Trait_214_M": {
+  "src": "249f4e05dd",
+  "ja": "肺まで吸い込んだことはない"
+ },
+ "Traits/Trait_215_F": {
+  "src": "07c195bdc7",
+  "ja": "盛り上がっている場所を知っている"
+ },
+ "Traits/Trait_215_M": {
+  "src": "07c195bdc7",
+  "ja": "盛り上がっている場所を知っている"
+ },
+ "Traits/Trait_216_F": {
+  "src": "224ad809b0",
+  "ja": "いろいろなものを怪しんでいる"
+ },
+ "Traits/Trait_216_M": {
+  "src": "224ad809b0",
+  "ja": "いろいろなものを怪しんでいる"
+ },
+ "Traits/Trait_217_F": {
+  "src": "c52668107a",
+  "ja": "自分では良かれと思っている"
+ },
+ "Traits/Trait_217_M": {
+  "src": "c52668107a",
+  "ja": "自分では良かれと思っている"
+ },
+ "Traits/Trait_218_F": {
+  "src": "cb7874e791",
+  "ja": "勝負強い（病院以外では）"
+ },
+ "Traits/Trait_218_M": {
+  "src": "cb7874e791",
+  "ja": "勝負強い（病院以外では）"
+ },
+ "Traits/Trait_219_F": {
+  "src": "e7e44136f0",
+  "ja": "二段ジャンプ"
+ },
+ "Traits/Trait_219_M": {
+  "src": "e7e44136f0",
+  "ja": "二段ジャンプ"
+ },
+ "Traits/Trait_220_F": {
+  "src": "7163054e33",
+  "ja": "パーティーはすべて仮装パーティーだと思っている"
+ },
+ "Traits/Trait_220_M": {
+  "src": "7163054e33",
+  "ja": "パーティーはすべて仮装パーティーだと思っている"
+ },
+ "Traits/Trait_221_F": {
+  "src": "26ba14df44",
+  "ja": "お気に入りのマーマレードがある"
+ },
+ "Traits/Trait_221_M": {
+  "src": "26ba14df44",
+  "ja": "お気に入りのマーマレードがある"
+ },
+ "Traits/Trait_222_F": {
+  "src": "2ce85fdfff",
+  "ja": "ピクニックでは最高の相棒"
+ },
+ "Traits/Trait_222_M": {
+  "src": "2ce85fdfff",
+  "ja": "ピクニックでは最高の相棒"
+ },
+ "Traits/Trait_223_F": {
+  "src": "f81f119d2d",
+  "ja": "昔ポインティ山脈に住んでいた"
+ },
+ "Traits/Trait_223_M": {
+  "src": "f81f119d2d",
+  "ja": "昔ポインティ山脈に住んでいた"
+ },
+ "Traits/Trait_224_F": {
+  "src": "fa0b3c01aa",
+  "ja": "魔力+5"
+ },
+ "Traits/Trait_224_M": {
+  "src": "fa0b3c01aa",
+  "ja": "魔力+5"
+ },
+ "Traits/Trait_225_F": {
+  "src": "1abe3f906c",
+  "ja": "ホグスポート・グラマースクール川柳部の創設メンバー"
+ },
+ "Traits/Trait_225_M": {
+  "src": "1abe3f906c",
+  "ja": "ホグスポート・グラマースクール川柳部の創設メンバー"
+ },
+ "Traits/Trait_226_F": {
+  "src": "8af0e6fc86",
+  "ja": "堆肥を自作している"
+ },
+ "Traits/Trait_226_M": {
+  "src": "8af0e6fc86",
+  "ja": "堆肥を自作している"
+ },
+ "Traits/Trait_227_F": {
+  "src": "e9b11be212",
+  "ja": "ポテチを持ってきてくれる友達"
+ },
+ "Traits/Trait_227_M": {
+  "src": "e9b11be212",
+  "ja": "ポテチを持ってきてくれる友達"
+ },
+ "Traits/Trait_228_F": {
+  "src": "3761ce903d",
+  "ja": "とにかく最悪"
+ },
+ "Traits/Trait_228_M": {
+  "src": "3761ce903d",
+  "ja": "とにかく最悪"
+ },
+ "Traits/Trait_229_F": {
+  "src": "5aeb9b2741",
+  "ja": "仕事はする。頼まれた仕事かどうかは別として"
+ },
+ "Traits/Trait_229_M": {
+  "src": "5aeb9b2741",
+  "ja": "仕事はする。頼まれた仕事かどうかは別として"
+ },
+ "Traits/Trait_230_F": {
+  "src": "78640502b1",
+  "ja": "あの夜のことを覚えていない"
+ },
+ "Traits/Trait_230_M": {
+  "src": "78640502b1",
+  "ja": "あの夜のことを覚えていない"
+ },
+ "Traits/Trait_231_F": {
+  "src": "3bc44c2746",
+  "ja": "プレッシャーに動じないし、やる気も出ない"
+ },
+ "Traits/Trait_231_M": {
+  "src": "3bc44c2746",
+  "ja": "プレッシャーに動じないし、やる気も出ない"
+ },
+ "Traits/Trait_232_F": {
+  "src": "e40da5e66d",
+  "ja": "工作の鬼"
+ },
+ "Traits/Trait_232_M": {
+  "src": "e40da5e66d",
+  "ja": "工作の鬼"
+ },
+ "Traits/Trait_233_F": {
+  "src": "3ecf1a4415",
+  "ja": "何でも揚げずにはいられない"
+ },
+ "Traits/Trait_233_M": {
+  "src": "3ecf1a4415",
+  "ja": "何でも揚げずにはいられない"
+ },
+ "Traits/Trait_234_F": {
+  "src": "e5cdf99db0",
+  "ja": "コネ採用の産物"
+ },
+ "Traits/Trait_234_M": {
+  "src": "e5cdf99db0",
+  "ja": "コネ採用の産物"
+ },
+ "Traits/Trait_235_F": {
+  "src": "334d68ff43",
+  "ja": "読書家"
+ },
+ "Traits/Trait_235_M": {
+  "src": "334d68ff43",
+  "ja": "読書家"
+ },
+ "Traits/Trait_236_F": {
+  "src": "0262fcd338",
+  "ja": "皮肉なあだ名をつけられがち"
+ },
+ "Traits/Trait_236_M": {
+  "src": "0262fcd338",
+  "ja": "皮肉なあだ名をつけられがち"
+ },
+ "Traits/Trait_237_F": {
+  "src": "919547eebc",
+  "ja": "執念深い"
+ },
+ "Traits/Trait_237_M": {
+  "src": "919547eebc",
+  "ja": "執念深い"
+ },
+ "Traits/Trait_238_F": {
+  "src": "a18175c48a",
+  "ja": "「後回し」の語源に詳しい。なぜ詳しいかはお察しのとおり…"
+ },
+ "Traits/Trait_238_M": {
+  "src": "a18175c48a",
+  "ja": "「後回し」の語源に詳しい。なぜ詳しいかはお察しのとおり…"
+ },
+ "Traits/Trait_239_F": {
+  "src": "6c97ef9649",
+  "ja": "鏡に映った自分にウインクする"
+ },
+ "Traits/Trait_239_M": {
+  "src": "6c97ef9649",
+  "ja": "鏡に映った自分にウインクする"
+ },
+ "Traits/Trait_240_F": {
+  "src": "5ba964c3ec",
+  "ja": "パートタイムのお茶の間体操選手"
+ },
+ "Traits/Trait_240_M": {
+  "src": "5ba964c3ec",
+  "ja": "パートタイムのお茶の間体操選手"
+ },
+ "Traits/Trait_241_F": {
+  "src": "291a444cf6",
+  "ja": "しょっぱい物 > 甘い物"
+ },
+ "Traits/Trait_241_M": {
+  "src": "291a444cf6",
+  "ja": "しょっぱい物 > 甘い物"
+ },
+ "Traits/Trait_242_F": {
+  "src": "1cece22d2b",
+  "ja": "カンフーグリップ搭載"
+ },
+ "Traits/Trait_242_M": {
+  "src": "1cece22d2b",
+  "ja": "カンフーグリップ搭載"
+ },
+ "Traits/Trait_243_F": {
+  "src": "7d29769ea8",
+  "ja": "いつまでたっても心の手綱を握れない"
+ },
+ "Traits/Trait_243_M": {
+  "src": "7d29769ea8",
+  "ja": "いつまでたっても心の手綱を握れない"
+ },
+ "Traits/Trait_244_F": {
+  "src": "d89ef74fb0",
+  "ja": "フォントにうるさい"
+ },
+ "Traits/Trait_244_M": {
+  "src": "d89ef74fb0",
+  "ja": "フォントにうるさい"
+ },
+ "Traits/Trait_245_F": {
+  "src": "53c12bb583",
+  "ja": "プリンが大好き"
+ },
+ "Traits/Trait_245_M": {
+  "src": "53c12bb583",
+  "ja": "プリンが大好き"
+ },
+ "Traits/Trait_246_F": {
+  "src": "943aa6fc21",
+  "ja": "余分なおばさんが嫌い"
+ },
+ "Traits/Trait_246_M": {
+  "src": "943aa6fc21",
+  "ja": "余分なおばさんが嫌い"
+ },
+ "Traits/Trait_247_F": {
+  "src": "0e6aa23fd7",
+  "ja": "ひと夏を牧羊犬として過ごした"
+ },
+ "Traits/Trait_247_M": {
+  "src": "0e6aa23fd7",
+  "ja": "ひと夏を牧羊犬として過ごした"
+ },
+ "Traits/Trait_248_F": {
+  "src": "2f4d4e0998",
+  "ja": "もう少し物を知っていてもいい"
+ },
+ "Traits/Trait_248_M": {
+  "src": "2f4d4e0998",
+  "ja": "もう少し物を知っていてもいい"
+ },
+ "Traits/Trait_249_F": {
+  "src": "28089ee965",
+  "ja": "新しい煮込み料理を「発明」した"
+ },
+ "Traits/Trait_249_M": {
+  "src": "28089ee965",
+  "ja": "新しい煮込み料理を「発明」した"
+ },
+ "Traits/Trait_250_F": {
+  "src": "74a15d8249",
+  "ja": "「親友」の枠が空いている"
+ },
+ "Traits/Trait_250_M": {
+  "src": "74a15d8249",
+  "ja": "「親友」の枠が空いている"
+ },
+ "Traits/Trait_251_F": {
+  "src": "86664fcadc",
+  "ja": "いつも合う電池を持っている"
+ },
+ "Traits/Trait_251_M": {
+  "src": "86664fcadc",
+  "ja": "いつも合う電池を持っている"
+ },
+ "Traits/Trait_252_F": {
+  "src": "c235e7e40e",
+  "ja": "副業で患者をしている"
+ },
+ "Traits/Trait_252_M": {
+  "src": "c235e7e40e",
+  "ja": "副業で患者をしている"
+ },
+ "Traits/Trait_253_F": {
+  "src": "b76a4ce46d",
+  "ja": "落とし穴を仕掛けるのが趣味"
+ },
+ "Traits/Trait_253_M": {
+  "src": "b76a4ce46d",
+  "ja": "落とし穴を仕掛けるのが趣味"
+ },
+ "Traits/Trait_254_F": {
+  "src": "8bdc439fbe",
+  "ja": "フロッタリング二軍のウイングアタック"
+ },
+ "Traits/Trait_254_M": {
+  "src": "8bdc439fbe",
+  "ja": "フロッタリング二軍のウイングアタック"
+ },
+ "Traits/Trait_255_F": {
+  "src": "2da3779fcd",
+  "ja": "蛾のコレクションを始めるのをいつも忘れる"
+ },
+ "Traits/Trait_255_M": {
+  "src": "2da3779fcd",
+  "ja": "蛾のコレクションを始めるのをいつも忘れる"
+ },
+ "Traits/Trait_256_F": {
+  "src": "8125dfa5aa",
+  "ja": "あのお菓子の名前を「チーズィー・ゴブリンズ」だと思っている"
+ },
+ "Traits/Trait_256_M": {
+  "src": "8125dfa5aa",
+  "ja": "あのお菓子の名前を「チーズィー・ゴブリンズ」だと思っている"
+ },
+ "Traits/Trait_257_F": {
+  "src": "68b549be61",
+  "ja": "決闘の観戦が好き"
+ },
+ "Traits/Trait_257_M": {
+  "src": "68b549be61",
+  "ja": "決闘の観戦が好き"
+ },
+ "Traits/Trait_258_F": {
+  "src": "d0f4abbe13",
+  "ja": "コイン投げは「裏」のほうが多く出ると疑っている"
+ },
+ "Traits/Trait_258_M": {
+  "src": "d0f4abbe13",
+  "ja": "コイン投げは「裏」のほうが多く出ると疑っている"
+ },
+ "Traits/Trait_259_F": {
+  "src": "76f26aa361",
+  "ja": "ラッキーナンバーはすべて、宇宙規模の悪い冗談で実は不吉なのだと信じている"
+ },
+ "Traits/Trait_259_M": {
+  "src": "76f26aa361",
+  "ja": "ラッキーナンバーはすべて、宇宙規模の悪い冗談で実は不吉なのだと信じている"
+ },
+ "Traits/Trait_260_F": {
+  "src": "5ca7e7fb53",
+  "ja": "「ゲップ！」の限定版を集めている"
+ },
+ "Traits/Trait_260_M": {
+  "src": "5ca7e7fb53",
+  "ja": "「ゲップ！」の限定版を集めている"
+ },
+ "Traits/Trait_261_F": {
+  "src": "2d9da85f42",
+  "ja": "海千山千の船乗り"
+ },
+ "Traits/Trait_261_M": {
+  "src": "2d9da85f42",
+  "ja": "海千山千の船乗り"
+ },
+ "Traits/Trait_262_F": {
+  "src": "5fe79b6b9a",
+  "ja": "視力が完璧ではない"
+ },
+ "Traits/Trait_262_M": {
+  "src": "5fe79b6b9a",
+  "ja": "視力が完璧ではない"
+ },
+ "Traits/Trait_263_F": {
+  "src": "a11f2d537f",
+  "ja": "「ザ・スループ」の年間シートを持っている"
+ },
+ "Traits/Trait_263_M": {
+  "src": "a11f2d537f",
+  "ja": "「ザ・スループ」の年間シートを持っている"
+ },
+ "Traits/Trait_264_F": {
+  "src": "651f0ac877",
+  "ja": "環境保護の理由でバングル製品をボイコットしている"
+ },
+ "Traits/Trait_264_M": {
+  "src": "651f0ac877",
+  "ja": "環境保護の理由でバングル製品をボイコットしている"
+ },
+ "Traits/Trait_265_F": {
+  "src": "0c613c3e43",
+  "ja": "ウナギを借りたことがある"
+ },
+ "Traits/Trait_265_M": {
+  "src": "0c613c3e43",
+  "ja": "ウナギを借りたことがある"
+ },
+ "Traits/Trait_266_F": {
+  "src": "e1209936b5",
+  "ja": "辛さへの耐性が平均よりちょっと上"
+ },
+ "Traits/Trait_266_M": {
+  "src": "e1209936b5",
+  "ja": "辛さへの耐性が平均よりちょっと上"
+ },
+ "Traits/Trait_267_F": {
+  "src": "67c746aa61",
+  "ja": "片手バックハンド"
+ },
+ "Traits/Trait_267_M": {
+  "src": "67c746aa61",
+  "ja": "片手バックハンド"
+ },
+ "Traits/Trait_268_F": {
+  "src": "c0f2a63476",
+  "ja": "上品なバッグを持っている"
+ },
+ "Traits/Trait_268_M": {
+  "src": "c0f2a63476",
+  "ja": "上品なバッグを持っている"
+ },
+ "Traits/Trait_269_F": {
+  "src": "f5360ace30",
+  "ja": "「自分らしく」やっている"
+ },
+ "Traits/Trait_269_M": {
+  "src": "f5360ace30",
+  "ja": "「自分らしく」やっている"
+ },
+ "Traits/Trait_270_F": {
+  "src": "cd2bdbb400",
+  "ja": "紙飛行機の理論家"
+ },
+ "Traits/Trait_270_M": {
+  "src": "cd2bdbb400",
+  "ja": "紙飛行機の理論家"
+ },
+ "Traits/Trait_271_F": {
+  "src": "8551158d0c",
+  "ja": "世捨て人"
+ },
+ "Traits/Trait_271_M": {
+  "src": "8551158d0c",
+  "ja": "世捨て人"
+ },
+ "Traits/Trait_272_F": {
+  "src": "f58f9ca204",
+  "ja": "ヨーグルト通"
+ },
+ "Traits/Trait_272_M": {
+  "src": "f58f9ca204",
+  "ja": "ヨーグルト通"
+ },
+ "Traits/Trait_273_F": {
+  "src": "cec13bd81b",
+  "ja": "ミトンをデザインしている"
+ },
+ "Traits/Trait_273_M": {
+  "src": "cec13bd81b",
+  "ja": "ミトンをデザインしている"
+ },
+ "Traits/Trait_274_F": {
+  "src": "ba76888fa6",
+  "ja": "いつもいい匂いがする"
+ },
+ "Traits/Trait_274_M": {
+  "src": "ba76888fa6",
+  "ja": "いつもいい匂いがする"
+ },
+ "Traits/Trait_275_F": {
+  "src": "c039e99999",
+  "ja": "歌詞が覚えられない"
+ },
+ "Traits/Trait_275_M": {
+  "src": "c039e99999",
+  "ja": "歌詞が覚えられない"
+ },
+ "Traits/Trait_276_F": {
+  "src": "8ae69fb658",
+  "ja": "封蝋付きの手紙にときめく"
+ },
+ "Traits/Trait_276_M": {
+  "src": "8ae69fb658",
+  "ja": "封蝋付きの手紙にときめく"
+ },
+ "Traits/Trait_277_F": {
+  "src": "6cb0bde193",
+  "ja": "水切りの名人"
+ },
+ "Traits/Trait_277_M": {
+  "src": "6cb0bde193",
+  "ja": "水切りの名人"
+ },
+ "Traits/Trait_278_F": {
+  "src": "c97c7d6344",
+  "ja": "木に抱きつく。比喩じゃなく、文字どおりに"
+ },
+ "Traits/Trait_278_M": {
+  "src": "c97c7d6344",
+  "ja": "木に抱きつく。比喩じゃなく、文字どおりに"
+ },
+ "Traits/Trait_279_F": {
+  "src": "739af86d83",
+  "ja": "噛むのが大好き"
+ },
+ "Traits/Trait_279_M": {
+  "src": "739af86d83",
+  "ja": "噛むのが大好き"
+ },
+ "Traits/Trait_280_F": {
+  "src": "12f91d4d2d",
+  "ja": "ジャスミン・オデッセイは過大評価されていると思っている"
+ },
+ "Traits/Trait_280_M": {
+  "src": "12f91d4d2d",
+  "ja": "ジャスミン・オデッセイは過大評価されていると思っている"
+ },
+ "Traits/Trait_281_F": {
+  "src": "3da2a2c83e",
+  "ja": "ジャスミン・オデッセイは初期のアルバムのほうが好き"
+ },
+ "Traits/Trait_281_M": {
+  "src": "3da2a2c83e",
+  "ja": "ジャスミン・オデッセイは初期のアルバムのほうが好き"
+ },
+ "Traits/Trait_282_F": {
+  "src": "9f8e620342",
+  "ja": "もうナイジェル・ビックルワースは聴いていない"
+ },
+ "Traits/Trait_282_M": {
+  "src": "9f8e620342",
+  "ja": "もうナイジェル・ビックルワースは聴いていない"
+ },
+ "Traits/Trait_283_F": {
+  "src": "cdc76f7da9",
+  "ja": "ハリソン・ウルフを見かけたことがある気がする"
+ },
+ "Traits/Trait_283_M": {
+  "src": "cdc76f7da9",
+  "ja": "ハリソン・ウルフを見かけたことがある気がする"
+ },
+ "Traits/Trait_284_F": {
+  "src": "f0833ee494",
+  "ja": "最近までリッキー・ホーソーンは死んだと思っていた"
+ },
+ "Traits/Trait_284_M": {
+  "src": "f0833ee494",
+  "ja": "最近までリッキー・ホーソーンは死んだと思っていた"
+ },
+ "Traits/Trait_285_F": {
+  "src": "d38da922de",
+  "ja": "自分が着けていないとネクタイを結べない"
+ },
+ "Traits/Trait_285_M": {
+  "src": "d38da922de",
+  "ja": "自分が着けていないとネクタイを結べない"
+ },
+ "Traits/Trait_286_F": {
+  "src": "21abb61438",
+  "ja": "レベル2のオーブリング"
+ },
+ "Traits/Trait_286_M": {
+  "src": "21abb61438",
+  "ja": "レベル2のオーブリング"
+ },
+ "Traits/Trait_287_F": {
+  "src": "9e8de40c8f",
+  "ja": "レベル6のオーブスタクル"
+ },
+ "Traits/Trait_287_M": {
+  "src": "9e8de40c8f",
+  "ja": "レベル6のオーブスタクル"
+ },
+ "Traits/Trait_288_F": {
+  "src": "bac39c4420",
+  "ja": "レベル9のオーブノート"
+ },
+ "Traits/Trait_288_M": {
+  "src": "bac39c4420",
+  "ja": "レベル9のオーブノート"
+ },
+ "Traits/Trait_289_F": {
+  "src": "cb15a351ef",
+  "ja": "レベル14のオーベリスク"
+ },
+ "Traits/Trait_289_M": {
+  "src": "cb15a351ef",
+  "ja": "レベル14のオーベリスク"
+ },
+ "Traits/Trait_290_F": {
+  "src": "4361a9783f",
+  "ja": "マスタードをバターのように塗る"
+ },
+ "Traits/Trait_290_M": {
+  "src": "4361a9783f",
+  "ja": "マスタードをバターのように塗る"
+ },
+ "Traits/Trait_291_F": {
+  "src": "4371086c2f",
+  "ja": "何でも10点満点中7点をつけがち"
+ },
+ "Traits/Trait_291_M": {
+  "src": "4371086c2f",
+  "ja": "何でも10点満点中7点をつけがち"
+ },
+ "Traits/Trait_292_F": {
+  "src": "6f4cb1c43f",
+  "ja": "「立方体的」な振る舞いを理由にオーブ財団を追放された"
+ },
+ "Traits/Trait_292_M": {
+  "src": "6f4cb1c43f",
+  "ja": "「立方体的」な振る舞いを理由にオーブ財団を追放された"
+ },
+ "Traits/Trait_293_F": {
+  "src": "21751f81fd",
+  "ja": "トーストよりロースト寄り"
+ },
+ "Traits/Trait_293_M": {
+  "src": "21751f81fd",
+  "ja": "トーストよりロースト寄り"
+ },
+ "Traits/Trait_294_F": {
+  "src": "7d61731a11",
+  "ja": "フリスビーを「犬スタイル」でキャッチする"
+ },
+ "Traits/Trait_294_M": {
+  "src": "7d61731a11",
+  "ja": "フリスビーを「犬スタイル」でキャッチする"
+ },
+ "Traits/Trait_295_F": {
+  "src": "59e13ddb58",
+  "ja": "確証バイアスに陥りやすい"
+ },
+ "Traits/Trait_295_M": {
+  "src": "59e13ddb58",
+  "ja": "確証バイアスに陥りやすい"
+ },
+ "Traits/Trait_296_F": {
+  "src": "d50fbc292e",
+  "ja": "前衛的"
+ },
+ "Traits/Trait_296_M": {
+  "src": "d50fbc292e",
+  "ja": "前衛的"
+ },
+ "Traits/Trait_297_F": {
+  "src": "cb0948c96f",
+  "ja": "今でもどんでん返しが大好き"
+ },
+ "Traits/Trait_297_M": {
+  "src": "cb0948c96f",
+  "ja": "今でもどんでん返しが大好き"
+ },
+ "Traits/Trait_298_F": {
+  "src": "abb0510e33",
+  "ja": "レリッシュ愛好家"
+ },
+ "Traits/Trait_298_M": {
+  "src": "abb0510e33",
+  "ja": "レリッシュ愛好家"
+ },
+ "Traits/Trait_299_F": {
+  "src": "12395413cc",
+  "ja": "ティーバッグを入れっぱなしにする"
+ },
+ "Traits/Trait_299_M": {
+  "src": "12395413cc",
+  "ja": "ティーバッグを入れっぱなしにする"
+ },
+ "Traits/Trait_Argumentative_Description": {
+  "src": "a16e3131ec",
+  "ja": "言い争いが好き"
+ },
+ "Traits/Trait_Argumentative_Description_F": {
+  "src": "a16e3131ec",
+  "ja": "言い争いが好き"
+ },
+ "Traits/Trait_Argumentative_Description_M": {
+  "src": "a16e3131ec",
+  "ja": "言い争いが好き"
+ },
+ "Traits/Trait_Argumentative_Effect_F": {
+  "src": "52204f089c",
+  "ja": "ほかの口論好きな人と言い争います。"
+ },
+ "Traits/Trait_Argumentative_Effect_M": {
+  "src": "52204f089c",
+  "ja": "ほかの口論好きな人と言い争います。"
+ },
+ "Traits/Trait_Argumentative_ShortName": {
+  "src": "0a091d3829",
+  "ja": "口論好き"
+ },
+ "Traits/Trait_Argumentative_ShortName_F": {
+  "src": "0a091d3829",
+  "ja": "口論好き"
+ },
+ "Traits/Trait_Argumentative_ShortName_M": {
+  "src": "0a091d3829",
+  "ja": "口論好き"
+ },
+ "Traits/Trait_Boring_Description": {
+  "src": "c381b64d65",
+  "ja": "ひどく退屈"
+ },
+ "Traits/Trait_Boring_Description_F": {
+  "src": "c381b64d65",
+  "ja": "ひどく退屈"
+ },
+ "Traits/Trait_Boring_Description_M": {
+  "src": "c381b64d65",
+  "ja": "ひどく退屈"
+ },
+ "Traits/Trait_Boring_Effect_F": {
+  "src": "3f2ef3d28e",
+  "ja": "周りの人を退屈させます。"
+ },
+ "Traits/Trait_Boring_Effect_M": {
+  "src": "3f2ef3d28e",
+  "ja": "周りの人を退屈させます。"
+ },
+ "Traits/Trait_Boring_ShortName": {
+  "src": "efe05247d8",
+  "ja": "退屈な人"
+ },
+ "Traits/Trait_Boring_ShortName_F": {
+  "src": "efe05247d8",
+  "ja": "退屈な人"
+ },
+ "Traits/Trait_Boring_ShortName_M": {
+  "src": "efe05247d8",
+  "ja": "退屈な人"
+ },
+ "Traits/Trait_Charming_Description": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Charming_Description_F": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Charming_Description_M": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Charming_Effect_F": {
+  "src": "fd568d711f",
+  "ja": "関わった人をより幸せな気分にします。"
+ },
+ "Traits/Trait_Charming_Effect_M": {
+  "src": "fd568d711f",
+  "ja": "関わった人をより幸せな気分にします。"
+ },
+ "Traits/Trait_Charming_ShortName": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Charming_ShortName_F": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Charming_ShortName_M": {
+  "src": "cc56064ec1",
+  "ja": "魅力的"
+ },
+ "Traits/Trait_Clumsy_Description": {
+  "src": "aeaa8202b5",
+  "ja": "おっちょこちょい"
+ },
+ "Traits/Trait_Clumsy_Description_F": {
+  "src": "aeaa8202b5",
+  "ja": "おっちょこちょい"
+ },
+ "Traits/Trait_Clumsy_Description_M": {
+  "src": "aeaa8202b5",
+  "ja": "おっちょこちょい"
+ },
+ "Traits/Trait_Clumsy_Effect_F": {
+  "src": "9da76c2cf5",
+  "ja": "ときどき物を壊します。人も。"
+ },
+ "Traits/Trait_Clumsy_Effect_M": {
+  "src": "9da76c2cf5",
+  "ja": "ときどき物を壊します。人も。"
+ },
+ "Traits/Trait_Clumsy_ShortName": {
+  "src": "9ac5500bb3",
+  "ja": "ドジ"
+ },
+ "Traits/Trait_Clumsy_ShortName_F": {
+  "src": "9ac5500bb3",
+  "ja": "ドジ"
+ },
+ "Traits/Trait_Clumsy_ShortName_M": {
+  "src": "9ac5500bb3",
+  "ja": "ドジ"
+ },
+ "Traits/Trait_Dirty_Description": {
+  "src": "c6306afd23",
+  "ja": "不潔な習慣"
+ },
+ "Traits/Trait_Dirty_Description_F": {
+  "src": "c6306afd23",
+  "ja": "不潔な習慣"
+ },
+ "Traits/Trait_Dirty_Description_M": {
+  "src": "c6306afd23",
+  "ja": "不潔な習慣"
+ },
+ "Traits/Trait_Dirty_Effect_F": {
+  "src": "acd9c2e55b",
+  "ja": "病院を汚します。"
+ },
+ "Traits/Trait_Dirty_Effect_M": {
+  "src": "acd9c2e55b",
+  "ja": "病院を汚します。"
+ },
+ "Traits/Trait_Dirty_ShortName": {
+  "src": "99feffc57d",
+  "ja": "不潔"
+ },
+ "Traits/Trait_Dirty_ShortName_F": {
+  "src": "99feffc57d",
+  "ja": "不潔"
+ },
+ "Traits/Trait_Dirty_ShortName_M": {
+  "src": "99feffc57d",
+  "ja": "不潔"
+ },
+ "Traits/Trait_Entertainer_Description": {
+  "src": "c1b05b8b03",
+  "ja": "クラスのお調子者"
+ },
+ "Traits/Trait_Entertainer_Description_F": {
+  "src": "c1b05b8b03",
+  "ja": "クラスのお調子者"
+ },
+ "Traits/Trait_Entertainer_Description_M": {
+  "src": "c1b05b8b03",
+  "ja": "クラスのお調子者"
+ },
+ "Traits/Trait_Entertainer_Effect_F": {
+  "src": "5fa6680eb6",
+  "ja": "キレッキレのダンスで周りの人を楽しませます。"
+ },
+ "Traits/Trait_Entertainer_Effect_M": {
+  "src": "5fa6680eb6",
+  "ja": "キレッキレのダンスで周りの人を楽しませます。"
+ },
+ "Traits/Trait_Entertainer_ShortName": {
+  "src": "2705f12e8a",
+  "ja": "盛り上げ上手"
+ },
+ "Traits/Trait_Entertainer_ShortName_F": {
+  "src": "2705f12e8a",
+  "ja": "盛り上げ上手"
+ },
+ "Traits/Trait_Entertainer_ShortName_M": {
+  "src": "2705f12e8a",
+  "ja": "盛り上げ上手"
+ },
+ "Traits/Trait_Evil_Description": {
+  "src": "12d0fdccc9",
+  "ja": "裏の顔がある"
+ },
+ "Traits/Trait_Evil_Description_F": {
+  "src": "12d0fdccc9",
+  "ja": "裏の顔がある"
+ },
+ "Traits/Trait_Evil_Description_M": {
+  "src": "12d0fdccc9",
+  "ja": "裏の顔がある"
+ },
+ "Traits/Trait_Evil_Effect_F": {
+  "src": "a937b074e4",
+  "ja": "悪いことをするのが好きです。"
+ },
+ "Traits/Trait_Evil_Effect_M": {
+  "src": "a937b074e4",
+  "ja": "悪いことをするのが好きです。"
+ },
+ "Traits/Trait_Evil_ShortName": {
+  "src": "d1a2276cb6",
+  "ja": "邪悪"
+ },
+ "Traits/Trait_Evil_ShortName_F": {
+  "src": "d1a2276cb6",
+  "ja": "邪悪"
+ },
+ "Traits/Trait_Evil_ShortName_M": {
+  "src": "d1a2276cb6",
+  "ja": "邪悪"
+ },
+ "Traits/Trait_Funny_Description": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_Funny_Description_F": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_Funny_Description_M": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_Funny_Effect_F": {
+  "src": "187c6c73af",
+  "ja": "人を笑わせます。"
+ },
+ "Traits/Trait_Funny_Effect_M": {
+  "src": "187c6c73af",
+  "ja": "人を笑わせます。"
+ },
+ "Traits/Trait_Funny_ShortName": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_Funny_ShortName_F": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_Funny_ShortName_M": {
+  "src": "f5c0d5ed7a",
+  "ja": "面白い"
+ },
+ "Traits/Trait_GreenFingers_Description": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_GreenFingers_Description_F": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_GreenFingers_Description_M": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_GreenFingers_Effect_F": {
+  "src": "c8a615863b",
+  "ja": "手が空くと植物に水をやりたがります。"
+ },
+ "Traits/Trait_GreenFingers_Effect_M": {
+  "src": "c8a615863b",
+  "ja": "手が空くと植物に水をやりたがります。"
+ },
+ "Traits/Trait_GreenFingers_ShortName": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_GreenFingers_ShortName_F": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_GreenFingers_ShortName_M": {
+  "src": "c89fd30bef",
+  "ja": "緑の指"
+ },
+ "Traits/Trait_Hangry_Description": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Hangry_Description_F": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Hangry_Description_M": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Hangry_Effect_F": {
+  "src": "3f105ff011",
+  "ja": "お腹がすくと意地悪になります。"
+ },
+ "Traits/Trait_Hangry_Effect_M": {
+  "src": "3f105ff011",
+  "ja": "お腹がすくと意地悪になります。"
+ },
+ "Traits/Trait_Hangry_ShortName": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Hangry_ShortName_F": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Hangry_ShortName_M": {
+  "src": "f987516a2f",
+  "ja": "腹ペコ腹立ち"
+ },
+ "Traits/Trait_Happiness_Higher_Description": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Higher_Description_F": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Higher_Description_M": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Higher_Effect_F": {
+  "src": "2c1bdaaa45",
+  "ja": "幸福度が平均より高めです。"
+ },
+ "Traits/Trait_Happiness_Higher_Effect_M": {
+  "src": "2c1bdaaa45",
+  "ja": "幸福度が平均より高めです。"
+ },
+ "Traits/Trait_Happiness_Higher_ShortName": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Higher_ShortName_F": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Higher_ShortName_M": {
+  "src": "3289297424",
+  "ja": "前向き"
+ },
+ "Traits/Trait_Happiness_Lower_Description": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Happiness_Lower_Description_F": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Happiness_Lower_Description_M": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Happiness_Lower_Effect_F": {
+  "src": "0ad2f0f62c",
+  "ja": "幸福度が平均より低めです。"
+ },
+ "Traits/Trait_Happiness_Lower_Effect_M": {
+  "src": "0ad2f0f62c",
+  "ja": "幸福度が平均より低めです。"
+ },
+ "Traits/Trait_Happiness_Lower_ShortName": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Happiness_Lower_ShortName_F": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Happiness_Lower_ShortName_M": {
+  "src": "48b32d37c7",
+  "ja": "気難しい"
+ },
+ "Traits/Trait_Healer_Description": {
+  "src": "75bb2408e8",
+  "ja": "魔法の癒やしの手を持つ"
+ },
+ "Traits/Trait_Healer_Description_F": {
+  "src": "75bb2408e8",
+  "ja": "魔法の癒やしの手を持つ"
+ },
+ "Traits/Trait_Healer_Description_M": {
+  "src": "75bb2408e8",
+  "ja": "魔法の癒やしの手を持つ"
+ },
+ "Traits/Trait_Healer_Effect_F": {
+  "src": "2d6e86f826",
+  "ja": "患者の健康状態を改善します。"
+ },
+ "Traits/Trait_Healer_Effect_M": {
+  "src": "2d6e86f826",
+  "ja": "患者の健康状態を改善します。"
+ },
+ "Traits/Trait_Healer_ShortName": {
+  "src": "6e56f394da",
+  "ja": "ヒーラー"
+ },
+ "Traits/Trait_Healer_ShortName_F": {
+  "src": "6e56f394da",
+  "ja": "ヒーラー"
+ },
+ "Traits/Trait_Healer_ShortName_M": {
+  "src": "6e56f394da",
+  "ja": "ヒーラー"
+ },
+ "Traits/Trait_Hygenic_Description": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Hygenic_Description_F": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Hygenic_Description_M": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Hygenic_Effect_F": {
+  "src": "f153a9ffc8",
+  "ja": "清潔で衛生的でいるのが好きです。"
+ },
+ "Traits/Trait_Hygenic_Effect_M": {
+  "src": "f153a9ffc8",
+  "ja": "清潔で衛生的でいるのが好きです。"
+ },
+ "Traits/Trait_Hygenic_ShortName": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Hygenic_ShortName_F": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Hygenic_ShortName_M": {
+  "src": "49f9ea720c",
+  "ja": "衛生的"
+ },
+ "Traits/Trait_Illness8Bit_ShortName": {
+  "src": "8e890526e2",
+  "ja": "8ビット特性"
+ },
+ "Traits/Trait_Illness8Bit_ShortName_F": {
+  "src": "8e890526e2",
+  "ja": "8ビット特性"
+ },
+ "Traits/Trait_Illness8Bit_ShortName_M": {
+  "src": "8e890526e2",
+  "ja": "8ビット特性"
+ },
+ "Traits/Trait_IllnessClown_ShortName": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessClown_ShortName_F": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessClown_ShortName_M": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessCubism_ShortName": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessCubism_ShortName_F": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessCubism_ShortName_M": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessElectrified_Description": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_Description_F": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_Description_M": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_Effect_F": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_Effect_M": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_ShortName": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_ShortName_F": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessElectrified_ShortName_M": {
+  "src": "43d6219f3a",
+  "ja": "帯電"
+ },
+ "Traits/Trait_IllnessEmperorsNewClothes_ShortName": {
+  "src": "2c2d2c0291",
+  "ja": "女王"
+ },
+ "Traits/Trait_IllnessEmperorsNewClothes_ShortName_F": {
+  "src": "2c2d2c0291",
+  "ja": "女王"
+ },
+ "Traits/Trait_IllnessEmperorsNewClothes_ShortName_M": {
+  "src": "2c2d2c0291",
+  "ja": "女王"
+ },
+ "Traits/Trait_IllnessGreyAnatomy_ShortName": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessGreyAnatomy_ShortName_F": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessGreyAnatomy_ShortName_M": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_IllnessHeartThrob_Description": {
+  "src": "fbc78b3d3c",
+  "ja": "となりの家の女の子"
+ },
+ "Traits/Trait_IllnessHeartThrob_Description_F": {
+  "src": "fbc78b3d3c",
+  "ja": "となりの家の女の子"
+ },
+ "Traits/Trait_IllnessHeartThrob_Description_M": {
+  "src": "b4a02dac48",
+  "ja": "となりの家の男の子"
+ },
+ "Traits/Trait_IllnessHeartThrob_Effect_F": {
+  "src": "e810a2e81e",
+  "ja": "一方的に憧れられる存在です。"
+ },
+ "Traits/Trait_IllnessHeartThrob_Effect_M": {
+  "src": "e810a2e81e",
+  "ja": "一方的に憧れられる存在です。"
+ },
+ "Traits/Trait_IllnessHeartThrob_ShortName": {
+  "src": "f54192536f",
+  "ja": "モテモテ"
+ },
+ "Traits/Trait_IllnessHeartThrob_ShortName_F": {
+  "src": "f54192536f",
+  "ja": "モテモテ"
+ },
+ "Traits/Trait_IllnessHeartThrob_ShortName_M": {
+  "src": "f54192536f",
+  "ja": "モテモテ"
+ },
+ "Traits/Trait_IllnessJazzHands_Description": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_Description_F": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_Description_M": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_Effect_F": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_Effect_M": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_ShortName": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_ShortName_F": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessJazzHands_ShortName_M": {
+  "src": "e3e55cdaf5",
+  "ja": "ジャズハンズ"
+ },
+ "Traits/Trait_IllnessMime_ShortName": {
+  "src": "fecdc9105c",
+  "ja": "パントマイム"
+ },
+ "Traits/Trait_IllnessMime_ShortName_F": {
+  "src": "fecdc9105c",
+  "ja": "パントマイム"
+ },
+ "Traits/Trait_IllnessMime_ShortName_M": {
+  "src": "fecdc9105c",
+  "ja": "パントマイム"
+ },
+ "Traits/Trait_IllnessMonoBrow_Description": {
+  "src": "4ead16f8d5",
+  "ja": "左右の眉が鼻の上でつながり、1本の眉のように見える"
+ },
+ "Traits/Trait_IllnessMonoBrow_Description_F": {
+  "src": "4ead16f8d5",
+  "ja": "左右の眉が鼻の上でつながり、1本の眉のように見える"
+ },
+ "Traits/Trait_IllnessMonoBrow_Description_M": {
+  "src": "4ead16f8d5",
+  "ja": "左右の眉が鼻の上でつながり、1本の眉のように見える"
+ },
+ "Traits/Trait_IllnessMonoBrow_ShortName": {
+  "src": "155460c060",
+  "ja": "眉毛合体症"
+ },
+ "Traits/Trait_IllnessMonoBrow_ShortName_F": {
+  "src": "155460c060",
+  "ja": "眉毛合体症"
+ },
+ "Traits/Trait_IllnessMonoBrow_ShortName_M": {
+  "src": "155460c060",
+  "ja": "眉毛合体症"
+ },
+ "Traits/Trait_IllnessMummy_ShortName": {
+  "src": "4af8989a64",
+  "ja": "ミイラ"
+ },
+ "Traits/Trait_IllnessMummy_ShortName_F": {
+  "src": "4af8989a64",
+  "ja": "ミイラ"
+ },
+ "Traits/Trait_IllnessMummy_ShortName_M": {
+  "src": "4af8989a64",
+  "ja": "ミイラ"
+ },
+ "Traits/Trait_IllnessNightFever_ShortName": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessNightFever_ShortName_F": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessNightFever_ShortName_M": {
+  "src": "0edc9b0733",
+  "ja": "夜"
+ },
+ "Traits/Trait_IllnessQueen_ShortName": {
+  "src": "969f77406f",
+  "ja": "ロックスター気取り"
+ },
+ "Traits/Trait_IllnessQueen_ShortName_F": {
+  "src": "969f77406f",
+  "ja": "ロックスター気取り"
+ },
+ "Traits/Trait_IllnessQueen_ShortName_M": {
+  "src": "969f77406f",
+  "ja": "ロックスター気取り"
+ },
+ "Traits/Trait_Inspiring_Description": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Inspiring_Description_F": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Inspiring_Description_M": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Inspiring_Effect_F": {
+  "src": "ac4dc1c99d",
+  "ja": "周りの人を奮い立たせます。"
+ },
+ "Traits/Trait_Inspiring_Effect_M": {
+  "src": "ac4dc1c99d",
+  "ja": "周りの人を奮い立たせます。"
+ },
+ "Traits/Trait_Inspiring_ShortName": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Inspiring_ShortName_F": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Inspiring_ShortName_M": {
+  "src": "eb6da73ec7",
+  "ja": "カリスマ"
+ },
+ "Traits/Trait_Lazy_Description": {
+  "src": "e6894866c6",
+  "ja": "疲れやすい"
+ },
+ "Traits/Trait_Lazy_Description_F": {
+  "src": "e6894866c6",
+  "ja": "疲れやすい"
+ },
+ "Traits/Trait_Lazy_Description_M": {
+  "src": "e6894866c6",
+  "ja": "疲れやすい"
+ },
+ "Traits/Trait_Lazy_Effect_F": {
+  "src": "6a8824ae63",
+  "ja": "休憩を頻繁に取りたがります。"
+ },
+ "Traits/Trait_Lazy_Effect_M": {
+  "src": "6a8824ae63",
+  "ja": "休憩を頻繁に取りたがります。"
+ },
+ "Traits/Trait_Lazy_ShortName": {
+  "src": "46a9ebdb80",
+  "ja": "怠け者"
+ },
+ "Traits/Trait_Lazy_ShortName_F": {
+  "src": "46a9ebdb80",
+  "ja": "怠け者"
+ },
+ "Traits/Trait_Lazy_ShortName_M": {
+  "src": "46a9ebdb80",
+  "ja": "怠け者"
+ },
+ "Traits/Trait_Learn_Fast_Description": {
+  "src": "1de331e0d0",
+  "ja": "伸びしろがある"
+ },
+ "Traits/Trait_Learn_Fast_Description_F": {
+  "src": "1de331e0d0",
+  "ja": "伸びしろがある"
+ },
+ "Traits/Trait_Learn_Fast_Description_M": {
+  "src": "1de331e0d0",
+  "ja": "伸びしろがある"
+ },
+ "Traits/Trait_Learn_Fast_Effect_F": {
+  "src": "4746081fbd",
+  "ja": "覚えが早く、すぐに成長するはずです。"
+ },
+ "Traits/Trait_Learn_Fast_Effect_M": {
+  "src": "4746081fbd",
+  "ja": "覚えが早く、すぐに成長するはずです。"
+ },
+ "Traits/Trait_Learn_Fast_ShortName": {
+  "src": "af131efc10",
+  "ja": "物覚えが早い"
+ },
+ "Traits/Trait_Learn_Fast_ShortName_F": {
+  "src": "af131efc10",
+  "ja": "物覚えが早い"
+ },
+ "Traits/Trait_Learn_Fast_ShortName_M": {
+  "src": "af131efc10",
+  "ja": "物覚えが早い"
+ },
+ "Traits/Trait_Learn_Slow_Description": {
+  "src": "828454c375",
+  "ja": "脳みそがチーズ"
+ },
+ "Traits/Trait_Learn_Slow_Description_F": {
+  "src": "828454c375",
+  "ja": "脳みそがチーズ"
+ },
+ "Traits/Trait_Learn_Slow_Description_M": {
+  "src": "828454c375",
+  "ja": "脳みそがチーズ"
+ },
+ "Traits/Trait_Learn_Slow_Effect_F": {
+  "src": "05319c7ce7",
+  "ja": "覚えが遅く、成長には時間がかかります。"
+ },
+ "Traits/Trait_Learn_Slow_Effect_M": {
+  "src": "05319c7ce7",
+  "ja": "覚えが遅く、成長には時間がかかります。"
+ },
+ "Traits/Trait_Learn_Slow_ShortName": {
+  "src": "fa7ac1027c",
+  "ja": "おバカ"
+ },
+ "Traits/Trait_Learn_Slow_ShortName_F": {
+  "src": "fa7ac1027c",
+  "ja": "おバカ"
+ },
+ "Traits/Trait_Learn_Slow_ShortName_M": {
+  "src": "fa7ac1027c",
+  "ja": "おバカ"
+ },
+ "Traits/Trait_LegCastLeft_ShortName": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_LegCastLeft_ShortName_F": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_LegCastLeft_ShortName_M": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_LegCastRight_ShortName": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_LegCastRight_ShortName_F": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_LegCastRight_ShortName_M": {
+  "src": "2e3b398e2f",
+  "ja": "ピエロ"
+ },
+ "Traits/Trait_Limp_Description": {
+  "src": "cb67971213",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Limp_Description_F": {
+  "src": "cb67971213",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Limp_Description_M": {
+  "src": "cb67971213",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Limp_Effect_F": {
+  "src": "db6c9adbfc",
+  "ja": "足を引きずっているため、歩く速度が落ちます。"
+ },
+ "Traits/Trait_Limp_Effect_M": {
+  "src": "db6c9adbfc",
+  "ja": "足を引きずっているため、歩く速度が落ちます。"
+ },
+ "Traits/Trait_Limp_ShortName": {
+  "src": "9583aa1942",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Limp_ShortName_F": {
+  "src": "9583aa1942",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Limp_ShortName_M": {
+  "src": "9583aa1942",
+  "ja": "足を引きずる"
+ },
+ "Traits/Trait_Litterer_Description": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Litterer_Description_F": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Litterer_Description_M": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Litterer_Effect_F": {
+  "src": "fdee34dd9e",
+  "ja": "病院のあちこちにゴミをポイ捨てします。"
+ },
+ "Traits/Trait_Litterer_Effect_M": {
+  "src": "fdee34dd9e",
+  "ja": "病院のあちこちにゴミをポイ捨てします。"
+ },
+ "Traits/Trait_Litterer_ShortName": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Litterer_ShortName_F": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Litterer_ShortName_M": {
+  "src": "395fec2a31",
+  "ja": "ポイ捨て魔"
+ },
+ "Traits/Trait_Motivated_Description": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Motivated_Description_F": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Motivated_Description_M": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Motivated_Effect_F": {
+  "src": "8425e9d35e",
+  "ja": "通常より速く歩きます。"
+ },
+ "Traits/Trait_Motivated_Effect_M": {
+  "src": "8425e9d35e",
+  "ja": "通常より速く歩きます。"
+ },
+ "Traits/Trait_Motivated_ShortName": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Motivated_ShortName_F": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Motivated_ShortName_M": {
+  "src": "827b1b3da5",
+  "ja": "やる気満々"
+ },
+ "Traits/Trait_Narcolepsy_Description": {
+  "src": "d1aa3bc2e5",
+  "ja": "突然の居眠りの発作に悩まされている"
+ },
+ "Traits/Trait_Narcolepsy_Description_F": {
+  "src": "d1aa3bc2e5",
+  "ja": "突然の居眠りの発作に悩まされている"
+ },
+ "Traits/Trait_Narcolepsy_Description_M": {
+  "src": "d1aa3bc2e5",
+  "ja": "突然の居眠りの発作に悩まされている"
+ },
+ "Traits/Trait_Narcolepsy_Effect_F": {
+  "src": "94b2601757",
+  "ja": "ときどき、不意に眠り込んでしまいます。"
+ },
+ "Traits/Trait_Narcolepsy_Effect_M": {
+  "src": "94b2601757",
+  "ja": "ときどき、不意に眠り込んでしまいます。"
+ },
+ "Traits/Trait_Narcolepsy_ShortName": {
+  "src": "145a58a80c",
+  "ja": "居眠り癖"
+ },
+ "Traits/Trait_Narcolepsy_ShortName_F": {
+  "src": "145a58a80c",
+  "ja": "居眠り癖"
+ },
+ "Traits/Trait_Narcolepsy_ShortName_M": {
+  "src": "145a58a80c",
+  "ja": "居眠り癖"
+ },
+ "Traits/Trait_Nasty_Description": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_Nasty_Description_F": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_Nasty_Description_M": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_Nasty_Effect_F": {
+  "src": "1ef0205f81",
+  "ja": "周りの人を不快にさせます。"
+ },
+ "Traits/Trait_Nasty_Effect_M": {
+  "src": "1ef0205f81",
+  "ja": "周りの人を不快にさせます。"
+ },
+ "Traits/Trait_Nasty_ShortName": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_Nasty_ShortName_F": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_Nasty_ShortName_M": {
+  "src": "6738f9acd4",
+  "ja": "意地悪"
+ },
+ "Traits/Trait_NauseaInducing_Description": {
+  "src": "aaba602df8",
+  "ja": "吐き気を誘う"
+ },
+ "Traits/Trait_NauseaInducing_Description_F": {
+  "src": "aaba602df8",
+  "ja": "吐き気を誘う"
+ },
+ "Traits/Trait_NauseaInducing_Description_M": {
+  "src": "aaba602df8",
+  "ja": "吐き気を誘う"
+ },
+ "Traits/Trait_NauseaInducing_Effect_F": {
+  "src": "5347ca5451",
+  "ja": "周りの人に吐き気をもよおさせます。"
+ },
+ "Traits/Trait_NauseaInducing_Effect_M": {
+  "src": "5347ca5451",
+  "ja": "周りの人に吐き気をもよおさせます。"
+ },
+ "Traits/Trait_NauseaInducing_ShortName": {
+  "src": "526664ec12",
+  "ja": "気色悪い"
+ },
+ "Traits/Trait_NauseaInducing_ShortName_F": {
+  "src": "526664ec12",
+  "ja": "気色悪い"
+ },
+ "Traits/Trait_NauseaInducing_ShortName_M": {
+  "src": "526664ec12",
+  "ja": "気色悪い"
+ },
+ "Traits/Trait_Nausea_Description": {
+  "src": "5378645fe0",
+  "ja": "嘔吐を引き起こす"
+ },
+ "Traits/Trait_Nausea_Description_F": {
+  "src": "5378645fe0",
+  "ja": "嘔吐を引き起こす"
+ },
+ "Traits/Trait_Nausea_Description_M": {
+  "src": "5378645fe0",
+  "ja": "嘔吐を引き起こす"
+ },
+ "Traits/Trait_Nausea_ShortName": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "Traits/Trait_Nausea_ShortName_F": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "Traits/Trait_Nausea_ShortName_M": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "Traits/Trait_PayHigh_Description": {
+  "src": "b0010ebab5",
+  "ja": "もっとお金が欲しい"
+ },
+ "Traits/Trait_PayHigh_Description_F": {
+  "src": "b0010ebab5",
+  "ja": "もっとお金が欲しい"
+ },
+ "Traits/Trait_PayHigh_Description_M": {
+  "src": "b0010ebab5",
+  "ja": "もっとお金が欲しい"
+ },
+ "Traits/Trait_PayHigh_Effect_F": {
+  "src": "7201344703",
+  "ja": "高い給料を望みます。"
+ },
+ "Traits/Trait_PayHigh_Effect_M": {
+  "src": "7201344703",
+  "ja": "高い給料を望みます。"
+ },
+ "Traits/Trait_PayHigh_ShortName": {
+  "src": "920c5f62b3",
+  "ja": "割高"
+ },
+ "Traits/Trait_PayHigh_ShortName_F": {
+  "src": "920c5f62b3",
+  "ja": "割高"
+ },
+ "Traits/Trait_PayHigh_ShortName_M": {
+  "src": "920c5f62b3",
+  "ja": "割高"
+ },
+ "Traits/Trait_PayLow_Description": {
+  "src": "4b49b9a491",
+  "ja": "はした金でも働く"
+ },
+ "Traits/Trait_PayLow_Description_F": {
+  "src": "4b49b9a491",
+  "ja": "はした金でも働く"
+ },
+ "Traits/Trait_PayLow_Description_M": {
+  "src": "4b49b9a491",
+  "ja": "はした金でも働く"
+ },
+ "Traits/Trait_PayLow_Effect_F": {
+  "src": "fef717e49b",
+  "ja": "給料の希望額が低めです。"
+ },
+ "Traits/Trait_PayLow_Effect_M": {
+  "src": "fef717e49b",
+  "ja": "給料の希望額が低めです。"
+ },
+ "Traits/Trait_PayLow_ShortName": {
+  "src": "9e15f82bd0",
+  "ja": "格安"
+ },
+ "Traits/Trait_PayLow_ShortName_F": {
+  "src": "9e15f82bd0",
+  "ja": "格安"
+ },
+ "Traits/Trait_PayLow_ShortName_M": {
+  "src": "9e15f82bd0",
+  "ja": "格安"
+ },
+ "Traits/Trait_Romantic_Description": {
+  "src": "4478d5cd0c",
+  "ja": "人生をラブコメだと思っている"
+ },
+ "Traits/Trait_Romantic_Description_F": {
+  "src": "4478d5cd0c",
+  "ja": "人生をラブコメだと思っている"
+ },
+ "Traits/Trait_Romantic_Description_M": {
+  "src": "4478d5cd0c",
+  "ja": "人生をラブコメだと思っている"
+ },
+ "Traits/Trait_Romantic_Effect_F": {
+  "src": "c2f1a9ed6d",
+  "ja": "恋に落ちては冷めてを、いつも繰り返しています。"
+ },
+ "Traits/Trait_Romantic_Effect_M": {
+  "src": "c2f1a9ed6d",
+  "ja": "恋に落ちては冷めてを、いつも繰り返しています。"
+ },
+ "Traits/Trait_Romantic_ShortName": {
+  "src": "6584107d00",
+  "ja": "ロマンチスト"
+ },
+ "Traits/Trait_Romantic_ShortName_F": {
+  "src": "6584107d00",
+  "ja": "ロマンチスト"
+ },
+ "Traits/Trait_Romantic_ShortName_M": {
+  "src": "6584107d00",
+  "ja": "ロマンチスト"
+ },
+ "Traits/Trait_Scary_Description": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_Scary_Description_F": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_Scary_Description_M": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_Scary_Effect_F": {
+  "src": "fda688c3d7",
+  "ja": "人を怖がらせます。わざとではない…と思います。"
+ },
+ "Traits/Trait_Scary_Effect_M": {
+  "src": "fda688c3d7",
+  "ja": "人を怖がらせます。わざとではない…と思います。"
+ },
+ "Traits/Trait_Scary_ShortName": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_Scary_ShortName_F": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_Scary_ShortName_M": {
+  "src": "66b0074082",
+  "ja": "コワモテ"
+ },
+ "Traits/Trait_ShortTemper_Description": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_ShortTemper_Description_F": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_ShortTemper_Description_M": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_ShortTemper_Effect_F": {
+  "src": "b5e9d8f082",
+  "ja": "機嫌が悪いと意地悪になります。"
+ },
+ "Traits/Trait_ShortTemper_Effect_M": {
+  "src": "b5e9d8f082",
+  "ja": "機嫌が悪いと意地悪になります。"
+ },
+ "Traits/Trait_ShortTemper_ShortName": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_ShortTemper_ShortName_F": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_ShortTemper_ShortName_M": {
+  "src": "9b8df53e0f",
+  "ja": "短気"
+ },
+ "Traits/Trait_Teach_Fast_Description": {
+  "src": "b2baa0944f",
+  "ja": "天性の教え上手"
+ },
+ "Traits/Trait_Teach_Fast_Description_F": {
+  "src": "b2baa0944f",
+  "ja": "天性の教え上手"
+ },
+ "Traits/Trait_Teach_Fast_Description_M": {
+  "src": "b2baa0944f",
+  "ja": "天性の教え上手"
+ },
+ "Traits/Trait_Teach_Fast_Effect_F": {
+  "src": "6d1b581ed7",
+  "ja": "どんなカリキュラムもあっという間に教え終えます。"
+ },
+ "Traits/Trait_Teach_Fast_Effect_M": {
+  "src": "6d1b581ed7",
+  "ja": "どんなカリキュラムもあっという間に教え終えます。"
+ },
+ "Traits/Trait_Teach_Fast_ShortName": {
+  "src": "8ab7bbdf01",
+  "ja": "教え上手"
+ },
+ "Traits/Trait_Teach_Fast_ShortName_F": {
+  "src": "8ab7bbdf01",
+  "ja": "教え上手"
+ },
+ "Traits/Trait_Teach_Fast_ShortName_M": {
+  "src": "8ab7bbdf01",
+  "ja": "教え上手"
+ },
+ "Traits/Trait_Thief_Description": {
+  "src": "efc2c1e5ed",
+  "ja": "手癖が悪い"
+ },
+ "Traits/Trait_Thief_Description_F": {
+  "src": "efc2c1e5ed",
+  "ja": "手癖が悪い"
+ },
+ "Traits/Trait_Thief_Description_M": {
+  "src": "efc2c1e5ed",
+  "ja": "手癖が悪い"
+ },
+ "Traits/Trait_Thief_Effect_F": {
+  "src": "faccd31640",
+  "ja": "手が空くと物を盗みます。"
+ },
+ "Traits/Trait_Thief_Effect_M": {
+  "src": "faccd31640",
+  "ja": "手が空くと物を盗みます。"
+ },
+ "Traits/Trait_Thief_ShortName": {
+  "src": "608f488597",
+  "ja": "泥棒"
+ },
+ "Traits/Trait_Thief_ShortName_F": {
+  "src": "608f488597",
+  "ja": "泥棒"
+ },
+ "Traits/Trait_Thief_ShortName_M": {
+  "src": "608f488597",
+  "ja": "泥棒"
+ },
+ "Traits/Trait_Tidy_Description": {
+  "src": "612ddfb08c",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tidy_Description_F": {
+  "src": "612ddfb08c",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tidy_Description_M": {
+  "src": "612ddfb08c",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tidy_Effect_F": {
+  "src": "97bbe803bc",
+  "ja": "整理整頓を欠かしません。"
+ },
+ "Traits/Trait_Tidy_Effect_M": {
+  "src": "97bbe803bc",
+  "ja": "整理整頓を欠かしません。"
+ },
+ "Traits/Trait_Tidy_ShortName": {
+  "src": "8a9f89f8ac",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tidy_ShortName_F": {
+  "src": "8a9f89f8ac",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tidy_ShortName_M": {
+  "src": "8a9f89f8ac",
+  "ja": "きれい好き"
+ },
+ "Traits/Trait_Tireless_Description": {
+  "src": "a06cfc3322",
+  "ja": "体力自慢"
+ },
+ "Traits/Trait_Tireless_Description_F": {
+  "src": "a06cfc3322",
+  "ja": "体力自慢"
+ },
+ "Traits/Trait_Tireless_Description_M": {
+  "src": "a06cfc3322",
+  "ja": "体力自慢"
+ },
+ "Traits/Trait_Tireless_Effect_F": {
+  "src": "bfee78e24d",
+  "ja": "休憩なしで、人より長く働けます。"
+ },
+ "Traits/Trait_Tireless_Effect_M": {
+  "src": "bfee78e24d",
+  "ja": "休憩なしで、人より長く働けます。"
+ },
+ "Traits/Trait_Tireless_ShortName": {
+  "src": "24b5bf8436",
+  "ja": "疲れ知らず"
+ },
+ "Traits/Trait_Tireless_ShortName_F": {
+  "src": "24b5bf8436",
+  "ja": "疲れ知らず"
+ },
+ "Traits/Trait_Tireless_ShortName_M": {
+  "src": "24b5bf8436",
+  "ja": "疲れ知らず"
+ },
+ "Traits/Trait_ToiletRage_Description": {
+  "src": "ea9733c943",
+  "ja": "トイレを我慢するとキレる"
+ },
+ "Traits/Trait_ToiletRage_Description_F": {
+  "src": "ea9733c943",
+  "ja": "トイレを我慢するとキレる"
+ },
+ "Traits/Trait_ToiletRage_Description_M": {
+  "src": "ea9733c943",
+  "ja": "トイレを我慢するとキレる"
+ },
+ "Traits/Trait_ToiletRage_Effect_F": {
+  "src": "2187dc48e8",
+  "ja": "トイレに行きたくなると怒りだします。"
+ },
+ "Traits/Trait_ToiletRage_Effect_M": {
+  "src": "2187dc48e8",
+  "ja": "トイレに行きたくなると怒りだします。"
+ },
+ "Traits/Trait_ToiletRage_ShortName": {
+  "src": "bc952e5e97",
+  "ja": "トイレでキレる"
+ },
+ "Traits/Trait_ToiletRage_ShortName_F": {
+  "src": "bc952e5e97",
+  "ja": "トイレでキレる"
+ },
+ "Traits/Trait_ToiletRage_ShortName_M": {
+  "src": "bc952e5e97",
+  "ja": "トイレでキレる"
+ },
+ "Traits/Trait_Unhygienic_Description": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unhygienic_Description_F": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unhygienic_Description_M": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unhygienic_Effect_F": {
+  "src": "2629c9aa59",
+  "ja": "手を洗いません。"
+ },
+ "Traits/Trait_Unhygienic_Effect_M": {
+  "src": "2629c9aa59",
+  "ja": "手を洗いません。"
+ },
+ "Traits/Trait_Unhygienic_ShortName": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unhygienic_ShortName_F": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unhygienic_ShortName_M": {
+  "src": "d9e4a6237f",
+  "ja": "不衛生"
+ },
+ "Traits/Trait_Unmotivated_Description": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Unmotivated_Description_F": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Unmotivated_Description_M": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Unmotivated_Effect_F": {
+  "src": "e4b1f0a72c",
+  "ja": "通常よりゆっくり歩きます。"
+ },
+ "Traits/Trait_Unmotivated_Effect_M": {
+  "src": "e4b1f0a72c",
+  "ja": "通常よりゆっくり歩きます。"
+ },
+ "Traits/Trait_Unmotivated_ShortName": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Unmotivated_ShortName_F": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Unmotivated_ShortName_M": {
+  "src": "ccf2dd6fa6",
+  "ja": "やる気なし"
+ },
+ "Traits/Trait_Vandal_Description": {
+  "src": "2aa3a2a715",
+  "ja": "物を壊すのが好き"
+ },
+ "Traits/Trait_Vandal_Description_F": {
+  "src": "2aa3a2a715",
+  "ja": "物を壊すのが好き"
+ },
+ "Traits/Trait_Vandal_Description_M": {
+  "src": "2aa3a2a715",
+  "ja": "物を壊すのが好き"
+ },
+ "Traits/Trait_Vandal_Effect_F": {
+  "src": "e095f786d6",
+  "ja": "手が空くと物を壊します。"
+ },
+ "Traits/Trait_Vandal_Effect_M": {
+  "src": "e095f786d6",
+  "ja": "手が空くと物を壊します。"
+ },
+ "Traits/Trait_Vandal_ShortName": {
+  "src": "4a72c5ae3d",
+  "ja": "破壊魔"
+ },
+ "Traits/Trait_Vandal_ShortName_F": {
+  "src": "4a72c5ae3d",
+  "ja": "破壊魔"
+ },
+ "Traits/Trait_Vandal_ShortName_M": {
+  "src": "4a72c5ae3d",
+  "ja": "破壊魔"
+ },
+ "Traits/Trait_Vomit_Description": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_Vomit_Description_F": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_Vomit_Description_M": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_Vomit_Effect_F": {
+  "src": "ba608d1421",
+  "ja": "しょっちゅう吐きます。"
+ },
+ "Traits/Trait_Vomit_Effect_M": {
+  "src": "ba608d1421",
+  "ja": "しょっちゅう吐きます。"
+ },
+ "Traits/Trait_Vomit_ShortName": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_Vomit_ShortName_F": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_Vomit_ShortName_M": {
+  "src": "e6ac5a4f02",
+  "ja": "病弱"
+ },
+ "Traits/Trait_WeakBladder_Description": {
+  "src": "a38cb8c566",
+  "ja": "トイレが近い"
+ },
+ "Traits/Trait_WeakBladder_Description_F": {
+  "src": "a38cb8c566",
+  "ja": "トイレが近い"
+ },
+ "Traits/Trait_WeakBladder_Description_M": {
+  "src": "a38cb8c566",
+  "ja": "トイレが近い"
+ },
+ "Traits/Trait_WeakBladder_Effect_F": {
+  "src": "357450935a",
+  "ja": "人よりトイレに行く回数が多いです。"
+ },
+ "Traits/Trait_WeakBladder_Effect_M": {
+  "src": "357450935a",
+  "ja": "人よりトイレに行く回数が多いです。"
+ },
+ "Traits/Trait_WeakBladder_ShortName": {
+  "src": "53de4d0c9e",
+  "ja": "ゆるゆる膀胱"
+ },
+ "Traits/Trait_WeakBladder_ShortName_F": {
+  "src": "53de4d0c9e",
+  "ja": "ゆるゆる膀胱"
+ },
+ "Traits/Trait_WeakBladder_ShortName_M": {
+  "src": "53de4d0c9e",
+  "ja": "ゆるゆる膀胱"
+ }
+}

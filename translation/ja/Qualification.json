@@ -1,0 +1,866 @@
+{
+ "Qualification/Assistant_Admin_1_Description": {
+  "src": "3164d2ea50",
+  "ja": "受付業務のスキルが向上"
+ },
+ "Qualification/Assistant_Admin_1_Name": {
+  "src": "4611dbcc37",
+  "ja": "事務入門"
+ },
+ "Qualification/Assistant_Catering_1_Description": {
+  "src": "6a9386d4a3",
+  "ja": "カフェ・レストラン業務のスキルが向上"
+ },
+ "Qualification/Assistant_Catering_1_Name": {
+  "src": "ddf7da1d1a",
+  "ja": "飲食業入門"
+ },
+ "Qualification/Assistant_Marketing_1_Description": {
+  "src": "6f99e40557",
+  "ja": "アシスタントがマーケティング部門で働けるようになる"
+ },
+ "Qualification/Assistant_Marketing_1_Name": {
+  "src": "7cb15e416d",
+  "ja": "マーケティング"
+ },
+ "Qualification/Assistant_Marketing_2_Description": {
+  "src": "70f6feff48",
+  "ja": "磨きのかかったマーケティングスキル"
+ },
+ "Qualification/Assistant_Marketing_2_Name": {
+  "src": "82d1ca0f4a",
+  "ja": "マーケティング II"
+ },
+ "Qualification/Assistant_Marketing_3_Description": {
+  "src": "6ae43e5828",
+  "ja": "高度なマーケティングスキル"
+ },
+ "Qualification/Assistant_Marketing_3_Name": {
+  "src": "8adf28888f",
+  "ja": "マーケティング III"
+ },
+ "Qualification/Assistant_Marketing_4_Description": {
+  "src": "56e56b80b5",
+  "ja": "一流のマーケティングスキル"
+ },
+ "Qualification/Assistant_Marketing_4_Name": {
+  "src": "003734693e",
+  "ja": "マーケティング IV"
+ },
+ "Qualification/Assistant_Marketing_5 Description": {
+  "src": "08ad6dbb21",
+  "ja": "世界屈指のマーケティングスキル"
+ },
+ "Qualification/Assistant_Marketing_5_Name": {
+  "src": "d59debb0e4",
+  "ja": "マーケティング V"
+ },
+ "Qualification/Assistant_Retail_1_Description": {
+  "src": "584d5b5456",
+  "ja": "売店業務のスキルが向上"
+ },
+ "Qualification/Assistant_Retail_1_Name": {
+  "src": "bbf72906f9",
+  "ja": "販売入門"
+ },
+ "Qualification/Assistant_Service_1_Description": {
+  "src": "d679a1085d",
+  "ja": "受付・販売スキルが向上"
+ },
+ "Qualification/Assistant_Service_1_Name": {
+  "src": "d5552e0564",
+  "ja": "接客"
+ },
+ "Qualification/Assistant_Service_2_Description": {
+  "src": "4385b73f49",
+  "ja": "磨きのかかった受付・販売スキル"
+ },
+ "Qualification/Assistant_Service_2_Name": {
+  "src": "0802c13bfe",
+  "ja": "接客 II"
+ },
+ "Qualification/Assistant_Service_3_Description": {
+  "src": "ec0d660a17",
+  "ja": "高度な受付・販売スキル"
+ },
+ "Qualification/Assistant_Service_3_Name": {
+  "src": "c9adb808e0",
+  "ja": "接客 III"
+ },
+ "Qualification/Assistant_Service_4_Description": {
+  "src": "e8043802ed",
+  "ja": "一流の受付・販売スキル"
+ },
+ "Qualification/Assistant_Service_4_Name": {
+  "src": "b27f3d2f86",
+  "ja": "接客 IV"
+ },
+ "Qualification/Assistant_Service_5_Description": {
+  "src": "ef4ea736a3",
+  "ja": "世界屈指の受付・販売スキル"
+ },
+ "Qualification/Assistant_Service_5_Name": {
+  "src": "346a79604c",
+  "ja": "接客 V"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_1_Description": {
+  "src": "a559705343",
+  "ja": "アシスタントが時めきルームで働けるようになる"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_1_Name": {
+  "src": "e8b375959b",
+  "ja": "昨日化"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_2_Description": {
+  "src": "172dece468",
+  "ja": "磨きのかかった昨日化スキル"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_2_Name": {
+  "src": "c08f9c0354",
+  "ja": "昨日化 II"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_3_Description": {
+  "src": "c1596eb670",
+  "ja": "高度な昨日化スキル"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_3_Name": {
+  "src": "960d5d1921",
+  "ja": "昨日化 III"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_4_Description": {
+  "src": "897f4dd89e",
+  "ja": "一流の昨日化スキル"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_4_Name": {
+  "src": "a49c7f69ec",
+  "ja": "昨日化 IV"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_5_Description": {
+  "src": "cba3ab2223",
+  "ja": "世界屈指の昨日化スキル"
+ },
+ "Qualification/DLC_6/Assistant_TimeTunnel_5_Name": {
+  "src": "d736cca4cc",
+  "ja": "昨日化 V"
+ },
+ "Qualification/DLC_7/Doctor_Driving_1_Description": {
+  "src": "915c2c6f61",
+  "ja": "医師や看護師が救急車を運転できるようになる"
+ },
+ "Qualification/DLC_7/Doctor_Driving_1_Name": {
+  "src": "8060dc318b",
+  "ja": "運転"
+ },
+ "Qualification/DLC_7/Doctor_Driving_2_Description": {
+  "src": "537365d152",
+  "ja": "磨きのかかった運転スキル"
+ },
+ "Qualification/DLC_7/Doctor_Driving_2_Name": {
+  "src": "547eae7fb6",
+  "ja": "運転 II"
+ },
+ "Qualification/DLC_7/Doctor_Driving_3_Description": {
+  "src": "2b620a18d7",
+  "ja": "高度な運転スキル"
+ },
+ "Qualification/DLC_7/Doctor_Driving_3_Name": {
+  "src": "417357bb3f",
+  "ja": "運転 III"
+ },
+ "Qualification/DLC_7/Doctor_Driving_4_Description": {
+  "src": "779cdc9374",
+  "ja": "一流の運転スキル"
+ },
+ "Qualification/DLC_7/Doctor_Driving_4_Name": {
+  "src": "ded347e5f5",
+  "ja": "運転 IV"
+ },
+ "Qualification/DLC_7/Doctor_Driving_5_Description": {
+  "src": "37c30b9655",
+  "ja": "世界屈指の運転スキル"
+ },
+ "Qualification/DLC_7/Doctor_Driving_5_Name": {
+  "src": "72679a7b9f",
+  "ja": "運転 V"
+ },
+ "Qualification/DLC_7/Doctor_Flying_1_Description": {
+  "src": "5308140f47",
+  "ja": "医師や看護師が救急機を操縦できるようになる"
+ },
+ "Qualification/DLC_7/Doctor_Flying_1_Name": {
+  "src": "444733081a",
+  "ja": "飛行"
+ },
+ "Qualification/DLC_7/Doctor_Flying_2_Description": {
+  "src": "d895f21f95",
+  "ja": "磨きのかかった操縦スキル"
+ },
+ "Qualification/DLC_7/Doctor_Flying_2_Name": {
+  "src": "29fddda944",
+  "ja": "飛行 II"
+ },
+ "Qualification/DLC_7/Doctor_Flying_3_Description": {
+  "src": "8cf102742b",
+  "ja": "高度な操縦スキル"
+ },
+ "Qualification/DLC_7/Doctor_Flying_3_Name": {
+  "src": "a5d86572fd",
+  "ja": "飛行 III"
+ },
+ "Qualification/DLC_7/Doctor_Flying_4_Description": {
+  "src": "d2f6c9768a",
+  "ja": "一流の操縦スキル"
+ },
+ "Qualification/DLC_7/Doctor_Flying_4_Name": {
+  "src": "c46cbdec7b",
+  "ja": "飛行 IV"
+ },
+ "Qualification/DLC_7/Doctor_Flying_5_Description": {
+  "src": "7cebc9c7aa",
+  "ja": "世界屈指の操縦スキル"
+ },
+ "Qualification/DLC_7/Doctor_Flying_5_Name": {
+  "src": "2aa1f8e245",
+  "ja": "飛行 V"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_1_Description": {
+  "src": "a08c66cbc3",
+  "ja": "用務員が救急車を整備できるようになる"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_1_Name": {
+  "src": "dbc9380072",
+  "ja": "車両工学"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_2_Description": {
+  "src": "1e6be8adeb",
+  "ja": "磨きのかかった車両工学スキル"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_2_Name": {
+  "src": "e9287cfedb",
+  "ja": "車両工学 II"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_3_Description": {
+  "src": "0bbc365487",
+  "ja": "高度な車両工学スキル"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_3_Name": {
+  "src": "9686916947",
+  "ja": "車両工学 III"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_4_Description": {
+  "src": "3fb89ee6f4",
+  "ja": "一流の車両工学スキル"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_4_Name": {
+  "src": "af5d3ea1cc",
+  "ja": "車両工学 IV"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_5_Description": {
+  "src": "1699f791ac",
+  "ja": "世界屈指の車両工学スキル"
+ },
+ "Qualification/DLC_7/Janitor_VehicleMechanics_5_Name": {
+  "src": "cd966d5ced",
+  "ja": "車両工学 V"
+ },
+ "Qualification/Doctor_Diagnosis_1_Description": {
+  "src": "592230d9d4",
+  "ja": "診断スキルが向上"
+ },
+ "Qualification/Doctor_Diagnosis_1_Name": {
+  "src": "36b64aad8a",
+  "ja": "診断"
+ },
+ "Qualification/Doctor_Diagnosis_2_Description": {
+  "src": "df27addf0b",
+  "ja": "磨きのかかった診断スキル"
+ },
+ "Qualification/Doctor_Diagnosis_2_Name": {
+  "src": "2afbf0e8b9",
+  "ja": "診断 II"
+ },
+ "Qualification/Doctor_Diagnosis_3_Description": {
+  "src": "38096e77d5",
+  "ja": "高度な診断スキル"
+ },
+ "Qualification/Doctor_Diagnosis_3_Name": {
+  "src": "dff699bebb",
+  "ja": "診断 III"
+ },
+ "Qualification/Doctor_Diagnosis_4_Description": {
+  "src": "260519fcd1",
+  "ja": "一流の診断スキル"
+ },
+ "Qualification/Doctor_Diagnosis_4_Name": {
+  "src": "e5a5972de0",
+  "ja": "診断 IV"
+ },
+ "Qualification/Doctor_Diagnosis_5_Description": {
+  "src": "ce69b804db",
+  "ja": "世界屈指の診断スキル"
+ },
+ "Qualification/Doctor_Diagnosis_5_Name": {
+  "src": "784eb9e795",
+  "ja": "診断 V"
+ },
+ "Qualification/Doctor_GeneralPractice_1_Description": {
+  "src": "33d9efe344",
+  "ja": "一般診療での診断スキルが向上"
+ },
+ "Qualification/Doctor_GeneralPractice_1_Name": {
+  "src": "838b83aeb4",
+  "ja": "一般診療"
+ },
+ "Qualification/Doctor_GeneralPractice_2_Description": {
+  "src": "cfbd305b9e",
+  "ja": "一般診療での磨きのかかった診断スキル"
+ },
+ "Qualification/Doctor_GeneralPractice_2_Name": {
+  "src": "772802d1ef",
+  "ja": "一般診療 II"
+ },
+ "Qualification/Doctor_GeneralPractice_3_Description": {
+  "src": "429259b87c",
+  "ja": "一般診療での高度な診断スキル"
+ },
+ "Qualification/Doctor_GeneralPractice_3_Name": {
+  "src": "fe9faed68c",
+  "ja": "一般診療 III"
+ },
+ "Qualification/Doctor_GeneralPractice_4_Description": {
+  "src": "2e88e8f2c5",
+  "ja": "一般診療での一流の診断スキル"
+ },
+ "Qualification/Doctor_GeneralPractice_4_Name": {
+  "src": "e3534bfc7e",
+  "ja": "一般診療 IV"
+ },
+ "Qualification/Doctor_GeneralPractice_5_Description": {
+  "src": "a7679e9259",
+  "ja": "一般診療での世界屈指の診断スキル"
+ },
+ "Qualification/Doctor_GeneralPractice_5_Name": {
+  "src": "a3b5416e7f",
+  "ja": "一般診療 V"
+ },
+ "Qualification/Doctor_Genetics_1_Description": {
+  "src": "f247f2e4d6",
+  "ja": "医師がDNAラボで働けるようになる"
+ },
+ "Qualification/Doctor_Genetics_1_Name": {
+  "src": "dec501b585",
+  "ja": "遺伝学"
+ },
+ "Qualification/Doctor_Psychiatry_1_Description": {
+  "src": "1be14136aa",
+  "ja": "医師が精神科で働けるようになる"
+ },
+ "Qualification/Doctor_Psychiatry_1_Name": {
+  "src": "840ee5a470",
+  "ja": "精神科"
+ },
+ "Qualification/Doctor_Psychiatry_2_Description": {
+  "src": "2e114b895d",
+  "ja": "磨きのかかった精神科診療スキル"
+ },
+ "Qualification/Doctor_Psychiatry_2_Name": {
+  "src": "33eebb6b0f",
+  "ja": "精神科 II"
+ },
+ "Qualification/Doctor_Psychiatry_3_Description": {
+  "src": "fd50e4cb58",
+  "ja": "高度な精神科診療スキル"
+ },
+ "Qualification/Doctor_Psychiatry_3_Name": {
+  "src": "abd0f31d37",
+  "ja": "精神科 III"
+ },
+ "Qualification/Doctor_Psychiatry_4_Description": {
+  "src": "9b1b2e9df7",
+  "ja": "一流の精神科診療スキル"
+ },
+ "Qualification/Doctor_Psychiatry_4_Name": {
+  "src": "34444eb817",
+  "ja": "精神科 IV"
+ },
+ "Qualification/Doctor_Psychiatry_5_Description": {
+  "src": "713bb25ec1",
+  "ja": "世界屈指の精神科診療スキル"
+ },
+ "Qualification/Doctor_Psychiatry_5_Name": {
+  "src": "770eadc09f",
+  "ja": "精神科 V"
+ },
+ "Qualification/Doctor_Radiology_1_Description": {
+  "src": "8ac5e15755",
+  "ja": "医師がM.E.G.A.スキャナーを使えるようになる"
+ },
+ "Qualification/Doctor_Radiology_1_Name": {
+  "src": "e4fb50dd0d",
+  "ja": "放射線科"
+ },
+ "Qualification/Doctor_Research_1_Description": {
+  "src": "3e60abc2e5",
+  "ja": "医師が研究部門で働けるようになる"
+ },
+ "Qualification/Doctor_Research_1_Name": {
+  "src": "f027f27d0d",
+  "ja": "研究"
+ },
+ "Qualification/Doctor_Research_2_Description": {
+  "src": "d79d642495",
+  "ja": "磨きのかかった研究スキル"
+ },
+ "Qualification/Doctor_Research_2_Name": {
+  "src": "1bbf10e116",
+  "ja": "研究 II"
+ },
+ "Qualification/Doctor_Research_3_Description": {
+  "src": "b7ef40b877",
+  "ja": "高度な研究スキル"
+ },
+ "Qualification/Doctor_Research_3_Name": {
+  "src": "1d24805301",
+  "ja": "研究 III"
+ },
+ "Qualification/Doctor_Research_4_Description": {
+  "src": "f45bf89a64",
+  "ja": "一流の研究スキル"
+ },
+ "Qualification/Doctor_Research_4_Name": {
+  "src": "37dfed7e19",
+  "ja": "研究 IV"
+ },
+ "Qualification/Doctor_Research_5_Description": {
+  "src": "9a585b7dee",
+  "ja": "世界屈指の研究スキル"
+ },
+ "Qualification/Doctor_Research_5_Name": {
+  "src": "d5acc26118",
+  "ja": "研究 V"
+ },
+ "Qualification/Doctor_Surgery_1_Description": {
+  "src": "537a3160fd",
+  "ja": "医師が外科で働けるようになる"
+ },
+ "Qualification/Doctor_Surgery_1_Name": {
+  "src": "4cc2ab05bc",
+  "ja": "外科"
+ },
+ "Qualification/Doctor_Surgery_2_Description": {
+  "src": "3256b1ff8f",
+  "ja": "磨きのかかった外科手術スキル"
+ },
+ "Qualification/Doctor_Surgery_2_Name": {
+  "src": "2be7866a5e",
+  "ja": "外科 II"
+ },
+ "Qualification/Doctor_Surgery_3_Description": {
+  "src": "9584103741",
+  "ja": "高度な外科手術スキル"
+ },
+ "Qualification/Doctor_Surgery_3_Name": {
+  "src": "89f3d237a3",
+  "ja": "外科 III"
+ },
+ "Qualification/Doctor_Surgery_4_Description": {
+  "src": "68b853f181",
+  "ja": "一流の外科手術スキル"
+ },
+ "Qualification/Doctor_Surgery_4_Name": {
+  "src": "8feb4d092a",
+  "ja": "外科 IV"
+ },
+ "Qualification/Doctor_Surgery_5_Description": {
+  "src": "bc6e4ba049",
+  "ja": "世界屈指の外科手術スキル"
+ },
+ "Qualification/Doctor_Surgery_5_Name": {
+  "src": "8d988f611b",
+  "ja": "外科 V"
+ },
+ "Qualification/Doctor_Treatment_1_Description": {
+  "src": "a5d96b00c8",
+  "ja": "治療スキルが向上"
+ },
+ "Qualification/Doctor_Treatment_1_Name": {
+  "src": "4c4ac06fd2",
+  "ja": "治療"
+ },
+ "Qualification/Doctor_Treatment_2_Description": {
+  "src": "1a85871a84",
+  "ja": "磨きのかかった治療スキル"
+ },
+ "Qualification/Doctor_Treatment_2_Name": {
+  "src": "de70f95cf7",
+  "ja": "治療 II"
+ },
+ "Qualification/Doctor_Treatment_3_Description": {
+  "src": "4ad64282e4",
+  "ja": "高度な治療スキル"
+ },
+ "Qualification/Doctor_Treatment_3_Name": {
+  "src": "95c42e6820",
+  "ja": "治療 III"
+ },
+ "Qualification/Doctor_Treatment_4_Description": {
+  "src": "a63f9f4df8",
+  "ja": "一流の治療スキル"
+ },
+ "Qualification/Doctor_Treatment_4_Name": {
+  "src": "ae22e6c870",
+  "ja": "治療 IV"
+ },
+ "Qualification/Doctor_Treatment_5_Description": {
+  "src": "59671df241",
+  "ja": "世界屈指の治療スキル"
+ },
+ "Qualification/Doctor_Treatment_5_Name": {
+  "src": "566a77d1d5",
+  "ja": "治療 V"
+ },
+ "Qualification/General_Energy_1_Description": {
+  "src": "da7ae0f412",
+  "ja": "体力の消耗が緩やかになり、休憩までより長く働ける"
+ },
+ "Qualification/General_Energy_1_Name": {
+  "src": "f88583e33a",
+  "ja": "スタミナ強化"
+ },
+ "Qualification/General_Happiness_1_Description": {
+  "src": "e924e044e1",
+  "ja": "幸福度が上昇"
+ },
+ "Qualification/General_Happiness_1_Name": {
+  "src": "ae0bc5d28c",
+  "ja": "心の知性"
+ },
+ "Qualification/General_HygieneMasterclass_1_Description": {
+  "src": "80dc6dd171",
+  "ja": "より除菌の行き届いた生活を送る"
+ },
+ "Qualification/General_HygieneMasterclass_1_Name": {
+  "src": "2d71c13eeb",
+  "ja": "衛生の極意"
+ },
+ "Qualification/General_Leadership_1_Description": {
+  "src": "d7ef292bdf",
+  "ja": "同僚のスタッフを鼓舞し、やる気を引き出す"
+ },
+ "Qualification/General_Leadership_1_Name": {
+  "src": "1f0aef4f27",
+  "ja": "リーダーシップ"
+ },
+ "Qualification/General_PatientHappiness_1_Description": {
+  "src": "6d95064679",
+  "ja": "応対した患者の幸福度が上昇"
+ },
+ "Qualification/General_PatientHappiness_1_Name": {
+  "src": "3deb7cc401",
+  "ja": "患者対応"
+ },
+ "Qualification/General_Speed_1_Description": {
+  "src": "2d13f7989c",
+  "ja": "スピードと効率が向上"
+ },
+ "Qualification/General_Speed_1_Name": {
+  "src": "c076e4fd15",
+  "ja": "やる気"
+ },
+ "Qualification/General_Training_1_Description": {
+  "src": "6c25f828d1",
+  "ja": "研修室での指導・学習スピードが向上"
+ },
+ "Qualification/General_Training_1_Name": {
+  "src": "9b9aeb20ef",
+  "ja": "研修の極意"
+ },
+ "Qualification/Janitor_Cleaning_1_Description": {
+  "src": "6f69a1a8af",
+  "ja": "掃除と汚物処理のスキルが向上"
+ },
+ "Qualification/Janitor_Cleaning_1_Name": {
+  "src": "23563f25a4",
+  "ja": "清掃入門"
+ },
+ "Qualification/Janitor_FireSafety_1_Description": {
+  "src": "6807f66421",
+  "ja": "どこへ行くにも消火器を持ち歩こうとする"
+ },
+ "Qualification/Janitor_FireSafety_1_Name": {
+  "src": "0008c4f33e",
+  "ja": "防火管理"
+ },
+ "Qualification/Janitor_Gardening_1_Description": {
+  "src": "934fe250ce",
+  "ja": "植物のメンテナンススキルが向上"
+ },
+ "Qualification/Janitor_Gardening_1_Name": {
+  "src": "8274522958",
+  "ja": "園芸入門"
+ },
+ "Qualification/Janitor_GhostCapture_1_Description": {
+  "src": "e45b5df49c",
+  "ja": "用務員が幽霊を探知し、捕獲できるようになる。研究の役に立つうえ、患者を愛する人と再会させてやることもできる。小さな瓶の中で、だが。"
+ },
+ "Qualification/Janitor_GhostCapture_1_Name": {
+  "src": "fb025efd4a",
+  "ja": "幽霊捕獲"
+ },
+ "Qualification/Janitor_Maintenance_1_Description": {
+  "src": "917e6a55d0",
+  "ja": "修理・メンテナンススキルが向上"
+ },
+ "Qualification/Janitor_Maintenance_1_Name": {
+  "src": "10d0de2891",
+  "ja": "メンテナンス"
+ },
+ "Qualification/Janitor_Maintenance_2_Description": {
+  "src": "726b9c1740",
+  "ja": "磨きのかかった修理・メンテナンススキル"
+ },
+ "Qualification/Janitor_Maintenance_2_Name": {
+  "src": "52f8293848",
+  "ja": "メンテナンス II"
+ },
+ "Qualification/Janitor_Maintenance_3_Description": {
+  "src": "fe68ab4f71",
+  "ja": "高度な修理・メンテナンススキル"
+ },
+ "Qualification/Janitor_Maintenance_3_Name": {
+  "src": "07485cd534",
+  "ja": "メンテナンス III"
+ },
+ "Qualification/Janitor_Maintenance_4_Description": {
+  "src": "c90e3fd9f9",
+  "ja": "一流の修理・メンテナンススキル"
+ },
+ "Qualification/Janitor_Maintenance_4_Name": {
+  "src": "6132ef9c0f",
+  "ja": "メンテナンス IV"
+ },
+ "Qualification/Janitor_Maintenance_5_Description": {
+  "src": "5e96b43312",
+  "ja": "世界屈指の修理・メンテナンススキル"
+ },
+ "Qualification/Janitor_Maintenance_5_Name": {
+  "src": "78cca439d5",
+  "ja": "メンテナンス V"
+ },
+ "Qualification/Janitor_Mechanics_1_Description": {
+  "src": "5d6c8ec2fc",
+  "ja": "用務員が装置をアップグレードできるようになる"
+ },
+ "Qualification/Janitor_Mechanics_1_Name": {
+  "src": "b79f7473a1",
+  "ja": "機械工学"
+ },
+ "Qualification/Janitor_Mechanics_2_Description": {
+  "src": "195a58461a",
+  "ja": "磨きのかかったアップグレードスキル"
+ },
+ "Qualification/Janitor_Mechanics_2_Name": {
+  "src": "2e4501e059",
+  "ja": "機械工学 II"
+ },
+ "Qualification/Janitor_Mechanics_3_Description": {
+  "src": "87e8de9f35",
+  "ja": "高度なアップグレードスキル"
+ },
+ "Qualification/Janitor_Mechanics_3_Name": {
+  "src": "ad01907d42",
+  "ja": "機械工学 III"
+ },
+ "Qualification/Janitor_Mechanics_4_Description": {
+  "src": "079e972f87",
+  "ja": "一流のアップグレードスキル"
+ },
+ "Qualification/Janitor_Mechanics_4_Name": {
+  "src": "a67bdddf1e",
+  "ja": "機械工学 IV"
+ },
+ "Qualification/Janitor_Mechanics_5_Description": {
+  "src": "c548980af6",
+  "ja": "世界屈指のアップグレードスキル"
+ },
+ "Qualification/Janitor_Mechanics_5_Name": {
+  "src": "05023b5b8f",
+  "ja": "機械工学 V"
+ },
+ "Qualification/Janitor_Refuse_1_Description": {
+  "src": "ce215dd50e",
+  "ja": "ゴミ箱のメンテナンススキルが向上"
+ },
+ "Qualification/Janitor_Refuse_1_Name": {
+  "src": "129d8f8fb6",
+  "ja": "ゴミ回収入門"
+ },
+ "Qualification/Janitor_Toilets_1_Description": {
+  "src": "e0b19a65d5",
+  "ja": "トイレのメンテナンススキルが向上"
+ },
+ "Qualification/Janitor_Toilets_1_Name": {
+  "src": "a3da5e3522",
+  "ja": "配管入門"
+ },
+ "Qualification/Janitor_VendingMachines_1_Description": {
+  "src": "52d2a62370",
+  "ja": "自動販売機のメンテナンススキルが向上"
+ },
+ "Qualification/Janitor_VendingMachines_1_Name": {
+  "src": "a0cd5fee0a",
+  "ja": "自販機管理"
+ },
+ "Qualification/Nurse_Diagnosis_1_Description": {
+  "src": "592230d9d4",
+  "ja": "診断スキルが向上"
+ },
+ "Qualification/Nurse_Diagnosis_1_Name": {
+  "src": "39f31cb2e4",
+  "ja": "診断レベル1"
+ },
+ "Qualification/Nurse_FractureWard_1_Description": {
+  "src": "465b912519",
+  "ja": "骨折病棟での治療スキルが向上"
+ },
+ "Qualification/Nurse_FractureWard_1_Name": {
+  "src": "aa3a14735e",
+  "ja": "骨折治療"
+ },
+ "Qualification/Nurse_FractureWard_2_Description": {
+  "src": "d28ad42b5a",
+  "ja": "骨折病棟での磨きのかかった治療スキル"
+ },
+ "Qualification/Nurse_FractureWard_2_Name": {
+  "src": "3bfd080070",
+  "ja": "骨折治療 II"
+ },
+ "Qualification/Nurse_FractureWard_3_Description": {
+  "src": "9d6ad7eb84",
+  "ja": "骨折病棟での高度な治療スキル"
+ },
+ "Qualification/Nurse_FractureWard_3_Name": {
+  "src": "ec6daae392",
+  "ja": "骨折治療 III"
+ },
+ "Qualification/Nurse_FractureWard_4_Description": {
+  "src": "d655c915f4",
+  "ja": "骨折病棟での一流の治療スキル"
+ },
+ "Qualification/Nurse_FractureWard_4_Name": {
+  "src": "298a9551b0",
+  "ja": "骨折治療 IV"
+ },
+ "Qualification/Nurse_FractureWard_5_Description": {
+  "src": "8f78151a79",
+  "ja": "骨折病棟での世界屈指の治療スキル"
+ },
+ "Qualification/Nurse_FractureWard_5_Name": {
+  "src": "d409eac885",
+  "ja": "骨折治療 V"
+ },
+ "Qualification/Nurse_Injections_1_Description": {
+  "src": "d3328484e6",
+  "ja": "注射スキルが向上"
+ },
+ "Qualification/Nurse_Injections_1_Name": {
+  "src": "0e93f7e7a5",
+  "ja": "注射技術"
+ },
+ "Qualification/Nurse_Pharmacy_1_Description": {
+  "src": "608e987c3c",
+  "ja": "薬局での調剤スキルが向上"
+ },
+ "Qualification/Nurse_Pharmacy_1_Name": {
+  "src": "c43bafc764",
+  "ja": "薬局管理"
+ },
+ "Qualification/Nurse_Treatment_1_Description": {
+  "src": "ffc5043e8f",
+  "ja": "治療スキルが向上"
+ },
+ "Qualification/Nurse_Treatment_1_Name": {
+  "src": "2b97e6aba1",
+  "ja": "治療技術入門"
+ },
+ "Qualification/Nurse_WardManagement_1_Description": {
+  "src": "a205f6a5bc",
+  "ja": "病棟管理スキルが向上"
+ },
+ "Qualification/Nurse_WardManagement_1_Name": {
+  "src": "f9d34d136a",
+  "ja": "病棟管理"
+ },
+ "Qualification/Nurse_WardManagement_2_Description": {
+  "src": "0ca0adeaae",
+  "ja": "磨きのかかった病棟管理スキル"
+ },
+ "Qualification/Nurse_WardManagement_2_Name": {
+  "src": "4d2f3d8ecd",
+  "ja": "病棟管理 II"
+ },
+ "Qualification/Nurse_WardManagement_3_Description": {
+  "src": "9e72b87cab",
+  "ja": "高度な病棟管理スキル"
+ },
+ "Qualification/Nurse_WardManagement_3_Name": {
+  "src": "4187e3769e",
+  "ja": "病棟管理 III"
+ },
+ "Qualification/Nurse_WardManagement_4_Description": {
+  "src": "91b19777c2",
+  "ja": "一流の病棟管理スキル"
+ },
+ "Qualification/Nurse_WardManagement_4_Name": {
+  "src": "8a66b82fa1",
+  "ja": "病棟管理 IV"
+ },
+ "Qualification/Nurse_WardManagement_5_Description": {
+  "src": "10837e74bb",
+  "ja": "世界屈指の病棟管理スキル"
+ },
+ "Qualification/Nurse_WardManagement_5_Name": {
+  "src": "7c10e2818d",
+  "ja": "病棟管理 V"
+ },
+ "Qualification/RoboJanitor_LitterBin_Description": {
+  "src": "04bf00cba3",
+  "ja": "ゴミを片付け、ゴミ箱を空にするようプログラムされています。"
+ },
+ "Qualification/RoboJanitor_LitterBin_Name": {
+  "src": "a9399bbb28",
+  "ja": "ゴミ箱ボーイ"
+ },
+ "Qualification/RoboJanitor_Maintenance_Description": {
+  "src": "28a044b531",
+  "ja": "装置をメンテナンスするようプログラムされています。"
+ },
+ "Qualification/RoboJanitor_Maintenance_Name": {
+  "src": "fa35ce3f07",
+  "ja": "メンテ友"
+ },
+ "Qualification/RoboJanitor_PlantGhosts_Description": {
+  "src": "475956b3b1",
+  "ja": "植物に水をやり、幽霊を捕獲するようプログラムされています。"
+ },
+ "Qualification/RoboJanitor_PlantGhosts_Name": {
+  "src": "ecd4a30bbe",
+  "ja": "ライフ＆デス"
+ },
+ "Qualification/RoboJanitor_ToiletVending_Description": {
+  "src": "7ebad54e78",
+  "ja": "自動販売機の補充とトイレの手入れをするようプログラムされています。"
+ },
+ "Qualification/RoboJanitor_ToiletVending_Name": {
+  "src": "558df209c0",
+  "ja": "イン＆アウト"
+ },
+ "Qualification/RoboJanitor_UpgradeFire_Description": {
+  "src": "567284f66c",
+  "ja": "装置をアップグレードし、火事を消し止めるようプログラムされています。"
+ },
+ "Qualification/RoboJanitor_UpgradeFire_Name": {
+  "src": "f3cb07aaaa",
+  "ja": "ビルド＆リペア"
+ }
+}

@@ -1,0 +1,734 @@
+{
+ "Collaborative/Advisor_ProjectCompleted": {
+  "src": "8459803222",
+  "ja": "スーパーバグ・プロジェクト達成：<style=\"AdvisorHighlight\">{0}</style>\nここをクリックして<style=\"AdvisorHighlight\">報酬</style>を受け取りましょう。"
+ },
+ "Collaborative/Button_Tooltip": {
+  "src": "d26e22a8d5",
+  "ja": "スーパーバグ・ネットワーク\n共同プロジェクト"
+ },
+ "Collaborative/ChainObjective_Cure_Name": {
+  "src": "37bb0c7c57",
+  "ja": "連続治癒"
+ },
+ "Collaborative/Chat_Albert_Name": {
+  "src": "2d2925eacc",
+  "ja": "アルバート・クランク"
+ },
+ "Collaborative/Chat_Albert_ProjectFive_LieDown": {
+  "src": "4dcc26a156",
+  "ja": "ご存じでしたか？このプロジェクトの規模を考えるだけで、私、頭が痛くなってくるんです。ちょっと横になります。"
+ },
+ "Collaborative/Chat_Albert_ProjectFour_First": {
+  "src": "7fb55ed0b7",
+  "ja": "一番乗り"
+ },
+ "Collaborative/Chat_Albert_ProjectOne_Chat": {
+  "src": "7960cf2fe2",
+  "ja": "おっと、うっかり忘れるところでした…こちらはスーパーバグのグループチャットです。チャットでは、仲間の協力者と連絡を取り合ったり、研究戦略をすり合わせたり、今の私のように和やかに交流したりできます。それでは、ごきげんよう。"
+ },
+ "Collaborative/Chat_Albert_ProjectOne_Nodes": {
+  "src": "415f3b3bbd",
+  "ja": "こんにちは！まずは研究ノードをクリックして達成条件を確認し、「開始」を選んでから、いずれかの病院へ向かいましょう。研究ツリーを進んで勝利ノードを見つけ、達成すればプロジェクト完了です。"
+ },
+ "Collaborative/Chat_Albert_ProjectThree_DeadEnds": {
+  "src": "f1861a4890",
+  "ja": "すべての研究の道が実を結ぶとは限りません…プロジェクトに取り組む人が多いほど、行き止まりを早く潰していけますよ。"
+ },
+ "Collaborative/Chat_Albert_ProjectTwo_Invite": {
+  "src": "252d9813f4",
+  "ja": "ご存じでしたか（これを言うのが大好きなんです）？プロジェクトリーダーはフレンドを招待してプロジェクトに参加してもらい、作業を分担できるんです。複数の組織のデータが必要な研究ノードに注目してください。"
+ },
+ "Collaborative/Chat_Sophie_Name": {
+  "src": "7738654399",
+  "ja": "ソフィー・ノヴァ"
+ },
+ "Collaborative/Chat_Sophie_ProjectFive": {
+  "src": "317a61a86c",
+  "ja": "この技術の応用の可能性は数え切れないほどで、とても挙げきれるものではありません。それでも嬉しくてたまらないので、お祝いにリストを作り始めちゃいます！"
+ },
+ "Collaborative/Chat_Sophie_ProjectFour_1": {
+  "src": "2f8ed7fafd",
+  "ja": "="
+ },
+ "Collaborative/Chat_Sophie_ProjectFour_2": {
+  "src": "71f0c20c2a",
+  "ja": "皆さんがこのプロジェクトを引き受けてくれたおかげで、チーズィー・ガビンズ1年分というおまけのボーナスまで送られてきました。CEOには何の役得もないなんて、よく言われるんですけどね！皆さん、ありがとう。"
+ },
+ "Collaborative/Chat_Sophie_ProjectOne": {
+  "src": "1ddf6f994f",
+  "ja": "ずっと前に調べておくはずだったんですけど、マユケモノを見るとゾワゾワしちゃって！"
+ },
+ "Collaborative/Chat_Sophie_ProjectThree": {
+  "src": "6ba664c42e",
+  "ja": "前に幽霊を使った実験をしたことがあるんです。幽霊の取り憑いた目覚まし時計で起こされるなんて恐怖でしかないって、気づくべきでした…もっといいアイデアがあるはず！というわけで、皆さんの出番です。"
+ },
+ "Collaborative/Chat_Sophie_ProjectTwo_1": {
+  "src": "256fa69650",
+  "ja": "ラーーーーーーーブを研究するには、パートナーが必要ですよ"
+ },
+ "Collaborative/Chat_Sophie_ProjectTwo_2": {
+  "src": "7b113994e3",
+  "ja": "いや、冗談抜きで、これは2人以上いないと無理ですからね。"
+ },
+ "Collaborative/Chat_Title": {
+  "src": "41de6d6cfb",
+  "ja": "<nobr>メッセージ</nobr>"
+ },
+ "Collaborative/Collaborative_Objective_Desc": {
+  "src": "6f298a83fb",
+  "ja": "この目標を達成して、共同プロジェクトに貢献しましょう。"
+ },
+ "Collaborative/Collaborative_Objective_Desc_Test": {
+  "src": "1edb32215b",
+  "ja": "共同目標の説明テスト"
+ },
+ "Collaborative/Collaborative_Objective_Name_Test": {
+  "src": "f2f708be90",
+  "ja": "共同目標の名前テスト"
+ },
+ "Collaborative/Complete_ViewProject_CS": {
+  "src": "716f3cb27c",
+  "ja": "プロジェクトを見る"
+ },
+ "Collaborative/DeleteData_Button_Tooltip": {
+  "src": "788e0ee198",
+  "ja": "データを消去して、共同研究キャリアを最初からやり直します。"
+ },
+ "Collaborative/DeleteData_Complete": {
+  "src": "a115d9f230",
+  "ja": "共同研究データを削除しました。"
+ },
+ "Collaborative/DeleteData_Text": {
+  "src": "2809d2eeb9",
+  "ja": "共同研究データをリセットしてもよろしいですか？\n\n共同研究キャリアは最初からやり直しとなり、進行中のプロジェクトからはすべて離脱しますが、これまでに獲得した報酬はすべてそのまま残ります。"
+ },
+ "Collaborative/DeleteData_Title": {
+  "src": "2812f2a92b",
+  "ja": "共同研究キャリアをやり直す"
+ },
+ "Collaborative/Error_ConnectionTimedOut_CS": {
+  "src": "958768702b",
+  "ja": "接続タイムアウト"
+ },
+ "Collaborative/Error_FileCorruption_CS": {
+  "src": "d1dae9801a",
+  "ja": "ファイル破損"
+ },
+ "Collaborative/Error_RetrievingData_CS": {
+  "src": "e135ef243e",
+  "ja": "次の理由により、プロジェクトリーダー（{0}）からのデータ取得で問題が発生しています：\n\n{1}\n\nデータの取得は引き続き試みますが、待ちたくない場合は、このプロジェクトを放棄することもできます。プロジェクトを放棄すると、あなたの貢献はすべて失われます。"
+ },
+ "Collaborative/Failed_Restart_CS": {
+  "src": "51cfbcff36",
+  "ja": "やり直す"
+ },
+ "Collaborative/Feature_Intro_Advisor": {
+  "src": "a74558c1f3",
+  "ja": "<style=\"AdvisorHighlight\">共同プロジェクト</style>が解放されました！ほかの医療機関と協力して研究の新たな道を切り開き、驚くべき発見をしましょう。"
+ },
+ "Collaborative/GUI/Abandon": {
+  "src": "9aa31fce86",
+  "ja": "放棄"
+ },
+ "Collaborative/GUI/AbandonObjectiveMessage_CS": {
+  "src": "df3f5255e6",
+  "ja": "この目標を放棄してもよろしいですか？\n\nこの目標の進行状況はすべて失われます。"
+ },
+ "Collaborative/GUI/AbandonProjectWarning": {
+  "src": "9ff941e7bf",
+  "ja": "このプロジェクトを放棄してもよろしいですか？\\n\\nリーダー／非リーダーごとの影響は、なんたらかんたら。"
+ },
+ "Collaborative/GUI/AbandonProjectWarningLeader_CS": {
+  "src": "0ecfeb6972",
+  "ja": "このプロジェクトを放棄してもよろしいですか？\n\nあなたはこのプロジェクトのリーダーです。放棄するとプロジェクトは閉鎖され、参加者全員の進行状況が失われます。"
+ },
+ "Collaborative/GUI/AbandonProjectWarning_CS": {
+  "src": "2222e3c46f",
+  "ja": "このプロジェクトを放棄してもよろしいですか？\n\nこのプロジェクトから抜けると、あなたがこれまでに行った貢献はすべて失われます。"
+ },
+ "Collaborative/GUI/Abandon_CS": {
+  "src": "9aa31fce86",
+  "ja": "放棄"
+ },
+ "Collaborative/GUI/Abandoning_CS": {
+  "src": "cb3c60bda0",
+  "ja": "放棄中…"
+ },
+ "Collaborative/GUI/ChangeObjectiveCollabWarning1_CS": {
+  "src": "97b218fc19",
+  "ja": "{0}ですでに進行中の目標があります。この新しい目標を開始すると、{1}は放棄され、進行状況はすべて失われます。"
+ },
+ "Collaborative/GUI/ChangeObjectiveCollabWarning2_CS": {
+  "src": "f9dbc57d50",
+  "ja": "グローバルプロジェクトですでに進行中の目標があります。この目標を開始すると、以前の目標は自動的に放棄され、進行状況はすべて失われます！"
+ },
+ "Collaborative/GUI/ChangeObjectiveGlobal_CS": {
+  "src": "b20ff4dd4d",
+  "ja": "共同プロジェクトですでに進行中の目標があります。この目標を開始すると、以前の目標は自動的に放棄され、進行状況はすべて失われます！"
+ },
+ "Collaborative/GUI/Chat": {
+  "src": "55dcdf017b",
+  "ja": "チャット"
+ },
+ "Collaborative/GUI/ClaimRewardNow_CS": {
+  "src": "a3cc74ec2e",
+  "ja": "残りわずか…"
+ },
+ "Collaborative/GUI/Collaborators": {
+  "src": "371c18b5e6",
+  "ja": "協力者："
+ },
+ "Collaborative/GUI/CollaboratorsCount_CS": {
+  "src": "0d63d4d0d7",
+  "ja": "参加者{0}人"
+ },
+ "Collaborative/GUI/Collect_CS": {
+  "src": "e7ca851922",
+  "ja": "受け取る"
+ },
+ "Collaborative/GUI/Collected_CS": {
+  "src": "81e91be8db",
+  "ja": "受け取り済み"
+ },
+ "Collaborative/GUI/Completed": {
+  "src": "07ca5050e6",
+  "ja": "達成済み"
+ },
+ "Collaborative/GUI/Completed_CS": {
+  "src": "07ca5050e6",
+  "ja": "達成済み"
+ },
+ "Collaborative/GUI/Creating_CS": {
+  "src": "8c4f121ceb",
+  "ja": "作成中…"
+ },
+ "Collaborative/GUI/DaysRemaining_CS": {
+  "src": "99cc9f057e",
+  "ja": "残り{0:N0}日…"
+ },
+ "Collaborative/GUI/Events/CompletedResearchNode_CS": {
+  "src": "ac3d0e0c18",
+  "ja": "目標<b>{0}</b>を達成しました！"
+ },
+ "Collaborative/GUI/Events/JoinProject_CS": {
+  "src": "6ea2ba3557",
+  "ja": "プロジェクトに参加しました！"
+ },
+ "Collaborative/GUI/Events/RejectInvite_CS": {
+  "src": "b1dc39fd66",
+  "ja": "招待を拒否しました！"
+ },
+ "Collaborative/GUI/Events/StartedResearchNode_CS": {
+  "src": "e713f4b613",
+  "ja": "目標<b>{0}</b>を開始しました！"
+ },
+ "Collaborative/GUI/GatheringData": {
+  "src": "8c0a894753",
+  "ja": "ほかの財団からデータを収集中…"
+ },
+ "Collaborative/GUI/Incomplete_CS": {
+  "src": "4307e7e798",
+  "ja": "未達成"
+ },
+ "Collaborative/GUI/InviteCollaborators": {
+  "src": "efeeaf871c",
+  "ja": "協力者を招待"
+ },
+ "Collaborative/GUI/Invites": {
+  "src": "5e2891c651",
+  "ja": "招待："
+ },
+ "Collaborative/GUI/Join": {
+  "src": "a286d9991c",
+  "ja": "参加"
+ },
+ "Collaborative/GUI/Joining_CS": {
+  "src": "da07745401",
+  "ja": "参加処理中…"
+ },
+ "Collaborative/GUI/KickPlayerWarning_CS": {
+  "src": "9809641b41",
+  "ja": "{0}をプロジェクトから追放してもよろしいですか？\n\nその人がこのプロジェクトに行った貢献はすべて失われるため、進行状況の一部が失われる可能性があります。"
+ },
+ "Collaborative/GUI/Kick_CS": {
+  "src": "3e07960fcc",
+  "ja": "追放"
+ },
+ "Collaborative/GUI/KickedReason_CS": {
+  "src": "35adfab4c1",
+  "ja": "このプロジェクトのリーダー（{0}）により、あなたはプロジェクトから追放されました。プロジェクトを放棄して、このプロジェクト枠を空けてください。"
+ },
+ "Collaborative/GUI/Kudosh": {
+  "src": "f50314c703",
+  "ja": "クドッシュ："
+ },
+ "Collaborative/GUI/Kudosh_CS": {
+  "src": "f50314c703",
+  "ja": "クドッシュ："
+ },
+ "Collaborative/GUI/Leader": {
+  "src": "5158a250e3",
+  "ja": "リーダー"
+ },
+ "Collaborative/GUI/Letter_Signature": {
+  "src": "72fa798708",
+  "ja": "引き続きのご協力に感謝いたします。\n\nソフィー・ノヴァ\nバングル・テクノロジーズCEO"
+ },
+ "Collaborative/GUI/Log": {
+  "src": "ce0be71e33",
+  "ja": "ログ"
+ },
+ "Collaborative/GUI/NewResearchProject": {
+  "src": "3bb0353ea7",
+  "ja": "新しい研究プロジェクト："
+ },
+ "Collaborative/GUI/NewResearchProject_CS": {
+  "src": "3bb0353ea7",
+  "ja": "新しい研究プロジェクト："
+ },
+ "Collaborative/GUI/OK_CS": {
+  "src": "e0aa021e21",
+  "ja": "="
+ },
+ "Collaborative/GUI/PostMessage": {
+  "src": "3bbc02cf63",
+  "ja": "メッセージを投稿…"
+ },
+ "Collaborative/GUI/ProjectLeader_CS": {
+  "src": "f6bcafdb64",
+  "ja": "リーダー：{0}"
+ },
+ "Collaborative/GUI/RecommendedLocation_CS": {
+  "src": "5197a07ea4",
+  "ja": "おすすめ：{0}"
+ },
+ "Collaborative/GUI/Reject": {
+  "src": "d98ac12774",
+  "ja": "拒否"
+ },
+ "Collaborative/GUI/RewardProjectLeader_CS": {
+  "src": "4b40313222",
+  "ja": "プロジェクトリーダー："
+ },
+ "Collaborative/GUI/Reward_CS": {
+  "src": "9d163a598a",
+  "ja": "報酬：{0}"
+ },
+ "Collaborative/GUI/Rewards": {
+  "src": "9ce74e8e27",
+  "ja": "報酬："
+ },
+ "Collaborative/GUI/Send": {
+  "src": "94966d9074",
+  "ja": "送信"
+ },
+ "Collaborative/GUI/Start": {
+  "src": "a6122a65ea",
+  "ja": "開始"
+ },
+ "Collaborative/GUI/StartNewProject": {
+  "src": "409329292d",
+  "ja": "新規プロジェクト："
+ },
+ "Collaborative/GUI/StartProject": {
+  "src": "02e31fc9c4",
+  "ja": "プロジェクトを開始"
+ },
+ "Collaborative/GUI/Start_CS": {
+  "src": "a6122a65ea",
+  "ja": "開始"
+ },
+ "Collaborative/GUI/Title": {
+  "src": "d9fff512b9",
+  "ja": "スーパーバグ・ネットワーク"
+ },
+ "Collaborative/GUI/TooManyProjectsWarning": {
+  "src": "61f51f391f",
+  "ja": "これ以上プロジェクトを同時に進めることはできません。新しいプロジェクトを始めたい場合は、どれかを放棄してください。"
+ },
+ "Collaborative/GUI/Uninvite_CS": {
+  "src": "17d843434d",
+  "ja": "招待\n取り消し"
+ },
+ "Collaborative/GUI/Waiting_CS": {
+  "src": "5706de961f",
+  "ja": "待機中"
+ },
+ "Collaborative/GUI/YourContributionLong_CS": {
+  "src": "0b62e35587",
+  "ja": "<b>あなたの貢献：</b>\n目標{0}件達成"
+ },
+ "Collaborative/GUI/YourContribution_CS": {
+  "src": "84971f90e5",
+  "ja": "あなたの貢献："
+ },
+ "Collaborative/GUI/YourContribution_Data_CS": {
+  "src": "cea934e192",
+  "ja": "目標{0}件達成"
+ },
+ "Collaborative/GlobalProject": {
+  "src": "b0e5809dde",
+  "ja": "グローバルプロジェクト"
+ },
+ "Collaborative/GlobalProjectExpired_CS": {
+  "src": "520dedcfb3",
+  "ja": "グローバルプロジェクト期限切れ"
+ },
+ "Collaborative/Global_Animals_Complete": {
+  "src": "d03e9a83ba",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「癒やし系アニマル」の達成をお知らせいたします。\n\n医療現場向けに新しくそろえた動物たちは、誰の治療の役にも立ちませんが、少しは院内を賑やかにしてくれるでしょう。\n\n皆さん、お見事でした。"
+ },
+ "Collaborative/Global_Animals_Description": {
+  "src": "b7a9e34eb6",
+  "ja": "研究目標を達成して、医療現場に迎え入れるのに有益で、なおかつふさわしい動物を突き止めましょう。"
+ },
+ "Collaborative/Global_Animals_Name": {
+  "src": "5e4e4079bc",
+  "ja": "癒やし系アニマル"
+ },
+ "Collaborative/Global_ArtStatues_Complete": {
+  "src": "dd73de1fca",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「生と死の瞑想」の達成をお知らせいたします。\n\nザラ・フィッツポケットから、こんなメッセージが届いています。\n「この作品にインスピレーションを与えてくれて、ありがとう。作品はおのずから語るもの。私はそう信じているわ。そして作品が語るとき、それはあなたたちのことを語っているの。あなたには、何と言っているように聞こえる？」\nということは…良かった、んでしょうか？\n\n皆さん、お見事でした。"
+ },
+ "Collaborative/Global_ArtStatues_Description": {
+  "src": "338bd5053e",
+  "ja": "ザラ・フィッツポケットにインスピレーションを与えましょう。"
+ },
+ "Collaborative/Global_ArtStatues_Name": {
+  "src": "499e5cf0f9",
+  "ja": "生と死の瞑想"
+ },
+ "Collaborative/Global_FruitLoot_Complete": {
+  "src": "feafd086eb",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「お宝フルーツ」の達成をお知らせいたします。\n\nそこらじゅうにフルーツがあふれて、各病院はぐっと夏らしい雰囲気になったはずです。それで病院として良くなるのか？それは私が言うことではありません。でも、見栄えはいいでしょう？ええ、ええ、いいですとも。\n\n皆さん、お見事でした。努力の果実を、存分にご賞味ください。"
+ },
+ "Collaborative/Global_FruitLoot_Description": {
+  "src": "e3c074f857",
+  "ja": "スーパーバグ・イニシアチブに協力して、郡内の病院にフルーティーな風味を添えましょう。"
+ },
+ "Collaborative/Global_FruitLoot_Name": {
+  "src": "3014048900",
+  "ja": "お宝フルーツ"
+ },
+ "Collaborative/Global_Ice&Fire_Complete": {
+  "src": "5e1c8aaa22",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「氷と炎のプロジェクト」の達成をお知らせいたします。\n\nこの2つの素晴らしい噴水の発明により、ちょっとした暑さ寒さの不快感も、ついに過去のものとなるでしょう。\n\n皆さん、お見事でした。"
+ },
+ "Collaborative/Global_Ice&Fire_Description": {
+  "src": "4548ffc766",
+  "ja": "ツーポイント郡で一番熱いものと一番冷たいものを開発して、暑さ寒さによる不快感を解消しましょう。"
+ },
+ "Collaborative/Global_Ice&Fire_Name": {
+  "src": "242bf9ba0f",
+  "ja": "氷と炎のプロジェクト"
+ },
+ "Collaborative/Global_Jasmine_Complete": {
+  "src": "fb10d2a9a2",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「いい香りの研究」の達成をお知らせいたします。\n\nジャスミン・オデッセイは、私たちの研究成果に大喜びです。これでもう、ツーポイント郡民が「無菌」か「いい香り」かの二択を迫られることはありません。\n\n皆さん、お見事でした。"
+ },
+ "Collaborative/Global_Jasmine_Description": {
+  "src": "ad80aa16fa",
+  "ja": "データを集めてジャスミン・オデッセイの「いい香りの消毒液」の開発に協力し、完成品と、ポップスターからの報酬を手に入れましょう。"
+ },
+ "Collaborative/Global_Jasmine_Name": {
+  "src": "b8afd3e241",
+  "ja": "いい香りの研究"
+ },
+ "Collaborative/Global_MedSet_Complete": {
+  "src": "fab7576aa8",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「ジャイロナット」の達成をお知らせいたします。\n\nこの画期的なプロジェクトの完了は、スーパーバグ・イニシアチブにとって新たな始まりとなります。前例のない量のデータが生まれ、ジャイロナットを活用した、新しくワクワクする医療技術の数々が開発されました。\n\nお見事です。また近いうちにご連絡します…"
+ },
+ "Collaborative/Global_MedSet_Description": {
+  "src": "2723e5049e",
+  "ja": "スーパーバグ・ネットワークに参加するすべての組織と協力してジャイロナットの用途を見つけ、ツーポイント郡の医療技術を発展させましょう。"
+ },
+ "Collaborative/Global_MedSet_Name": {
+  "src": "bff9b96fba",
+  "ja": "ジャイロナット"
+ },
+ "Collaborative/Global_Objective_Desc": {
+  "src": "2a65a67246",
+  "ja": "この目標を達成して、グローバルプロジェクトに貢献しましょう。"
+ },
+ "Collaborative/Global_ProjectCompleted": {
+  "src": "8b7c24d413",
+  "ja": "プロジェクト達成"
+ },
+ "Collaborative/Global_Snacks_Complete": {
+  "src": "cb17be046d",
+  "ja": "スーパーバグ・イニシアチブより、グローバルプロジェクト「ヘルシーな食欲」の達成をお知らせいたします。\n\nどこもかしこも、私たちのスナックの話題で持ちきりです。賛成の人も、反対の人も…スナックです。みんなにスナックを。\n\n皆さん、お見事でした。"
+ },
+ "Collaborative/Global_Snacks_Description": {
+  "src": "3d1c3c68ca",
+  "ja": "スーパーバグ・イニシアチブに協力して、大皿に盛るスナックの数々を開発しましょう。"
+ },
+ "Collaborative/Global_Snacks_Name": {
+  "src": "999d723d0d",
+  "ja": "ヘルシーな食欲"
+ },
+ "Collaborative/HUD/AdvisorMessage_CompletedNode_CS": {
+  "src": "23083c7333",
+  "ja": "共同目標達成：<style=\"AdvisorHighlight\">{0}</style>\n報酬：<style=\"AdvisorHighlight\">{1}</style>\nここをクリックしてプロジェクトの状況を確認しましょう…"
+ },
+ "Collaborative/HUD/AdvisorMessage_ProjectUpdate1_CS": {
+  "src": "3bd7197c1f",
+  "ja": "<style=\"AdvisorHighlight\">{0}</style>が更新されました。ここをクリックして確認しましょう。"
+ },
+ "Collaborative/HUD/AdvisorMessage_ProjectUpdate2_CS": {
+  "src": "205e21eeaf",
+  "ja": "<style=\"AdvisorHighlight\">{0}</style>と<style=\"AdvisorHighlight\">{1}</style>が更新されました。ここをクリックして確認しましょう。"
+ },
+ "Collaborative/HUD/AdvisorMessage_ProjectUpdate3_CS": {
+  "src": "9951cc158c",
+  "ja": "<style=\"AdvisorHighlight\">{0}</style>、<style=\"AdvisorHighlight\">{1}</style>、<style=\"AdvisorHighlight\">{2}</style>が更新されました。ここをクリックして確認しましょう。"
+ },
+ "Collaborative/Invite_Tooltip": {
+  "src": "248c7fcbdb",
+  "ja": "フレンドをこのプロジェクトに招待します。"
+ },
+ "Collaborative/Letter/Intro_Letter": {
+  "src": "d39ee3f27f",
+  "ja": "貴組織は将来有望と認められ、バングル・スーパーバグ・イニシアチブへの参加組織に選ばれました。おめでとうございます。\n\nスーパーバグ・イニシアチブは、郡内の優れた頭脳を結集し、医療における最も差し迫った課題に取り組むことを目的に設立されました。以来、スーパーバグは、あらゆる研究と技術のための最高のインターフェースへと進化を遂げてきました。\n\n貴組織にはスーパーバグ・ネットワークへのアクセス権が与えられています。準備ができたら、共同研究のエキサイティングな世界へ頭から飛び込んでください。"
+ },
+ "Collaborative/MetamapLetter_Animals": {
+  "src": "0a96b6ee9b",
+  "ja": "先日ある病院を訪れた際、ふと「ここにはもっと動物が必要だ」と思いました。でも、医療施設にふさわしく、しかも患者やスタッフの良き相棒にもなれる動物とは？ヤク？エミュー？カモノハシ？この判断は私ひとりの手には負えないと、すぐに気づきました。\n\nこの役目に最もふさわしい生き物は何なのか、調査したいと思います。何よりもまず、どの病院においても「生存：死亡」の比率を全体的に改善してくれる動物でなければなりません。\n\nスーパーバグ・イニシアチブがグローバルプロジェクトを開始しました。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう。"
+ },
+ "Collaborative/MetamapLetter_ArtStatues": {
+  "src": "8de508255c",
+  "ja": "ツーポイント郡でいちばん無名じゃないアーティスト、ザラ・フィッツポケットが、「スーパーバグ・ネットワークとのコラボレーション」で創作のスランプから抜け出そうとしています。ご心配なく、私たちも最初は戸惑いました。でもどうやら、医療関係のタスクをいくつかこなしてもらい、それを「生と死の瞑想」と名付けた連作のヒントやインスピレーションにしたいだけのようです。\n\nスーパーバグ・イニシアチブがグローバルプロジェクトを開始しました。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう。"
+ },
+ "Collaborative/MetamapLetter_FruitLoot": {
+  "src": "1fe9e19b4c",
+  "ja": "私の気のせいでしょうか？この時期にしては、私たちの病院はどうも夏らしさが足りない気がするのですが。\n\nさんざん科学的なデータ分析を重ねた末、私はなんとなく、病院をもう少し「フルーティー」にすれば見栄えが良くなると決めました。それが実際に何を意味するのかは私にもよくわかりませんが、そのためにあなたたちがいるのです。さあ、取りかかってください。\n\nスーパーバグ・イニシアチブがグローバルプロジェクトを開始しました。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう。"
+ },
+ "Collaborative/MetamapLetter_Ice&Fire": {
+  "src": "e15f8e6bf7",
+  "ja": "\n職場や自宅でただ座っているだけなのに、ふと自分がとんでもなく寒いことに気づいた経験はありませんか？あれはいったい何なのでしょう。私としては、もう勘弁してほしいのです。暖房器具は健闘しているものの、まるで力不足。だからこそ、何か新しいもの、何か…もっと温かいものが必要なのです。ときには暑くなることもありますが、それはそれで負けず劣らずひどいものです。\n\nそこで提案します。山ほど研究をして、不快で理想とはほど遠い気温を解決する方法を開発しましょう。さあ、存分にどうぞ。"
+ },
+ "Collaborative/MetamapLetter_Jasmine": {
+  "src": "3d6b114037",
+  "ja": "ジャスミン・オデッセイが、大好きな2つのもの、「いい香り」と「清潔な手」をひとつにしようとしています。本人いわく、その名も「いい香りの消毒液」。彼女はスーパーバグ・イニシアチブに、膨大なデータの収集を依頼しました。お抱えのアロマ技師たちに、ツーポイント郡史上もっとも上質で、もっともかぐわしい殺菌剤を設計してもらうためです。\n\nスーパーバグ・イニシアチブがグローバルプロジェクトを開始しました。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう。"
+ },
+ "Collaborative/MetamapLetter_MedSet": {
+  "src": "4b4f19fa5e",
+  "ja": "スーパーバグ・イニシアチブは、初のグローバルプロジェクトを発表し、開始できることを大変うれしく思います。\n\nバングルが新しいナントカを作りました。その名も「クアドラ・ハイパー・ニューロ・パーマ・バソ・オムニ・ジャイロナット」、略してジャイロナットです。私たちは、スーパーバグ・ネットワークの全員がひとつのプロジェクトのもとに団結する絶好の機会を待っていました。この最先端の装置部品が開発された今こそ、まさにその時です！\n\n私たちの科学者は、ジャイロナットには数え切れないほどの応用の可能性があると考えています。そこで、新しい医療技術の設計に役立てるため、スーパーバグ・ネットワーク全体に、さまざまな研究の道を探ってほしいと呼びかけています。"
+ },
+ "Collaborative/MetamapLetter_Signature": {
+  "src": "306ec65da2",
+  "ja": "ご協力に感謝いたします。\nソフィー・ノヴァ\nバングル・テクノロジーズCEO"
+ },
+ "Collaborative/MetamapLetter_Snacks": {
+  "src": "172cb85aac",
+  "ja": "友人の皆さん、郡じゅうの職場環境を改善したいという願いを胸に、こうしてお便りしています。私の計画は、2つの重要な原則に基づいています…\n\nその1、仕事中にお腹がすくのは大嫌い。その2、大皿料理をつまむのが大好き。\n\nスーパーバグ・イニシアチブがグローバルプロジェクトを開始しました。スーパーバグ・ネットワークを開いてプロジェクトに貢献し、報酬を受け取りましょう。"
+ },
+ "Collaborative/NotPlayingTwoPointHospital_CS": {
+  "src": "4fa100d02c",
+  "ja": "プレイしていません"
+ },
+ "Collaborative/PlayersCompleted_Node_Select": {
+  "src": "aed0faae70",
+  "ja": "{0}/{1}人のプレーヤーがこの研究ノードを完了しました。"
+ },
+ "Collaborative/PlayersCompleted_Node_Tooltip": {
+  "src": "e3f1ea08e4",
+  "ja": "{0}/{1}人が完了"
+ },
+ "Collaborative/PlayingTwoPointHospital_CS": {
+  "src": "9e445bc9e0",
+  "ja": "『ツーポイントホスピタル』をプレイ中"
+ },
+ "Collaborative/ProjectDescription_1": {
+  "src": "56fb08d1dc",
+  "ja": "バングルは、勝手に動き回る迷惑な毛など過去の遺物にすべきだと考えています。あの毛むくじゃらの床ミミズ、厄介なマユケモノのデータを集めて、より現代的で痛みのない処分方法の開発に協力しましょう！\n\nこのプロジェクトは単独でも達成できますが、ほかの医療組織の協力があれば、より早く進むかもしれません。"
+ },
+ "Collaborative/ProjectDescription_2": {
+  "src": "54392ec61a",
+  "ja": "保健査察官のヘンリー・ジョブズワース氏が、『ツーポイント・スクワブラー』紙に公開書簡を寄稿しました。「我々は『恋』と呼ばれる症状を誤診しているのではないかと私は考えます。長らく有機的かつ非物質的に発生するものと信じられてきましたが、実は病気である可能性があるのです。もしそうだと判明すれば、これまでの保健査察はすべて無効となり、新たな査察を行うため、あらゆる医療行為を直ちに停止しなければなりません」\n\nジョブズワース氏が言うほど急を要する話ではありません。幸か不幸か、保健省では誰も彼の話をまともに聞いていないからです。とはいえ興味深い研究テーマですし、この件に結論が出れば、彼もずいぶん落ち着くことでしょう。この研究を行うには、少なくとも1つ、ほかの組織の協力が必要です。"
+ },
+ "Collaborative/ProjectDescription_3": {
+  "src": "f46451b93c",
+  "ja": "バングルの素晴らしき面々は、ツーポイント郡が最大級の資源をひとつ手つかずのまま放置していると考えています。それは、死者人口です。彼らは死者を働かせる方法をあれこれ模索し始めたものの、計画はすべてお蔵入りになってしまいました。その計画を、そしてご先祖様の有用性をよみがえらせ、あなたの組織の、あまり幸運ではなかった元患者たちを最大限に活用しましょう。\n\nこの作業量だと、いくつかの組織で分担したほうがよさそうです。"
+ },
+ "Collaborative/ProjectDescription_4": {
+  "src": "9039469c38",
+  "ja": "チーズィー・ガビンズの熟成された重役陣は、チーズ史上もっとも包括的な研究を行おうとしています。目的は「人とチーズの神聖なる均衡を理解し、ツーポイント郡全体をより良くし、ガビンの未来を決定づけるため」だそうです。\n\nそのためには、ツーポイント郡民の体質と、それがチーズにどう反応し、チーズによってどう形作られてきたのかについて、相当な研究が必要です。チーズについて、こんなにも知るべきことがあるなんて、誰が思ったでしょう？…まあ、チーズィー・ガビンズの人たちでしょうね。"
+ },
+ "Collaborative/ProjectDescription_5": {
+  "src": "0b535360db",
+  "ja": "ある晩遅く、バングル本社でのこと。ソフィー・ノヴァ氏の体を言葉の連なりが駆け抜け、そのまま『ビューロキャッツ』のメモ帳へと流れ出たといいます。「られたら機械が考えもしも」。彼女はそこに重大なアイデアが潜んでいると確信していましたが、自らのひらめきを解読できずにいました。それから数年、何千冊ものメモ帳を経て、その言葉はついに彼女の目の前でひとりでに並び替わったのです。「もしも機械が考えられたら」…\n\n以来、これはノヴァ氏の肝いりのプロジェクトとなりましたが、ただの夢物語にすぎませんでした。そう、今までは。医療の現場で働ける人工知能を作るには、多種多様なデータを大量に集める必要があります。"
+ },
+ "Collaborative/ProjectName_1": {
+  "src": "952f2650a2",
+  "ja": "ムダ毛処理"
+ },
+ "Collaborative/ProjectName_2": {
+  "src": "99c6901a9b",
+  "ja": "恋の病"
+ },
+ "Collaborative/ProjectName_3": {
+  "src": "cbdc00fe52",
+  "ja": "死人に職あり"
+ },
+ "Collaborative/ProjectName_4": {
+  "src": "82d2fb9636",
+  "ja": "白熱チーズ教室"
+ },
+ "Collaborative/ProjectName_5": {
+  "src": "ec06307c6f",
+  "ja": "機械学習の学習"
+ },
+ "Collaborative/ProjectVictoryMessage_1": {
+  "src": "1d2e888bf4",
+  "ja": "スーパーバグ・イニシアチブより、さらなるプロジェクトの達成をお知らせいたします。\n\nツーポイント郡の発展へのご貢献、おめでとうございます。\n\n本日、とうに果たされるべきだったマユケモノへの勝利が、ついに実現しました。私個人としても、心底ほっとしています。"
+ },
+ "Collaborative/ProjectVictoryMessage_2": {
+  "src": "7ded1f34cd",
+  "ja": "スーパーバグ・イニシアチブより、さらなるプロジェクトの達成をお知らせいたします。\n\nツーポイント郡の発展へのご貢献、おめでとうございます。\n\n「恋」は正式に「病気ではない」と分類されました。ジョブズワース氏に連絡してこの知らせを伝えたのですが、本人は何の話かさっぱりわかっていない様子でした。"
+ },
+ "Collaborative/ProjectVictoryMessage_3": {
+  "src": "99169f06b1",
+  "ja": "スーパーバグ・イニシアチブより、さらなるプロジェクトの達成をお知らせいたします。\n\nツーポイント郡の発展へのご貢献、おめでとうございます。\n\n死者の機能性を向上させることに成功しました。これがご本人たちの望みでもあったことを願うばかりです。"
+ },
+ "Collaborative/ProjectVictoryMessage_4": {
+  "src": "6d5aeea891",
+  "ja": "スーパーバグ・イニシアチブより、さらなるプロジェクトの達成をお知らせいたします。\n\nツーポイント郡の発展へのご貢献、おめでとうございます。\n\n私たちは今や、いかなる文明社会もかつて到達したことのないほど、チーズに詳しくなりました。チーズィー・ガビンズは研究結果を反映させるべく、500年計画をわずかに修正しました。同社はたいそうお喜びで、皆さん全員に記念の台座を贈ってくれました。"
+ },
+ "Collaborative/ProjectVictoryMessage_5": {
+  "src": "dfebbd27ea",
+  "ja": "スーパーバグ・イニシアチブより、さらなるプロジェクトの達成をお知らせいたします。\n\nツーポイント郡の発展へのご貢献、おめでとうございます。\n\n私たちの新しいAIは、さっそくジョークを言ったり、質問をしたりし始めています。きっとこの日を懐かしく振り返る日が来るでしょう。「終わりの始まり」としてではなく…"
+ },
+ "Collaborative/Rewards_???": {
+  "src": "0d1b08c348",
+  "ja": "="
+ },
+ "Collaborative/Rewards_JasmineEP_Collab_Tooltip": {
+  "src": "4fa32e6d64",
+  "ja": "ジャスミンから、お礼にEPが1枚届きました。収録曲は『Nice Smelling Face』と『Fish Whispers』です。"
+ },
+ "Collaborative/Rewards_JasmineEP_Description": {
+  "src": "4d1c34347e",
+  "ja": "郡を揺るがしたこのEPには、ヒット曲『Nice Smelling Face』と『Fish Whispers』が収録されています。"
+ },
+ "Collaborative/Rewards_JasmineEP_Name": {
+  "src": "2a6d9202d1",
+  "ja": "ジャスミンのEP"
+ },
+ "Collaborative/Rewards_Type_Music_Post_Release": {
+  "src": "47dcbd834e",
+  "ja": "音楽"
+ },
+ "Collaborative/Rewards_Type_Music_Pre_Release": {
+  "src": "e1348d5bc6",
+  "ja": "音楽（近日公開）"
+ },
+ "Collaborative/Rewards_UndiscoveredNode": {
+  "src": "1c1263e4b7",
+  "ja": "未発見のノード"
+ },
+ "Collaborative/SuperBug_Objective_Desc_Test": {
+  "src": "ed31c76210",
+  "ja": "スーパーバグ説明テスト"
+ },
+ "Collaborative/SuperBug_Objective_Name_Test": {
+  "src": "fc95e7470c",
+  "ja": "スーパーバグ名テスト"
+ },
+ "Collaborative/SuperBugs/2001/CompletedLetterBody": {
+  "src": "5754574d8c",
+  "ja": "お見事です。アラン・ハスキンズ・プロジェクトを解決しました！プロジェクトが終わってしまう前に、報酬を受け取りましょう！"
+ },
+ "Collaborative/SuperBugs/2001/IntroLetterBody": {
+  "src": "1e8b9f23a4",
+  "ja": "「共同プロジェクト」メニューに、新しいグローバルプロジェクトが登場しました！"
+ },
+ "Collaborative/SuperBugs/2001/ProjectDescription": {
+  "src": "ab6ea9abdc",
+  "ja": "アランとベンから、この問題の解決に一緒に取り組まないかと招待が届いています。"
+ },
+ "Collaborative/SuperBugs/2001/ProjectName": {
+  "src": "5416db9bb6",
+  "ja": "アラン・ハスキンズ・プロジェクト"
+ },
+ "Collaborative/TimedObjective_CurePatients_Name": {
+  "src": "c917e6e991",
+  "ja": "時間制限：患者の治癒"
+ },
+ "Collaborative/TimedObjective_Moneymaker_Name": {
+  "src": "1dde4fc190",
+  "ja": "時間制限：資金稼ぎ"
+ },
+ "Collaborative/TimedObjective_Research_Name": {
+  "src": "40f791d3b6",
+  "ja": "時間制限：研究"
+ },
+ "Collaborative/TimedObjective_TimeLimit_CS": {
+  "src": "b15c7790f2",
+  "ja": "{[DAYS]}日"
+ },
+ "Collaborative/TooltipCompletedNodes_CS": {
+  "src": "7835c09850",
+  "ja": "完了したノード：{0}"
+ },
+ "Collaborative/Tooltip_CompletedThis_CS": {
+  "src": "f94ff83218",
+  "ja": "これは完了済みです"
+ },
+ "Collaborative/Tooltip_DeadEnd": {
+  "src": "b9eb4c3b4f",
+  "ja": "この研究の道は行き止まりです。もっと実りのありそうな別の道を試しましょう。"
+ },
+ "Collaborative/Tooltip_StartNewProject_CS": {
+  "src": "5fdfd36cda",
+  "ja": "新規プロジェクトを開始"
+ },
+ "Collaborative/TrainObjective_Assistants_Name": {
+  "src": "c960bc61f4",
+  "ja": "アシスタントの訓練"
+ },
+ "Collaborative/TrainObjective_Doctors_Name": {
+  "src": "913b375749",
+  "ja": "医師の訓練"
+ },
+ "Collaborative/TrainObjective_Janitors_Name": {
+  "src": "f1f7dbf484",
+  "ja": "用務員の訓練"
+ },
+ "Collaborative/TrainObjective_Nurses_Name": {
+  "src": "c497b09be5",
+  "ja": "看護師の訓練"
+ },
+ "Collaborative/Tutorial_Feature_Intro_Message": {
+  "src": "b033194d13",
+  "ja": "ほかの組織と協力して特別な研究プロジェクトに取り組み、技術を発見して報酬を受け取りましょう。\n\nさっそくプロジェクトを始めてみてはいかがですか？"
+ },
+ "Collaborative/Tutorial_Feature_Intro_Title": {
+  "src": "2fabea68cb",
+  "ja": "スーパーバグ・イニシアチブ"
+ },
+ "Collaborative/Tutorial_Global_Intro_Message": {
+  "src": "615b3e76c6",
+  "ja": "ここはグローバル・スーパーバグ・ネットワーク画面です。進行中のグローバルプロジェクトの研究ツリーを確認できます。このプロジェクトを達成するには、コミュニティ全体で力を合わせる必要があります。研究ツリーを先へ進めて、このプロジェクトの勝利ノードを見つけるには、各研究ノードを一定数の組織が完了しなければなりません。各組織が同時に進められる研究ノードは1つだけなので、慎重に選びましょう。運が良ければ、コミュニティがすでにいくつかの勝利ノードを完了しているかもしれません。忘れずに報酬を受け取ってください。"
+ },
+ "Collaborative/Tutorial_Global_Intro_Title": {
+  "src": "a9a4863b18",
+  "ja": "グローバル・スーパーバグ・プロジェクト"
+ },
+ "Collaborative/Tutorial_Group_Intro_Message": {
+  "src": "d671697e50",
+  "ja": "ここはスーパーバグ・ネットワーク画面です。進行中のプロジェクトの研究ツリーを確認できます。研究ツリーを先へ進め、プロジェクトの達成に必要な勝利ノードを見つけるには、研究ノードを完了していく必要があります。研究ノードは、あなたのどの病院でも完了できます。同時に進められる研究ノードは1つだけなので、慎重に選びましょう。"
+ },
+ "Collaborative/Tutorial_Group_Intro_Title": {
+  "src": "ee7382b770",
+  "ja": "スーパーバグ・プロジェクト"
+ },
+ "Collaborative/UpdatePending_CS": {
+  "src": "64d17f0e16",
+  "ja": "更新待ち：最新のプロジェクトデータを取得できませんでした。"
+ },
+ "Collaborative/VictoryNode_Name": {
+  "src": "fd61973481",
+  "ja": "勝利ノード"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "Inspector/CharacterMood/Environment": {
+  "src": "0ba29c6a1a",
+  "ja": "環境"
+ },
+ "Inspector/CharacterMood/HappinessAndEnergy": {
+  "src": "a30e128e07",
+  "ja": "幸福度と体調"
+ },
+ "Inspector/CharacterMood/Temperature": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Inspector/CharacterMood/TopComplaint": {
+  "src": "e9951d9f5f",
+  "ja": "主な不満"
+ },
+ "Inspector/CharacterMood/TopPositives": {
+  "src": "2f7aefce19",
+  "ja": "主な満足点"
+ },
+ "Inspector/Fully_Diagnosed_CS": {
+  "src": "06cce4c25c",
+  "ja": "診断完了"
+ },
+ "Inspector/HappinessPerMonth_CS": {
+  "src": "7e62e5769a",
+  "ja": "幸福度/月"
+ },
+ "Inspector/Happiness_CS": {
+  "src": "edccf286cc",
+  "ja": "幸福度"
+ },
+ "Inspector/Patient/DiagnosisCertainty_CS": {
+  "src": "34fe20dd6e",
+  "ja": "診断確度："
+ },
+ "Inspector/Patient/IllnessDifficulty_CS": {
+  "src": "f5fa5d1c86",
+  "ja": "病気の難易度："
+ },
+ "Inspector/Patient/StaffSkill_CS": {
+  "src": "79dc4c14c2",
+  "ja": "スタッフのスキル："
+ },
+ "Inspector/Patient/Upgrades_CS": {
+  "src": "12ffe9a1a9",
+  "ja": "アップグレード："
+ },
+ "Inspector/PatientStatusCalledIntoRoom_CS": {
+  "src": "cdf4a32f29",
+  "ja": "状態：呼び出されて入室中"
+ },
+ "Inspector/PatientStatusDiagnosisInProgress_CS": {
+  "src": "dec39ba2a9",
+  "ja": "状態：診断中"
+ },
+ "Inspector/PatientStatusGoingToQueue_CS": {
+  "src": "53c6a00ccd",
+  "ja": "状態：待ち列へ移動中"
+ },
+ "Inspector/PatientStatusQueuing_CS": {
+  "src": "c9e373ec85",
+  "ja": "状態：待ち列で順番待ち"
+ },
+ "Inspector/PatientStatusTreatmentInProgress_CS": {
+  "src": "f37c5a6e8b",
+  "ja": "状態：治療中"
+ },
+ "Inspector/PatientStatusWaiting_CS": {
+  "src": "baf50a39c7",
+  "ja": "状態：待機中"
+ },
+ "Inspector/Room/Marketing/CancelCampaign_CS": {
+  "src": "eb6d781f74",
+  "ja": "マーケティングキャンペーンを中止"
+ },
+ "Inspector/Room/Marketing/Marketing_CS": {
+  "src": "7cb15e416d",
+  "ja": "マーケティング"
+ },
+ "Inspector/Room/Marketing/StartCampaign_CS": {
+  "src": "cfb6267058",
+  "ja": "マーケティングキャンペーンを開始"
+ },
+ "Inspector/Room/Optional_CS": {
+  "src": "ebb061953c",
+  "ja": "任意"
+ },
+ "Inspector/Room/Required_CS": {
+  "src": "b651efdb98",
+  "ja": "必須"
+ },
+ "Inspector/Room/Research/CancelProject_CS": {
+  "src": "58058b4085",
+  "ja": "研究プロジェクトを中止"
+ },
+ "Inspector/Room/Research/Research_CS": {
+  "src": "f027f27d0d",
+  "ja": "研究"
+ },
+ "Inspector/Room/Research/StartProject_CS": {
+  "src": "c9704288fb",
+  "ja": "研究プロジェクトを開始"
+ },
+ "Inspector/Room/RoomValue_CS": {
+  "src": "d0e7888e9d",
+  "ja": "部屋の価値"
+ },
+ "Inspector/Room/TotalRevenue_CS": {
+  "src": "5d450fa13a",
+  "ja": "総収入"
+ },
+ "Inspector/Room/Training/AssignedCourse_CS": {
+  "src": "f21be242c2",
+  "ja": "コース：{[QUALIFICATION]}"
+ },
+ "Inspector/Room/Training/AssignedTrainer_CS": {
+  "src": "af446e9b5a",
+  "ja": "講師：{[STAFF]}"
+ },
+ "Inspector/Room/Training/CancelCourse_CS": {
+  "src": "81e3127b04",
+  "ja": "研修コースを中止"
+ },
+ "Inspector/Room/Training/NoAssignedCourse_CS": {
+  "src": "eb7b875d56",
+  "ja": "コース：なし"
+ },
+ "Inspector/Room/Training/StartCourse_CS": {
+  "src": "d5a4796bec",
+  "ja": "研修コースを開始"
+ },
+ "Inspector/Room/Training/Training_CS": {
+  "src": "cf270e40d2",
+  "ja": "研修"
+ },
+ "Inspector/Room/WhoCanUse": {
+  "src": "e024c30453",
+  "ja": "利用できる人"
+ },
+ "Inspector/RoomStats/ExtraStaff": {
+  "src": "b214906f6d",
+  "ja": "追加スタッフ："
+ },
+ "Inspector/Room_PatientsProcessed": {
+  "src": "7b783ca221",
+  "ja": "対応した患者数"
+ },
+ "Inspector/Room_StaffTrained": {
+  "src": "37f06fe84a",
+  "ja": "研修したスタッフ数"
+ },
+ "Inspector/Staff/PerAnnum_CS": {
+  "src": "2daa4fd752",
+  "ja": "/年"
+ },
+ "Inspector/StaffInfo/Duration": {
+  "src": "6831155807",
+  "ja": "滞在期間："
+ },
+ "Inspector/StaffInfo/Feeling": {
+  "src": "57bd8dd02d",
+  "ja": "気分："
+ },
+ "Inspector/StaffInfo/Traits": {
+  "src": "158767cfb1",
+  "ja": "特性："
+ },
+ "Inspector/StaffStats/AwardsWon": {
+  "src": "3cb79e36e3",
+  "ja": "受賞数"
+ },
+ "Inspector/StaffStats/Employment": {
+  "src": "a3a5ef5cce",
+  "ja": "勤続期間"
+ },
+ "Inspector/StaffStats/Promotions": {
+  "src": "70719754b2",
+  "ja": "昇進回数"
+ },
+ "Inspector/StaffStats/TotalIncome": {
+  "src": "cc1e0424d0",
+  "ja": "生み出した収入"
+ },
+ "Inspector/StaffStats/TotalPaid": {
+  "src": "84ced62d7c",
+  "ja": "支払った給与"
+ },
+ "Inspector/StaffStats/Training": {
+  "src": "cf270e40d2",
+  "ja": "研修"
+ },
+ "Inspector/StaffStats_BinsEmptied_CS": {
+  "src": "d5878e5503",
+  "ja": "片付けたゴミ"
+ },
+ "Inspector/StaffStats_CheckIns_CS": {
+  "src": "281bff3139",
+  "ja": "受付件数"
+ },
+ "Inspector/StaffStats_CureRate_CS": {
+  "src": "9e8e3d7b88",
+  "ja": "治癒率"
+ },
+ "Inspector/StaffStats_CustomerServiceSkill_CS": {
+  "src": "c318205317",
+  "ja": "接客スキル"
+ },
+ "Inspector/StaffStats_CustomersServed_CS": {
+  "src": "f8440f8797",
+  "ja": "接客した人数"
+ },
+ "Inspector/StaffStats_Deaths_CS": {
+  "src": "c790d70a19",
+  "ja": "死亡者数"
+ },
+ "Inspector/StaffStats_DiagnosisSkill_CS": {
+  "src": "fba92e8ad9",
+  "ja": "診断スキル"
+ },
+ "Inspector/StaffStats_FloorsCleaned_CS": {
+  "src": "3bb7f84062",
+  "ja": "掃除した汚れ"
+ },
+ "Inspector/StaffStats_GhostsCaptured_CS": {
+  "src": "c117a83e67",
+  "ja": "捕まえた幽霊"
+ },
+ "Inspector/StaffStats_MachinesRepaired_CS": {
+  "src": "be5c7adaf5",
+  "ja": "修理した装置"
+ },
+ "Inspector/StaffStats_MaintenanceSkill_CS": {
+  "src": "1ef2fd4079",
+  "ja": "メンテナンススキル"
+ },
+ "Inspector/StaffStats_MarketingCampaigns_CS": {
+  "src": "9d4d00fedb",
+  "ja": "キャンペーン数"
+ },
+ "Inspector/StaffStats_MarketingSkill_CS": {
+  "src": "8dccba9ef4",
+  "ja": "マーケティングスキル"
+ },
+ "Inspector/StaffStats_PatientsCured_CS": {
+  "src": "865513261a",
+  "ja": "完治させた患者"
+ },
+ "Inspector/StaffStats_PatientsDiagnosed_CS": {
+  "src": "3af008a8c1",
+  "ja": "診断した患者"
+ },
+ "Inspector/StaffStats_PlantsWatered_CS": {
+  "src": "383c03428a",
+  "ja": "水やりした植物"
+ },
+ "Inspector/StaffStats_ResearchSkill_CS": {
+  "src": "41348cba77",
+  "ja": "研究スキル"
+ },
+ "Inspector/StaffStats_Speed_CS": {
+  "src": "44877c6aa8",
+  "ja": "スピード"
+ },
+ "Inspector/StaffStats_ToiletsUnblocked_CS": {
+  "src": "b131e843fc",
+  "ja": "直したトイレ"
+ },
+ "Inspector/StaffStats_TreatmentFailed_CS": {
+  "src": "b8e46946b4",
+  "ja": "失敗した治療"
+ },
+ "Inspector/StaffStats_TreatmentSkill_CS": {
+  "src": "6da272671a",
+  "ja": "治療スキル"
+ },
+ "Inspector/StaffStats_UpgradeSkill_CS": {
+  "src": "a7b2cc7e83",
+  "ja": "アップグレードスキル"
+ },
+ "Inspector/StaffStats_VendingMachines_CS": {
+  "src": "18decd51ec",
+  "ja": "補充した自販機"
+ },
+ "Inspector/Staff_CurrentExpInRank_CS": {
+  "src": "24a61aebd8",
+  "ja": "現在のランクでの経験："
+ },
+ "Inspector/Staff_ReadyForPromotion_CS": {
+  "src": "18161601f2",
+  "ja": "昇進可能"
+ },
+ "Inspector/Staff_TrainingRequiredToPromote_CS": {
+  "src": "1fd2ca2481",
+  "ja": "昇進には研修が必要"
+ },
+ "Inspector/Stat_Attractiveness_CS": {
+  "src": "d515961d24",
+  "ja": "病院の魅力 {0}"
+ },
+ "Inspector/Stat_Boredom_CS": {
+  "src": "2180de08f5",
+  "ja": "退屈 {0}"
+ },
+ "Inspector/Stat_DiagnosisCertainty_CS": {
+  "src": "438da63d10",
+  "ja": "診断確度：{0}"
+ },
+ "Inspector/Stat_Energy_CS": {
+  "src": "9afbba5838",
+  "ja": "体力 {0}"
+ },
+ "Inspector/Stat_Happiness_CS": {
+  "src": "1e40f5793f",
+  "ja": "幸福度 {0}"
+ },
+ "Inspector/Stat_Health_CS": {
+  "src": "0c554b7c3c",
+  "ja": "健康 {0}"
+ },
+ "Inspector/Stat_Hunger_CS": {
+  "src": "38b0476beb",
+  "ja": "空腹 {0}"
+ },
+ "Inspector/Stat_Hygiene_CS": {
+  "src": "feeb62b32c",
+  "ja": "衛生 {0}"
+ },
+ "Inspector/Stat_IllnessDifficulty_CS": {
+  "src": "0f06ae7cf2",
+  "ja": "病気の難易度：{[VALUE]}"
+ },
+ "Inspector/Stat_IllnessReputation_CS": {
+  "src": "9f10754cfb",
+  "ja": "病気別の評判 {0}"
+ },
+ "Inspector/Stat_PriceReputation_CS": {
+  "src": "92907c24c7",
+  "ja": "料金の評判 {0}"
+ },
+ "Inspector/Stat_RoomAttractiveness_CS": {
+  "src": "92ec0ae8dc",
+  "ja": "部屋の魅力 {0}"
+ },
+ "Inspector/Stat_StaffSkill_CS": {
+  "src": "3723ff69ea",
+  "ja": "スタッフのスキル：{[VALUE]}"
+ },
+ "Inspector/Stat_Temp_Comfortable_CS": {
+  "src": "2416478923",
+  "ja": "快適"
+ },
+ "Inspector/Stat_Temp_TooCold_CS": {
+  "src": "365588d7e3",
+  "ja": "寒すぎる！"
+ },
+ "Inspector/Stat_Temp_TooHot_CS": {
+  "src": "65e7b4592c",
+  "ja": "暑すぎる！"
+ },
+ "Inspector/Stat_Temperature_CS": {
+  "src": "734bc9dea6",
+  "ja": "温度：{0}"
+ },
+ "Inspector/Stat_Thirst_CS": {
+  "src": "faeda13475",
+  "ja": "喉の渇き {0}"
+ },
+ "Inspector/Stat_Toilet_CS": {
+  "src": "1dc357603f",
+  "ja": "トイレ欲求 {0}"
+ },
+ "Inspector/Stat_Upgrades_CS": {
+  "src": "0b7730b550",
+  "ja": "アップグレード：{[VALUE]}"
+ },
+ "Inspector/TitleEdit/AcceptNameButton_CS": {
+  "src": "290e05bed3",
+  "ja": "名前の変更を確定"
+ },
+ "Inspector/TitleEdit/PatientNameEditButton_CS": {
+  "src": "10464bb7fe",
+  "ja": "患者の名前を変更"
+ },
+ "Inspector/TitleEdit/RoomNameEditButton_CS": {
+  "src": "6c70c4bcdc",
+  "ja": "部屋の名前を変更"
+ },
+ "Inspector/TitleEdit/StaffNameEditButton_CS": {
+  "src": "81180a8bb5",
+  "ja": "スタッフの名前を変更"
+ }
+}

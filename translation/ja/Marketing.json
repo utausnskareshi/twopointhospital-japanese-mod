@@ -1,0 +1,438 @@
+{
+ "Marketing/DLC_1/Illness_BarkingMad_Desc": {
+  "src": "e6294aa3e5",
+  "ja": "提案されているのは多方面からのアプローチです。具体的には、病院まで点々と続くドッグビスケットと気になる匂いの道しるべ、ご家族が身内の犬っぽい振る舞いに気づきやすくなるための啓発キャンペーン、そして近所の公園に病院ロゴ入りのテニスボールを置いておく作戦などです。"
+ },
+ "Marketing/DLC_1/Illness_BarkingMad_Name": {
+  "src": "7bdae3d9a3",
+  "ja": "ワンワン錯乱キャンペーン"
+ },
+ "Marketing/DLC_1/Illness_Frankenstein_Desc": {
+  "src": "1033391597",
+  "ja": "地元の修道士たちに連絡を取り、手近な鐘楼という鐘楼から、病院の所在地を単調な声で延々と唱えてもらいます。特に、廃墟や薄暗い森、中古ビデオ店の近くは重点的に。"
+ },
+ "Marketing/DLC_1/Illness_Frankenstein_Name": {
+  "src": "3db0357605",
+  "ja": "ツギハギモンスター・キャンペーン"
+ },
+ "Marketing/DLC_1/Illness_Robotzilla_Desc": {
+  "src": "b7cab86625",
+  "ja": "病院ロゴ入りのポップコーン容器とドリンクカップを地元の映画館に送り、ピカピカの超高層ビルが出てくるアクション映画や、ありえないほど小ぎれいで天井の高いマンションが出てくるラブコメの上映中に使ってもらいます。映画の影響を和らげる狙いもあります。"
+ },
+ "Marketing/DLC_1/Illness_Robotzilla_Name": {
+  "src": "c16c0ece3a",
+  "ja": "メトロポリズム・キャンペーン"
+ },
+ "Marketing/DLC_2/Illness_8Ball_Desc": {
+  "src": "79e4df2f98",
+  "ja": "ネジ外れボールの患者は頭の重さでしょっちゅう倒れるため、普通の人より足首の高さで過ごす時間が長いと考えられます。地面近くにある手頃な価格の広告スペースを大量に借りて、彼らを狙い撃ちしましょう。"
+ },
+ "Marketing/DLC_2/Illness_8Ball_Name": {
+  "src": "85d2c05b10",
+  "ja": "ネジ外れボール・キャンペーン"
+ },
+ "Marketing/DLC_2/Illness_BlankLooks_Desc": {
+  "src": "644e18459e",
+  "ja": "B・F・イエティがナレーションを務める映像広告を制作し、のっぺらぼう化の初期症状についての認知を広めましょう。"
+ },
+ "Marketing/DLC_2/Illness_BlankLooks_Name": {
+  "src": "975b8b4de4",
+  "ja": "のっぺらぼうキャンペーン"
+ },
+ "Marketing/DLC_2/Illness_Explorer_Desc": {
+  "src": "1e48efc12a",
+  "ja": "『ツーポイント・スクワブラー』紙にお金を払い、さりげない言葉の手がかりを少しずつ載せてもらいましょう。それらをつなぎ合わせると、病院には秘宝だらけの秘密のダンジョンがあり、ざれ歌を詠むゴーレムと数十個の罠に守られている…と読み取れる仕掛けです。"
+ },
+ "Marketing/DLC_2/Illness_Explorer_Name": {
+  "src": "d914854d79",
+  "ja": "サビつき冒険心キャンペーン"
+ },
+ "Marketing/DLC_3/Illness_Asto_Name": {
+  "src": "f9fdfbd888",
+  "ja": "人間味不足キャンペーン"
+ },
+ "Marketing/DLC_3/Illness_Astro_Description": {
+  "src": "de43299979",
+  "ja": "他の惑星で認知を広め、ツーポイント郡にこっそり溶け込むなら今ほど簡単なときはない、とエイリアンたちに知らせるキャンペーンです。使用する媒体は、のろし、水道水に溶かした化学的メッセージ、そして旋律のある金切り声などです。"
+ },
+ "Marketing/DLC_3/Illness_Astro_Name": {
+  "src": "f9fdfbd888",
+  "ja": "人間味不足キャンペーン"
+ },
+ "Marketing/DLC_3/Illness_Cardboard_Description": {
+  "src": "022b7fda52",
+  "ja": "長距離宇宙輸送用の梱包材のスポンサーになり、具合の悪い旅行者たちが箱から出されたその瞬間に、当院へ来ればいいとわかるようにしましょう。"
+ },
+ "Marketing/DLC_3/Illness_Cardboard_Name": {
+  "src": "fcfa350f53",
+  "ja": "ぺちゃんこ梱包キャンペーン"
+ },
+ "Marketing/DLC_3/Illness_Frog_Description": {
+  "src": "23fc55cefd",
+  "ja": "ペバリー・カエル保護区とその周辺に暗号化されたメッセージを流す費用を出し、閉じ込められている両生類型エイリアンたちに当院のサービスを知らせましょう。"
+ },
+ "Marketing/DLC_3/Illness_Frog_Name": {
+  "src": "44e56687b6",
+  "ja": "帰れないカエル・キャンペーン"
+ },
+ "Marketing/DLC_4/Illness_Pinocchio_Desc": {
+  "src": "0720e4697b",
+  "ja": "手の込んだ誘惑を次々と仕掛ける資金を出し、患者を病院へとおびき寄せながら、正直さと大工仕事についての大切な教訓を授けましょう。"
+ },
+ "Marketing/DLC_4/Illness_Pinocchio_Name": {
+  "src": "1e034acd02",
+  "ja": "ウソつき虫キャンペーン"
+ },
+ "Marketing/DLC_4/Illness_Scarecrow_Desc": {
+  "src": "85ed3da374",
+  "ja": "農家にお金を払い、カボチャやズッキーニなど、畑にお住まいのウリ科の皆さんの背中に、ターゲット向けのメッセージを彫り込んでもらいましょう。"
+ },
+ "Marketing/DLC_4/Illness_Scarecrow_Name": {
+  "src": "f2d168214b",
+  "ja": "わら乱しキャンペーン"
+ },
+ "Marketing/DLC_4/Illness_Tech_Desc": {
+  "src": "e0a98a135f",
+  "ja": "高度に洗練された二段構えの作戦です。ステップ1：郡で最も人気のソフトウェアやサービスのコードに、謎めいたメッセージを織り込みます。ステップ2：いくつかの掲示板にそのことを書き込みます。"
+ },
+ "Marketing/DLC_4/Illness_Tech_Name": {
+  "src": "3acb9be310",
+  "ja": "バグパッチ・キャンペーン"
+ },
+ "Marketing/DLC_4/Room_PlantWard_Desc": {
+  "src": "aeb4ed9653",
+  "ja": "くねくね踊る、空気で膨らむあの人形を何体かレンタルし、地元の園芸店で当院の薬草園での治療を宣伝しましょう。"
+ },
+ "Marketing/DLC_4/Room_PlantWard_Name": {
+  "src": "dca03e245f",
+  "ja": "薬草園キャンペーン"
+ },
+ "Marketing/DLC_5/Illness_Mud_Desc": {
+  "src": "8cf7a7b0a4",
+  "ja": "凧や旗に取り付けた啓発ポスターは、郡内の泥まみれの病人たちの目を引くことがわかっています。さらに、場内アナウンスやラジオ、焼いたCDでもお知らせを流します。とにかく何かを聴くのが大好きな人たちなので…"
+ },
+ "Marketing/DLC_5/Illness_Mud_Name": {
+  "src": "fbacfb830c",
+  "ja": "土に還りかけキャンペーン"
+ },
+ "Marketing/DLC_5/Illness_Stuntman_Desc": {
+  "src": "4727a35a47",
+  "ja": "命知らずな人々を狙って、ヘルメットの内側に入れる小さな広告と、地面に描く巨大な広告を発注しましょう。飛行機から飛び降りるときや、飛行機を飛び越えるときに目に入るはずです。"
+ },
+ "Marketing/DLC_5/Illness_Stuntman_Name": {
+  "src": "5c0c7160a0",
+  "ja": "スタントラブル・キャンペーン"
+ },
+ "Marketing/DLC_5/Illness_ToySoldier_Desc": {
+  "src": "6e246889a8",
+  "ja": "おもちゃに付いてくる小さな紙の説明書に、病気の啓発情報を載せてもらいましょう。みんな、あれを隅から隅まで熟読しますからね。さらに、爆発の絵と「ドカプリン」のような文字が入った看板も発注して、好戦的な病と戦っている可能性が最も高い人々を引きつけます。"
+ },
+ "Marketing/DLC_5/Illness_ToySoldier_Name": {
+  "src": "2b3cbc1d83",
+  "ja": "二等兵パーツ・キャンペーン"
+ },
+ "Marketing/DLC_7/Illness_Hives_Desc": {
+  "src": "d5715ef9a9",
+  "ja": "情報量たっぷりのダンスでハチたちを誘い出し、ハチの巣頭の患者を病院へ群がらせましょう。"
+ },
+ "Marketing/DLC_7/Illness_Hives_Name": {
+  "src": "6c4c05ccb2",
+  "ja": "ハチの巣頭キャンペーン"
+ },
+ "Marketing/DLC_7/Illness_Snowballed_Desc": {
+  "src": "bf89a4bfa9",
+  "ja": "スノープロブレムの治療施設を紹介するパンフレットを、今にも崩れそうな山の斜面に置いておきましょう。次の雪崩が起きれば、まさに届くべき場所へ運ばれていくはずです。"
+ },
+ "Marketing/DLC_7/Illness_Snowballed_Name": {
+  "src": "40b1b77967",
+  "ja": "スノープロブレム・キャンペーン"
+ },
+ "Marketing/DLC_7/Illness_UnderTheWeather_Desc": {
+  "src": "a21ef19d29",
+  "ja": "思わずバシャバシャ踏み込みたくなる水たまりに防水チラシを次々と忍ばせて、どんより気分の患者にアピールしましょう。"
+ },
+ "Marketing/DLC_7/Illness_UnderTheWeather_Name": {
+  "src": "bd9bdaff51",
+  "ja": "どんより気分キャンペーン"
+ },
+ "Marketing/DLC_7/Recruitment_Qualification_Driving_Desc": {
+  "src": "1d6658678a",
+  "ja": "地元の自動車教習所の教官たちにお金を払い、成績優秀な教習生をそれとなく医療の道へ導いてもらいましょう。"
+ },
+ "Marketing/DLC_7/Recruitment_Qualification_Driving_Name": {
+  "src": "0ac8d9d3ff",
+  "ja": "ドライバー募集キャンペーン"
+ },
+ "Marketing/DLC_7/Recruitment_Qualification_Flying_Desc": {
+  "src": "1425ffed5c",
+  "ja": "郡内各地の丘の斜面に、高度30,000フィートからでも読めるほど巨大な文字で求人広告を描きましょう。"
+ },
+ "Marketing/DLC_7/Recruitment_Qualification_Flying_Name": {
+  "src": "343a6186b1",
+  "ja": "パイロット募集キャンペーン"
+ },
+ "Marketing/General_L_Desc": {
+  "src": "87b7cd4e40",
+  "ja": "大スター俳優ロデリック・クッションを起用した大々的なテレビキャンペーンで、評判を大きく押し上げましょう。"
+ },
+ "Marketing/General_L_Name": {
+  "src": "279a4854f0",
+  "ja": "大規模キャンペーン"
+ },
+ "Marketing/General_M_Desc": {
+  "src": "e167a4c21a",
+  "ja": "病院を推すポスターをシリーズで制作し、郡内各地に掲示して評判を高めましょう。"
+ },
+ "Marketing/General_M_Name": {
+  "src": "90cc02a6aa",
+  "ja": "中規模キャンペーン"
+ },
+ "Marketing/General_S_Desc": {
+  "src": "b90517c27c",
+  "ja": "『ツーポイント・スクワブラー』紙の恋人募集欄に広告を出して、評判をちょっぴり上げましょう。"
+ },
+ "Marketing/General_S_Name": {
+  "src": "7be999c3f4",
+  "ja": "小規模キャンペーン"
+ },
+ "Marketing/Illness_8Bit_Desc": {
+  "src": "29055e7d8c",
+  "ja": "低解像度な人々をビット単位でいじり倒す広告キャンペーンです。時には愛のムチも必要なのです。"
+ },
+ "Marketing/Illness_8Bit_Name": {
+  "src": "e0f3a2ac47",
+  "ja": "ドット絵症キャンペーン"
+ },
+ "Marketing/Illness_AnimalMagnetism_Desc": {
+  "src": "7ab21662c7",
+  "ja": "甲高いホイッスルを鳴らして、動物まみれの変わり者たちを呼び寄せます。"
+ },
+ "Marketing/Illness_AnimalMagnetism_Name": {
+  "src": "b1aba1e5e4",
+  "ja": "野獣系フェロモン・キャンペーン"
+ },
+ "Marketing/Illness_Clown_Desc": {
+  "src": "bd3012641a",
+  "ja": "ピエロ用のエサを病院の敷地じゅうにばらまき、半径2マイル以内のピエロをおびき寄せます。ほぼ安全で、溶けてしまうピエロはわずか1%です。"
+ },
+ "Marketing/Illness_Clown_Name": {
+  "src": "71046b1d75",
+  "ja": "ピエロ・キャンペーン"
+ },
+ "Marketing/Illness_Cubism_Desc": {
+  "src": "d3143c4273",
+  "ja": "郡内の美術館やギャラリーに啓発パンフレットを送り、キュビズムに苦しむ人々を呼び込みます。"
+ },
+ "Marketing/Illness_Cubism_Name": {
+  "src": "2d695f0c42",
+  "ja": "キュビズム・キャンペーン"
+ },
+ "Marketing/Illness_ElectricShock_Desc": {
+  "src": "0c83223f11",
+  "ja": "くしゃみをするたびにペットや大切な人を感電させてしまう人々に向けて、雑誌に広告を出しましょう。"
+ },
+ "Marketing/Illness_ElectricShock_Name": {
+  "src": "2b8a3ce857",
+  "ja": "ビリビリショック・キャンペーン"
+ },
+ "Marketing/Illness_GreyAnatomy_Desc": {
+  "src": "9400054086",
+  "ja": "医師同士がイチャつきまくる人気医療ドラマの放送中に流す、テレビ広告キャンペーンです。"
+ },
+ "Marketing/Illness_GreyAnatomy_Name": {
+  "src": "3d99a44455",
+  "ja": "グレイ・アナトミー・キャンペーン"
+ },
+ "Marketing/Illness_LightHeaded_Desc": {
+  "src": "86984fa5cc",
+  "ja": "巨大な蛾の写真を使った看板キャンペーンです。なぜか頭が電球の人々が引き寄せられるようです。謎ですね。"
+ },
+ "Marketing/Illness_LightHeaded_Name": {
+  "src": "a7208920e6",
+  "ja": "ヘッドライト症キャンペーン"
+ },
+ "Marketing/Illness_Mummy_Desc": {
+  "src": "1d771292c1",
+  "ja": "通りすがりのミイラをおびき寄せるため、病院の敷地じゅうに財宝をばらまきます。"
+ },
+ "Marketing/Illness_Mummy_Name": {
+  "src": "eb7cff5301",
+  "ja": "早すぎたミイラ化キャンペーン"
+ },
+ "Marketing/Illness_Pandemic_Desc": {
+  "src": "8ca4d5751e",
+  "ja": "キッチン絡みの災難に苦しむ人々の窮状に迫る、短編ドキュメンタリーを公開します。"
+ },
+ "Marketing/Illness_Pandemic_Name": {
+  "src": "fd452e82fd",
+  "ja": "フライパンデミック・キャンペーン"
+ },
+ "Marketing/Illness_QueenComplex_Desc": {
+  "src": "7d9205fa46",
+  "ja": "病院の敷地内で大音量のロックを流し、自分をロックスターだと思い込んでいる人々を呼び寄せます。"
+ },
+ "Marketing/Illness_QueenComplex_Name": {
+  "src": "bfe4ba5f6c",
+  "ja": "ロイヤルフラッシュ・キャンペーン"
+ },
+ "Marketing/Illness_Room_DNA_Desc": {
+  "src": "b257e64258",
+  "ja": "地元のアマチュア劇団に、DNAとは何かを雰囲気たっぷりに解説する教育劇を上演してもらい、遺伝性の病気を抱えた患者を呼び込みましょう。"
+ },
+ "Marketing/Illness_Room_DNA_Name": {
+  "src": "adf57c7ac6",
+  "ja": "DNAキャンペーン"
+ },
+ "Marketing/Illness_Room_FractureWard_Desc": {
+  "src": "f8ee17105b",
+  "ja": "郡内で最も事故が起きやすい場所に広告を設置します。"
+ },
+ "Marketing/Illness_Room_FractureWard_Name": {
+  "src": "723d4c4b4b",
+  "ja": "骨折キャンペーン"
+ },
+ "Marketing/Illness_Room_Injection_Desc": {
+  "src": "c946c8b062",
+  "ja": "注射針が主役のキャンペーンです。だって、みんな注射針が大好きですからね。"
+ },
+ "Marketing/Illness_Room_Injection_Name": {
+  "src": "5dd2692802",
+  "ja": "注射キャンペーン"
+ },
+ "Marketing/Illness_Room_Pharmacy_Desc": {
+  "src": "b19a06a426",
+  "ja": "この病院で使っている素晴らしい新薬の数々を広める啓発キャンペーンを始めましょう。薬局の患者が増えるはずです。"
+ },
+ "Marketing/Illness_Room_Pharmacy_Name": {
+  "src": "350567ac1c",
+  "ja": "薬局キャンペーン"
+ },
+ "Marketing/Illness_Room_Psychiatry_Desc": {
+  "src": "6744a4b281",
+  "ja": "ツーポイントラジオにお金を払えば、みんなが寝静まっている間に、足のつかない、それでいて効果抜群の広告を電波に乗せて流してもらえます。これで精神科の患者をおびき寄せられるはずです。"
+ },
+ "Marketing/Illness_Room_Psychiatry_Name": {
+  "src": "38bdd5d910",
+  "ja": "精神科キャンペーン"
+ },
+ "Marketing/Illness_Room_Surgery_Desc": {
+  "src": "170b2a1c43",
+  "ja": "体の中から何かを取り出してもらうメリットを描いたポスターをシリーズで出稿して、外科の患者を増やしましょう。"
+ },
+ "Marketing/Illness_Room_Surgery_Name": {
+  "src": "ef3b6f3bd8",
+  "ja": "外科キャンペーン"
+ },
+ "Marketing/Illness_Room_Ward_Desc": {
+  "src": "399bf7ef48",
+  "ja": "当院の病棟のベッドはこのあたりで一番寝心地がいい、という噂を流しましょう。それだけで病棟の患者数は増えるはずです。"
+ },
+ "Marketing/Illness_Room_Ward_Name": {
+  "src": "15783089ea",
+  "ja": "病棟キャンペーン"
+ },
+ "Marketing/Illness_TurtleHead_Desc": {
+  "src": "da529f351a",
+  "ja": "当院が特許を持つターボ・スッポンの科学的な仕組みを解説する、ためになる動画で首ひっこみ思案の患者を呼び込みましょう。"
+ },
+ "Marketing/Illness_TurtleHead_Name": {
+  "src": "a0b876e678",
+  "ja": "首ひっこみ思案キャンペーン"
+ },
+ "Marketing/Recruitment_Assistants_Desc": {
+  "src": "ad38c7c107",
+  "ja": "詩のコンテストを装ってアシスタントたちをだまし、この病院の求人に応募させましょう。"
+ },
+ "Marketing/Recruitment_Assistants_Name": {
+  "src": "c748b29dad",
+  "ja": "アシスタント募集キャンペーン"
+ },
+ "Marketing/Recruitment_Doctors_Desc": {
+  "src": "462203aba9",
+  "ja": "当院の医師たちにお金を払って、医師の集まりで医師仲間たちに当院の良いうわさを広めてもらいましょう。"
+ },
+ "Marketing/Recruitment_Doctors_Name": {
+  "src": "e02abd3f06",
+  "ja": "医師募集キャンペーン"
+ },
+ "Marketing/Recruitment_Janitors_Desc": {
+  "src": "7ae76a7ae9",
+  "ja": "プロのカーリング選手をはじめとする、恐るべきほうきさばきの猛者たちを用務員として迎え入れる採用キャンペーンです。"
+ },
+ "Marketing/Recruitment_Janitors_Name": {
+  "src": "d520ae0c3f",
+  "ja": "用務員募集キャンペーン"
+ },
+ "Marketing/Recruitment_Nurses_Desc": {
+  "src": "8bbf6ae309",
+  "ja": "『ツーポイント・スクワブラー』紙に見開き広告を出して、当院の素晴らしい看護師の求人を大々的にアピールしましょう。"
+ },
+ "Marketing/Recruitment_Nurses_Name": {
+  "src": "0c6f78be7c",
+  "ja": "看護師募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Genetics_Desc": {
+  "src": "b9ba33a2f5",
+  "ja": "郡内の名だたる温室すべてにニュースレターを送り、遺伝学の専門家を呼び込みましょう。植物も人間も、そう変わらないはずです。"
+ },
+ "Marketing/Recruitment_Qualification_Genetics_Name": {
+  "src": "009ee18dcd",
+  "ja": "遺伝学者募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_GhostCapture_Desc": {
+  "src": "3ab15b7560",
+  "ja": "ハリソン・ウルフの「パラノーマル・プロアクティブ」運動に寄付すれば、知り合いの資格持ち幽霊ハンターたちに口をきいてもらえます。"
+ },
+ "Marketing/Recruitment_Qualification_GhostCapture_Name": {
+  "src": "11df8784ed",
+  "ja": "幽霊ハンター募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Marketing_Desc": {
+  "src": "d55d12bed5",
+  "ja": "高度なマーケティング手法を巧みに使いこなす当院の姿を見せれば、同業のマーケターたちも感心するはずです。広告用の飛行船を借りましょう。きっと話に乗ってきますよ。"
+ },
+ "Marketing/Recruitment_Qualification_Marketing_Name": {
+  "src": "bc1f2eedb1",
+  "ja": "マーケター募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Mechanics_Desc": {
+  "src": "7290cc8a61",
+  "ja": "郡随一の工学専門誌『ネジにぞっこん』に広告を出して、資格を持つ整備士を呼び込みましょう。"
+ },
+ "Marketing/Recruitment_Qualification_Mechanics_Name": {
+  "src": "ecf642097b",
+  "ja": "メカニック募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Psychiatry_Desc": {
+  "src": "f01f726c67",
+  "ja": "サブリミナル広告キャンペーンで、精神科医たちを本人の意思に反してこの病院の求人に応募させます。"
+ },
+ "Marketing/Recruitment_Qualification_Psychiatry_Name": {
+  "src": "08ed8cc638",
+  "ja": "精神科医募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Radiology_Desc": {
+  "src": "5bde462219",
+  "ja": "お金を払って今月号の『元バングル社員サポートグループ』会報に広告を載せてもらい、仕事を探している資格持ちの放射線科医がいないか探りましょう。"
+ },
+ "Marketing/Recruitment_Qualification_Radiology_Name": {
+  "src": "3e098b1f7e",
+  "ja": "放射線科医募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Research_Desc": {
+  "src": "bba15caa9e",
+  "ja": "研究に興味のあるマッドサイエンティスト系の人材を集める採用キャンペーンです。"
+ },
+ "Marketing/Recruitment_Qualification_Research_Name": {
+  "src": "92a586a0d0",
+  "ja": "研究者募集キャンペーン"
+ },
+ "Marketing/Recruitment_Qualification_Surgery_Desc": {
+  "src": "7c6c6f2eda",
+  "ja": "ツーポイント郡じゅうの肉屋やデリにポスターを貼り出して、失業中の外科医を呼び込みましょう。"
+ },
+ "Marketing/Recruitment_Qualification_Surgery_Name": {
+  "src": "a802f6aa2a",
+  "ja": "外科医募集キャンペーン"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "Character/Attributes/01_Hunger_CS": {
+  "src": "5994ce026a",
+  "ja": "空腹"
+ },
+ "Character/Attributes/02_Thirst_CS": {
+  "src": "8ec5c0777f",
+  "ja": "喉の渇き"
+ },
+ "Character/Attributes/03_Toilet_CS": {
+  "src": "151ba3f7db",
+  "ja": "トイレ"
+ },
+ "Character/Attributes/04_Boredom_CS": {
+  "src": "6438531e07",
+  "ja": "退屈"
+ },
+ "Character/Attributes/05_Litter_CS": {
+  "src": "888147940b",
+  "ja": "ゴミ"
+ },
+ "Character/Attributes/06_Energy_CS": {
+  "src": "5cc28f3111",
+  "ja": "体力"
+ },
+ "Character/Attributes/07_Health_CS": {
+  "src": "605669cab9",
+  "ja": "健康"
+ },
+ "Character/Attributes/08_Happiness_CS": {
+  "src": "edccf286cc",
+  "ja": "幸福度"
+ },
+ "Character/Attributes/09_XP_CS": {
+  "src": "9b57db6e9d",
+  "ja": "経験値"
+ },
+ "Character/Attributes/10_Nausea_CS": {
+  "src": "62f8700289",
+  "ja": "吐き気"
+ },
+ "Character/Attributes/11_Hygiene_CS": {
+  "src": "38a12a3858",
+  "ja": "衛生"
+ },
+ "Character/Attributes/12_Temperature_CS": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Character/Modifiers/CustomerService_Description_CS": {
+  "src": "b0004a66eb",
+  "ja": "接客スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/DiagnosisRoom_Description_CS": {
+  "src": "7b109212c6",
+  "ja": "{[ROOM]}での診断スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/Diagnosis_Description_CS": {
+  "src": "6658ddc471",
+  "ja": "診断スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/Happiness_Description_CS": {
+  "src": "64c8efd6e6",
+  "ja": "幸福度{[PERCENT]}"
+ },
+ "Character/Modifiers/Maintenance_Description_CS": {
+  "src": "756d8f05fa",
+  "ja": "メンテナンススキル{[PERCENT]}"
+ },
+ "Character/Modifiers/Marketing_Description_CS": {
+  "src": "5b99d21c04",
+  "ja": "マーケティングスキル{[PERCENT]}"
+ },
+ "Character/Modifiers/MovementSpeed_Description_CS": {
+  "src": "0040e35f6a",
+  "ja": "移動速度{[PERCENT]}"
+ },
+ "Character/Modifiers/Research_Description_CS": {
+  "src": "5c7377c72b",
+  "ja": "研究スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/TimeTunnelDuration_Description_CS": {
+  "src": "24863546d4",
+  "ja": "キノウモドールの設定を高速化"
+ },
+ "Character/Modifiers/TrainingLearning_Description_CS": {
+  "src": "f4412aaf8f",
+  "ja": "学習速度{[PERCENT]}"
+ },
+ "Character/Modifiers/TrainingTeaching_Description_CS": {
+  "src": "fe89c4855a",
+  "ja": "指導速度{[PERCENT]}"
+ },
+ "Character/Modifiers/TreatmentRoom_Description_CS": {
+  "src": "c7edb70d29",
+  "ja": "{[ROOM]}での治療スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/Treatment_Description_CS": {
+  "src": "889e4e990f",
+  "ja": "治療スキル{[PERCENT]}"
+ },
+ "Character/Modifiers/UpgradeItem_Description_CS": {
+  "src": "7bb1ad375a",
+  "ja": "アップグレードスキル{[PERCENT]}"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "TRC/FrontEnd/CurrentUserAvatarInvalid": {
+  "src": "989640c4a0",
+  "ja": "ユーザーのアバターを取得できませんでした。"
+ },
+ "TRC/FrontEnd/CurrentUserEnumerateDLCFailed": {
+  "src": "93415883f8",
+  "ja": "現在のユーザーのアカウント購入情報を取得できませんでした。"
+ },
+ "TRC/FrontEnd/CurrentUserErrorTitle": {
+  "src": "902b0d55fd",
+  "ja": "エラー"
+ },
+ "TRC/FrontEnd/CurrentUserGetAchievementsFailed": {
+  "src": "713ce4e623",
+  "ja": "現在のユーザーの実績データを取得できませんでした。"
+ },
+ "TRC/FrontEnd/CurrentUserHasChangedReturnToMainMenu_Console": {
+  "src": "22ac8f91a3",
+  "ja": "現在のユーザーが変更されたため、メインメニューに戻ります。"
+ },
+ "TRC/FrontEnd/CurrentUserInfoTitle": {
+  "src": "4059b0251f",
+  "ja": "情報"
+ },
+ "TRC/FrontEnd/CurrentUserLicenseNotValid": {
+  "src": "d12c4ad5d8",
+  "ja": "現在ログインしているユーザーには、このアプリを起動するライセンスがありません。"
+ },
+ "TRC/FrontEnd/CurrentUserRefreshFailed": {
+  "src": "b31a373276",
+  "ja": "現在のユーザーのクラウドセーブデータを読み込めませんでした。"
+ },
+ "TRC/FrontEnd/PressToStartMessage_Console": {
+  "src": "ecf8f024aa",
+  "ja": "{[Menu/InputActions/StartScreenContinue]}を押してスタート"
+ },
+ "TRC/Network/ConnectionLost": {
+  "src": "b02b91fcd7",
+  "ja": "インターネットへの接続が切断されました。オンラインのゲーム機能は利用できなくなります。"
+ }
+}

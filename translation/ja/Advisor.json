@@ -1,0 +1,790 @@
+{
+ "Advisor/Aliens_TooManyAliens": {
+  "src": "a5cf003575",
+  "ja": "現在、普通の人間に化けた宇宙人が病院内に大勢まぎれ込んでいます。今すぐ見つけ出して、母星へお帰りいただきましょう！\t"
+ },
+ "Advisor/Aliens_TooManyPaparazzi": {
+  "src": "a48b747cb1",
+  "ja": "現在、普通の来院者に化けたパパラッチが病院内に大勢まぎれ込んでいます。今すぐ見つけ出して、お引き取りいただきましょう！\t"
+ },
+ "Advisor/CareerGoalComplete_CS": {
+  "src": "aa9d95b448",
+  "ja": "キャリア目標達成：<style=\"AdvisorHighlight\">{[OBJECTIVE]}</style>\n報酬を受け取るには、地図画面のキャリア目標一覧を開いてください。"
+ },
+ "Advisor/CareerGoalRewards_CS": {
+  "src": "83f0b6dff8",
+  "ja": "ツーポイント保健省から報酬が授与されました：<style=\"AdvisorHighlight\">{[REWARD]}</style>"
+ },
+ "Advisor/Challenge_Completed": {
+  "src": "2ffae4e0a6",
+  "ja": "チャレンジ達成：<style=\"AdvisorHighlight\">{[NAME]}</style>\n報酬：<style=\"AdvisorHighlight\">{[REWARDS]}</style>"
+ },
+ "Advisor/Challenge_Failed": {
+  "src": "0af9834a8d",
+  "ja": "チャレンジ失敗：<style=\"AdvisorHighlight\">{[NAME]}</style>\nペナルティ：<style=\"AdvisorHighlight\">{[REWARDS]}</style>"
+ },
+ "Advisor/Challenge_HordeWave": {
+  "src": "973529c3bd",
+  "ja": "ウェーブ<style=\"AdvisorHighlight\">{[WAVE]}</style>、スタートです！"
+ },
+ "Advisor/Challenge_HordeWave_Failed": {
+  "src": "e38788d9f5",
+  "ja": "今回のウェーブでは、{[PROCESSED]}人中{[CURED]}人の患者を治しました。残念ながら、治癒率{[CURERATE]}では目標の{[TARGET]}に届かず、このウェーブはやり直しです。"
+ },
+ "Advisor/Challenge_WaveObjectivesHordeWave_Failed": {
+  "src": "522a15ff51",
+  "ja": "{[PROCESSED]}人の患者全員への対応を終えてウェーブは終了しましたが、ウェーブ目標をすべては達成できませんでした。残念ながら、このウェーブはやり直しです。"
+ },
+ "Advisor/CheckLeaderboards_CS": {
+  "src": "14ab77b8c9",
+  "ja": "概要画面の「ランキング」タブで、フレンドやライバル病院と比べた成績を確認しましょう。"
+ },
+ "Advisor/DLC_6/General_NeedTimeTunnel": {
+  "src": "deae472d35",
+  "ja": "時代迷子の患者を元の時代へ帰すには、<style=\"AdvisorHighlight\">時めきルーム</style>が必要です。"
+ },
+ "Advisor/DLC_6/General_TimeSickArrivals": {
+  "src": "a52da450ca",
+  "ja": "新しいタイムポータルが起動すると、稼働中のすべてのタイムポータルから、時間酔いの患者がより頻繁にやって来るようになります。"
+ },
+ "Advisor/DLC_6/General_TimeTunnelCalibration": {
+  "src": "bffc589b41",
+  "ja": "時めきルーム：キノウモドールは、別の時代に切り替えるたびに再調整の時間が必要です。患者を時代ごとにまとめて、無駄な再調整の時間を省きましょう。"
+ },
+ "Advisor/DLC_6/General_TimeTunnelQueue": {
+  "src": "36fccb8bfe",
+  "ja": "時めきルームに待ち列ができています。アシスタントに研修を受けさせる、待ち列の患者を時代ごとにまとめる、時めきルームを増設する、などの対策を検討しましょう。"
+ },
+ "Advisor/DLC_7/General_AssignAmbulances": {
+  "src": "c15dd912ee",
+  "ja": "順位表を駆け上がる一番の近道は、すべての救急車に必ず出動先を割り当てておくことです。"
+ },
+ "Advisor/DLC_7/General_AssignMultipleAmbulances": {
+  "src": "dc185abe02",
+  "ja": "1件の救急要請に、複数の救急車を割り当てることもできます。"
+ },
+ "Advisor/DLC_7/General_GretchenTeach": {
+  "src": "bb7facabec",
+  "ja": "救急車の故障にグレッチェンの修理が追いつかないようなら、彼女に用務員を指導してもらうといいでしょう。"
+ },
+ "Advisor/DLC_7/General_MultiTreatmentRooms": {
+  "src": "d9094c4514",
+  "ja": "この部屋には治療装置とスタッフを追加で配置でき、より素早く患者をさばけるようになります。"
+ },
+ "Advisor/DLC_7/General_NeedMoreCloudComputingRooms": {
+  "src": "b9765746fa",
+  "ja": "クラウド演算室の前に待ち列ができています。部屋を拡張するか、もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/DLC_7/General_NeedMoreDrivers": {
+  "src": "a1967f50ff",
+  "ja": "手の空いている「運転」資格持ちのスタッフが足りず、救急車を出せません。研修を受けさせるか、追加で雇うことを検討しましょう。"
+ },
+ "Advisor/DLC_7/General_NeedMorePilots": {
+  "src": "068d0bbf1e",
+  "ja": "手の空いている「飛行」資格持ちのスタッフが足りず、救急機を飛ばせません。研修を受けさせるか、追加で雇うことを検討しましょう。"
+ },
+ "Advisor/DLC_7/General_NeedMorePowderRoomRooms": {
+  "src": "4943814970",
+  "ja": "パウダールームの前に待ち列ができています。部屋を拡張するか、もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/DLC_7/General_NeedMoreWaxWorksRooms": {
+  "src": "853187059e",
+  "ja": "ミツロウ工房の前に待ち列ができています。部屋を拡張するか、もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/DLC_7/General_RivalHospitalStrategy": {
+  "src": "77c7348355",
+  "ja": "敵を知れば百戦危うからず。ライバルの救急車や采配に目を光らせ、弱点を突きましょう。"
+ },
+ "Advisor/DLC_7/Tutorial_AmbulanceMaintenance": {
+  "src": "8f8886e0a6",
+  "ja": "救急車はある程度の距離を走ると、グレッチェンによる整備が必要になります。"
+ },
+ "Advisor/DLC_7/Tutorial_AssignAmbulance": {
+  "src": "c7c64e1053",
+  "ja": "「割り当て」ボタンをクリックすると、救急要請に救急車を割り当てられます。"
+ },
+ "Advisor/DLC_7/Tutorial_BuildAmbulance": {
+  "src": "043c68358b",
+  "ja": "病院の前にある救急車ステーションをクリックすると、救急車を作れます。"
+ },
+ "Advisor/DLC_7/Tutorial_DrivingQualifications": {
+  "src": "bc23794032",
+  "ja": "救急車の乗務員には、「運転」資格を持つ医師や看護師が必要です。"
+ },
+ "Advisor/DLC_7/Tutorial_ReadEmergencyDescriptions": {
+  "src": "57fd7be29d",
+  "ja": "大規模救急の報告書には、予想される病気のヒントが書かれていることがよくあります。必ず目を通しておきましょう。"
+ },
+ "Advisor/DLC_7/Tutorial_RepairAmbulance": {
+  "src": "cee727fa39",
+  "ja": "新しい救急車は、出動させる前にグレッチェンに整備してもらう必要があります。"
+ },
+ "Advisor/DLC_7/Tutorial_SatNav": {
+  "src": "9214d09890",
+  "ja": "カーナビのアイコンをクリックすると、出動マップが開きます。"
+ },
+ "Advisor/DLC_Opportunities": {
+  "src": "9bd398e7c4",
+  "ja": "郡の<style=\"AdvisorHighlight\">北部</style>と<style=\"AdvisorHighlight\">南部</style>で、わが組織にとって<style=\"AdvisorHighlight\">新たなチャンス</style>が生まれています。見てみましょう。"
+ },
+ "Advisor/DLC_Opportunities_AllOver": {
+  "src": "1db361b022",
+  "ja": "郡内の各地で、わが組織にとって<style=\"AdvisorHighlight\">新たなチャンス</style>が生まれています。あちこち見て回りましょう。"
+ },
+ "Advisor/Finance_CashFlowWarning": {
+  "src": "d83a15e5ac",
+  "ja": "病院の収入で経費をまかなえていません。支出を抑えることを考えましょう…それか、もっと稼ぐか。"
+ },
+ "Advisor/Finance_LowMoney": {
+  "src": "ced156ebf3",
+  "ja": "資金がだいぶ心もとなくなってきました。請求書の支払いができるか不安です。融資を受けるべきでしょうか？"
+ },
+ "Advisor/Finance_NegativeMoney": {
+  "src": "73f7a6edaf",
+  "ja": "病院の資金がマイナスになっています。融資を受けたほうがいいかもしれません。"
+ },
+ "Advisor/Finance_RefusedToPay_Diagnosis_CS": {
+  "src": "eb4630cdb8",
+  "ja": "ある患者が、<style=\"AdvisorHighlight\">{[ROOM]}</style>での診断料<style=\"AdvisorHighlight\">{[PRICE]}</style>の支払いを拒みました。料金が高すぎるのでしょうか？"
+ },
+ "Advisor/Finance_RefusedToPay_Item_CS": {
+  "src": "93d8570406",
+  "ja": "ある患者が、<style=\"AdvisorHighlight\">{[ITEM]}</style>の代金<style=\"AdvisorHighlight\">{[PRICE]}</style>の支払いを拒みました。値段が高すぎるのでしょうか？"
+ },
+ "Advisor/Finance_RefusedToPay_Treatment_CS": {
+  "src": "d82111cafc",
+  "ja": "ある患者が、<style=\"AdvisorHighlight\">{[ROOM]}</style>での<style=\"AdvisorHighlight\">{[ILLNESS]}</style>の治療費<style=\"AdvisorHighlight\">{[PRICE]}</style>の支払いを拒みました。料金が高すぎるのでしょうか？"
+ },
+ "Advisor/General_LowHygiene": {
+  "src": "ca84d7eb21",
+  "ja": "病院内の衛生状態が、不快なレベルまで悪化しています。洗面台を増やしたり、消毒液ディスペンサーを設置したりしてはどうでしょう。"
+ },
+ "Advisor/General_LowReputation": {
+  "src": "0e5c5fa77b",
+  "ja": "病院の評判が悪くなりはじめています。"
+ },
+ "Advisor/General_LowReputation_Medical": {
+  "src": "4444b9c326",
+  "ja": "病院を訪れた患者をもっと多く治せば、病院の評判アップにつながります。"
+ },
+ "Advisor/General_LowReputation_Patient": {
+  "src": "0836b71dec",
+  "ja": "患者の幸福度を上げれば、病院の評判アップにつながります。"
+ },
+ "Advisor/General_LowReputation_Prices": {
+  "src": "d2c64e9e68",
+  "ja": "料金を少し下げれば、病院の評判アップにつながります。"
+ },
+ "Advisor/General_LowReputation_Special": {
+  "src": "7bff08f799",
+  "ja": "明るい話題で世間の注目を集めれば、病院の評判アップにつながります。VIPを感心させたり、マーケティングを行ったりしてみましょう。"
+ },
+ "Advisor/General_LowReputation_Staff": {
+  "src": "2f3b9b7250",
+  "ja": "スタッフの幸福度を上げれば、病院の評判アップにつながります。"
+ },
+ "Advisor/General_NeedMoreCardiologyRooms": {
+  "src": "3bd6988eca",
+  "ja": "心臓科の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreChromatherapyRooms": {
+  "src": "4f2cc5b559",
+  "ja": "色彩療法室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreClownClinicRooms": {
+  "src": "52287702e9",
+  "ja": "ピエロクリニックの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreCryptologyRooms": {
+  "src": "f8104c891b",
+  "ja": "ミイラ取り室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreDNALabRooms": {
+  "src": "84b63878b9",
+  "ja": "DNAラボの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreDeLuxClinicRooms": {
+  "src": "ec07009ffe",
+  "ja": "消灯クリニックの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreFluidAnalysisRooms": {
+  "src": "92e09e5db3",
+  "ja": "体液分析室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreFractureWardRooms": {
+  "src": "c52c0af162",
+  "ja": "骨折病棟の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreGPRooms": {
+  "src": "e0e3f1ae61",
+  "ja": "診察室の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreGeneralDiagnosisRooms": {
+  "src": "f680b0a764",
+  "ja": "一般診断室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreHeadOfficeRooms": {
+  "src": "ee31d76e97",
+  "ja": "頭取室の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreInectionRooms": {
+  "src": "58d954a028",
+  "ja": "注射室の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreMEGAScanRooms": {
+  "src": "bbba1b7ec9",
+  "ja": "M.E.G.A.スキャンの前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMorePansLabRooms": {
+  "src": "5543e280e1",
+  "ja": "パンズ・ラボの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMorePestControlRooms": {
+  "src": "1f90e6e574",
+  "ja": "害獣駆除室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMorePharmacyRooms": {
+  "src": "1d99276e9c",
+  "ja": "薬局の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMorePsychiatryRooms": {
+  "src": "127c4e1086",
+  "ja": "精神科の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreRecurveryRooms": {
+  "src": "a85971b937",
+  "ja": "カド取り室の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreResolutionLabRooms": {
+  "src": "04c1c4b502",
+  "ja": "解像度ラボの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreShockClinicRooms": {
+  "src": "1778ee0303",
+  "ja": "ショッククリニックの前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreSurgeryRooms": {
+  "src": "18b17c92ca",
+  "ja": "外科の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreWardRooms": {
+  "src": "9a43f0838c",
+  "ja": "病棟の前に待ち列ができています。もう1つ建てたほうがいいでしょうか？"
+ },
+ "Advisor/General_NeedMoreXRayRooms": {
+  "src": "0899d182c9",
+  "ja": "X線室の前に待ち列ができています。もう1部屋建てたほうがいいでしょうか？"
+ },
+ "Advisor/HospitalLevel_Increase": {
+  "src": "d946671396",
+  "ja": "お見事！<style=\"AdvisorHighlight\">病院レベル</style>が上がりました。\nこの調子で拡張を続けて、さらに多くの患者とスタッフを呼び込みましょう。"
+ },
+ "Advisor/Item_Unlocked_CS": {
+  "src": "fca6fe1827",
+  "ja": "<style=\"AdvisorHighlight\">{[UNLOCK]}</style>が解放されました！"
+ },
+ "Advisor/Maintenance_BlockedToilets": {
+  "src": "dd5b02d31a",
+  "ja": "病院のあちこちでトイレが詰まっていて、かなり不衛生になってきました。用務員を増やしてはどうでしょう。"
+ },
+ "Advisor/Maintenance_BlockedToiletsNoJanitor": {
+  "src": "efe5d204a0",
+  "ja": "病院のあちこちでトイレが詰まっています。「雇用」メニューから用務員を雇えば、なんとかしてくれますよ。"
+ },
+ "Advisor/Maintenance_BrokenMachine": {
+  "src": "9184d1f5e7",
+  "ja": "{[ITEM]}の整備が必要です。火事の原因になっては困るので、用務員を呼んで修理してもらいます。"
+ },
+ "Advisor/Maintenance_BrokenMachineNoJanitors": {
+  "src": "99e6d3e3cd",
+  "ja": "{[ITEM]}の整備が必要です。「雇用」メニューから用務員を雇って、修理してもらいましょう。"
+ },
+ "Advisor/Maintenance_LotsOfLitter": {
+  "src": "b2c00ee548",
+  "ja": "病院のあちこちにゴミがたくさん落ちています。ゴミ箱を増やすことを検討しましょう。"
+ },
+ "Advisor/Maintenance_LotsOfLitterNoJanitor": {
+  "src": "2c860dead7",
+  "ja": "病院のあちこちにゴミがたくさん落ちています。ゴミ箱を増やし、「雇用」メニューから用務員を雇って、きれいに保つことを検討しましょう。"
+ },
+ "Advisor/Maintenance_MachineUpgrade": {
+  "src": "3c5ea828eb",
+  "ja": "<style=\"AdvisorHighlight\">{[MACHINE]}</style>はアップグレードで効果を高められます。そのアイテムを選択してアップグレードを選ぶと、{[QUALIFICATION]}の資格を持つ用務員がアップグレードを施してくれます。"
+ },
+ "Advisor/Maintenance_MedicalWaste": {
+  "src": "af20b3f0b3",
+  "ja": "床に「医療廃棄物」がたくさん落ちていて、苦情を言う患者も出ています。掃除のために、用務員を増やす必要があるかもしれません。"
+ },
+ "Advisor/Maintenance_MedicalWasteNoJanitors": {
+  "src": "5ea7d9970b",
+  "ja": "床に「医療廃棄物」がたくさん落ちていて、苦情を言う患者も出ています。「雇用」メニューから用務員を雇って、掃除してもらう必要がありそうです。"
+ },
+ "Advisor/Maintenance_OutOfStock": {
+  "src": "cee4c368ef",
+  "ja": "自動販売機のいくつかが品切れになっています。用務員を増やして、しっかり補充させてはどうでしょう。"
+ },
+ "Advisor/Maintenance_OutOfStockNoJanitors": {
+  "src": "2795afeb7d",
+  "ja": "自動販売機のいくつかが品切れになっています。「雇用」メニューから用務員を雇えば、補充してくれますよ。"
+ },
+ "Advisor/Maintenance_Plants": {
+  "src": "b3836ee0ad",
+  "ja": "かなりの数の植物がしおれていて、患者の気分が沈んでいます。用務員を増やして、水やりをさせましょう。"
+ },
+ "Advisor/Maintenance_PlantsNoJanitors": {
+  "src": "0936c47433",
+  "ja": "かなりの数の植物がぐったりしていて、患者の気分が沈んでいます。「雇用」メニューから用務員を雇えば、水やりをしてくれますよ。"
+ },
+ "Advisor/MarketingCampaignComplete_CS": {
+  "src": "c514c7a30b",
+  "ja": "マーケティングキャンペーン完了：<style=\"AdvisorHighlight\">{[CAMPAIGN]}</style>"
+ },
+ "Advisor/NavigationFailed": {
+  "src": "151d524a24",
+  "ja": "{[NAME]}が行きたい場所にたどり着けずにいます。物の配置を見直して、通り道を確保する必要があるかもしれません。"
+ },
+ "Advisor/NavigationFailed_Destination": {
+  "src": "b6769ebee5",
+  "ja": "{[NAME]}が行きたい場所（{[DEST]}）にたどり着けずにいます。物の配置を見直して、通り道を確保する必要があるかもしれません。"
+ },
+ "Advisor/Patients_Cured_10": {
+  "src": "b44c533e4a",
+  "ja": "朗報です。これまでに治した患者が、合計<style=\"AdvisorHighlight\">10</style>人になりました！患者を治すたびに<style=\"AdvisorHighlight\">評判</style>が上がり、さらに多くの患者が病院にやって来るようになります。"
+ },
+ "Advisor/Patients_Cured_100": {
+  "src": "347dc356b4",
+  "ja": "朗報です。これまでに治した患者が、合計<style=\"AdvisorHighlight\">100</style>人になりました！患者を治すたびに<style=\"AdvisorHighlight\">評判</style>が上がり、さらに多くの患者が病院にやって来るようになります。"
+ },
+ "Advisor/Patients_Cured_20": {
+  "src": "6341bc6f97",
+  "ja": "朗報です。これまでに治した患者が、合計<style=\"AdvisorHighlight\">20</style>人になりました！患者を治すたびに<style=\"AdvisorHighlight\">評判</style>が上がり、さらに多くの患者が病院にやって来るようになります。"
+ },
+ "Advisor/Patients_Cured_5": {
+  "src": "146892021a",
+  "ja": "朗報です。これまでに治した患者が、合計<style=\"AdvisorHighlight\">5</style>人になりました！患者を治すたびに<style=\"AdvisorHighlight\">評判</style>が上がり、さらに多くの患者が病院にやって来るようになります。"
+ },
+ "Advisor/Patients_Cured_50": {
+  "src": "3b5fe5861f",
+  "ja": "朗報です。これまでに治した患者が、合計<style=\"AdvisorHighlight\">50</style>人になりました！患者を治すたびに<style=\"AdvisorHighlight\">評判</style>が上がり、さらに多くの患者が病院にやって来るようになります。"
+ },
+ "Advisor/Patients_Diagnosed": {
+  "src": "12abbd705e",
+  "ja": "医師がある患者を<style=\"AdvisorHighlight\">{[ILLNESS]}</style>と診断しましたが、その治療には<style=\"AdvisorHighlight\">{[ROOM]}</style>が必要です。建設を検討しましょう。"
+ },
+ "Advisor/Patients_Hungry": {
+  "src": "2be216a160",
+  "ja": "ひどくお腹を空かせている患者がいます。自動販売機を買うか、売店を設置することを検討しましょう。"
+ },
+ "Advisor/Patients_LowHygiene": {
+  "src": "687140f9ca",
+  "ja": "体の汚れを気にしている患者がいます。病院の汚さを、そろそろ本気でなんとかしましょう。洗面台を増やしたり、消毒液ディスペンサーを設置したりするのも手です。"
+ },
+ "Advisor/Patients_NeedAttractiveness": {
+  "src": "43fe81527f",
+  "ja": "病院のありさまに嫌気がさしている患者がいます。もっと居心地のいい環境づくりを考えましょう。"
+ },
+ "Advisor/Patients_NeedBoredom": {
+  "src": "3110ab2f99",
+  "ja": "すっかり退屈している患者がいます。何か娯楽を用意してあげましょう。"
+ },
+ "Advisor/Patients_NeedGPOffice": {
+  "src": "0659f23fc2",
+  "ja": "患者を診断するには、<style=\"AdvisorHighlight\">診察室</style>が必要です。"
+ },
+ "Advisor/Patients_NeedHappiness": {
+  "src": "14f5618446",
+  "ja": "不機嫌になってきている患者がいます。もっと幸せな気分になってもらえるよう努めましょう。"
+ },
+ "Advisor/Patients_NeedHealth": {
+  "src": "0dcb35a757",
+  "ja": "顔色がすぐれない患者がいます。もっと早く診てあげなくてはいけません。"
+ },
+ "Advisor/Patients_NeedMoreDiagnosisRooms": {
+  "src": "8c4611dd5b",
+  "ja": "医師たちが、ある患者に今できる診断をすべて試し尽くしました。別の種類の診断室を建てる必要があります。"
+ },
+ "Advisor/Patients_NeedSeating": {
+  "src": "77a51822b2",
+  "ja": "立ったまま待たされている患者がいます。座れる場所があれば、きっと喜ばれますよ。"
+ },
+ "Advisor/Patients_NeedTemperature": {
+  "src": "866dc751a4",
+  "ja": "凍えている患者がいます。ラジエーターを買い足してはどうでしょう。"
+ },
+ "Advisor/Patients_NeedToilet": {
+  "src": "71208a9055",
+  "ja": "トイレを我慢しきれなくなりそうな患者がいます。トイレを増設して、救いの手を差し伸べましょう。"
+ },
+ "Advisor/Patients_NeedTooHot": {
+  "src": "ecd5085ec7",
+  "ja": "暑さでゆだりそうな患者がいます。エアコンを増やしてはどうでしょう。"
+ },
+ "Advisor/Patients_PatientDied": {
+  "src": "e5871688f8",
+  "ja": "病院内で患者が亡くなりました。"
+ },
+ "Advisor/Patients_PatientDied_DiagnosisFatal": {
+  "src": "4627cc6272",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療に失敗し、患者が死にかけています。診断確度が<style=\"AdvisorHighlight\">{[DIAGNOSIS]}</style>しかなかったため、成功率が下がっていたはずです。"
+ },
+ "Advisor/Patients_PatientDied_DiagnosisIneffective": {
+  "src": "3ca96eb15d",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療が効かず、患者が帰ろうとしています。診断確度が<style=\"AdvisorHighlight\">{[DIAGNOSIS]}</style>しかなかったため、成功率が下がっていたはずです。"
+ },
+ "Advisor/Patients_PatientDied_HealthHygiene": {
+  "src": "e6ac56baef",
+  "ja": "健康状態の悪化により、患者が亡くなりました。衛生レベルに気を配りましょう。不衛生だと、体調の悪化が早まることがあります。"
+ },
+ "Advisor/Patients_PatientDied_HealthOther": {
+  "src": "3e8e2e82ad",
+  "ja": "健康状態の悪化により、患者が亡くなりました。これは病院の評判に響きます。もっと早く診察を受けられるようにしましょう。待ち列を短く保つか、具合の悪い人を待ち列の先頭に移しましょう。"
+ },
+ "Advisor/Patients_PatientDied_OtherFatal": {
+  "src": "f2d56e65ce",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療に失敗し、患者が死にかけています。スタッフの育成と設備の改良を続けて、治療の成功率を高めましょう。"
+ },
+ "Advisor/Patients_PatientDied_OtherIneffective": {
+  "src": "0a52b31d50",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療が効かず、患者が帰ろうとしています。スタッフの育成と設備の改良を続けて、治療の成功率を高めましょう。"
+ },
+ "Advisor/Patients_PatientDied_StaffSkillFatal": {
+  "src": "6310dd211d",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療に失敗し、患者が死にかけています。<style=\"AdvisorHighlight\">{[STAFF]}</style>にもっと研修を受けさせて、治療スキルを上げるべきでは？"
+ },
+ "Advisor/Patients_PatientDied_StaffSkillIneffective": {
+  "src": "e196bf443a",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療が効かず、患者が帰ろうとしています。<style=\"AdvisorHighlight\">{[STAFF]}</style>にもっと研修を受けさせて、治療スキルを上げるべきでは？"
+ },
+ "Advisor/Patients_PatientDied_UpgradeFatal": {
+  "src": "ee6bb23dc5",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療に失敗し、患者が死にかけています。<style=\"AdvisorHighlight\">{[MACHINE]}</style>をアップグレードして、効果を高めてはどうでしょう？"
+ },
+ "Advisor/Patients_PatientDied_UpgradeIneffective": {
+  "src": "d54e68570d",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>での治療が効かず、患者が帰ろうとしています。<style=\"AdvisorHighlight\">{[MACHINE]}</style>をアップグレードして、効果を高めてはどうでしょう？"
+ },
+ "Advisor/Patients_RageQuit": {
+  "src": "36249eff7a",
+  "ja": "病院の運営ぶりに愛想を尽かした患者が、怒って出ていってしまいました。"
+ },
+ "Advisor/Patients_RageQuit_FurtherDiagnosis": {
+  "src": "f6388b340c",
+  "ja": "<style=\"AdvisorHighlight\">新しい診断室</style>を待ちくたびれた患者が、怒って出ていこうとしています。病院の評判に響きますよ。"
+ },
+ "Advisor/Patients_RageQuit_NoComplaints": {
+  "src": "c5f7d7c282",
+  "ja": "長すぎる待ち時間"
+ },
+ "Advisor/Patients_RageQuit_Unhappy": {
+  "src": "bbc939e66e",
+  "ja": "病院に不満を抱えた患者が、怒って出ていこうとしています。主な不満は「<style=\"AdvisorHighlight\">{[COMPLAINTS]}</style>」などです。病院には<style=\"AdvisorHighlight\">{[DAYS]}日間</style>いました。"
+ },
+ "Advisor/Patients_RageQuit_Waiting": {
+  "src": "bafdf92cb2",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>を待ちくたびれた患者が、怒って出ていこうとしています。病院の評判に響きますよ。"
+ },
+ "Advisor/Patients_Thirsty": {
+  "src": "1449fb9825",
+  "ja": "喉が渇いている患者がいます。自動販売機を買ったり、売店を設置したりしてはどうでしょう。"
+ },
+ "Advisor/ReceptionNeeded": {
+  "src": "4777c05877",
+  "ja": "来院者が手続きできるように、<style=\"AdvisorHighlight\">受付</style>を設置する必要があります。"
+ },
+ "Advisor/Remix_One_Available": {
+  "src": "1916879b57",
+  "ja": "<style=\"AdvisorHighlight\">ホグスポート</style>、<style=\"AdvisorHighlight\">ロワー・ブロックス</style>、<style=\"AdvisorHighlight\">フロッタリング</style>が<style=\"AdvisorHighlight\">R.E.M.I. X</style>で遊べるようになりました！"
+ },
+ "Advisor/Remix_Two_Available": {
+  "src": "d6d8a0f0d6",
+  "ja": "<style=\"AdvisorHighlight\">ミットン大学</style>、<style=\"AdvisorHighlight\">タンブル</style>、<style=\"AdvisorHighlight\">フレミントン</style>が<style=\"AdvisorHighlight\">R.E.M.I. X</style>で遊べるようになりました！"
+ },
+ "Advisor/Reputation_Good": {
+  "src": "2b5e0a4401",
+  "ja": "<style=\"AdvisorHighlight\">病院の評判</style>が<style=\"AdvisorHighlight\">「良い」</style>になりました。これでさらに多くの患者とスタッフが集まるでしょう。"
+ },
+ "Advisor/Reputation_Great": {
+  "src": "3682c4c381",
+  "ja": "<style=\"AdvisorHighlight\">病院の評判</style>が<style=\"AdvisorHighlight\">「すばらしい」</style>になりました。これでさらに多くの患者とスタッフが集まるでしょう。"
+ },
+ "Advisor/ResearchProjectComplete_CS": {
+  "src": "fc3c1e16ed",
+  "ja": "研究プロジェクト完了：<style=\"AdvisorHighlight\">{[PROJECT]}</style>\n成果：<style=\"AdvisorHighlight\">{[REWARDS]}</style>"
+ },
+ "Advisor/Research_DiagnosisRooms": {
+  "src": "aa8facbf3f",
+  "ja": "新しい診断装置やアップグレードを研究すれば、患者をより早く診断できるようになります。待ち列も待ち時間も短くなり、治癒率の向上にもつながるはずです。"
+ },
+ "Advisor/RoomMissingRequiredItem": {
+  "src": "1dce9046ef",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>に<style=\"AdvisorHighlight\">{[ITEM]}</style>がありません。これがないと部屋が機能しませんよ。"
+ },
+ "Advisor/Room_TooSmall": {
+  "src": "c03614f524",
+  "ja": "部屋がまだ狭すぎて、必要なアイテムを置けません。最低限の広さを満たすまで、部屋を広げましょう。"
+ },
+ "Advisor/SandboxFreeplay_Unlocked": {
+  "src": "6c4d942722",
+  "ja": "<style=\"AdvisorHighlight\">サンドボックス：フリープレイ</style>が解放されました！自分好みの設定で病院を作れます。サンドボックスモードはメインメニューから遊べますよ。"
+ },
+ "Advisor/Social_FriendHigherScore": {
+  "src": "2172fb56a6",
+  "ja": "{0}が経営するライバル病院の{1}は{2}です。当院はまだ{3}にとどまっています。"
+ },
+ "Advisor/Social_FriendLowerScore": {
+  "src": "3038d2457b",
+  "ja": "当院の{1}は{3}です。たったの{2}しかない{0}の病院より、ずっと上ですね！"
+ },
+ "Advisor/Social_LeaderboardBoast": {
+  "src": "05fc0feeee",
+  "ja": "="
+ },
+ "Advisor/Social_LeaderboardBoast_TopFriend": {
+  "src": "03210f3774",
+  "ja": "{1}をチェックしてみました。どうやらオンラインのライバルである{0}が、最高スコアの{2}を記録しているようです。当院のスコアはたったの{3}。見習わなければいけませんね。"
+ },
+ "Advisor/Social_LeaderboardBoast_TopPlayer": {
+  "src": "407aa02a57",
+  "ja": "これは素晴らしい！オンラインのライバルたちと比べて、当院の{0}はスコア{1}でトップです！"
+ },
+ "Advisor/Staff_HireMoreAssistants": {
+  "src": "0115f878c1",
+  "ja": "アシスタントが担当するサービスの待ち列に大勢の患者が並んでいますが、対応できるアシスタントがいません。アシスタントの増員を検討しましょう。"
+ },
+ "Advisor/Staff_HireMoreDoctors": {
+  "src": "b7f2dfa504",
+  "ja": "医師が担当する部屋の前で大勢の患者が待ち列を作っていますが、対応できる医師がいません。医師の増員を検討しましょう。"
+ },
+ "Advisor/Staff_HireMoreNurses": {
+  "src": "35e017f38e",
+  "ja": "看護師が担当する部屋の前で大勢の患者が待ち列を作っていますが、対応できる看護師がいません。看護師の増員を検討しましょう。"
+ },
+ "Advisor/Staff_LowMorale": {
+  "src": "314ef4e8c1",
+  "ja": "スタッフの士気がかなり下がっています。給料を上げるか、休憩を多めに取らせてあげてはどうでしょう。"
+ },
+ "Advisor/Staff_NeedQualification": {
+  "src": "0f1b615482",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>はありますが、<style=\"AdvisorHighlight\">{[QUALIFICATION]}</style>の資格を持つ<style=\"AdvisorHighlight\">{[STAFF]}</style>がいません。"
+ },
+ "Advisor/Staff_NeedStaffRoom": {
+  "src": "189b04475d",
+  "ja": "スタッフが疲れてきていますが、休めるスタッフルームがありません。"
+ },
+ "Advisor/Staff_PayDissatisfaction": {
+  "src": "aada4f7d69",
+  "ja": "給料に不満を抱いているスタッフがいます。昇給を考えてあげてはいかがでしょう。スタッフ一覧の「給与査定」を見てみてください。"
+ },
+ "Advisor/Staff_Promoted_CS": {
+  "src": "4315a3de06",
+  "ja": "<style=\"AdvisorHighlight\">{[NAME]}</style>が<style=\"AdvisorHighlight\">{[OLDTITLE]}</style>から<style=\"AdvisorHighlight\">{[NEWTITLE]}</style>に昇進しました"
+ },
+ "Advisor/Staff_ReadyForPromotion": {
+  "src": "149bcabae1",
+  "ja": "昇進できるスタッフがかなりいます。ちゃんと構ってあげないと、ないがしろにされていると感じてしまいますよ。"
+ },
+ "Advisor/Staff_ReadyForTraining": {
+  "src": "a4176f573e",
+  "ja": "研修枠が空いているスタッフがかなりいます。研修室でみっちり鍛えて、潜在能力を最大限に引き出しましょう。"
+ },
+ "Advisor/Staff_ReadyForTrainingNoRoom": {
+  "src": "99b73688b0",
+  "ja": "研修枠が空いているスタッフがかなりいます。潜在能力を最大限に引き出すには、研修室を建てなければなりません！"
+ },
+ "Advisor/Staff_Resignation_CS": {
+  "src": "5ce78e346d",
+  "ja": "<style=\"AdvisorHighlight\">{[STAFF]}</style>は強い不満を抱えていて、辞めると言い出しています。主な不満は「<style=\"AdvisorHighlight\">{[COMPLAINTS]}</style>」などです。"
+ },
+ "Advisor/Staff_Resigned_CS": {
+  "src": "02bb12d62c",
+  "ja": "<style=\"AdvisorHighlight\">{[STAFF]}</style>が辞めてしまいました！主な不満は「<style=\"AdvisorHighlight\">{[COMPLAINTS]}</style>」などでした。残りのスタッフには満足して働いてもらわないといけませんね。"
+ },
+ "Advisor/Staff_RoomNeedsStaff": {
+  "src": "e78a5762bc",
+  "ja": "<style=\"AdvisorHighlight\">{[ROOM]}</style>には<style=\"AdvisorHighlight\">{[STAFF]}</style>が必要です。「雇用」メニューから雇いましょう。"
+ },
+ "Advisor/Staff_TooManyAssistants": {
+  "src": "ff000c485d",
+  "ja": "アシスタントが多すぎるかもしれません。何人かが暇を持て余しています。"
+ },
+ "Advisor/Staff_TooManyDoctors": {
+  "src": "217aa6354b",
+  "ja": "医師が多すぎるかもしれません。何人かが暇を持て余しています。"
+ },
+ "Advisor/Staff_TooManyJanitors": {
+  "src": "a80daaa4f6",
+  "ja": "用務員が多すぎるかもしれません。何人かが暇を持て余しています。"
+ },
+ "Advisor/Staff_TooManyNurses": {
+  "src": "5f319b4568",
+  "ja": "看護師が多すぎるかもしれません。何人かが暇を持て余しています。"
+ },
+ "Advisor/Temperature_Cold": {
+  "src": "2264e44656",
+  "ja": "この地方はかなり寒いです。ラジエーターをいくつか置いて、みんなを暖めてあげましょう。"
+ },
+ "Advisor/Temperature_Hot": {
+  "src": "e62b48b4a4",
+  "ja": "この地方はかなり暑いです。エアコンをいくつか置いて、みんなが快適に過ごせるようにしましょう。"
+ },
+ "Advisor/Tips_FireSafety": {
+  "src": "34f32fe95e",
+  "ja": "豆知識：装置のメンテナンスが不十分だと、火が出ることがあります。そうなると用務員が消火器を探して火を消さなければなりません。消せなければ、装置が爆発してしまうかも！"
+ },
+ "Advisor/Tips_HospitalAttractiveness": {
+  "src": "e1b4055616",
+  "ja": "豆知識：植物や装飾アイテムを置くと、病院の魅力が上がります。スタッフや患者の幸福度を保つのにも役立ちますよ。"
+ },
+ "Advisor/Tips_HospitalHygiene": {
+  "src": "f0188b9e82",
+  "ja": "豆知識：衛生レベルが低いと、患者の健康がより早く悪化します。病院をできるだけ清潔に保ち、トイレには必ず洗面台を設置して、手指消毒液のディスペンサーも置きましょう。"
+ },
+ "Advisor/Tips_HospitalPolicy": {
+  "src": "7fb0a98873",
+  "ja": "豆知識：病院の方針は概要画面で調整できます。診断と治療の方針やスタッフの指針を設定して、思いどおりに病院を運営しましょう。"
+ },
+ "Advisor/Tips_IllnessList": {
+  "src": "af257d740f",
+  "ja": "豆知識：画面左下のキャラクタータブで、発見済みの病気の一覧を見られます。病気ごとの治癒率や評判のチェックに活用しましょう。"
+ },
+ "Advisor/Tips_Item_Copy": {
+  "src": "3319980f6f",
+  "ja": "豆知識：左Ctrlキーを押しながら院内のアイテムをクリックすると、そのアイテムのコピーを作れます。"
+ },
+ "Advisor/Tips_Item_FreePlacement": {
+  "src": "8f9f523609",
+  "ja": "豆知識：アイテムを持っているときに{[Menu/InputActions/DisableSnap]}キーを押し続けると、好きな角度と位置に自由に配置できます。"
+ },
+ "Advisor/Tips_Item_PickUp": {
+  "src": "380ac237b8",
+  "ja": "豆知識：アイテムにカーソルを合わせてマウスの左ボタンを長押しすると、アイテムを持ち上げられます。クリックしてそのままドラッグすれば、すばやく持ち上げることもできます。"
+ },
+ "Advisor/Tips_Item_Rotate": {
+  "src": "d4b05a6878",
+  "ja": "豆知識：持っているアイテムは、マウスの左ボタンを押したまま左右にドラッグすると回転できます。{[Menu/InputActions/RotateItemClockwise]}キーと{[Menu/InputActions/RotateItemAntiClockwise]}キーでも回せます。"
+ },
+ "Advisor/Tips_ItemsList_Filters": {
+  "src": "39b75b4e17",
+  "ja": "豆知識：アイテム一覧では、メニュー上部の「フィルター」ボタンを使って、カテゴリー別にアイテムを表示できます。"
+ },
+ "Advisor/Tips_Kudosh": {
+  "src": "676d3fb08d",
+  "ja": "豆知識：病院の星評価を上げたり、さまざまなチャレンジを達成したりすると、わが組織にクドッシュが入ります。クドッシュは新しいアイテムの解放に使えます。"
+ },
+ "Advisor/Tips_Loans": {
+  "src": "f5fc1d8656",
+  "ja": "豆知識：もう少し現金が必要なときは、財務タブで融資を受けられます。"
+ },
+ "Advisor/Tips_MapHospitalTravel": {
+  "src": "9f1602c666",
+  "ja": "豆知識：地図を使えば、組織内のどの病院にも戻れます。解放済みの部屋やアイテムは、どの病院でもすべて使えますよ。"
+ },
+ "Advisor/Tips_MultiplayerChallenges": {
+  "src": "ca37b4f7e5",
+  "ja": "豆知識：<style=\"AdvisorHighlight\">組織チャレンジ</style>に参加すれば、地域のほかの病院と競い合って、さらに報酬を獲得できます。参加できるチャレンジは、右上のタブをクリックすると確認できます。"
+ },
+ "Advisor/Tips_Needs_Boredom": {
+  "src": "afd1e211eb",
+  "ja": "豆知識：患者は時間がたつと退屈してきます。待合スペースの周りに面白いアイテムを置いて、楽しく過ごしてもらいましょう。"
+ },
+ "Advisor/Tips_Needs_Hunger": {
+  "src": "ab2c6985ae",
+  "ja": "豆知識：患者もスタッフも、時間がたつとお腹がすいてきます。院内に軽食を用意して、満足してもらいましょう。"
+ },
+ "Advisor/Tips_Needs_Thirst": {
+  "src": "3fa2d54a49",
+  "ja": "豆知識：患者もスタッフも、時間がたつと喉が渇いてきます。院内に飲み物を用意して、満足してもらいましょう。"
+ },
+ "Advisor/Tips_Needs_Toilet": {
+  "src": "90b10cbeb9",
+  "ja": "豆知識：患者もスタッフも、特に飲み食いしたあとはトイレに行きたくなります。不幸な「事故」を防ぐためにも、トイレは十分に用意しておきましょう…"
+ },
+ "Advisor/Tips_OverviewScreen": {
+  "src": "b923c080b6",
+  "ja": "豆知識：病院の概要画面は財務タブから開けます。病院の財務状況、スタッフ、患者、表彰などを分析できます。"
+ },
+ "Advisor/Tips_PatientList": {
+  "src": "92d7ed9b01",
+  "ja": "豆知識：キャラクタータブで全患者の一覧を見られます。患者一覧で、各患者の診断や治療の状況、幸福度、健康状態をチェックしましょう。"
+ },
+ "Advisor/Tips_PlotBuying": {
+  "src": "78a4b5dfb0",
+  "ja": "豆知識：病院の建物を新しく建てれば、拡張できるスペースが増えます。近くの区画にカーソルを合わせると、売りに出ている土地を確認できます。"
+ },
+ "Advisor/Tips_PriceList": {
+  "src": "90c6f6bc81",
+  "ja": "豆知識：財務タブで料金を調整できます。診断や治療、その他の収入源の料金を上げ下げしてみましょう。"
+ },
+ "Advisor/Tips_QueueManagement": {
+  "src": "1fa67ea671",
+  "ja": "豆知識：患者情報パネル、または部屋情報パネルの待ち列タブで、部屋の待ち列での患者の順番を前後に動かせます。健康状態、幸福度、見込める収入などをもとに、患者に優先順位をつけましょう。"
+ },
+ "Advisor/Tips_Queues": {
+  "src": "d4c2d509f6",
+  "ja": "豆知識：部屋にカーソルを合わせると、その部屋に並んでいる人が表示され、各自の頭上に待ち列での順番が出ます。長い待ち列ができていないか、目を光らせておきましょう。"
+ },
+ "Advisor/Tips_RoomPrestige": {
+  "src": "113943abc8",
+  "ja": "豆知識：部屋を広くして面白いアイテムで満たすと、部屋の格式が上がります。そこで働くスタッフの幸福度が上がり、訪れる患者もより幸せな気分になります。"
+ },
+ "Advisor/Tips_Room_AddItems": {
+  "src": "8c968add85",
+  "ja": "豆知識：既存の部屋の床をクリックしてから「アイテム」ボタンをクリックすると、その部屋のアイテム一覧を開けます。"
+ },
+ "Advisor/Tips_Room_AddSub": {
+  "src": "e550a06c50",
+  "ja": "豆知識：部屋の建築中にマウスの右ボタンをクリックすると、建築ツールと必要なアイテムを順番に切り替えられます。"
+ },
+ "Advisor/Tips_Room_Copy": {
+  "src": "ee5b99fd77",
+  "ja": "豆知識：部屋をクリックして「コピー」を選ぶと、部屋を中身ごとコピーできます。"
+ },
+ "Advisor/Tips_Room_Customisation": {
+  "src": "b25650d23b",
+  "ja": "豆知識：部屋をクリックして、部屋情報パネルの「カスタマイズ」を選ぶと、部屋の壁や床をカスタマイズできます。"
+ },
+ "Advisor/Tips_Room_Edit": {
+  "src": "21ca426294",
+  "ja": "豆知識：部屋の床をクリックしてから「編集」ボタンを選ぶと、部屋を編集できます。編集中、その部屋は一時的に閉鎖されます。"
+ },
+ "Advisor/Tips_Room_MoveRotate": {
+  "src": "3e8d39b66b",
+  "ja": "豆知識：部屋の建築中は、部屋の床をクリックすると部屋ごと持ち上げられます。あとはアイテムと同じように、移動、回転、配置ができます。"
+ },
+ "Advisor/Tips_StaffList": {
+  "src": "109260d33c",
+  "ja": "豆知識：キャラクタータブで全スタッフの一覧を見られます。スタッフ一覧では、スタッフの状況確認や給与の査定、担当する仕事の管理ができます。"
+ },
+ "Advisor/Tips_Staff_BreakPolicy": {
+  "src": "c12b7ff942",
+  "ja": "豆知識：概要画面で、職種ごとの休憩方針を調整できます。各職種で同時に休憩できる人数と、休憩時間を設定しましょう。"
+ },
+ "Advisor/Tips_Staff_Breaks": {
+  "src": "540119c77f",
+  "ja": "豆知識：スタッフは体力が減ってくると休憩に入ります。ただし、同じ職種のスタッフがすでに大勢休憩しているときは別です。"
+ },
+ "Advisor/Tips_Staff_Customisation": {
+  "src": "2f440e51f3",
+  "ja": "豆知識：スタッフを選択し、スタッフ情報パネルの「スタッフカスタマイズ」ボタンをクリックすると、そのスタッフの服装をカスタマイズできます。"
+ },
+ "Advisor/Tips_Staff_PickUp": {
+  "src": "93e3895610",
+  "ja": "豆知識：スタッフにカーソルを合わせてマウスの左ボタンを長押しすると、そのスタッフを持ち上げられます。クリックしてそのままドラッグすれば、すばやく持ち上げることもできます。"
+ },
+ "Advisor/Tips_UGC_Create": {
+  "src": "dd3da212dd",
+  "ja": "豆知識：アイテム一覧や部屋のカスタマイズメニューにあるワークショップボタンをクリックすると、絵やラグ、壁、床を自分でデザインできます。"
+ },
+ "Advisor/Tips_UpgradeMachines": {
+  "src": "14bb648ad6",
+  "ja": "豆知識：装置はアップグレードすると性能が上がります。アップグレードを解放すれば、装置を選んでアップグレードできるようになります。作業には、機械工学の研修を受けた用務員が必要です。"
+ },
+ "Advisor/Tips_VisualisationModes": {
+  "src": "6a30b454f6",
+  "ja": "豆知識：可視化タブを使うと、環境要因、幸福度、健康、体力、欲求、メンテナンスなどの観点から病院を表示できます。"
+ },
+ "Advisor/TrainingCourseComplete_CS": {
+  "src": "7ec65b871f",
+  "ja": "研修コース修了：<style=\"AdvisorHighlight\">{[QUALIFICATION]}</style>"
+ }
+}

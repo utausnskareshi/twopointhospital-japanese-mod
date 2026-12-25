@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>TPHJapanesePatcher.Core</RootNamespace>
+    <AssemblyName>TPHJapanesePatcher.Core</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>$(PatchVersion)</Version>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,26 @@
+<Project>
+  <!--
+    Shared build settings.
+
+    The plugin is compiled against the game's own assemblies, which are NOT part of
+    this repository (they belong to the game's rights holders). build.ps1 finds the
+    installed game by itself. Without it, point TPHGameDir at the game:
+
+      dotnet build -p:TPHGameDir="D:\Games\TwoPointHospital"
+  -->
+  <PropertyGroup>
+    <TPHGameDir Condition="'$(TPHGameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\TPH</TPHGameDir>
+    <TPHManagedDir>$(TPHGameDir)\TPH_Data\Managed</TPHManagedDir>
+    <BepInExVersion>5.4.23.6</BepInExVersion>
+    <BepInExDir Condition="'$(BepInExDir)' == ''">$(MSBuildThisFileDirectory).cache\bepinex\BepInEx_win_x64_$(BepInExVersion)</BepInExDir>
+    <Authors>utausnskareshi</Authors>
+    <Product>TPH-JapanesePatch</Product>
+    <Copyright>Copyright (c) 2026 歌うＬＩＮＥ彼氏</Copyright>
+    <PatchVersion>1.0.0</PatchVersion>
+    <!-- NotoSansJP-Bold.otf. A damaged font file can make the game use up all of the PC's memory. -->
+    <FontSha256>1B0EDFB500B73A4FA8A4FCAAE1BBBD403994E08E73E3E0DA37E70D3853F42C5F</FontSha256>
+
+    <!-- The same sources give the same files, whatever Git says about their folder. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>

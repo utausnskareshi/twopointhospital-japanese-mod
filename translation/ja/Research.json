@@ -1,0 +1,1926 @@
+{
+ "Research/8BitMachineLevel1_CompleteMessage": {
+  "src": "e10a071f5b",
+  "ja": "朗報です。デバッガーの拡張パーツを開発しました。これで治療の成功率が上がるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/8BitMachineLevel1_Description": {
+  "src": "001d6a18b9",
+  "ja": "ドット絵症の患者をもっとうまく治療できるよう、設備の改良方法を研究します。"
+ },
+ "Research/8BitMachineLevel1_Name": {
+  "src": "095b775193",
+  "ja": "アップグレード：解像度ラボ"
+ },
+ "Research/8BitMachineLevel2_CompleteMessage": {
+  "src": "359f899798",
+  "ja": "成功です！新しい設計によって、ドット絵症の治療はまったく新しいステージに突入しました。そして、ここが最終ステージです。もう一度やれとは言わないでくださいね。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/8BitMachineLevel2_Description": {
+  "src": "c1f36906c5",
+  "ja": "解像度ラボの治療には、もうひと工夫できる余地がありそうです。調べてほしければ、お声がけください。"
+ },
+ "Research/8BitMachineLevel2_Name": {
+  "src": "efa5cfa486",
+  "ja": "上級アップグレード：解像度ラボ"
+ },
+ "Research/8BitRoom_CompleteMessage": {
+  "src": "9c76f892cd",
+  "ja": "ドット絵症の患者を治すデバッガーを発明しました。"
+ },
+ "Research/8BitRoom_Description": {
+  "src": "79f728a0cf",
+  "ja": "本部の博士たちは、人間を高解像度化できるかもしれないという仮説を立てています。調べてみる価値ありです！"
+ },
+ "Research/8BitRoom_Name": {
+  "src": "710ad774b4",
+  "ja": "解像度ラボ"
+ },
+ "Research/AnimalMagnetismMachineLevel1_CompleteMessage": {
+  "src": "b668596dc5",
+  "ja": "野獣系フェロモンを治療する、改良型の治療装置を開発しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/AnimalMagnetismMachineLevel1_Description": {
+  "src": "2bad501a75",
+  "ja": "野獣系フェロモンをよりうまく治療する方法を分析します。"
+ },
+ "Research/AnimalMagnetismMachineLevel1_Name": {
+  "src": "3f50235abb",
+  "ja": "アップグレード：害獣駆除室"
+ },
+ "Research/AnimalMagnetismMachineLevel2_CompleteDescription": {
+  "src": "8182ca7d1c",
+  "ja": "野獣系フェロモンの究極の治療法を開発しました。こうなると、最初の装置がひどい代物に見えてきますね…\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/AnimalMagnetismMachineLevel2_Description": {
+  "src": "d76a7ce87e",
+  "ja": "野獣系フェロモンの研究は、ほぼ行き着くところまで来たと考えています。"
+ },
+ "Research/AnimalMagnetismMachineLevel2_Name": {
+  "src": "0e5b2507a8",
+  "ja": "上級アップグレード：害獣駆除室"
+ },
+ "Research/AnimalMagnetismRoom_CompleteMessage": {
+  "src": "8f93afccf2",
+  "ja": "野獣系フェロモンに立ち向かう新しい装置を発明しました。"
+ },
+ "Research/AnimalMagnetismRoom_Description": {
+  "src": "7cda4c6f05",
+  "ja": "人にとりついた厄介なケモノたちを一掃する装置を設計します。"
+ },
+ "Research/AnimalMagnetismRoom_Name": {
+  "src": "d57b2240ee",
+  "ja": "害獣駆除室"
+ },
+ "Research/AstroMachineLevel1_CompleteMessage": {
+  "src": "7a761870a0",
+  "ja": "やりました！治療を受けたエイリアンの変装が、以前にも増して完璧になりました。あ、それと、治療を生き延びる確率も上がっています。うれしいおまけですね。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/AstroMachineLevel1_Description": {
+  "src": "697bb3d705",
+  "ja": "エイリアンを変装させる手法の改良を検討します。"
+ },
+ "Research/AstroMachineLevel1_Name": {
+  "src": "5ffac3a18c",
+  "ja": "アップグレード：擬人化ラボ"
+ },
+ "Research/AstroMachineLevel2_CompleteMessage": {
+  "src": "69c0244555",
+  "ja": "素晴らしいニュースです！処置が完成の域に達しました。もはや目にも止まらぬ、ほぼ安全な極上の医療ペテンです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/AstroMachineLevel2_Description": {
+  "src": "58c4d1f840",
+  "ja": "スピンドクターに施せそうな改良を、あれこれ試してみます。"
+ },
+ "Research/AstroMachineLevel2_Name": {
+  "src": "3fcd851164",
+  "ja": "上級アップグレード：擬人化ラボ"
+ },
+ "Research/CapturedGhost_CS": {
+  "src": "9d08ff65b3",
+  "ja": "{[NAME]}を捕獲"
+ },
+ "Research/CapturedGhost_ResearchPoints_CS": {
+  "src": "8d667c2838",
+  "ja": "研究ポイント+{[POINTS]}"
+ },
+ "Research/CardboardMachineLevel1_CompleteMessage": {
+  "src": "c4657ca646",
+  "ja": "成功です！裁断ユニットを強化する改造を開発しました。患者をいとも簡単に粉砕できるようになったので、これで治療がずっとうまくいくはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/CardboardMachineLevel1_Description": {
+  "src": "03b28f3d8f",
+  "ja": "ときどき起きる、あの妙な詰まりを防ぐ方法を調査します。"
+ },
+ "Research/CardboardMachineLevel1_Name": {
+  "src": "1196bc6824",
+  "ja": "アップグレード：セルフ組み立て室"
+ },
+ "Research/CardboardMachineLevel2_CompleteMessage": {
+  "src": "8e7112afb9",
+  "ja": "接着剤と工作用紙をはるかに凝ったラインナップにした結果、ぺちゃんこ梱包の最先端治療法が完成しました。これ以上を目指す物好きは、今後まず現れないでしょう。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/CardboardMachineLevel2_Description": {
+  "src": "b7beb410e5",
+  "ja": "装置に備えた図画工作用品の品揃えを、もっと洗練させる方法を検討します。"
+ },
+ "Research/CardboardMachineLevel2_Name": {
+  "src": "6834345626",
+  "ja": "上級アップグレード：セルフ組み立て室"
+ },
+ "Research/ChromatherapyMachineLevel1_CompleteMessage": {
+  "src": "ce9895590f",
+  "ja": "研究の結果、色彩療法室の装置にいくつか改良の余地があることがわかりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/ChromatherapyMachineLevel1_Description": {
+  "src": "b76703a3cf",
+  "ja": "グレイ・アナトミーの治療を改善する方法を研究します。"
+ },
+ "Research/ChromatherapyMachineLevel1_Name": {
+  "src": "f439696e13",
+  "ja": "アップグレード：色彩療法室"
+ },
+ "Research/ChromatherapyMachineLevel2_CompleteMessage": {
+  "src": "a816ad80b5",
+  "ja": "色彩療法室の設計を劇的に改良する方法を見つけました。我ながらお見事。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が適用できます。"
+ },
+ "Research/ChromatherapyMachineLevel2_Description": {
+  "src": "648b52e0f5",
+  "ja": "グレイ・アナトミーの治療に残る、最後の非効率をなくします。"
+ },
+ "Research/ChromatherapyMachineLevel2_Name": {
+  "src": "47b79c61ba",
+  "ja": "上級アップグレード：色彩療法室"
+ },
+ "Research/ChromatherapyRoom_CompleteMessage": {
+  "src": "deb99f6028",
+  "ja": "うちの博士たちが色彩療法室の装置を設計しました！グレイ・アナトミーの治療に使いましょう。"
+ },
+ "Research/ChromatherapyRoom_Description": {
+  "src": "8ba1b995ac",
+  "ja": "グレイ・アナトミーを治す装置を設計します。"
+ },
+ "Research/ChromatherapyRoom_Name": {
+  "src": "c0ee81eb8c",
+  "ja": "色彩療法室"
+ },
+ "Research/ClownMachineLevel1_CompleteMessage": {
+  "src": "08d2bbc697",
+  "ja": "道化師を治療する装置に施せる改良点を見つけました！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/ClownMachineLevel1_Description": {
+  "src": "3cbb82edaf",
+  "ja": "道化師の社会復帰プロセスを改善する新しい方法を研究します。"
+ },
+ "Research/ClownMachineLevel1_Name": {
+  "src": "ac5935604b",
+  "ja": "アップグレード：ピエロクリニック"
+ },
+ "Research/ClownMachineLevel2_CompleteMessage": {
+  "src": "65791d8edf",
+  "ja": "精密な微調整の結果、おどけたトラウマをこれまでよりはるかに見事に叩きのめす装置が実現しました！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/ClownMachineLevel2_Description": {
+  "src": "f5d9ecb780",
+  "ja": "道化師をよりうまく社会復帰させる方法を調査します。"
+ },
+ "Research/ClownMachineLevel2_Name": {
+  "src": "4e74c458fc",
+  "ja": "上級アップグレード：ピエロクリニック"
+ },
+ "Research/ClownRoom_CompleteMessage": {
+  "src": "5b580f374c",
+  "ja": "研究者たちが、道化師炎に苦しむ患者を治す新しい装置を設計しました。"
+ },
+ "Research/ClownRoom_Description": {
+  "src": "f7eb388ba3",
+  "ja": "道化師炎に苦しむ患者を治す装置を設計します。"
+ },
+ "Research/ClownRoom_Name": {
+  "src": "e955ea0182",
+  "ja": "ピエロクリニック"
+ },
+ "Research/CubismMachineLevel1_CompleteMessage": {
+  "src": "d9805b0035",
+  "ja": "患者の症状の微妙なニュアンスまで狙い撃ちできる、より賢く強化された装置を開発しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/CubismMachineLevel1_Description": {
+  "src": "620ae72caf",
+  "ja": "研究者たちは、患者の症状の原因となった画家たちの基本配合比率を特定し、それに応じた処置をすれば、よりよい治療法を開発できるのではないかと考えています。"
+ },
+ "Research/CubismMachineLevel1_Name": {
+  "src": "0e7e3a5610",
+  "ja": "アップグレード：カド取り室"
+ },
+ "Research/CubismMachineLevel2_CompleteDescription": {
+  "src": "cfb9e23b48",
+  "ja": "最新の装置は、病気の原因となった芸術作品に影響を与えた芸術作品まで特定できるようになりました。これで組み直し作業がぐっとスムーズになるはずです。思い知ったか、芸術め。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/CubismMachineLevel2_Description": {
+  "src": "4aac1be8fd",
+  "ja": "研究者たちの見立てでは、治療に少し手を加えれば、この病を印象派的な根っこから断てるかもしれないそうです。"
+ },
+ "Research/CubismMachineLevel2_Name": {
+  "src": "08ca81fae7",
+  "ja": "上級アップグレード：カド取り室"
+ },
+ "Research/CubismRoom_CompleteMessage": {
+  "src": "8059b1cb4a",
+  "ja": "研究者たちが、まるまる回復ユニットを設計しました。キュビズムの患者をバラして組み直すのにうってつけです。"
+ },
+ "Research/CubismRoom_Description": {
+  "src": "f16a5d6592",
+  "ja": "キュビズムに苦しむ患者を組み直す装置を設計します。"
+ },
+ "Research/CubismRoom_Name": {
+  "src": "73504c410a",
+  "ja": "カド取り室"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel1_CompleteMessage": {
+  "src": "a4e6568cbb",
+  "ja": "朗報です。研究の結果、患者が犬としての自我をより確実に捨てられるようになるアップグレードが見つかりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel1_Description": {
+  "src": "7a28943e70",
+  "ja": "ワンワン錯乱の治療に使っている装置の改良を検討します。"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel1_Name": {
+  "src": "ed9d4afb1a",
+  "ja": "アップグレード：犬小屋"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel2_CompleteMessage": {
+  "src": "8a9be178dd",
+  "ja": "新しいアップグレードを設計しました。導入すれば、これまでで最も万全なワンワン錯乱の治療が可能になります。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel2_Description": {
+  "src": "819c1ff98f",
+  "ja": "ワンワン錯乱の治療装置をさらに改良する方法を研究します。"
+ },
+ "Research/DLC_1/BarkingMadMachineLevel2_Name": {
+  "src": "7ad2a8c513",
+  "ja": "上級アップグレード：犬小屋"
+ },
+ "Research/DLC_1/BarkingMadRoom_CompleteMessage": {
+  "src": "e6e3ac21e7",
+  "ja": "犬人間を人間に戻す技術を開発しました。"
+ },
+ "Research/DLC_1/BarkingMadRoom_Description": {
+  "src": "74bf52c814",
+  "ja": "ワンワン錯乱の患者を治療する装置を設計します。"
+ },
+ "Research/DLC_1/BarkingMadRoom_Name": {
+  "src": "effc1c1463",
+  "ja": "犬小屋"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel1_CompleteMessage": {
+  "src": "4e49cbf327",
+  "ja": "冷凍処理の成功率を高める改良を開発しました。この新技術で、より多くの患者を治せるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel1_Description": {
+  "src": "e17de07277",
+  "ja": "冷凍治療のプロセスを改善する方法を調査します。"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel1_Name": {
+  "src": "e58ae9904a",
+  "ja": "アップグレード：蘇生室"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel2_CompleteMessage": {
+  "src": "43afb7de42",
+  "ja": "あまり専門的に聞こえないのは承知のうえですが、装置に施せる改良を見つけました。例の…ツメの…アレが、ずっと効果的になります。信じてください、本当にすごいニュースなんですよ。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel2_Description": {
+  "src": "7222523ad8",
+  "ja": "冷凍治療のプロセスを完璧に仕上げるための改良を研究します。"
+ },
+ "Research/DLC_1/FrankensteinMachineLevel2_Name": {
+  "src": "0dadb3c910",
+  "ja": "上級アップグレード：蘇生室"
+ },
+ "Research/DLC_1/FrankensteinRoom_CompleteMessage": {
+  "src": "9b0e1b0e87",
+  "ja": "ツギハギモンスターの患者を治療できるようになりました。"
+ },
+ "Research/DLC_1/FrankensteinRoom_Description": {
+  "src": "98b80730b9",
+  "ja": "ツギハギモンスターの治療法を開発します。"
+ },
+ "Research/DLC_1/FrankensteinRoom_Name": {
+  "src": "1b83b80027",
+  "ja": "蘇生室"
+ },
+ "Research/DLC_1/MoreTraining_Project1_CompleteMessage": {
+  "src": "2924e60ae6",
+  "ja": "やりました、ついに脚本の筋が通りました。分析の結果、重要なのは「犯人は執事だった」とか、「すべて夢だった」とか、「善人が実は悪人だった」とか、まあそんなようなことでした…正直、よく覚えていません。あまり面白そうな作品には思えませんでしたが、それはここだけの話にしておきましょう。"
+ },
+ "Research/DLC_1/MoreTraining_Project1_Description": {
+  "src": "c961bd05d9",
+  "ja": "映画スターにして、自称脚本家兼監督のロデリック・クッションが、またもや脚本を完成できずにいます。本人とフカフカ・プロダクション株式会社の「発明チーム」ではどうにも仕上げられないらしく、今度は科学に頼ることにしたそうです。分析を行って脚本の穴を埋められれば、報酬がもらえるうえ、クレジットにも名前が載ります。この作品が本当に製作されれば、の話ですが…"
+ },
+ "Research/DLC_1/MoreTraining_Project1_Name": {
+  "src": "272d743c46",
+  "ja": "ロデリックの穴だらけ脚本"
+ },
+ "Research/DLC_1/MoreTraining_Project2_CompleteMessage": {
+  "src": "9504b04463",
+  "ja": "ローチバーガーのメニュー分析を終え、RB本社へ送付しました。先方は数十人の弁護士と3人の導師を雇い、告発者たちとの和解に向けて動いているようです。とんでもないスキャンダルで大騒ぎになりましたが、私たちの研究はその肉汁あふれる謎めいた中心にありました。この一件は格好の宣伝となり、研究所は再び郡の研究界の一大勢力に返り咲きました。"
+ },
+ "Research/DLC_1/MoreTraining_Project2_Description": {
+  "src": "bf4e955a9b",
+  "ja": "研究所復活の噂が郡中に広まり、ついに報われる時が来ました。研究所に、ここ半世紀で最大の依頼が舞い込んだのです。ローチバーガーのオーナーが、裁判所から全メニューの分析を命じられました。この件は郡全体のマスコミが注目する一大事で、研究所を新たな高みへ押し上げてくれるかもしれません。"
+ },
+ "Research/DLC_1/MoreTraining_Project2_Name": {
+  "src": "ed1dd8f68d",
+  "ja": "ローチバーガー騒動"
+ },
+ "Research/DLC_1/MoreTraining_Project3_CompleteMessage": {
+  "src": "98ffb3ac43",
+  "ja": "ツーポイント郡での暮らしに関する包括的な評価が完了しました。市長室によると、結果はまさに恐れていたとおりのものだったそうです。プロジェクトをこれ以上進めることも、結果を公表することもないそうですが、私たちの協力と、この件に関する今後の沈黙に感謝してくれました。少々不穏な気もしますが、どうやら「すべてはすでに完璧だと確認された」らしいこのプロジェクトでツーポイントの行政と組んだことで、スウェルバードは郡随一の研究拠点としての地位を不動のものにしました。"
+ },
+ "Research/DLC_1/MoreTraining_Project3_Description": {
+  "src": "093550b893",
+  "ja": "ウィンドソック市長は選挙戦で、ツーポイント郡の暮らしについて徹底的な評価を主導し、市民生活の向上のために社会を再構築すべきか、そしてどう再構築すべきかの結論を出すと公約していました。その市長室から、この行政調査の実施について打診がありました。調査結果は、郡の未来を（永遠に）決定づけることになるかもしれません。"
+ },
+ "Research/DLC_1/MoreTraining_Project3_Name": {
+  "src": "a201009d73",
+  "ja": "ウィンドソック計画"
+ },
+ "Research/DLC_1/MoreTraining_Project4_CompleteMessage": {
+  "src": "9bdd81814e",
+  "ja": "うれしいお知らせです。チーズィー・ガビンズの仕事が完了しました。ガビン1粒あたりのチーズ度が0.01%アップしました。先方は大喜びです。"
+ },
+ "Research/DLC_1/MoreTraining_Project4_Description": {
+  "src": "e344198a24",
+  "ja": "チーズィー・ガビンズのメーカーが、最先端の食品科学の一部を外部委託したいそうで、一緒に取り組まないかと打診してきました。看板商品のガビンズをさらにチーズたっぷりにしたいとのことで、レシピの構成を分析して、チーズ密度をもっと高められないか調べてほしいそうです。"
+ },
+ "Research/DLC_1/MoreTraining_Project4_Name": {
+  "src": "73f3bae258",
+  "ja": "チーズ増し増しガビンズ"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel1_CompleteMessage": {
+  "src": "299f35c2c2",
+  "ja": "より没入感があって癒やされる治療体験につながると思われる改良を、いくつか開発しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel1_Description": {
+  "src": "de302e652e",
+  "ja": "メトロポリズムの治療を改善する方法を研究します。"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel1_Name": {
+  "src": "d0f0e8a153",
+  "ja": "アップグレード：都市伝説科"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel2_CompleteMessage": {
+  "src": "84d6619319",
+  "ja": "当院の装置の最終進化形が、ついに実現可能になりました。シミュレーションの出来栄えは、患者たちが思い描く「街」の姿と、もはや寸分違わないと確信しています。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel2_Description": {
+  "src": "af300d6f3a",
+  "ja": "メトロポリズムへの理解を極め、治療装置の最終アップグレードを完成させるまで、あと一歩のところまで来ていると思われます。"
+ },
+ "Research/DLC_1/RobotZillaMachineLevel2_Name": {
+  "src": "c4c4a2cf2a",
+  "ja": "上級アップグレード：都市伝説科"
+ },
+ "Research/DLC_1/RobotzillaRoom_CompleteMessage": {
+  "src": "1ed91e80ed",
+  "ja": "例の古い設計図のテストが完了しました。いくつか調整を加え、時代遅れの素材をその後に発見された新素材と入れ替えたので、治療はかなりうまくいくはずです。昔の科学者の皆さんに、乾杯！"
+ },
+ "Research/DLC_1/RobotzillaRoom_Description": {
+  "src": "acfb9939bd",
+  "ja": "研究所を引き継いだ際に、メトロポリズムの治療法の設計図が見つかりました。かなり古いものですが、いくつかテストをして、使えるものがないか確かめてみましょう。"
+ },
+ "Research/DLC_1/RobotzillaRoom_Name": {
+  "src": "7cad7cd71a",
+  "ja": "都市伝説科"
+ },
+ "Research/DLC_1/RobotzillaRoom_SandboxCompleteMessage": {
+  "src": "93b43b0938",
+  "ja": "爬虫類型メトロポリズムと機械型メトロポリズム、両方の治療法が完成しました。"
+ },
+ "Research/DLC_1/RobotzillaRoom_Sandbox_Description": {
+  "src": "853ab7acf6",
+  "ja": "メトロポリズムの患者のために、待望の治療法を開発します。"
+ },
+ "Research/DLC_2/8BallMachineLevel1_CompleteMessage": {
+  "src": "551ce93427",
+  "ja": "研究員たちが新技術を設計しました。これでオートキューは、ずっとキレのある、医学的にも申し分のない「一打」を打ち込めるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/8BallMachineLevel1_Description": {
+  "src": "b29976532e",
+  "ja": "シミュレーションを重ねて、装置の打球性能を向上させます。"
+ },
+ "Research/DLC_2/8BallMachineLevel1_Name": {
+  "src": "10bf2a848a",
+  "ja": "アップグレード：キュー急室"
+ },
+ "Research/DLC_2/8BallMachineLevel2_CompleteMessage": {
+  "src": "bd1c630160",
+  "ja": "最新のアップデートでは、ツーポイント郡のスヌーカー上位9選手のうち7人の脳活動を研究して得たデータを統合し、人類史上もっとも腕の立つ、キューを操る医療機器を完成させました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/8BallMachineLevel2_Description": {
+  "src": "222827285b",
+  "ja": "ネジ外れボールの治療装置を完璧に仕上げるまで、あと一歩のところまで来ていると思われます。"
+ },
+ "Research/DLC_2/8BallMachineLevel2_Name": {
+  "src": "0d02133ca1",
+  "ja": "上級アップグレード：キュー急室"
+ },
+ "Research/DLC_2/8BallRoom_CompleteMessage": {
+  "src": "99fe3fdd7a",
+  "ja": "新しい装置を開発しました！オートキューで、ネジ外れボールに苦しむ患者を治せるはずです。"
+ },
+ "Research/DLC_2/8BallRoom_Description": {
+  "src": "cc14e27a6c",
+  "ja": "ネジ外れボールの患者を治療する方法を考案します。"
+ },
+ "Research/DLC_2/8BallRoom_Name": {
+  "src": "d9a3def470",
+  "ja": "キュー急室"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel1_CompleteMessage": {
+  "src": "d6da9ffe49",
+  "ja": "朗報です。スタンプの加速を最適化するアップグレードを開発しました。これで、顔が持ち主に定着する確率がぐっと上がるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel1_Description": {
+  "src": "ae16cbd039",
+  "ja": "のっぺらぼうの治療を改善する方法を探ります。"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel1_Name": {
+  "src": "adf825f974",
+  "ja": "アップグレード：印デンティティ室"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel2_CompleteMessage": {
+  "src": "a9a870db32",
+  "ja": "治療法全体の足を引っ張っていたのは、「二次スタンプ工程」の小さな欠陥だったことが判明しました。今回のアップグレードでそこを修正し、技術をきれいに仕上げられるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel2_Description": {
+  "src": "dd43ca2cf1",
+  "ja": "印デンティティ室の装置を完璧にする方法を見つけます。"
+ },
+ "Research/DLC_2/BlankLooksMachineLevel2_Name": {
+  "src": "ee16aafeaa",
+  "ja": "上級アップグレード：印デンティティ室"
+ },
+ "Research/DLC_2/BlankLooksRoom_CompleteMessage": {
+  "src": "be64256af8",
+  "ja": "朗報です。最新の研究で、フェイススタンプの設計図ができあがりました。これで、目鼻のない顔を治せるはずです。"
+ },
+ "Research/DLC_2/BlankLooksRoom_Description": {
+  "src": "204edf36f0",
+  "ja": "のっぺらぼうの患者を治療する方法を研究します。"
+ },
+ "Research/DLC_2/BlankLooksRoom_Name": {
+  "src": "6527021290",
+  "ja": "印デンティティ室"
+ },
+ "Research/DLC_2/ExplorerMachineLevel1_CompleteMessage": {
+  "src": "57911e9dec",
+  "ja": "改良版を開発しました。これまで以上に患者を震え上がらせ…いえ、ワクワクさせて治せるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/ExplorerMachineLevel1_Description": {
+  "src": "230a2f158b",
+  "ja": "研究員たちは、サビつき冒険心の治療を改善する方法を調べるべきだと考えています。"
+ },
+ "Research/DLC_2/ExplorerMachineLevel1_Name": {
+  "src": "f0a2a5d396",
+  "ja": "アップグレード：脱出ルーム"
+ },
+ "Research/DLC_2/ExplorerMachineLevel2_CompleteMessage": {
+  "src": "61d8db8518",
+  "ja": "今回の改良で、当院の設備は、命知らずに見えて実は史上最も安全な体験へと生まれ変わります。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_2/ExplorerMachineLevel2_Description": {
+  "src": "73c5387fdc",
+  "ja": "脱出ルームの装置に、さらなる改良の余地がないか調べます。"
+ },
+ "Research/DLC_2/ExplorerMachineLevel2_Name": {
+  "src": "437795b3b2",
+  "ja": "上級アップグレード：脱出ルーム"
+ },
+ "Research/DLC_2/ExplorerRoom_CompleteMessage": {
+  "src": "d05760b08d",
+  "ja": "脱出ルームの設計図が完成しました！これで、冒険心をこじらせた来院者を治療できます。"
+ },
+ "Research/DLC_2/ExplorerRoom_Description": {
+  "src": "ad91a631d7",
+  "ja": "サビつき冒険心の患者のための治療法を開発します。"
+ },
+ "Research/DLC_2/ExplorerRoom_Name": {
+  "src": "182f87eea1",
+  "ja": "脱出ルーム"
+ },
+ "Research/DLC_3/AstroRoom_CompleteMessage": {
+  "src": "282a23db57",
+  "ja": "成功です！エイリアンを人間に変装させる、まったく新しい方法を開発しました。しかも、ものすごい速さで回転します！念のため強調しておきますが、これはアトラクションではありませんし、人間にとって安全でも何でもありません。まあ、楽しいんですけどね。"
+ },
+ "Research/DLC_3/AstroRoom_Description": {
+  "src": "120598e686",
+  "ja": "エイリアンを人間らしく見せる方法を開発します。"
+ },
+ "Research/DLC_3/AstroRoom_Name": {
+  "src": "99303f5522",
+  "ja": "擬人化ラボ"
+ },
+ "Research/DLC_3/CardboardRoom_CompleteMessage": {
+  "src": "f160e35303",
+  "ja": "朗報です！段ボールみたいな見た目の人たちの治療法を考案しました。きっとホッとしてくれるでしょう。"
+ },
+ "Research/DLC_3/CardboardRoom_Description": {
+  "src": "bebaa2b055",
+  "ja": "段ボール人間を「開梱」する方法を突き止めます。"
+ },
+ "Research/DLC_3/CardboardRoom_Name": {
+  "src": "d3bdc86811",
+  "ja": "セルフ組み立て室"
+ },
+ "Research/DLC_3/FrogRoom_CompleteMessage": {
+  "src": "dc79fe1535",
+  "ja": "やりました！これで、あのカエル型エイリアンたちが、見た目も気分も本来の自分を取り戻せます。"
+ },
+ "Research/DLC_3/FrogRoom_Description": {
+  "src": "fe0e3e1a1c",
+  "ja": "カエルを（元の）カエルっぽい人に変身させる装置を設計します。"
+ },
+ "Research/DLC_3/FrogRoom_Name": {
+  "src": "fa6b00238e",
+  "ja": "元にカエル室"
+ },
+ "Research/DLC_4/PinocchioMachineLevel1_CompleteMessage": {
+  "src": "87fa111259",
+  "ja": "最新のアップグレードにより、患者は本当にクジラに飲み込まれていると信じ込むでしょう。言うまでもなく、治療成績の向上が見込まれます。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/PinocchioMachineLevel1_Description": {
+  "src": "8303b0b586",
+  "ja": "演劇的な没入感を高めて、治療を改善できないか検討します。"
+ },
+ "Research/DLC_4/PinocchioMachineLevel1_Name": {
+  "src": "16cc266fae",
+  "ja": "アップグレード：木工室"
+ },
+ "Research/DLC_4/PinocchioMachineLevel2_CompleteMessage": {
+  "src": "6279d61c1f",
+  "ja": "このアップグレードで、ウソつき虫の治療は完璧になりました。木工がここまで効くとは思いませんでした…まさに「木が利く」いい仕事です。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/PinocchioMachineLevel2_Description": {
+  "src": "e48c7f30db",
+  "ja": "裏で糸を引いて、操り人形のような患者の治療を改善します。"
+ },
+ "Research/DLC_4/PinocchioMachineLevel2_Name": {
+  "src": "e0d145175c",
+  "ja": "上級アップグレード：木工室"
+ },
+ "Research/DLC_4/PinocchioRoom_CompleteMessage": {
+  "src": "82b83128d5",
+  "ja": "もちろん、人形の治療に一番効くのは…さらなる人形です。これでウソつき虫の患者を治せるようになりました。"
+ },
+ "Research/DLC_4/PinocchioRoom_Description": {
+  "src": "9afcb28462",
+  "ja": "ウソつき虫の患者を治療する方法を突き止めます。"
+ },
+ "Research/DLC_4/PinocchioRoom_Name": {
+  "src": "e291186c29",
+  "ja": "木工室"
+ },
+ "Research/DLC_4/PlantWard_CompleteMessage": {
+  "src": "769160dc15",
+  "ja": "朗報です。薬草園の開発によって、病人を植えておく新しい場所ができました。"
+ },
+ "Research/DLC_4/PlantWard_Description": {
+  "src": "09df7c28fc",
+  "ja": "薬草学に磨きをかけて新しい病気を治療できるようにし、ついでにちょっぴり園芸店っぽくなります。"
+ },
+ "Research/DLC_4/PlantWard_FlowerBedUpgrade_CompleteMessage": {
+  "src": "8c7b3742e3",
+  "ja": "このプロジェクトを終えた今、当院の研究部門は、膝を泥だらけにした園芸番組の司会者100人よりも園芸に詳しくなりました。病院周りの造園について、真剣に考えていることがあるそうです…\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各花壇に適用できます。"
+ },
+ "Research/DLC_4/PlantWard_FlowerBedUpgrade_Description": {
+  "src": "9bccadfe97",
+  "ja": "長年蓄積された「花のある」データと園芸マニュアルを徹底的に突き合わせ、薬草療法の効果を最大限に高める方法を見つけます。"
+ },
+ "Research/DLC_4/PlantWard_FlowerBedUpgrade_Name": {
+  "src": "0a21d37c16",
+  "ja": "アップグレード：薬草園"
+ },
+ "Research/DLC_4/PlantWard_Name": {
+  "src": "018f41f6c1",
+  "ja": "薬草園"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel1_CompleteMessage": {
+  "src": "a4355a7037",
+  "ja": "なんと！例の研究は完璧にうまくいきました。ええ、本当に。医療界でこれほどの脱穀は前代未聞です。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel1_Description": {
+  "src": "9fda2f2cbd",
+  "ja": "「医療用脱穀」部品の改良の余地を調査します。"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel1_Name": {
+  "src": "a1225d1966",
+  "ja": "アップグレード：農薬科"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel2_CompleteMessage": {
+  "src": "e203d92370",
+  "ja": "最新のアップグレードにより、当院の装置は本物の農場に置いても違和感のない見た目になりました。農家が実際に何かに使えるわけではありませんが、いかにも使えそうには見えます。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel2_Description": {
+  "src": "f51bdf481d",
+  "ja": "完璧な患者収穫プロセスを開発します。"
+ },
+ "Research/DLC_4/ScarecrowMachineLevel2_Name": {
+  "src": "88470f897a",
+  "ja": "上級アップグレード：農薬科"
+ },
+ "Research/DLC_4/ScarecrowRoom_CompleteMessage": {
+  "src": "cf0177c771",
+  "ja": "当院の新しい装置は、わら人形たちを一人ずつ論破…ではなく、治療するためのものです。"
+ },
+ "Research/DLC_4/ScarecrowRoom_Description": {
+  "src": "c5960b4954",
+  "ja": "わら乱しの治療法を開発して、わらにもすがる思いの患者を救います。"
+ },
+ "Research/DLC_4/ScarecrowRoom_Name": {
+  "src": "326155a144",
+  "ja": "農薬科"
+ },
+ "Research/DLC_4/TechMachineLevel1_CompleteMessage": {
+  "src": "eeb1828542",
+  "ja": "速報です！ばかでかいグラフィックボードを追加すると、治療の成功率が上がり、映像もかなり生々しくなることが判明しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/TechMachineLevel1_Description": {
+  "src": "10d434dc1d",
+  "ja": "ネクストジェネレーターの次なる改良を設計します。"
+ },
+ "Research/DLC_4/TechMachineLevel1_Name": {
+  "src": "420033c7e1",
+  "ja": "アップグレード：テックサポート室"
+ },
+ "Research/DLC_4/TechMachineLevel2_CompleteMessage": {
+  "src": "5441f92c32",
+  "ja": "最新のアップグレードは、これまでで一番すてきなパッケージ入りです。いい仕事をしましたね。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_4/TechMachineLevel2_Description": {
+  "src": "2abc3fa87c",
+  "ja": "ネクストジェネレーターの次のエディションを「完全版」に仕上げます。"
+ },
+ "Research/DLC_4/TechMachineLevel2_Name": {
+  "src": "85d0c12e52",
+  "ja": "上級アップグレード：テックサポート室"
+ },
+ "Research/DLC_4/TechRoom_CompleteMessage": {
+  "src": "c5294790b5",
+  "ja": "やりました！バグパッチの治療装置は、洗練されたモノクロデザインで患者を引き寄せるはずです。"
+ },
+ "Research/DLC_4/TechRoom_Description": {
+  "src": "2fa0ea55a7",
+  "ja": "バグパッチにかかった、ハイテク酔いの患者を治療する方法を調べます。"
+ },
+ "Research/DLC_4/TechRoom_Name": {
+  "src": "ec376f4a70",
+  "ja": "テックサポート室"
+ },
+ "Research/DLC_5/MudMachineLevel1_CompleteMessage": {
+  "src": "c949938b37",
+  "ja": "研究は成功です！より効果的な発泡剤を開発しました。むしろ患者が清潔で健康になりすぎるかもしれません。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/MudMachineLevel1_Description": {
+  "src": "4e2142d23d",
+  "ja": "装置で使う医療用の食器用洗剤の、改良版レシピを研究します。治療効果が上がって、しかも手肌にやさしいものを。"
+ },
+ "Research/DLC_5/MudMachineLevel1_Name": {
+  "src": "1d2d09772d",
+  "ja": "アップグレード：丸洗い室"
+ },
+ "Research/DLC_5/MudMachineLevel2_CompleteMessage": {
+  "src": "6731106edd",
+  "ja": "朗報です。当院の科学者たちが、郡史上最も先進的なスポンジを開発しました。素人目にはただのスポンジにしか見えないかもしれませんが、普通のものより4%、ひょっとすると5%は優れているそうです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/MudMachineLevel2_Description": {
+  "src": "70ba14a83a",
+  "ja": "新しいスポンジを試験して、非常に有益な情報を得ます。"
+ },
+ "Research/DLC_5/MudMachineLevel2_Name": {
+  "src": "2b1bcc7647",
+  "ja": "上級アップグレード：丸洗い室"
+ },
+ "Research/DLC_5/MudRoom_CompleteMessage": {
+  "src": "e0979665a7",
+  "ja": "土に還りかけの治療法を開発しました！新しい装置で食器や服を洗うのはやめておきましょう。確かに、ものすごくきれいに洗えそうではありますが。"
+ },
+ "Research/DLC_5/MudRoom_Description": {
+  "src": "847c54de1f",
+  "ja": "土に還りかけで泥まみれになった患者の治療法を調べます。"
+ },
+ "Research/DLC_5/MudRoom_Name": {
+  "src": "09e6c94cd6",
+  "ja": "丸洗い室"
+ },
+ "Research/DLC_5/StuntmanMachineLevel1_CompleteMessage": {
+  "src": "66a0c87c2a",
+  "ja": "やってくれました！研究員たちが、治療工程をほんのわずかに改善する部品を設計し、またしても医学の限界を押し広げたのです。実にスリリングですね。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/StuntmanMachineLevel1_Description": {
+  "src": "0a633e06e2",
+  "ja": "電撃的な研究に挑んで、マントをまとった患者の治療を改善します。"
+ },
+ "Research/DLC_5/StuntmanMachineLevel1_Name": {
+  "src": "1c48abc318",
+  "ja": "アップグレード：デンジャーゾーン"
+ },
+ "Research/DLC_5/StuntmanMachineLevel2_CompleteMessage": {
+  "src": "13a984f96c",
+  "ja": "最新の改造により、クラッシュコースは厳密な医学に裏打ちされた、心臓バクバクの離れ業となりました。この成果に、研究部門も大いに燃え上がっています。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/StuntmanMachineLevel2_Description": {
+  "src": "5f3c70b540",
+  "ja": "驚異的な新アップグレードを設計して、スタントラブルの治療をさらなる高みへと引き上げます。"
+ },
+ "Research/DLC_5/StuntmanMachineLevel2_Name": {
+  "src": "9f0a2943a5",
+  "ja": "上級アップグレード：デンジャーゾーン"
+ },
+ "Research/DLC_5/StuntmanRoom_CompleteMessage": {
+  "src": "1367363688",
+  "ja": "研究員たちが見事な着地を決め、スタントラブルの治療法を完成させました。"
+ },
+ "Research/DLC_5/StuntmanRoom_Description": {
+  "src": "4d97c31027",
+  "ja": "スタントラブルに苦しむ患者のための治療法を開発します。"
+ },
+ "Research/DLC_5/StuntmanRoom_Name": {
+  "src": "b5147942be",
+  "ja": "デンジャーゾーン"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel1_CompleteMessage": {
+  "src": "f26160762c",
+  "ja": "素晴らしい。装置の拡大レンズ部品の改良版を開発しました。これで患者を溶かす作業が、ずっと楽しく効率的になり、ほんの少し痛みも和らぐはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel1_Description": {
+  "src": "184ad84fe3",
+  "ja": "二等兵パーツの治療を、よく油の差された機械のように、一糸乱れぬものへと鍛え上げます。"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel1_Name": {
+  "src": "909f9e178e",
+  "ja": "アップグレード：作戦室"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel2_CompleteMessage": {
+  "src": "9c50c7478f",
+  "ja": "今回のアップグレードでは、あのでっかい釜みたいなやつの傾け動作を再調整しました。大して変わらないと思うでしょう？ところが大間違い。結果は最高でした。科学ってすごい、ですよね？\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel2_Description": {
+  "src": "f125f02b4b",
+  "ja": "二等兵パーツの治療を完璧にする方法を調べます。"
+ },
+ "Research/DLC_5/ToySoldierMachineLevel2_Name": {
+  "src": "c16c749891",
+  "ja": "上級アップグレード：作戦室"
+ },
+ "Research/DLC_5/ToySoldierRoom_CompleteMessage": {
+  "src": "0becc26890",
+  "ja": "気をつけ！新しい治療法の配備準備が整いました。これで二等兵パーツとの戦争に勝利できます。"
+ },
+ "Research/DLC_5/ToySoldierRoom_Description": {
+  "src": "6cc69e2f55",
+  "ja": "二等兵パーツに苦しむ患者のための治療法を設計します。"
+ },
+ "Research/DLC_5/ToySoldierRoom_Name": {
+  "src": "bb95d38863",
+  "ja": "作戦室"
+ },
+ "Research/DLC_6/ArtificialTimePortal_CompleteMessage": {
+  "src": "af376d9547",
+  "ja": "当院版のタイムポータルを開発しました。これで物事が単純になる…か、少なくとも劇的にややこしくなるはずです…"
+ },
+ "Research/DLC_6/ArtificialTimePortal_Description": {
+  "src": "07fc2ae0fb",
+  "ja": "時代迷子の患者のための到着地点を作ります。"
+ },
+ "Research/DLC_6/ArtificialTimePortal_Name": {
+  "src": "9b4cd42f7a",
+  "ja": "タイムポータル"
+ },
+ "Research/DLC_6/TimeTravelResearch_CompleteMessage": {
+  "src": "5f559e2598",
+  "ja": "研究員たちいわく、何を解明しようとしていたのかは忘れてしまったものの、それを解明できたことは99.9%確実だそうです。"
+ },
+ "Research/DLC_6/TimeTravelResearch_Description": {
+  "src": "269f0fe763",
+  "ja": "一部の「専門家」たちが、タイムトラベルを行う前に、その影響を理解しておくべきだと提言しています。彼らのご機嫌を取るために、「過去に戻って、この研究の結果を自分に教えたらどうなるか」といったことを研究します。"
+ },
+ "Research/DLC_6/TimeTravelResearch_Name": {
+  "src": "a6eb4f919b",
+  "ja": "タイムトラベル"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel1_CompleteMessage": {
+  "src": "e0828a1b7c",
+  "ja": "1480年代以降に開発された素材を活用し、いにしえコプター救急機を軽量化しました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel1_Description": {
+  "src": "7e5be42f19",
+  "ja": "ここ500年分の工学の進歩を活かせば、患者の収容人数を増やせるかもしれません。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel1_Name": {
+  "src": "c87fe5812b",
+  "ja": "アップグレード：いにしえコプター"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel2_CompleteMessage": {
+  "src": "43ee82efef",
+  "ja": "元の設計図にあった印は、歴史的天才の書き込みではなく、ただのコーヒーのシミだったと判明しました。おかげで、ずっとよく飛ぶようになりました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel2_Description": {
+  "src": "8edd7e0418",
+  "ja": "さらに削れる余分な重量がないか調べて、患者をあと数人詰め込めるようにします。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinciLevel2_Name": {
+  "src": "65559ff690",
+  "ja": "上級アップグレード：いにしえコプター"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinci_CompleteMessage": {
+  "src": "18db6a66b5",
+  "ja": "いにしえコプター救急機を作れるようになりました。まさか本当に飛ぶとは驚きです。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinci_Description": {
+  "src": "c477cc1da0",
+  "ja": "グレッチェンが、年代物のクラシックな乗り物を改造してみたいそうです。"
+ },
+ "Research/DLC_7/AirAmbulance_DaVinci_Name": {
+  "src": "93fba46058",
+  "ja": "いにしえコプター"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel1_CompleteMessage": {
+  "src": "eafbbc3ab3",
+  "ja": "羽毛バルーンのフレーム設計を改良したことで、破裂せずに、より速い（というか、そこまで遅くない）速度で移動できるようになりました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel1_Description": {
+  "src": "3c5ac8b70a",
+  "ja": "羽毛バルーン救急機は少々遅いので、研究員たちが何とかしたいと考えています。"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel1_Name": {
+  "src": "c17de6b486",
+  "ja": "アップグレード：羽毛バルーン"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel2_CompleteMessage": {
+  "src": "182adb8723",
+  "ja": "軟式飛行船とツェッペリンの違いをご存じですか？今では当院の研究員たちも知っています。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel2_Description": {
+  "src": "f4a2a39164",
+  "ja": "さらに余分な重量を削ぎ落とし、羽毛バルーン救急機の速度を上げる方法を探ります。"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimpLevel2_Name": {
+  "src": "01816249bb",
+  "ja": "上級アップグレード：羽毛バルーン"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimp_CompleteMessage": {
+  "src": "a03f52ca54",
+  "ja": "羽毛バルーン救急機を作れるようになりました。飛行船を鳥の形にデザインしたら、それってもう…二重に飛んでる、みたいな？"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimp_Description": {
+  "src": "57b973b690",
+  "ja": "グレッチェンに、使われなくなった広告用バルーンを活用した新しい救急機のアイデアがあるそうです。"
+ },
+ "Research/DLC_7/AirAmbulance_DuckBlimp_Name": {
+  "src": "9542c13c5a",
+  "ja": "羽毛バルーン"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel1_CompleteMessage": {
+  "src": "2e9fe896c4",
+  "ja": "ひもを補強したことで、すべての風船をより長く結びつけておけるようになりました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel1_Description": {
+  "src": "4ad47a5c28",
+  "ja": "風船が割れる頻度を少しでも減らす方法を見つけます。"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel1_Name": {
+  "src": "b6edb7214b",
+  "ja": "アップグレード：トイレベーター"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel2_CompleteMessage": {
+  "src": "c0754f6e59",
+  "ja": "優れた結び方を採用したことで、各風船により多くのヘリウムを、より長く保てるようになりました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急機に適用できます。"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel2_Description": {
+  "src": "54e11aeb4e",
+  "ja": "風船の耐久性をさらに高める方法を調べます。"
+ },
+ "Research/DLC_7/AirAmbulance_PortalooLevel2_Name": {
+  "src": "aaf10864d0",
+  "ja": "上級アップグレード：トイレベーター"
+ },
+ "Research/DLC_7/AirAmbulance_Portaloo_CompleteMessage": {
+  "src": "fe244081bc",
+  "ja": "トイレベーター救急機を作れるようになりました。ストライプ柄のおかげで速いんです。"
+ },
+ "Research/DLC_7/AirAmbulance_Portaloo_Description": {
+  "src": "cf9800436d",
+  "ja": "グレッチェンが、究極に速くてプライベートな救急サービスを思いついたそうです。"
+ },
+ "Research/DLC_7/AirAmbulance_Portaloo_Name": {
+  "src": "2c1ab7951b",
+  "ja": "トイレベーター"
+ },
+ "Research/DLC_7/HivesMachineLevel1_CompleteMessage": {
+  "src": "7acd1e6c61",
+  "ja": "当院のミツロウ工房の最新改良に、他の病院はロイヤルゼリー…ならぬ、ロイヤルジェラシーを燃やしています。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/HivesMachineLevel1_Description": {
+  "src": "d47fa4491b",
+  "ja": "ハチの巣頭の治療を改善する方法を探ります。"
+ },
+ "Research/DLC_7/HivesMachineLevel1_Name": {
+  "src": "f35de5a909",
+  "ja": "アップグレード：ミツロウ工房"
+ },
+ "Research/DLC_7/HivesMachineLevel2_CompleteMessage": {
+  "src": "d9f17450f6",
+  "ja": "最新の園芸技術を駆使して、ハニートラップの設計を完璧に仕上げました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/HivesMachineLevel2_Description": {
+  "src": "9865ac7e74",
+  "ja": "当院の博士たちは、ハチの巣頭の治療を完璧に仕上げるまで、あと一歩だと考えています。"
+ },
+ "Research/DLC_7/HivesMachineLevel2_Name": {
+  "src": "eee02f0ac9",
+  "ja": "上級アップグレード：ミツロウ工房"
+ },
+ "Research/DLC_7/HivesRoom_CompleteMessage": {
+  "src": "4a6e69bc61",
+  "ja": "ハチの巣頭の毒気を抜く治療法を発見しました。"
+ },
+ "Research/DLC_7/HivesRoom_Description": {
+  "src": "f052fe9f50",
+  "ja": "ハチの巣頭を取り除く治療法を調べます。"
+ },
+ "Research/DLC_7/HivesRoom_Name": {
+  "src": "eaf1736338",
+  "ja": "ミツロウ工房"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel1_CompleteMessage": {
+  "src": "f7491e9f69",
+  "ja": "座席をほとんど取り外したことで、ドタバタモービル救急車にさらに多くの患者を乗せられるようになりました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel1_Description": {
+  "src": "102375b695",
+  "ja": "たくさんの患者を乗せられますが、もっと乗せられたらどうでしょう？"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel1_Name": {
+  "src": "d3a34627bd",
+  "ja": "アップグレード：ドタバタモービル"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel2_CompleteMessage": {
+  "src": "7cd43ce9b1",
+  "ja": "当院の博士たちがグローブボックスに空きスペースを発見し、ドタバタモービル救急車の患者収容人数がさらに増えました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel2_Description": {
+  "src": "9b72b32e70",
+  "ja": "地元のサーカスのプロに相談して、患者の収容人数を最大限に増やします。"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCarLevel2_Name": {
+  "src": "8288f83e5c",
+  "ja": "上級アップグレード：ドタバタモービル"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCar_CompleteMessage": {
+  "src": "4f474068db",
+  "ja": "ドタバタモービル救急車を作れるようになりました。何人詰め込めるか試してみましょう。"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCar_Description": {
+  "src": "2ed1dc8a4a",
+  "ja": "グレッチェンは、ピエロの車こそ、道路を走る救急車の中で最大の収容力を誇る存在になり得ると考えています。"
+ },
+ "Research/DLC_7/RoadAmbulance_ClownCar_Name": {
+  "src": "6b4b808796",
+  "ja": "ドタバタモービル"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel1_CompleteMessage": {
+  "src": "130a5140b3",
+  "ja": "「ブレーキってやつを付けてみたら？」このひらめきによって、すなおなコリン救急車は大幅に改良されました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel1_Description": {
+  "src": "45e321423f",
+  "ja": "すなおなコリン救急車には、まだ改良できる点があると、全員がほぼ確信しています。"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel1_Name": {
+  "src": "4075725f54",
+  "ja": "アップグレード：すなおなコリン"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel2_CompleteMessage": {
+  "src": "de17d02945",
+  "ja": "研究員たちは、溶接のほうがダクトテープよりはるかにしっかり接合できることを突き止め、すべてのすなおなコリン救急車にこの改良を施すよう推奨しています。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel2_Description": {
+  "src": "a54a4e3046",
+  "ja": "この改良版すなおなコリン救急車でさえ、工学の頂点とは言いがたいでしょう。"
+ },
+ "Research/DLC_7/RoadAmbulance_CompliantColinLevel2_Name": {
+  "src": "bfab8dfe9b",
+  "ja": "上級アップグレード：すなおなコリン"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel1_CompleteMessage": {
+  "src": "8f828b0cf3",
+  "ja": "厳密なシミュレーションにより、エンジンを大きくすると速く走れることが証明されました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel1_Description": {
+  "src": "ff4d2accdb",
+  "ja": "巨大なタイヤをもっと速く回す方法を調べます。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel1_Name": {
+  "src": "8da611f2b1",
+  "ja": "アップグレード：ビッグヒーラー"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel2_CompleteMessage": {
+  "src": "53284c48eb",
+  "ja": "サスペンションを再調整したことで、他の車を踏みつぶして走るときの乗り心地が格段に向上しました。\n\n新しいアップグレードが解放されました。車両工学の資格を持つ用務員が、各救急車に適用できます。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel2_Description": {
+  "src": "289d0e58b2",
+  "ja": "いちいち障害物をよけなくても、A地点からB地点へたどり着けるか試してみましょう。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruckLevel2_Name": {
+  "src": "8f6fdfff23",
+  "ja": "上級アップグレード：ビッグヒーラー"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruck_CompleteMessage": {
+  "src": "04625aab6d",
+  "ja": "ビッグヒーラー救急車を作れるようになりました。混雑した道路も楽々乗り越えてくれるはずです。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruck_Description": {
+  "src": "4a411ff90f",
+  "ja": "丘を越えてやってくる、あれは何でしょう？グレッチェンの新しい救急車のアイデアです。"
+ },
+ "Research/DLC_7/RoadAmbulance_MonsterTruck_Name": {
+  "src": "52a7b8576d",
+  "ja": "ビッグヒーラー"
+ },
+ "Research/DLC_7/SnowballedMachineLevel1_CompleteMessage": {
+  "src": "985cb95565",
+  "ja": "雪かきキャノンが、固く締まった雪からさらにきめ細かいパウダーを作れるようになりました。これでゲレンデを攻めまくれるうえ、患者の治療成績も上がります。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/SnowballedMachineLevel1_Description": {
+  "src": "95931e19d0",
+  "ja": "雪かきキャノン装置の改良を研究します。"
+ },
+ "Research/DLC_7/SnowballedMachineLevel1_Name": {
+  "src": "aed740616a",
+  "ja": "アップグレード：パウダールーム"
+ },
+ "Research/DLC_7/SnowballedMachineLevel2_CompleteMessage": {
+  "src": "1cc1d14e52",
+  "ja": "アルプスのさわやかな香りで医師たちがリラックスし、雪かきキャノンを操作する精度が上がりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/SnowballedMachineLevel2_Description": {
+  "src": "c9b7c6329a",
+  "ja": "パウダールームにさらなる改良を加えられないか調べます。"
+ },
+ "Research/DLC_7/SnowballedMachineLevel2_Name": {
+  "src": "0b54b01ecb",
+  "ja": "上級アップグレード：パウダールーム"
+ },
+ "Research/DLC_7/SnowballedRoom_CompleteMessage": {
+  "src": "68cb54b236",
+  "ja": "スノープロブレムの患者の治療も、これでノープロブレムです。"
+ },
+ "Research/DLC_7/SnowballedRoom_Description": {
+  "src": "13aec4853b",
+  "ja": "スノープロブレムの治療法を掘り起こします。"
+ },
+ "Research/DLC_7/SnowballedRoom_Name": {
+  "src": "a0ad94bc08",
+  "ja": "パウダールーム"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel1_CompleteMessage": {
+  "src": "44fd35b6e1",
+  "ja": "雨雲ドレインの設計を改良し、患者の風速を測定する手段を加えました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel1_Description": {
+  "src": "6523d56b7e",
+  "ja": "クラウド演算室の気象観測機器の精度を高められないか検討します。"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel1_Name": {
+  "src": "6be2fac9e2",
+  "ja": "アップグレード：クラウド演算室"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel2_CompleteMessage": {
+  "src": "84889d8898",
+  "ja": "雨降って地固まる。どんより気分の治療法が完成した今、これからは札束の雨が降りそうです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel2_Description": {
+  "src": "8d2d0d8e8d",
+  "ja": "雲ひとつない青空のような自由な発想で、雨雲ドレイン装置をさらに改良します。"
+ },
+ "Research/DLC_7/UnderTheWeatherMachineLevel2_Name": {
+  "src": "bf10a80963",
+  "ja": "上級アップグレード：クラウド演算室"
+ },
+ "Research/DLC_7/UnderTheWeatherRoom_CompleteMessage": {
+  "src": "39cdf9d817",
+  "ja": "クラウド演算室でどんより気分を治療できるようになりました。"
+ },
+ "Research/DLC_7/UnderTheWeatherRoom_Description": {
+  "src": "92b8da80ef",
+  "ja": "どんより気分をスッキリ晴らす治療法を開発します。"
+ },
+ "Research/DLC_7/UnderTheWeatherRoom_Name": {
+  "src": "3de3a4a550",
+  "ja": "クラウド演算室"
+ },
+ "Research/DNAMachineLevel1_CompleteMessage": {
+  "src": "42ba17afaa",
+  "ja": "成功です！DNAラボ用の、より効果的な装置を開発しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DNAMachineLevel1_Description": {
+  "src": "8d17549953",
+  "ja": "最初の開発で手を抜いた部分を、今さらですがちゃんとやり直せそうです。"
+ },
+ "Research/DNAMachineLevel1_Name": {
+  "src": "53274afde9",
+  "ja": "アップグレード：DNAラボ"
+ },
+ "Research/DNAMachineLevel2_CompleteMessage": {
+  "src": "c0682ba2d6",
+  "ja": "悪い知らせ：新しい装置のせいで、元の装置がガラクタ同然に見えます。良い知らせ：その新しい装置が手に入りました。…良い知らせから先に言うべきでしたね？\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DNAMachineLevel2_Description": {
+  "src": "3da719bf4c",
+  "ja": "より詳細な解析と精密な操作ができる機器を開発します。"
+ },
+ "Research/DNAMachineLevel2_Name": {
+  "src": "4fd01ae98f",
+  "ja": "上級アップグレード：DNAラボ"
+ },
+ "Research/DNARoom_CompleteMessage": {
+  "src": "920f814d9c",
+  "ja": "DNA装置を発明しました！遺伝性疾患の患者の治療と、診断に使いましょう。"
+ },
+ "Research/DNARoom_Description": {
+  "src": "c579d2dad9",
+  "ja": "人間のDNAを解析・操作する装置を設計します。"
+ },
+ "Research/DNARoom_Name": {
+  "src": "e029476e0a",
+  "ja": "DNAラボ"
+ },
+ "Research/DrugDispenserMachineLevel1_CompleteMessage": {
+  "src": "1369783423",
+  "ja": "より複雑で、おおむねより強力な薬を作れる装置を開発しました。いくつか試してみましたが、最高でした。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DrugDispenserMachineLevel1_Description": {
+  "src": "8dda6a0fb7",
+  "ja": "もっとしゃれた薬のカクテルを提供できる装置を設計できるはずです。"
+ },
+ "Research/DrugDispenserMachineLevel1_Name": {
+  "src": "dc62809ca5",
+  "ja": "アップグレード：薬局"
+ },
+ "Research/DrugDispenserMachineLevel2_CompleteMessaage": {
+  "src": "2560d5b3ca",
+  "ja": "やりました！最新型の調剤機は、私たちがたどり着ける限り最も魔法に近い代物です。ちちんぷいぷい。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/DrugDispenserMachineLevel2_Description": {
+  "src": "f5aa3c44e9",
+  "ja": "製薬の錬金術にまったく新しい道を開く部品を研究します。"
+ },
+ "Research/DrugDispenserMachineLevel2_Name": {
+  "src": "eef52d555d",
+  "ja": "上級アップグレード：薬局"
+ },
+ "Research/ElectricShockRoom_CompleteMessage": {
+  "src": "8f6974512b",
+  "ja": "研究チームが、帯電した患者を治療する新しい装置を発明しました。"
+ },
+ "Research/ElectricShockRoom_Description": {
+  "src": "48ffe3f364",
+  "ja": "誰彼かまわず静電気でバチッとさせる迷惑な人たちから、電気を抜き取る装置を設計します。"
+ },
+ "Research/ElectricShockRoom_Name": {
+  "src": "63c99928df",
+  "ja": "ショッククリニック"
+ },
+ "Research/ElectroShockMachineLevel1_CompleteMessage": {
+  "src": "25a8a54c96",
+  "ja": "進展です！導電性が向上したので、電気ショック治療でより良い結果が出るはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/ElectroShockMachineLevel1_Description": {
+  "src": "a56808035e",
+  "ja": "調整次第で、電気ショック治療の効果を高められそうです。"
+ },
+ "Research/ElectroShockMachineLevel1_Name": {
+  "src": "4153ca8649",
+  "ja": "アップグレード：ショッククリニック"
+ },
+ "Research/ElectroShockMachineLevel2_CompleteMessage": {
+  "src": "1f5fc79477",
+  "ja": "素晴らしいニュースです！研究員たちが、彼らいわく電気を「もっとがぶ飲みする」装置を設計しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/ElectroShockMachineLevel2_Description": {
+  "src": "560d53ce9b",
+  "ja": "電気ショック治療の最適化まで、あと一歩のところまで来ていると思います。"
+ },
+ "Research/ElectroShockMachineLevel2_Name": {
+  "src": "840af73ae5",
+  "ja": "上級アップグレード：ショッククリニック"
+ },
+ "Research/EthicalResearch_CompleteMessage": {
+  "src": "4953b2455d",
+  "ja": "野菜と鉱物を使った徹底的な試験を経て、研究員たちがデータを広く公表しました。正直かなり退屈な内容ですが、評判の向上にはつながるはずです。"
+ },
+ "Research/EthicalResearch_Description": {
+  "src": "3c8da7d6a6",
+  "ja": "新薬や新しい装置を何でもかんでも用務員で試すのはやめて、野菜や鉱物で試験を行います。評判の向上に役立つはずです。"
+ },
+ "Research/EthicalResearch_Name": {
+  "src": "bf18c5a402",
+  "ja": "倫理的研究"
+ },
+ "Research/FluidAnalysisMachineLevel1_CompleteMessage": {
+  "src": "56b8db5917",
+  "ja": "素晴らしいニュースです。体液分析室の装置をアップグレードして、より純度が高く、より役立つ体液サンプルを得られるようになりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/FluidAnalysisMachineLevel1_Description": {
+  "src": "7688b6cc69",
+  "ja": "設計を改良すれば、より質の高いサンプルが得られると考えています。"
+ },
+ "Research/FluidAnalysisMachineLevel1_Name": {
+  "src": "9a12495b54",
+  "ja": "アップグレード：体液分析室"
+ },
+ "Research/FluidAnalysisMachineLevel2_CompleteMessage": {
+  "src": "d72d693413",
+  "ja": "体液加速器を開発しました！これでより詳細な微量分析が行えます。サンプルを猛スピードで装置に撃ち込むことにはなりますが、そこは深く考えないほうがいいでしょう。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/FluidAnalysisMachineLevel2_Description": {
+  "src": "c099530bd4",
+  "ja": "体液サンプルをよりうまく分析する方法を探ります。"
+ },
+ "Research/FluidAnalysisMachineLevel2_Name": {
+  "src": "0255939603",
+  "ja": "上級アップグレード：体液分析室"
+ },
+ "Research/FluidAnalysisRoom_CompleteMessage": {
+  "src": "66b9553d74",
+  "ja": "研究チームが、患者に最大限の苦痛を与えつつ体液を抜き取る理想的な装置を設計しました。素晴らしい。"
+ },
+ "Research/FluidAnalysisRoom_Description": {
+  "src": "9ff8d470ce",
+  "ja": "患者からさまざまな体液を抜き取る装置を設計します。主に診断のためです。あと、単に楽しいからです。"
+ },
+ "Research/FluidAnalysisRoom_Name": {
+  "src": "0ff325e206",
+  "ja": "体液分析室"
+ },
+ "Research/FrogMachineLevel1_CompleteMessage": {
+  "src": "ca8974c98c",
+  "ja": "朗報です。新たな改良によって、培養期間が劇的に安定しました。あ、それとベルトコンベアの変な不具合も直しておきました。前ほど変じゃなくなりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/FrogMachineLevel1_Description": {
+  "src": "3fe4bb3fd8",
+  "ja": "帰れないカエルの機器は、まだ改良できると考えています。"
+ },
+ "Research/FrogMachineLevel1_Name": {
+  "src": "36eaedf0b3",
+  "ja": "アップグレード：元にカエル室"
+ },
+ "Research/FrogMachineLevel2_CompleteMessage": {
+  "src": "ced19cd8f3",
+  "ja": "今回のアップデートで、我々の装置はカエル変身業界の羨望の的になるでしょう。そんな業界はないかもしれませんが…もしあったら、そりゃもう羨ましがられること間違いなしです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/FrogMachineLevel2_Description": {
+  "src": "47af782797",
+  "ja": "帰れないカエルの治療法の完成まで、あと少しです。ボス、我々に任せてください。"
+ },
+ "Research/FrogMachineLevel2_Name": {
+  "src": "2a3c867fd5",
+  "ja": "上級アップグレード：元にカエル室"
+ },
+ "Research/GeneralDiagnosisMachineLevel1_CompleteMessage": {
+  "src": "2232444028",
+  "ja": "朗報です！試作品がいくつか成功したことから、一般診断室の機器を改良して、より良い結果を出せそうです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/GeneralDiagnosisMachineLevel1_Description": {
+  "src": "0e3d05b21c",
+  "ja": "我々の診断機器は、一般的に見て、もっと良くなると思います。"
+ },
+ "Research/GeneralDiagnosisMachineLevel1_Name": {
+  "src": "9391067145",
+  "ja": "アップグレード：一般診断室"
+ },
+ "Research/GeneralDiagnosisMachineLevel2_CompleteMessage": {
+  "src": "1d4a04e6e0",
+  "ja": "ついにやってくれました。これまでで最も精密な診断機器の設計図が完成しました！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/GeneralDiagnosisMachineLevel2_Description": {
+  "src": "baf718b8bc",
+  "ja": "最も基本的な診断機器にさらなる革命を起こすべく、知る人ぞ知るマニアックな手法を研究します。"
+ },
+ "Research/GeneralDiagnosisMachineLevel2_Name": {
+  "src": "47fdf04032",
+  "ja": "上級アップグレード：一般診断室"
+ },
+ "Research/GeneralResearch_CompleteMessage": {
+  "src": "1513f2f941",
+  "ja": "「もろもろのこと」に関する一般研究が完了しました。助成金をどうぞ！"
+ },
+ "Research/GeneralResearch_Description": {
+  "src": "e3b7edc20c",
+  "ja": "病院の資金を稼ぐための一般研究です。"
+ },
+ "Research/GeneralResearch_Name": {
+  "src": "ebc7c010f4",
+  "ja": "一般研究"
+ },
+ "Research/General_Complete_Advisor": {
+  "src": "11c0abde64",
+  "ja": "研究プロジェクト完了！\n報酬：{[REWARD]}"
+ },
+ "Research/InjectionMachineLevel1_CompleteMessage": {
+  "src": "304d393f7c",
+  "ja": "どうやら患者の不安が治療の効果を損なっていたようです。きっとあの大きな針のせいでしょう。そこで研究員たちが、針から弱い鎮静剤を分泌する技術を開発しました。これで少しはマシになるはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/InjectionMachineLevel1_Description": {
+  "src": "cf026afe81",
+  "ja": "ストレスが注射治療の効果に及ぼす影響を調査します。"
+ },
+ "Research/InjectionMachineLevel1_Name": {
+  "src": "6402b0d8fb",
+  "ja": "アップグレード：注射室"
+ },
+ "Research/InjectionMachineLevel2_CompleteMessage": {
+  "src": "a9d2a37687",
+  "ja": "やった！治療薬に補助薬剤をくっつけて体内をより速く巡らせ、効果を高めるモデルを設計しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/InjectionMachineLevel2_Description": {
+  "src": "b1b36b67c8",
+  "ja": "もっと優れた注射用の調合薬を研究します。"
+ },
+ "Research/InjectionMachineLevel2_Name": {
+  "src": "c8d7035504",
+  "ja": "上級アップグレード：注射室"
+ },
+ "Research/InjectionRoom_CompleteMessage": {
+  "src": "617b0bab4b",
+  "ja": "研究チームが、まったく新しい装置を設計しました。注射器はとてつもなく巨大ですが、ご心配なく。患者にはきっと気づかれません。これでさまざまな病気を治療できるようになります。"
+ },
+ "Research/InjectionRoom_Description": {
+  "src": "2b0e03e331",
+  "ja": "患者に触れずに注射できる装置を設計します。なにしろ患者は不潔ですからね。"
+ },
+ "Research/InjectionRoom_Name": {
+  "src": "9bbd12efa4",
+  "ja": "注射室"
+ },
+ "Research/ItemUpgrade_Complete_Advisor": {
+  "src": "258369be1b",
+  "ja": "研究プロジェクト完了！\n新しいアップグレードを発明：{[REWARD]}"
+ },
+ "Research/Item_Complete_Advisor": {
+  "src": "49c6ee4f80",
+  "ja": "研究プロジェクト完了！\n新しいアイテムを発明：{[REWARD]}"
+ },
+ "Research/LightHeadedMachineLevel1_CompleteMessage": {
+  "src": "ed949dcdf6",
+  "ja": "「取り外し」の精度を高めるアップグレードの設計に成功しました。これで問題も減るはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/LightHeadedMachineLevel1_Description": {
+  "src": "880d13e3db",
+  "ja": "「取り外し」の問題で失敗した治療がいくつかあります。より良い結果を出すため、もっと良い方法を研究します。"
+ },
+ "Research/LightHeadedMachineLevel1_Name": {
+  "src": "d81f502117",
+  "ja": "アップグレード：消灯クリニック"
+ },
+ "Research/LightHeadedMachineLevel2_CompleteMessage": {
+  "src": "2ef98ba3c3",
+  "ja": "素晴らしいニュースです。シミュレーションで上々の結果が出ているので、大幅に改良した最新の頭部調合プロセスを導入できます。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/LightHeadedMachineLevel2_Description": {
+  "src": "a90d3cb05a",
+  "ja": "体と替えの頭をなじませる工程の成功率を、大幅に上げる改良ができると考えています。"
+ },
+ "Research/LightHeadedMachineLevel2_Name": {
+  "src": "dd8405651f",
+  "ja": "上級アップグレード：消灯クリニック"
+ },
+ "Research/LightHeadedRoom_CompleteMessage": {
+  "src": "b5e1ea4dd7",
+  "ja": "研究員たちが、ヘッドライト症の患者を治療する新しい装置を設計しました。"
+ },
+ "Research/LightHeadedRoom_Description": {
+  "src": "9c5dd36940",
+  "ja": "ヘッドライト症の患者を治療する装置を設計します。"
+ },
+ "Research/LightHeadedRoom_Name": {
+  "src": "a8b57acf09",
+  "ja": "消灯クリニック"
+ },
+ "Research/MRIMachineLevel1_CompleteMessage": {
+  "src": "a3f3a98dd6",
+  "ja": "ええと、ちょっと妙な話なんですが、どうやら装置を出力60%で動かしていたようです。このモデルには新しい名前を付けておきましょう。実は100%に戻すのはちょっと複雑なので、誰にもバレないはずです…もう二度とこんなことはしません！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/MRIMachineLevel1_Description": {
+  "src": "04e1f32a05",
+  "ja": "何らかの非効率がM.E.G.A.スキャナーの性能の足を引っ張っているようです。分析を行えば、原因を突き止められるはずです。"
+ },
+ "Research/MRIMachineLevel1_Name": {
+  "src": "5ac2634742",
+  "ja": "アップグレード：M.E.G.A.スキャン"
+ },
+ "Research/MRIMachineLevel2_CompleteMessage": {
+  "src": "c5b4ff2e52",
+  "ja": "研究員たちがM.E.G.A.スキャナーの新バージョンを開発しました。すごいんです、ほんとに、なんていうか、正直うちにはもったいないくらい。最高級品ですよ。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/MRIMachineLevel2_Description": {
+  "src": "516eb02c33",
+  "ja": "装置がフルパワーで動くようになったので、より良い診断を生み出すアップグレードの開発を考えてもいい頃です。"
+ },
+ "Research/MRIMachineLevel2_Name": {
+  "src": "ce574044dd",
+  "ja": "上級アップグレード：M.E.G.A.スキャン"
+ },
+ "Research/MRIRoom_CompleteMessage": {
+  "src": "b902cbb5e5",
+  "ja": "研究オタクたちがまたやってくれました！究極の診断装置。巨大なスキャナー。まさに美の結晶です。強力ですが、放射線科の資格を持つ医師が必要です。"
+ },
+ "Research/MRIRoom_Description": {
+  "src": "a3ba734ffd",
+  "ja": "X線の発見を受けて、Y線の存在まで唱える科学者たちがいます。どう考えてもばかげています。愚か者どもめ。それより巨大な磁石を設計して、何かの役に立つか試してみましょう。"
+ },
+ "Research/MRIRoom_Name": {
+  "src": "4ba3d5e97b",
+  "ja": "M.E.G.A.スキャン"
+ },
+ "Research/MiningBotcoins_CompleteMessage": {
+  "src": "62e14bf21c",
+  "ja": "研究を完了し、科学者としての誠実さで皆を感心させました。結果はゴミ箱に捨てましたが、クドッシュを獲得です！"
+ },
+ "Research/MiningBotcoins_Description": {
+  "src": "c98762f00b",
+  "ja": "医学界をうならせる研究を行い、クドッシュを獲得します。"
+ },
+ "Research/MiningBotcoins_Name": {
+  "src": "b081652781",
+  "ja": "クドッシュ獲得"
+ },
+ "Research/MummyMachineLevel1_CompleteMessage": {
+  "src": "76eb52bc85",
+  "ja": "喜んでください。研究員たちが、治療環境に化学物質を放出して、防腐液の効果をある程度打ち消すアップグレードを開発しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/MummyMachineLevel1_Description": {
+  "src": "b61333bc60",
+  "ja": "治療がうまくいかない原因の一部は、今のところ防腐処理に対抗できないことにあると考えています。治療を改善する方法を研究するべきでしょう。"
+ },
+ "Research/MummyMachineLevel1_Name": {
+  "src": "5e25c30766",
+  "ja": "アップグレード：ミイラ取り室"
+ },
+ "Research/MummyMachineLevel2_CompleteMessage": {
+  "src": "8761ca2027",
+  "ja": "塩漬けによる脱水症状が、治療の成功を阻む大きな壁になっていることがわかりました。そこで、防腐処理を打ち消す薬剤を保湿ミストに変えました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/MummyMachineLevel2_Description": {
+  "src": "2465ee4d2d",
+  "ja": "ミイラ化のプロセスのうち、次にどの部分に対処するのが最も効果的かを研究します。"
+ },
+ "Research/MummyMachineLevel2_Name": {
+  "src": "93b4e0a318",
+  "ja": "上級アップグレード：ミイラ取り室"
+ },
+ "Research/MummyRoom_CompleteMessage": {
+  "src": "a98a362568",
+  "ja": "研究員たちが新しい装置「ホドキング」を発明しました！早すぎたミイラ化の患者の治療に使いましょう。"
+ },
+ "Research/MummyRoom_Description": {
+  "src": "fa275709da",
+  "ja": "早すぎたミイラ化の患者から包帯をはがす装置を設計します。"
+ },
+ "Research/MummyRoom_Name": {
+  "src": "c6ae9d0a08",
+  "ja": "ミイラ取り室"
+ },
+ "Research/PandemicMachineLevel1_CompleteMessage": {
+  "src": "db55b1d3a4",
+  "ja": "朗報です！フライパンデミック用の装置の設計を見直しました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/PandemicMachineLevel1_Description": {
+  "src": "397d4b07de",
+  "ja": "フライパンデミックの治療をどう改善できるか調査します。"
+ },
+ "Research/PandemicMachineLevel1_Name": {
+  "src": "97c86f2860",
+  "ja": "アップグレード：パンズ・ラボ"
+ },
+ "Research/PandemicMachineLevel2_CompleteMessage": {
+  "src": "84887d1034",
+  "ja": "磁石実験の結果をご報告します。強い磁石のほうが…よく効きました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/PandemicMachineLevel2_Description": {
+  "src": "206a2afe78",
+  "ja": "研究部門は、磁石の実験的な使い方をいくつか試せば、技術を大きく向上させられると考えています。"
+ },
+ "Research/PandemicMachineLevel2_Name": {
+  "src": "d706de8d77",
+  "ja": "上級アップグレード：パンズ・ラボ"
+ },
+ "Research/PandemicRoom_CompleteMessage": {
+  "src": "9b98a6b8ff",
+  "ja": "研究員たちが、フライパンデミックの患者を治療する新しい装置を設計しました。"
+ },
+ "Research/PandemicRoom_Description": {
+  "src": "d5b5ef46ba",
+  "ja": "フライパンデミックの患者から、余計な調理器具を取り除く装置を設計します。"
+ },
+ "Research/PandemicRoom_Name": {
+  "src": "7862410bde",
+  "ja": "パンズ・ラボ"
+ },
+ "Research/Prerequisite_CompletedResearchProjects_CS": {
+  "src": "7eb698816c",
+  "ja": "研究プロジェクト{[COUNT]}件"
+ },
+ "Research/Prerequisite_GoldStars_CS": {
+  "src": "248bcf7f4f",
+  "ja": "金の星{[STARS]}個"
+ },
+ "Research/Prerequisite_IllnessDiagnosed_CS": {
+  "src": "7bd065876d",
+  "ja": "診断済みの病気：{[ILLNESS]}"
+ },
+ "Research/Prerequisite_IllnessUnlocked_CS": {
+  "src": "b84b34c666",
+  "ja": "解放済みの病気：{[ILLNESS]}"
+ },
+ "Research/Prerequisite_Project_CS": {
+  "src": "ec7e3c4224",
+  "ja": "研究プロジェクト：{[PROJECT]}"
+ },
+ "Research/Prerequisite_Qualification_CS": {
+  "src": "eb9dbba830",
+  "ja": "資格：{[QUALIFICATION]}"
+ },
+ "Research/Prerequisite_RoomItemUpgrade_CS": {
+  "src": "c53d8253bb",
+  "ja": "アップグレード：{[UPGRADE]}"
+ },
+ "Research/Prerequisite_RoomItem_CS": {
+  "src": "cbf0c67fe6",
+  "ja": "部屋のアイテム：{[ITEM]}"
+ },
+ "Research/Prerequisite_Room_CS": {
+  "src": "a5e51bb8ce",
+  "ja": "部屋：{[ROOM]}"
+ },
+ "Research/ProjectComplete_CS": {
+  "src": "c46599eaa5",
+  "ja": "{[PROJECT]}完了！"
+ },
+ "Research/Room_Complete_Advisor": {
+  "src": "c3174434a6",
+  "ja": "研究プロジェクト完了！\n新しい部屋を発明：{[REWARD]}"
+ },
+ "Research/RunningMachineLevel1_CompleteMessage": {
+  "src": "c32624cb9f",
+  "ja": "心臓科の機器をアップグレードして、より確実な診断ができるようになりました。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/RunningMachineLevel1_Description": {
+  "src": "712c426b36",
+  "ja": "少し研究すれば、うちのルームランナ…じゃなくて、診断用ランニング装置をもっと活用できるかもしれません。"
+ },
+ "Research/RunningMachineLevel1_Name": {
+  "src": "19d6b4c0bc",
+  "ja": "アップグレード：心臓科"
+ },
+ "Research/RunningMachineLevel2_CompleteMessage": {
+  "src": "19a60c6278",
+  "ja": "素晴らしいニュースです！ランニング装置から、より多く、より良い情報が得られるようになりました。最高の情報です。多すぎて、まだ使い道もわからないくらいです。…なんて、冗談ですよ。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/RunningMachineLevel2_Description": {
+  "src": "651042b3c1",
+  "ja": "心臓科の診断効果を高められそうなアイデアがいくつかあります。"
+ },
+ "Research/RunningMachineLevel2_Name": {
+  "src": "44ea608ca5",
+  "ja": "上級アップグレード：心臓科"
+ },
+ "Research/Training_Complete_Advisor": {
+  "src": "caf9e27764",
+  "ja": "研究プロジェクト完了！\n新しい研修コースを開発：{[REWARD]}"
+ },
+ "Research/Training_CustomerService_CompleteMessage": {
+  "src": "09258a59d2",
+  "ja": "朗報です。接客に関する新しい研修コースを開発しました。アシスタントを研修すれば、さらに効率よく働けるようになります。"
+ },
+ "Research/Training_CustomerService_Description": {
+  "src": "0aa3c3f8f5",
+  "ja": "新しい接客テクニックを研究し、アシスタントの仕事をさらに効率化します。"
+ },
+ "Research/Training_CustomerService_Name": {
+  "src": "00296b4d58",
+  "ja": "研修：接客"
+ },
+ "Research/Training_Diagnosis_CompleteMessage": {
+  "src": "52da4a09d0",
+  "ja": "朗報です。診断に関する新しい研修コースを開発しました。医師と看護師を研修すれば、さらに診断がうまくなります。"
+ },
+ "Research/Training_Diagnosis_Description": {
+  "src": "ff9636c5c1",
+  "ja": "新しい診断方法を研究し、医師と看護師の診断スキルを向上させます。"
+ },
+ "Research/Training_Diagnosis_Name": {
+  "src": "380922cb84",
+  "ja": "研修：診断"
+ },
+ "Research/Training_FireSafety_CompleteMessage": {
+  "src": "68597363ae",
+  "ja": "朗報です。用務員が火事と戦えるようになる、新しい研修コースを開発しました。"
+ },
+ "Research/Training_FireSafety_Description": {
+  "src": "45fc375646",
+  "ja": "用務員が火事と戦えるようになる、新しい研修コースを開発します。"
+ },
+ "Research/Training_FireSafety_Name": {
+  "src": "d5a8cf661f",
+  "ja": "研修：防火管理"
+ },
+ "Research/Training_Fractures_CompleteMessage": {
+  "src": "02a0804e2c",
+  "ja": "朗報です。看護師向けに、骨折病棟でのスキルを高める新しい研修コースを開発しました。"
+ },
+ "Research/Training_Fractures_Description": {
+  "src": "630810a9fa",
+  "ja": "看護師向けに、骨折病棟でのスキルを高める新しい研修コースを開発します。"
+ },
+ "Research/Training_Fractures_Name": {
+  "src": "f9cacfb094",
+  "ja": "研修：骨折治療"
+ },
+ "Research/Training_GeneralPractice_CompleteMessage": {
+  "src": "37465e5461",
+  "ja": "朗報です。一般診療医向けの新しい研修コースを開発しました。医師を研修すれば、診察室でさらに活躍できるようになります。"
+ },
+ "Research/Training_GeneralPractice_Description": {
+  "src": "953c72331f",
+  "ja": "新しい一般診療のテクニックを研究し、さらに優秀な一般診療医を育成できるようにします。"
+ },
+ "Research/Training_GeneralPractice_Name": {
+  "src": "023569a522",
+  "ja": "研修：一般診療"
+ },
+ "Research/Training_General_CompleteMessage": {
+  "src": "1ab38cc530",
+  "ja": "朗報です。新しい研修コースを開発しました！"
+ },
+ "Research/Training_General_Description": {
+  "src": "e31f07bea5",
+  "ja": "スタッフの能力向上に役立つ新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Energy_CompleteMessage": {
+  "src": "4779e1994b",
+  "ja": "朗報です。スタッフがより長く休憩なしで働けるようになる、新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Energy_Description": {
+  "src": "4e58540e50",
+  "ja": "スタッフがより長く休憩なしで働けるようになる、新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Energy_Name": {
+  "src": "402848ff2f",
+  "ja": "研修：スタミナ"
+ },
+ "Research/Training_General_HappinessPatient_CompleteMessage": {
+  "src": "54d0b48425",
+  "ja": "朗報です。医師と看護師の患者への接し方を向上させる、新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_HappinessPatient_Description": {
+  "src": "76c3ea9bcc",
+  "ja": "医師と看護師が患者の満足度を保てるようになる、新しい研修コースを開発します。"
+ },
+ "Research/Training_General_HappinessPatient_Name": {
+  "src": "b5c1db732e",
+  "ja": "研修：患者対応"
+ },
+ "Research/Training_General_Happiness_CompleteMessage": {
+  "src": "eec2fed492",
+  "ja": "朗報です。スタッフの満足度を保つのに役立つ、新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Happiness_Description": {
+  "src": "57bdd5f740",
+  "ja": "スタッフの満足度を保つのに役立つ、新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Happiness_Name": {
+  "src": "7713dff9ff",
+  "ja": "研修：心の知性"
+ },
+ "Research/Training_General_Hygiene_CompleteMessage": {
+  "src": "f436d5f530",
+  "ja": "朗報です。スタッフをもっと衛生的にする、新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Hygiene_Description": {
+  "src": "d7e80a118a",
+  "ja": "スタッフをもっと衛生的にする、新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Hygiene_Name": {
+  "src": "3794a10ef4",
+  "ja": "研修：衛生"
+ },
+ "Research/Training_General_Leadership_CompleteMessage": {
+  "src": "af178ef489",
+  "ja": "朗報です。スタッフのリーダーシップを高めて、周りのやる気を引き出せるようにする新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Leadership_Description": {
+  "src": "6ae828a95f",
+  "ja": "スタッフのリーダーシップを高めて、周りのやる気を引き出せるようにする新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Leadership_Name": {
+  "src": "780c1ab28d",
+  "ja": "研修：リーダーシップ"
+ },
+ "Research/Training_General_Name": {
+  "src": "cf270e40d2",
+  "ja": "研修"
+ },
+ "Research/Training_General_Speed_CompleteMessage": {
+  "src": "e21aae7f07",
+  "ja": "朗報です。スタッフをより速く、より効率的にする新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Speed_Description": {
+  "src": "7796d3ac35",
+  "ja": "スタッフをより速く、より効率的にする新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Speed_Name": {
+  "src": "8a17c41895",
+  "ja": "研修：やる気"
+ },
+ "Research/Training_General_Training_CompleteMessage": {
+  "src": "81b3e692cf",
+  "ja": "朗報です。スタッフが教えるのも教わるのも上手になる、新しい研修コースを開発しました。"
+ },
+ "Research/Training_General_Training_Description": {
+  "src": "8de002a9a8",
+  "ja": "スタッフが教えるのも教わるのも上手になる、新しい研修コースを開発します。"
+ },
+ "Research/Training_General_Training_Name": {
+  "src": "35b7b1840b",
+  "ja": "研修：教育"
+ },
+ "Research/Training_Maintenance_CompleteMessage": {
+  "src": "9a00f851c3",
+  "ja": "朗報です。用務員のメンテナンス技術を高める、新しい研修コースを開発しました。"
+ },
+ "Research/Training_Maintenance_Description": {
+  "src": "70d9fd2b3f",
+  "ja": "用務員のメンテナンス技術を高める、新しい研修コースを開発します。"
+ },
+ "Research/Training_Maintenance_Name": {
+  "src": "938a871826",
+  "ja": "研修：メンテナンス"
+ },
+ "Research/Training_Marketing_CompleteMessage": {
+  "src": "20ec598aa5",
+  "ja": "朗報です。マーケティングの新しい研修コースを開発しました。マーケティングチームに研修を受けさせて、キャンペーン中の生産性をさらに高めましょう。"
+ },
+ "Research/Training_Marketing_Description": {
+  "src": "34e6b93272",
+  "ja": "新しいマーケティング手法を研究し、さらに優秀なマーケティング担当者の育成に役立てます。"
+ },
+ "Research/Training_Marketing_Name": {
+  "src": "61a8e7ddb6",
+  "ja": "研修：マーケティング"
+ },
+ "Research/Training_Mechanics_CompleteMessage": {
+  "src": "97babe3d80",
+  "ja": "朗報です。用務員のアップグレード技術を高める、新しい研修コースを開発しました。"
+ },
+ "Research/Training_Mechanics_Description": {
+  "src": "d7ab979497",
+  "ja": "用務員のアップグレード技術を高める、新しい研修コースを開発します。"
+ },
+ "Research/Training_Mechanics_Name": {
+  "src": "f6f6e49580",
+  "ja": "研修：機械工学"
+ },
+ "Research/Training_Psychiatry_CompleteMessage": {
+  "src": "b3f7a9d344",
+  "ja": "朗報です。精神科医向けの新しい研修コースを開発しました。精神科医に研修を受けさせて、精神科の診療にさらに磨きをかけましょう。"
+ },
+ "Research/Training_Psychiatry_Description": {
+  "src": "ce7e7d2844",
+  "ja": "精神科の新しい技法を研究し、さらに優秀な精神科医の育成に役立てます。"
+ },
+ "Research/Training_Psychiatry_Name": {
+  "src": "3dc084c8fe",
+  "ja": "研修：精神科"
+ },
+ "Research/Training_Research_CompleteMessage": {
+  "src": "bd5e600577",
+  "ja": "朗報です。研究員向けの新しい研修コースを開発しました。研究員に研修を受けさせて、生産性をさらに高めましょう。"
+ },
+ "Research/Training_Research_Description": {
+  "src": "5cefe3a35d",
+  "ja": "新しい研究手法を探り、さらに優秀な研究員の育成に役立てます。"
+ },
+ "Research/Training_Research_Name": {
+  "src": "20e7ffadac",
+  "ja": "研修：研究"
+ },
+ "Research/Training_Surgery_CompleteMessage": {
+  "src": "08c6747184",
+  "ja": "朗報です。外科医向けの新しい研修コースを開発しました。外科医に研修を受けさせて、手術の腕にさらに磨きをかけましょう。"
+ },
+ "Research/Training_Surgery_Description": {
+  "src": "b939247d8e",
+  "ja": "新しい外科技術を研究し、さらに優秀な外科医の育成に役立てます。"
+ },
+ "Research/Training_Surgery_Name": {
+  "src": "4016ee8b0b",
+  "ja": "研修：外科"
+ },
+ "Research/Training_Treatment_CompleteMessage": {
+  "src": "2284e1aa92",
+  "ja": "朗報です。一般治療の新しい研修コースを開発しました。医師と看護師に研修を受けさせて、患者を治す腕にさらに磨きをかけましょう。"
+ },
+ "Research/Training_Treatment_Description": {
+  "src": "91b2299aea",
+  "ja": "新しい治療法を研究し、医師と看護師の治療スキル向上に役立てます。"
+ },
+ "Research/Training_Treatment_Name": {
+  "src": "135b6248f2",
+  "ja": "研修：治療"
+ },
+ "Research/Training_Ward_CompleteMessage": {
+  "src": "7888f56adb",
+  "ja": "朗報です。看護師の病棟業務スキルを高める、新しい研修コースを開発しました。"
+ },
+ "Research/Training_Ward_Description": {
+  "src": "9f6074c865",
+  "ja": "看護師の病棟業務スキルを高める、新しい研修コースを開発します。"
+ },
+ "Research/Training_Ward_Name": {
+  "src": "f2a1b5b25b",
+  "ja": "研修：病棟管理"
+ },
+ "Research/TurtleHeadMachineLevel1_CompleteMessage": {
+  "src": "172d05e5a7",
+  "ja": "ビッグニュースです。脚を固定するクランプの改良新型を開発しました。実に専門的な話ですよね、わかります。でも、シミュレーションの結果はとても有望でした！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/TurtleHeadMachineLevel1_Description": {
+  "src": "43eacfd6a3",
+  "ja": "首ひっこみ思案の治療成功率を高める方法を研究します。"
+ },
+ "Research/TurtleHeadMachineLevel1_Name": {
+  "src": "2f8947ee62",
+  "ja": "アップグレード：頭取室"
+ },
+ "Research/TurtleHeadMachineLevel2_CompleteMessage": {
+  "src": "60093ac237",
+  "ja": "吸引用スッポンの新しい複合素材を設計しました。患者さんの、その…頭への食いつきが良くなっています。このアップグレードで結果が改善するはずです。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/TurtleHeadMachineLevel2_Description": {
+  "src": "5733afafe7",
+  "ja": "首ひっこみ思案用の装置には、まだまだ改良の余地がありそうです。"
+ },
+ "Research/TurtleHeadMachineLevel2_Name": {
+  "src": "a46733a6bc",
+  "ja": "上級アップグレード：頭取室"
+ },
+ "Research/TurtleHeadRoom_CompleteMessage": {
+  "src": "fcbd64e304",
+  "ja": "研究チームが究極の頭部引き出し装置を設計しました。まさに頭ひとつ抜けた逸品です。首ひっこみ思案の患者も大喜びでしょう。"
+ },
+ "Research/TurtleHeadRoom_Description": {
+  "src": "2008c4458d",
+  "ja": "めり込んだ体の一部を、慎重かつ乱暴に引っぱり出す装置を設計します。首ひっこみ思案の患者の治療に役立つといいのですが。"
+ },
+ "Research/TurtleHeadRoom_Name": {
+  "src": "c6f4b3dad7",
+  "ja": "頭取室"
+ },
+ "Research/XRayMachineLevel1_CompleteMessage": {
+  "src": "c4dad3559f",
+  "ja": "研究開発部のインテリたちが、アップグレード版の新型X線装置を発明しました！少し値は張りますが、患者の診断がずっと楽になりますよ。\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/XRayMachineLevel1_Description": {
+  "src": "d8358d32d3",
+  "ja": "研究部門によると、少し時間をもらえればX線装置を改良できそうだとのことです。いかがでしょう？"
+ },
+ "Research/XRayMachineLevel1_Name": {
+  "src": "3134fa276c",
+  "ja": "アップグレード：X線室"
+ },
+ "Research/XRayMachineLevel2_CompleteMessage": {
+  "src": "d74ac684d9",
+  "ja": "研究開発部の超オタクたちが、さらに優れたX線装置「XRM-3000」を発明しました。すごいですよ！\n\n新しいアップグレードが解放されました。機械工学の資格を持つ用務員が、各装置に適用できます。"
+ },
+ "Research/XRayMachineLevel2_Description": {
+  "src": "421453e857",
+  "ja": "研究部門は、前回のX線装置をさらに改良できると考えています。ここはひとつ、理論の羽を伸ばさせてあげては？いえ、本当に羽が生えているわけではありませんが…"
+ },
+ "Research/XRayMachineLevel2_Name": {
+  "src": "9a7bd9d056",
+  "ja": "上級アップグレード：X線室"
+ },
+ "Research/XRayRoom_CompleteMessage": {
+  "src": "581e957f2e",
+  "ja": "朗報です。X線装置を発明しました！これで服が透けて見えるだけでなく、体の中まで見通せます。なくし物を探すのに大いに役立ちそうです。ついでに体内のけがを調べるのにも。"
+ },
+ "Research/XRayRoom_Description": {
+  "src": "f1277769ef",
+  "ja": "バングル・テックがV線とW線（患者が蒸発するのは100人に1人だけ）を発見して以来、科学者たちは「X」線なるものが存在するのではと推測してきました。見つかれば、患者の診断に革命が起きるかもしれません。"
+ },
+ "Research/XRayRoom_Name": {
+  "src": "0863526e51",
+  "ja": "X線室"
+ }
+}

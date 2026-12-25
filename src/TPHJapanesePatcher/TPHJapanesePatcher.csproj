@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>TPHJapanesePatcher</AssemblyName>
+    <RootNamespace>TPHJapanesePatcher</RootNamespace>
+    <Version>$(PatchVersion)</Version>
+    <AssemblyTitle>Two Point Hospital 日本語化パッチ</AssemblyTitle>
+    <Description>Two Point Hospital 日本語化パッチ（非公式）</Description>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <ApplicationDefaultFont>Yu Gothic UI, 9.75pt</ApplicationDefaultFont>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('app.ico')">app.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>ja</SatelliteResourceLanguages>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <!--
+    The files to install are packed by build.ps1 into artifacts\payload.zip and embedded
+    here, so that the patcher works offline as a single executable.
+  -->
+  <PropertyGroup>
+    <PayloadZip Condition="'$(PayloadZip)' == ''">$(MSBuildThisFileDirectory)..\..\artifacts\payload.zip</PayloadZip>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(PayloadZip)" LogicalName="payload.zip" Condition="Exists('$(PayloadZip)')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TPHJapanesePatcher.Core\TPHJapanesePatcher.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,42 @@
+{
+ "Visitor/Visitor_Celebrity_Actor_JobTitle": {
+  "src": "d13c129898",
+  "ja": "有名俳優"
+ },
+ "Visitor/Visitor_Celebrity_PopStar_JobTitle": {
+  "src": "1f43c3fb60",
+  "ja": "ポップスター"
+ },
+ "Visitor/Visitor_Health_Inspector_JobTitle": {
+  "src": "7b2686a9e6",
+  "ja": "保健査察官"
+ },
+ "Visitor/Visitor_Mayor_JobTitle": {
+  "src": "97620a9a64",
+  "ja": "市長"
+ },
+ "Visitor/Visitor_Politician_HealthMinister_JobTitle": {
+  "src": "ce7a3ccbcf",
+  "ja": "保健大臣"
+ },
+ "Visitor/Visitor_Radio_Reporter_JobTitle": {
+  "src": "8045939aad",
+  "ja": "ラジオレポーター"
+ },
+ "Visitor/Visitor_Rival_Boss_AltMed_JobTitle": {
+  "src": "06999f6152",
+  "ja": "ホリスティクスのCEO"
+ },
+ "Visitor/Visitor_Rival_Boss_BigBad_JobTitle": {
+  "src": "dba3217638",
+  "ja": "ジャンボ・メガコープのCEO"
+ },
+ "Visitor/Visitor_Rival_Boss_Cult_JobTitle": {
+  "src": "eed45245cd",
+  "ja": "オーブ財団"
+ },
+ "Visitor/Visitor_Rival_Boss_Science_JobTitle": {
+  "src": "755de11cc6",
+  "ja": "バングル・テックのCEO"
+ }
+}

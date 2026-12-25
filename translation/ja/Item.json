@@ -1,0 +1,14 @@
+{
+ "Item/PriceModifier_GambleDrinkMachine": {
+  "src": "04c0a7d4ce",
+  "ja": "運だめしドリンク自販機"
+ },
+ "Item/PriceModifier_KioskTropical": {
+  "src": "5e0ccd9102",
+  "ja": "売店小屋"
+ },
+ "Item/PriceModifier_SpongeSnackMachine": {
+  "src": "50976d4698",
+  "ja": "吸水性スナック自販機"
+ }
+}

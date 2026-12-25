@@ -1,0 +1,566 @@
+{
+ "Tooltip/DLC_1/VIP_Visit_Bigfoot": {
+  "src": "268afe01cf",
+  "ja": "作家にしてビッグフット財団の熱心な支持者、バーソロミュー・F・イエティが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/DLC_2/VIP_Visit_RichGuy": {
+  "src": "902a954f04",
+  "ja": "ウィギー・シルバーボトムが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/DLC_3/VIP_Visit_Alien_reporter": {
+  "src": "7e990a1a7d",
+  "ja": "『ツーポイント・スクワブラー』紙の記者、シャーラティーン・フィッシュラッパーが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/DLC_4/VIP_Visit_Eco": {
+  "src": "052e10ba4c",
+  "ja": "緑のアレコレ省のフラノリン・オニオンサックが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/DLC_5/VIP_Visit_Zara": {
+  "src": "f3465bf663",
+  "ja": "アーティストのザラ・フィッツポケットが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/DLC_6/InspectorDataPatient_SendHomeAnachronistic_CS": {
+  "src": "fd94473ddc",
+  "ja": "時めきルームへ送る"
+ },
+ "Tooltip/DLC_6/InspectorDataRoom_ToggleEras": {
+  "src": "bf97535337",
+  "ja": "この時代から来た患者を送り返しますか？"
+ },
+ "Tooltip/DLC_6/VIP_Visit_Yesterday": {
+  "src": "9a030da3ce",
+  "ja": "キャプテン・イエスタデイが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/FinanceTab_CashFlow_Expenses_CS": {
+  "src": "b541f27fdd",
+  "ja": "スタッフの給料：{[WAGES]}\nその他：{[OTHER]}"
+ },
+ "Tooltip/FinanceTab_CashFlow_Revenue_CS": {
+  "src": "ddc07c8521",
+  "ja": "治療：{[TREATMENT]}\n診断：{[DIAGNOSIS]}\nその他：{[OTHER]}"
+ },
+ "Tooltip/FinanceTab_ProfitFactor_CS": {
+  "src": "7a53d8a7e7",
+  "ja": "利益係数：\n{[VALUE1]}（直近12か月の損益 ÷ 4）\n× {[VALUE2]}（直近12か月のうち黒字だった月数）"
+ },
+ "Tooltip/HospitalLevel_ProgressBar": {
+  "src": "fd9adcafce",
+  "ja": "病院レベルは、部屋とスタッフをもとに病院全体の規模を示す指標です。病院レベルが高いほど、患者も求人への応募者も多く集まります。"
+ },
+ "Tooltip/HospitalPin_Balance": {
+  "src": "b5397350cb",
+  "ja": "残高："
+ },
+ "Tooltip/HospitalPin_FriendsLabel": {
+  "src": "250f1e58a9",
+  "ja": "この病院をプレイしたフレンド"
+ },
+ "Tooltip/HospitalPin_Prestige": {
+  "src": "e54c9fe09b",
+  "ja": "病院レベル："
+ },
+ "Tooltip/HospitalPin_Reputation": {
+  "src": "476c8528fd",
+  "ja": "評判："
+ },
+ "Tooltip/HospitalPin_Value": {
+  "src": "ed92a06ca9",
+  "ja": "病院価値："
+ },
+ "Tooltip/HubMenu_Characters": {
+  "src": "994d06622c",
+  "ja": "キャラクター"
+ },
+ "Tooltip/HubMenu_DataView": {
+  "src": "5a2364057f",
+  "ja": "データ表示"
+ },
+ "Tooltip/HubMenu_Finance": {
+  "src": "c482980d38",
+  "ja": "財務"
+ },
+ "Tooltip/HubMenu_Hires": {
+  "src": "640931bfdf",
+  "ja": "スタッフを雇用"
+ },
+ "Tooltip/HubMenu_Hires_RejectJobApplicant": {
+  "src": "aab1b02d6c",
+  "ja": "応募者を不採用にする"
+ },
+ "Tooltip/HubMenu_Items": {
+  "src": "ec6d47b407",
+  "ja": "アイテムを購入"
+ },
+ "Tooltip/HubMenu_MapNewLevels_CS": {
+  "src": "715c1666e5",
+  "ja": "地図に戻る\n新しい病院：{[COUNT]}"
+ },
+ "Tooltip/HubMenu_Map_CS": {
+  "src": "46f3ea056c",
+  "ja": "地図"
+ },
+ "Tooltip/HubMenu_Options": {
+  "src": "dae8ace18b",
+  "ja": "オプション"
+ },
+ "Tooltip/HubMenu_Rooms": {
+  "src": "fb39dd477d",
+  "ja": "部屋を建設"
+ },
+ "Tooltip/InspectorDataCharacter_Message_CS": {
+  "src": "4bc2bfdb97",
+  "ja": "メッセージを開く"
+ },
+ "Tooltip/InspectorDataCharacter_Vaccinate_CS": {
+  "src": "06461e5bb4",
+  "ja": "ワクチン接種"
+ },
+ "Tooltip/InspectorDataPatient_SendForTreatment_CS": {
+  "src": "b6e265bed6",
+  "ja": "治療に回す"
+ },
+ "Tooltip/InspectorDataPatient_SendHome_CS": {
+  "src": "bb907fc35e",
+  "ja": "帰宅させる"
+ },
+ "Tooltip/InspectorDataRoom_Close_CS": {
+  "src": "a99d45defa",
+  "ja": "部屋を閉鎖"
+ },
+ "Tooltip/InspectorDataRoom_Copy_CS": {
+  "src": "f7faf5c27d",
+  "ja": "この部屋を複製"
+ },
+ "Tooltip/InspectorDataRoom_Customisation": {
+  "src": "f62e6a3372",
+  "ja": "壁と床をカスタマイズ"
+ },
+ "Tooltip/InspectorDataRoom_Edit_CS": {
+  "src": "e3e41991ef",
+  "ja": "部屋の設計図を編集"
+ },
+ "Tooltip/InspectorDataRoom_Objects_CS": {
+  "src": "7d451d5ab0",
+  "ja": "部屋のアイテムを編集"
+ },
+ "Tooltip/InspectorDataRoom_Open_CS": {
+  "src": "a4d4375a4e",
+  "ja": "部屋を開放"
+ },
+ "Tooltip/InspectorDataRoom_Open_NoEnergy_CS": {
+  "src": "483f1d676c",
+  "ja": "電力不足"
+ },
+ "Tooltip/InspectorDataRoom_Sell_CS": {
+  "src": "0cad803cb0",
+  "ja": "部屋を売却"
+ },
+ "Tooltip/InspectorDataRoom_ToggleDiagnosis": {
+  "src": "654897ab95",
+  "ja": "この部屋で患者の診断を受け付けますか？"
+ },
+ "Tooltip/InspectorDataRoom_ToggleTreatment": {
+  "src": "88a6acb15d",
+  "ja": "この部屋で患者の治療を受け付けますか？"
+ },
+ "Tooltip/InspectorDataStaff_Break_CS": {
+  "src": "19f8608e1d",
+  "ja": "休憩を取る"
+ },
+ "Tooltip/InspectorDataStaff_Customise_CS": {
+  "src": "1436f367bf",
+  "ja": "スタッフカスタマイズ"
+ },
+ "Tooltip/InspectorDataStaff_Fire_CS": {
+  "src": "bd2b7e5f85",
+  "ja": "解雇"
+ },
+ "Tooltip/InspectorDataStaff_Jobs_CS": {
+  "src": "12ceff2290",
+  "ja": "担当業務"
+ },
+ "Tooltip/InspectorDataStaff_PayReview_CS": {
+  "src": "c520a7cdf5",
+  "ja": "給与査定"
+ },
+ "Tooltip/InspectorDataStaff_Pickup_CS": {
+  "src": "82528f1cb6",
+  "ja": "持ち上げ"
+ },
+ "Tooltip/InspectorDataStaff_Promote_CS": {
+  "src": "3ea4ba4aad",
+  "ja": "昇進させる"
+ },
+ "Tooltip/InspectorDataStaff_ReturnWork_CS": {
+  "src": "45941a3bab",
+  "ja": "仕事に戻す"
+ },
+ "Tooltip/InspectorDataStaff_Train_CS": {
+  "src": "e41273f43a",
+  "ja": "研修"
+ },
+ "Tooltip/JobDescription_BlockedToilet_CS": {
+  "src": "11c19d691d",
+  "ja": "トイレの詰まり解消"
+ },
+ "Tooltip/JobDescription_BrokenMachine_CS": {
+  "src": "1e55057fa6",
+  "ja": "装置の修理"
+ },
+ "Tooltip/JobDescription_Fire_CS": {
+  "src": "c43de27efb",
+  "ja": "消火活動"
+ },
+ "Tooltip/JobDescription_Ghost_CS": {
+  "src": "8630488250",
+  "ja": "幽霊の捕獲"
+ },
+ "Tooltip/JobDescription_Litter_CS": {
+  "src": "fd1d522256",
+  "ja": "ゴミの掃除"
+ },
+ "Tooltip/JobDescription_MedicalWaste_CS": {
+  "src": "5c535fc9bd",
+  "ja": "汚物の掃除"
+ },
+ "Tooltip/JobDescription_OutOfStock_CS": {
+  "src": "6454328613",
+  "ja": "自動販売機の補充"
+ },
+ "Tooltip/JobDescription_Upgrade_CS": {
+  "src": "e5eb775800",
+  "ja": "装置のアップグレード"
+ },
+ "Tooltip/JobDescription_WiltedPlant_CS": {
+  "src": "1268775c69",
+  "ja": "植物の水やり"
+ },
+ "Tooltip/LevelPrerequisite_LevelHasStars1_CS": {
+  "src": "5a8520668e",
+  "ja": "{[LEVEL1]}で星を1つ獲得する"
+ },
+ "Tooltip/LevelPrerequisite_LevelHasStars2_CS": {
+  "src": "43e3135941",
+  "ja": "{[LEVEL1]}か{[LEVEL2]}で星を1つ獲得する"
+ },
+ "Tooltip/LevelPrerequisite_LevelHasStars3_CS": {
+  "src": "d1470d41bf",
+  "ja": "{[LEVEL1]}、{[LEVEL2]}、{[LEVEL3]}のいずれかで星を1つ獲得する"
+ },
+ "Tooltip/LevelPrerequisite_SilverUnlock_CS": {
+  "src": "1e54e44ccc",
+  "ja": "{[LEVEL]}を{[COUNT]}クドッシュで購入する"
+ },
+ "Tooltip/LevelPrerequisite_TotalStars_CS": {
+  "src": "1f32ccb81e",
+  "ja": "星の合計を{[COUNT]}個以上にする"
+ },
+ "Tooltip/MapPinOnline_NotOnline_CS": {
+  "src": "748e22bfbd",
+  "ja": "オフライン"
+ },
+ "Tooltip/MapPinOnline_ResearchDepartment_CS": {
+  "src": "3385d45bd0",
+  "ja": "研究部門"
+ },
+ "Tooltip/Online_SteamAvatarName": {
+  "src": "af56d0e950",
+  "ja": "名前（オンライン）"
+ },
+ "Tooltip/Qualification_ReadyForTraining_CS": {
+  "src": "024e9078cb",
+  "ja": "研修可能"
+ },
+ "Tooltip/Qualification_StaffCount_CS": {
+  "src": "acd7e7124a",
+  "ja": "この資格を持つスタッフ：{[COUNT]}人"
+ },
+ "Tooltip/Qualification_Training": {
+  "src": "cf270e40d2",
+  "ja": "研修"
+ },
+ "Tooltip/Reputation_ProgressBar_Explanation": {
+  "src": "8e531d2ae8",
+  "ja": "評判は、患者の受診結果、院内にいる人々の幸福度、設定した料金、そのほか病院に関する世間の話題によって決まります。評判が高いほど、患者も求人への応募者も多く集まります。"
+ },
+ "Tooltip/Reputation_ProgressBar_Fine": {
+  "src": "5999b8900b",
+  "ja": "まずまず"
+ },
+ "Tooltip/Reputation_ProgressBar_Fine_CS": {
+  "src": "5999b8900b",
+  "ja": "まずまず"
+ },
+ "Tooltip/Reputation_ProgressBar_Good": {
+  "src": "0c6ad70beb",
+  "ja": "良い"
+ },
+ "Tooltip/Reputation_ProgressBar_Good_CS": {
+  "src": "0c6ad70beb",
+  "ja": "良い"
+ },
+ "Tooltip/Reputation_ProgressBar_Great": {
+  "src": "63191e4ece",
+  "ja": "すばらしい"
+ },
+ "Tooltip/Reputation_ProgressBar_Great_CS": {
+  "src": "63191e4ece",
+  "ja": "すばらしい"
+ },
+ "Tooltip/Reputation_ProgressBar_Poor": {
+  "src": "0e94d01753",
+  "ja": "悪い"
+ },
+ "Tooltip/Reputation_ProgressBar_Poor_CS": {
+  "src": "0e94d01753",
+  "ja": "悪い"
+ },
+ "Tooltip/Reputation_ProgressBar_VeryPoor": {
+  "src": "2796b34695",
+  "ja": "とても悪い"
+ },
+ "Tooltip/Reputation_ProgressBar_VeryPoor_CS": {
+  "src": "2796b34695",
+  "ja": "とても悪い"
+ },
+ "Tooltip/ResearchNetwork_Completed_CS": {
+  "src": "07ca5050e6",
+  "ja": "達成済み"
+ },
+ "Tooltip/ResearchNetwork_InProgress_CS": {
+  "src": "bd62582e4b",
+  "ja": "進行中…"
+ },
+ "Tooltip/RibbonMenu_HireSection_StaffLevel": {
+  "src": "d1a85e5bfa",
+  "ja": "XPはスタッフの経験の豊富さを示します。XPが高いスタッフほど、よい働きをします。"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_AddToRoom": {
+  "src": "55a6ec68a8",
+  "ja": "部屋に追加"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_BuildRoomInvalid_CS": {
+  "src": "9267790560",
+  "ja": "部屋を建設（まだ準備ができていません）"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_BuildRoom_CS": {
+  "src": "361d4fb67c",
+  "ja": "部屋を建設"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_Cost": {
+  "src": "ed527fee3a",
+  "ja": "変更費用"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_RoomPrestige": {
+  "src": "3b3acafeb2",
+  "ja": "部屋の格式レベル"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_SubtractFromRoom": {
+  "src": "b3838c63fb",
+  "ja": "部屋から削除"
+ },
+ "Tooltip/RibbonMenu_RoomBuild_UpgradesAvailable_CS": {
+  "src": "54278b67d6",
+  "ja": "利用可能なアップグレード：{[COUNT]}"
+ },
+ "Tooltip/RoomMenu/Female": {
+  "src": "b719ce180e",
+  "ja": "女性"
+ },
+ "Tooltip/RoomMenu/Male": {
+  "src": "63889cfb9d",
+  "ja": "男性"
+ },
+ "Tooltip/RoomMenu/Patients": {
+  "src": "476527c8f0",
+  "ja": "患者"
+ },
+ "Tooltip/RoomMenu/Staff": {
+  "src": "8f7f93630c",
+  "ja": "スタッフ"
+ },
+ "Tooltip/SaveSlots/Copy": {
+  "src": "5fb63579fc",
+  "ja": "コピー"
+ },
+ "Tooltip/SaveSlots/Delete": {
+  "src": "f2a6c498fb",
+  "ja": "削除"
+ },
+ "Tooltip/SelectMenuMarketing_CancelProject": {
+  "src": "910566825e",
+  "ja": "プロジェクトを中止"
+ },
+ "Tooltip/SelectMenuRoomItem_CallJanitor_CS": {
+  "src": "f404935630",
+  "ja": "用務員を呼ぶ（{[ACTION]}）"
+ },
+ "Tooltip/SelectMenuRoomItem_CancelJanitor_CS": {
+  "src": "502ad8b427",
+  "ja": "依頼を取り消す（{[ACTION]}）"
+ },
+ "Tooltip/SelectMenuRoomItem_CannotAffordUpgrade_CS": {
+  "src": "330658c817",
+  "ja": "アップグレード資金が足りません：{[NAME]}\n費用：{[COST]}"
+ },
+ "Tooltip/SelectMenuRoomItem_Maintenance_CS": {
+  "src": "a5dde75318",
+  "ja": "メンテナンス {[LEVEL]}"
+ },
+ "Tooltip/SelectMenuRoomItem_NoQualifiedJanitors_CS": {
+  "src": "8ec71df061",
+  "ja": "{[QUALIFICATION]}の資格を持つ用務員がいません"
+ },
+ "Tooltip/SelectMenuRoomItem_Pickup_CS": {
+  "src": "82528f1cb6",
+  "ja": "持ち上げる"
+ },
+ "Tooltip/SelectMenuRoomItem_RoboKitJobCost_CS": {
+  "src": "445316694f",
+  "ja": "費用：{[COST]}"
+ },
+ "Tooltip/SelectMenuRoomItem_RoboKitJobLimitReached_CS": {
+  "src": "f4f2520733",
+  "ja": "上限に達しました！\n"
+ },
+ "Tooltip/SelectMenuRoomItem_Sell_CS": {
+  "src": "18b1a2b827",
+  "ja": "{[COST]}で売却"
+ },
+ "Tooltip/SelectMenuRoomItem_Shelve_CS": {
+  "src": "757a4753a4",
+  "ja": "プロジェクトを保留"
+ },
+ "Tooltip/SelectMenuRoomItem_UGCButton": {
+  "src": "bac2167169",
+  "ja": "ユーザー作成アイテムを編集"
+ },
+ "Tooltip/SelectMenuRoomItem_UGC_Edit_CS": {
+  "src": "2b311fcc9a",
+  "ja": "アイテムデータを編集"
+ },
+ "Tooltip/SelectMenuRoomItem_UGC_Workshop_CS": {
+  "src": "ed3e303ed1",
+  "ja": "Steamワークショップで見る"
+ },
+ "Tooltip/SelectMenuRoomItem_UpgradeCancel_CS": {
+  "src": "d0be6c250c",
+  "ja": "アップグレードを中止"
+ },
+ "Tooltip/SelectMenuRoomItem_UpgradeDetails_CS": {
+  "src": "7b71b71570",
+  "ja": "{[NAME]}にアップグレード\n{[DESC]}\n{[MODIFIERS]}\n{[QUALIFICATION]}の研修を受けた用務員が必要\n費用：{[COST]}\n予想所要日数：{[DAYS]}日"
+ },
+ "Tooltip/SelectMenuRoomItem_UpgradeProgress_CS": {
+  "src": "26431a733b",
+  "ja": "アップグレード進捗：{[PERCENT]}"
+ },
+ "Tooltip/SelectMenuTraining_CancelCourse": {
+  "src": "7fd250afef",
+  "ja": "研修コースを中止"
+ },
+ "Tooltip/StaffMenu_AllPayRise": {
+  "src": "deab79b466",
+  "ja": "リスト内のスタッフ全員を少しずつ昇給させます。"
+ },
+ "Tooltip/StaffMenu_Assistants": {
+  "src": "32ffef5d9c",
+  "ja": "アシスタント"
+ },
+ "Tooltip/StaffMenu_ConfirmPayRise": {
+  "src": "1e820b772f",
+  "ja": "昇給を確定"
+ },
+ "Tooltip/StaffMenu_Doctor": {
+  "src": "f77ccbdb20",
+  "ja": "医師"
+ },
+ "Tooltip/StaffMenu_Doctors": {
+  "src": "f77ccbdb20",
+  "ja": "医師"
+ },
+ "Tooltip/StaffMenu_Janitors": {
+  "src": "0fbe8ecb76",
+  "ja": "用務員"
+ },
+ "Tooltip/StaffMenu_JobAssignment": {
+  "src": "0a485009f0",
+  "ja": "業務割り当て"
+ },
+ "Tooltip/StaffMenu_Nurses": {
+  "src": "bee801c6a2",
+  "ja": "看護師"
+ },
+ "Tooltip/StaffMenu_Overview": {
+  "src": "78dc22d815",
+  "ja": "スタッフの概要"
+ },
+ "Tooltip/StaffMenu_PayReview": {
+  "src": "c520a7cdf5",
+  "ja": "給与査定"
+ },
+ "Tooltip/StaffMenu_SatisfyPayRequests": {
+  "src": "bf66b917a8",
+  "ja": "給料が安いと感じているスタッフ全員を昇給させて、満足させます"
+ },
+ "Tooltip/TimeAndStatsMenu_Kudosh": {
+  "src": "f68b88168b",
+  "ja": "チャレンジを達成すると、あなたの組織にクドッシュが入ります。\nクドッシュを使うと、アイテム一覧のアイテムを解放できます。"
+ },
+ "Tooltip/TimeAndStatsMenu_Year_CS": {
+  "src": "493713bc91",
+  "ja": "{0}年目"
+ },
+ "Tooltip/TrainingCourse_PointsRequired_CS": {
+  "src": "bf96f51606",
+  "ja": "必要な研修単位：{[POINTS]}"
+ },
+ "Tooltip/TrainingCourse_StaffAbleToLearn_CS": {
+  "src": "4a9dfb7dc0",
+  "ja": "これを習得できるスタッフ：{[COUNT]}人"
+ },
+ "Tooltip/TrainingCourse_StaffWithQualification_CS": {
+  "src": "acd7e7124a",
+  "ja": "この資格を持つスタッフ：{[COUNT]}人"
+ },
+ "Tooltip/VIP_Visit_Celebrity_Actor": {
+  "src": "02b41c9987",
+  "ja": "映画スターのロデリック・クッションが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_Celebrity_PopStar": {
+  "src": "9f79edf88e",
+  "ja": "ポップスターのジャスミン・オデッセイが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_Inspector": {
+  "src": "a486a4074a",
+  "ja": "保健査察官のヘンリー・ジョブズワースが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_Mayor": {
+  "src": "b5a42bc03b",
+  "ja": "タビサ・ウィンドソック市長が病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_Minister": {
+  "src": "f9a9c817d3",
+  "ja": "ターキン・フォックスブリッジ保健大臣が病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_Radio_Reporter": {
+  "src": "522bc984fc",
+  "ja": "ツーポイントラジオのレポーター、サリー・フィグブランケットが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_RivalBoss_Bungle": {
+  "src": "ddc2803d81",
+  "ja": "バングル・テクノロジーズのCEO、ソフィー・ノヴァが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_RivalBoss_Holistix": {
+  "src": "e94a54afe1",
+  "ja": "ホリスティクスのCEO、オーガスタス・ラベンダーが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_RivalBoss_Jumbo": {
+  "src": "592b07396c",
+  "ja": "ジャンボ・メガコープのCEO、ジャンボ・マクナリーが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ },
+ "Tooltip/VIP_Visit_RivalBoss_Orb": {
+  "src": "55fe69b1c0",
+  "ja": "オーブ財団のCEO、アガサ・スフィアが病院にやって来ます。到着したら、ここをクリックして訪問の様子を見守りましょう。"
+ }
+}

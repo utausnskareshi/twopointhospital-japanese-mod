@@ -1,0 +1,5326 @@
+{
+ "Menu/BuildRoom_Cancel": {
+  "src": "a8a070f7bf",
+  "ja": "部屋をキャンセル"
+ },
+ "Menu/BuildRoom_CancelMessage": {
+  "src": "d8b32dd089",
+  "ja": "この部屋の編集を中止しますか？"
+ },
+ "Menu/BuildRoom_FixInvalidItems_CS": {
+  "src": "e9293b9e59",
+  "ja": "無効なアイテムを修正"
+ },
+ "Menu/BuildRoom_MinimumRoomSize_CS": {
+  "src": "6309794079",
+  "ja": "部屋の最小サイズ（{[X]}×{[Y]}）"
+ },
+ "Menu/BuildRoom_PlaceItem_CS": {
+  "src": "18a56a9347",
+  "ja": "{[ITEM]}を配置"
+ },
+ "Menu/BuildRoom_RoomPrestige_CS": {
+  "src": "2e712c5eeb",
+  "ja": "レベル{[Level]}"
+ },
+ "Menu/BuildRoom_Unaffordable_CS": {
+  "src": "f0b3e3e29d",
+  "ja": "資金不足"
+ },
+ "Menu/CareerStats/Balance_CS": {
+  "src": "99a808d8d1",
+  "ja": "残高"
+ },
+ "Menu/CareerStats/CureRate_CS": {
+  "src": "9e8e3d7b88",
+  "ja": "治癒率"
+ },
+ "Menu/CareerStats/CuresPerYear_CS": {
+  "src": "e0adfb423b",
+  "ja": "年間治癒数"
+ },
+ "Menu/CareerStats/FoundationValue_CS": {
+  "src": "85953bbe66",
+  "ja": "財団価値"
+ },
+ "Menu/CareerStats/HospitalLevel_CS": {
+  "src": "cf5186cf9e",
+  "ja": "病院レベル"
+ },
+ "Menu/CareerStats/HospitalValue_CS": {
+  "src": "974dcd8f09",
+  "ja": "病院価値"
+ },
+ "Menu/CareerStats/KudoshEarned_CS": {
+  "src": "a13b6dcfac",
+  "ja": "獲得クドッシュ"
+ },
+ "Menu/CareerStats/Reputation_CS": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Menu/CareerStats/SharePrice_CS": {
+  "src": "654c74feee",
+  "ja": "株価"
+ },
+ "Menu/CareerStats/StaffCount_CS": {
+  "src": "268d415176",
+  "ja": "スタッフ数"
+ },
+ "Menu/CareerStats/StaffMorale_CS": {
+  "src": "19774b7654",
+  "ja": "スタッフの士気"
+ },
+ "Menu/CareerStats/Stars_CS": {
+  "src": "d37c550d78",
+  "ja": "星の数"
+ },
+ "Menu/CareerStats/YearlyIncome_CS": {
+  "src": "e4e95b5d26",
+  "ja": "年間収入"
+ },
+ "Menu/CashFlow/Expenses_CS": {
+  "src": "1349582859",
+  "ja": "支出"
+ },
+ "Menu/CashFlow/LastMonthsIncome_CS": {
+  "src": "6085bd9297",
+  "ja": "先月の収入"
+ },
+ "Menu/CashFlow/Revenue_CS": {
+  "src": "54358a914f",
+  "ja": "収入"
+ },
+ "Menu/DLC_4/Select_BuyEnergyPlot_CS": {
+  "src": "025599fe8c",
+  "ja": "グリーンエネルギー装置を購入"
+ },
+ "Menu/DLC_4/Select_EnergyPlot_CS": {
+  "src": "257d68bb7e",
+  "ja": "グリーンエネルギー装置"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_Available": {
+  "src": "78945de8de",
+  "ja": "出動可能"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_BrokenDown": {
+  "src": "6d10dc80ab",
+  "ja": "故障中"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_EnRoute": {
+  "src": "c85a403ce3",
+  "ja": "出動中"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_JourneyFutile": {
+  "src": "6390ee58e2",
+  "ja": "救急現場に間に合わない"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_Maintenance": {
+  "src": "f80328b238",
+  "ja": "修理中"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_OnSite": {
+  "src": "fc1591cf44",
+  "ja": "現場対応中"
+ },
+ "Menu/DLC_7/Dispatch/AmbulanceStatus_Returning": {
+  "src": "6300e0c307",
+  "ja": "帰還中"
+ },
+ "Menu/DLC_7/Dispatch/Ambulance_Arrival_Time_Label": {
+  "src": "5e567bf650",
+  "ja": "到着予定"
+ },
+ "Menu/DLC_7/Dispatch/Ambulance_Eta_M": {
+  "src": "847fc682b0",
+  "ja": "{[MINUTES]}分"
+ },
+ "Menu/DLC_7/Dispatch/Ambulance_Eta_S": {
+  "src": "65b8cfd104",
+  "ja": "{[SECONDS]}秒"
+ },
+ "Menu/DLC_7/Dispatch/Ambulance_Unassign_Reassign_Button_Tooltip": {
+  "src": "c8a673902e",
+  "ja": "救急車が次に病院へ戻ったときに適用されます。"
+ },
+ "Menu/DLC_7/Dispatch/Button_AssignAmbulance": {
+  "src": "185b7133db",
+  "ja": "割り当て"
+ },
+ "Menu/DLC_7/Dispatch/Button_ExpandSidePanel": {
+  "src": "5a628d4cc7",
+  "ja": "出動指令"
+ },
+ "Menu/DLC_7/Dispatch/Button_ReassignAmbulance": {
+  "src": "f4a90db612",
+  "ja": "再割り当て"
+ },
+ "Menu/DLC_7/Dispatch/Emergency_Distance": {
+  "src": "6eb1195333",
+  "ja": "{[DISTANCE]}km"
+ },
+ "Menu/DLC_7/Dispatch/Emergency_TimeLeft": {
+  "src": "3b8a37628b",
+  "ja": "{[DURATION]}日"
+ },
+ "Menu/DLC_7/Dispatch/Header_AssignAmbulance": {
+  "src": "4b760c4cfa",
+  "ja": "救急車の割り当て"
+ },
+ "Menu/DLC_7/Dispatch/Key_Air_Emergency": {
+  "src": "c60a1adc95",
+  "ja": "空路でのみ到達可能"
+ },
+ "Menu/DLC_7/Dispatch/Key_Emergency_Header": {
+  "src": "3aea8c8f18",
+  "ja": "救急の凡例"
+ },
+ "Menu/DLC_7/Dispatch/Key_Major_Emergency": {
+  "src": "31128c3566",
+  "ja": "大規模救急"
+ },
+ "Menu/DLC_7/Dispatch/Key_Major_Emergency_Description": {
+  "src": "71cd359f23",
+  "ja": "大規模救急は重症度が高く、患者も多くなります。また、予想される病気の情報が一部わかります。"
+ },
+ "Menu/DLC_7/Dispatch/Key_Minor_Emergency": {
+  "src": "f5c95a2aad",
+  "ja": "小規模救急"
+ },
+ "Menu/DLC_7/Dispatch/Key_Minor_Emergency_Description": {
+  "src": "938cb8e9a8",
+  "ja": "小規模救急は重症度が低く、患者も少なめです。"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_AtRisk": {
+  "src": "9bbb515df3",
+  "ja": "危険"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_Collected": {
+  "src": "95723b5e62",
+  "ja": "搬送済み"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_Died": {
+  "src": "f58e6a506c",
+  "ja": "死亡"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_Fine": {
+  "src": "7bd3d5f5b3",
+  "ja": "生存"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_Header": {
+  "src": "0c20873bad",
+  "ja": "患者の凡例"
+ },
+ "Menu/DLC_7/Dispatch/Key_Patient_inDanger": {
+  "src": "564202d400",
+  "ja": "瀕死"
+ },
+ "Menu/DLC_7/Dispatch/Key_Rescue": {
+  "src": "5e0e305d65",
+  "ja": "救助"
+ },
+ "Menu/DLC_7/Dispatch/Key_Rescue_Description": {
+  "src": "7a88a15299",
+  "ja": "救助では、救急車が現場で対応し、患者を病院へは搬送しません。救急の評判がより大きく上がります。"
+ },
+ "Menu/DLC_7/Dispatch/Key_Road_Emergency": {
+  "src": "482b661eaa",
+  "ja": "陸路でのみ到達可能"
+ },
+ "Menu/DLC_7/Dispatch/Key_Severity": {
+  "src": "007cc9547a",
+  "ja": "重症度"
+ },
+ "Menu/DLC_7/Dispatch/Key_Severity_Description": {
+  "src": "3c0a105fdc",
+  "ja": "重症度の高い救急ほど、患者が早く死亡します。救急車は常に、死亡の危険が最も高い患者から優先して搬送します。"
+ },
+ "Menu/DLC_7/HUD/Button_Dispatch": {
+  "src": "5a628d4cc7",
+  "ja": "出動指令"
+ },
+ "Menu/DLC_7/HUD/Button_LeagueTables": {
+  "src": "866492ae65",
+  "ja": "順位表"
+ },
+ "Menu/DLC_7/HUD/Title_EmergencyResponse": {
+  "src": "dfcc1185f4",
+  "ja": "救急対応"
+ },
+ "Menu/DLC_7/LeagueTables/EmergencyHospital_Bungle": {
+  "src": "912b5c5f7c",
+  "ja": "バングル・テック"
+ },
+ "Menu/DLC_7/LeagueTables/EmergencyHospital_Holistix": {
+  "src": "b8be4c3423",
+  "ja": "ホリスティクス"
+ },
+ "Menu/DLC_7/LeagueTables/EmergencyHospital_Jumbo": {
+  "src": "35f5004a6b",
+  "ja": "ジャンボ・メガコープ"
+ },
+ "Menu/DLC_7/LeagueTables/EmergencyHospital_OrbFoundation": {
+  "src": "eed45245cd",
+  "ja": "オーブ財団"
+ },
+ "Menu/DLC_7/LeagueTables/EmergencyHospital_You": {
+  "src": "cae8d14edd",
+  "ja": "あなた"
+ },
+ "Menu/DLC_7/LeagueTables/Header_CureRate": {
+  "src": "9e8e3d7b88",
+  "ja": "治癒率"
+ },
+ "Menu/DLC_7/LeagueTables/Header_DeathRate": {
+  "src": "dd5afc9cc4",
+  "ja": "死亡率"
+ },
+ "Menu/DLC_7/LeagueTables/Header_EmergencyRep": {
+  "src": "62c142f152",
+  "ja": "救急の評判"
+ },
+ "Menu/DLC_7/LeagueTables/Header_FailureRate": {
+  "src": "ce4da88d2f",
+  "ja": "失敗率"
+ },
+ "Menu/DLC_7/LeagueTables/Header_PatientsCollected": {
+  "src": "72c70893d4",
+  "ja": "搬送患者数"
+ },
+ "Menu/DLC_7/LeagueTables/Position_First": {
+  "src": "ec31383cc7",
+  "ja": "1位"
+ },
+ "Menu/DLC_7/LeagueTables/Position_Second": {
+  "src": "9d5f1209e8",
+  "ja": "2位"
+ },
+ "Menu/DLC_7/LeagueTables/Position_Third": {
+  "src": "b7b655045b",
+  "ja": "3位"
+ },
+ "Menu/DLC_7/LeagueTables/Title_LeagueTables": {
+  "src": "866492ae65",
+  "ja": "順位表"
+ },
+ "Menu/FancyLetter/Closing": {
+  "src": "c51156a8bc",
+  "ja": "かぐわしき敬意を込めて"
+ },
+ "Menu/FancyLetter/Dear": {
+  "src": "11f8f3fbad",
+  "ja": "親愛なる病院管理者様"
+ },
+ "Menu/FancyLetter/Signature": {
+  "src": "db01b8068c",
+  "ja": "ターキン・\nフォックスブリッジ\n保健大臣"
+ },
+ "Menu/Game/EGS_Offline_Mode_Text": {
+  "src": "5ac4d8397a",
+  "ja": "Epic Games Launcherは現在オフラインモードです。初回起動はオンラインモードで行ってください。\n\n\nEpic Games Launcherで「設定」→「環境設定」を開き、「オフラインモードでのブラウジングを有効化」（Enable Offline Mode Browsing）をオフにして、インターネットに接続してください。その後、ゲームを再起動してください。"
+ },
+ "Menu/Game/EGS_Offline_Mode_Title": {
+  "src": "2039d81157",
+  "ja": "オフラインモード"
+ },
+ "Menu/GeneralNotification/ButtonInfo": {
+  "src": "4059b0251f",
+  "ja": "情報"
+ },
+ "Menu/GeneralNotification/ButtonLog": {
+  "src": "ce0be71e33",
+  "ja": "ログ"
+ },
+ "Menu/GeneralNotification/ButtonMood": {
+  "src": "3173b6b4aa",
+  "ja": "気分"
+ },
+ "Menu/GeneralNotification/ButtonPlay": {
+  "src": "de3c731be5",
+  "ja": "プレイ"
+ },
+ "Menu/GeneralNotification/ButtonQueue": {
+  "src": "722ad2d05e",
+  "ja": "待ち列"
+ },
+ "Menu/GeneralNotification/ButtonScores": {
+  "src": "6660e1da42",
+  "ja": "スコア"
+ },
+ "Menu/GeneralNotification/ButtonStats": {
+  "src": "452a7601db",
+  "ja": "統計"
+ },
+ "Menu/GeneralNotification/Challenges_CS": {
+  "src": "718bfaf3b4",
+  "ja": "チャレンジ：{0}"
+ },
+ "Menu/GeneralNotification/Classified": {
+  "src": "d211fe8786",
+  "ja": "このライバルのチャレンジデータは極秘です！"
+ },
+ "Menu/GeneralNotification/GatheringInfo": {
+  "src": "c0f59d6391",
+  "ja": "このライバルのチャレンジについて情報を収集中です"
+ },
+ "Menu/GeneralNotification/Kicked": {
+  "src": "b795b32b5f",
+  "ja": "キック済み"
+ },
+ "Menu/GeneralNotification/NoConnection": {
+  "src": "8cd04929a9",
+  "ja": "このライバルの情報がなく、オンラインサービスにも接続できません。\n"
+ },
+ "Menu/GeneralNotification/Objectives": {
+  "src": "d03cbf063b",
+  "ja": "目標"
+ },
+ "Menu/GeneralNotification/RivalNotYetAttempted": {
+  "src": "35561c6398",
+  "ja": "このライバルはまだこのチャレンジに挑戦していません！"
+ },
+ "Menu/GeneralNotification/Select": {
+  "src": "4c19eff3c8",
+  "ja": "ライバルを選択"
+ },
+ "Menu/HoverMenu/Room/Maintenance": {
+  "src": "f9a11ffd9a",
+  "ja": "メンテナンス"
+ },
+ "Menu/HoverMenu/Room/Upgrade": {
+  "src": "f683581d3e",
+  "ja": "アップグレード"
+ },
+ "Menu/Hover_Ghost_Name_CS": {
+  "src": "7932496806",
+  "ja": "{[NAME]}（故人）"
+ },
+ "Menu/Hover_HospitalPlot_DaysLeft_CS": {
+  "src": "6464429df6",
+  "ja": "残り日数：{[DAYS]}"
+ },
+ "Menu/Hover_Marketing_LaunchCampaign_CS": {
+  "src": "27f01fc5b4",
+  "ja": "クリックしてマーケティングキャンペーンを開始"
+ },
+ "Menu/Hover_Marketing_TimeLeft_CS": {
+  "src": "a500d96e79",
+  "ja": "{[ELAPSED]}/{[DURATION]}か月"
+ },
+ "Menu/Hover_Patient_IllnessCured_CS": {
+  "src": "31ee96e0e0",
+  "ja": "完治"
+ },
+ "Menu/Hover_Patient_IllnessTreatmentFailed_CS": {
+  "src": "732f47e21e",
+  "ja": "治療失敗"
+ },
+ "Menu/Hover_Research_ProjectName_CS": {
+  "src": "bbead4571c",
+  "ja": "プロジェクト：{[NAME]}"
+ },
+ "Menu/Hover_Research_StartProject_CS": {
+  "src": "8021428576",
+  "ja": "クリックしてプロジェクトを開始"
+ },
+ "Menu/Hover_RoomItem_JanitorAssigned_CS": {
+  "src": "ee0e371925",
+  "ja": "担当用務員：{[STAFF]}"
+ },
+ "Menu/Hover_RoomItem_JanitorQualificationRequired_CS": {
+  "src": "84690cbb58",
+  "ja": "{[QUALIFICATION]}の資格を持つ用務員が必要です！"
+ },
+ "Menu/Hover_RoomItem_JanitorRequired_CS": {
+  "src": "688f783e5e",
+  "ja": "用務員が必要です！"
+ },
+ "Menu/Hover_Room_Closed_CS": {
+  "src": "03f4a47830",
+  "ja": "閉鎖中"
+ },
+ "Menu/Hover_Room_Prestige_CS": {
+  "src": "817d5e84f7",
+  "ja": "格式レベル：{[LEVEL]}"
+ },
+ "Menu/Hover_Room_QueueLength_CS": {
+  "src": "b131e5cccf",
+  "ja": "待ち列の長さ：{[LENGTH]}"
+ },
+ "Menu/Hover_Room_StaffList_CS": {
+  "src": "f75e58c199",
+  "ja": "スタッフ："
+ },
+ "Menu/Hover_Room_StaffRequired_CS": {
+  "src": "714fc59012",
+  "ja": "必要なスタッフ："
+ },
+ "Menu/Hover_Training_StartCourse_CS": {
+  "src": "65239bd4f2",
+  "ja": "研修コースを開始"
+ },
+ "Menu/HubMenu/Hires": {
+  "src": "012706ea3b",
+  "ja": "雇用"
+ },
+ "Menu/HubMenu/Illnesses": {
+  "src": "58a0f116c5",
+  "ja": "病気"
+ },
+ "Menu/HubMenu/Items": {
+  "src": "9dea4016db",
+  "ja": "アイテム"
+ },
+ "Menu/HubMenu/Rooms": {
+  "src": "769782797d",
+  "ja": "部屋"
+ },
+ "Menu/HubMenu/StaffJobs": {
+  "src": "d771175fa7",
+  "ja": "スタッフの業務"
+ },
+ "Menu/HubMenu/StaffPay": {
+  "src": "8fc2fd9519",
+  "ja": "スタッフの給与"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Attractiveness": {
+  "src": "f779ac0728",
+  "ja": "魅力"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Boredom": {
+  "src": "6438531e07",
+  "ja": "退屈"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Health": {
+  "src": "605669cab9",
+  "ja": "健康"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Hunger": {
+  "src": "5994ce026a",
+  "ja": "空腹"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Hygiene": {
+  "src": "38a12a3858",
+  "ja": "衛生"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Maintenance": {
+  "src": "10d0de2891",
+  "ja": "メンテナンス"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/PatientHappiness": {
+  "src": "e2e81c02af",
+  "ja": "患者の幸福度"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/StaffEnergy": {
+  "src": "60ed09d99e",
+  "ja": "スタッフの体力"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/StaffHappiness": {
+  "src": "060bb2408f",
+  "ja": "スタッフの幸福度"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Temperature": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Thirst": {
+  "src": "8ec5c0777f",
+  "ja": "喉の渇き"
+ },
+ "Menu/HubMenu/Visualisations/Tooltips/Toilet": {
+  "src": "151ba3f7db",
+  "ja": "トイレ"
+ },
+ "Menu/Illness/Illness": {
+  "src": "8ec6de7678",
+  "ja": "病気"
+ },
+ "Menu/Illness/TreatmentCost": {
+  "src": "4cc8364182",
+  "ja": "治療費"
+ },
+ "Menu/Illness/TreatmentRoom": {
+  "src": "cc3abcf442",
+  "ja": "部屋"
+ },
+ "Menu/Inbox/ArchiveButton": {
+  "src": "e727b00944",
+  "ja": "アーカイブ"
+ },
+ "Menu/Inbox/InboxButton": {
+  "src": "3882d32c66",
+  "ja": "受信箱"
+ },
+ "Menu/InputActions/Accept": {
+  "src": "46eaa76762",
+  "ja": "決定／選択"
+ },
+ "Menu/InputActions/BuildAddMode": {
+  "src": "e2edb00254",
+  "ja": "間取りに追加"
+ },
+ "Menu/InputActions/BuildSubMode": {
+  "src": "2c14c2084b",
+  "ja": "間取りから削除"
+ },
+ "Menu/InputActions/CameraPanDown": {
+  "src": "17d2d9675d",
+  "ja": "カメラを下に移動"
+ },
+ "Menu/InputActions/CameraPanLeft": {
+  "src": "d8e764cca0",
+  "ja": "カメラを左に移動"
+ },
+ "Menu/InputActions/CameraPanRight": {
+  "src": "80c7d7c301",
+  "ja": "カメラを右に移動"
+ },
+ "Menu/InputActions/CameraPanUp": {
+  "src": "74194ae79b",
+  "ja": "カメラを上に移動"
+ },
+ "Menu/InputActions/CameraPitchDown": {
+  "src": "320018bcae",
+  "ja": "カメラを下に傾ける"
+ },
+ "Menu/InputActions/CameraPitchUp": {
+  "src": "ef461cf8c2",
+  "ja": "カメラを上に傾ける"
+ },
+ "Menu/InputActions/CameraRotateAntiClockwise": {
+  "src": "f1701e7812",
+  "ja": "カメラを左回りに回転"
+ },
+ "Menu/InputActions/CameraRotateClockwise": {
+  "src": "f54efea0ae",
+  "ja": "カメラを右回りに回転"
+ },
+ "Menu/InputActions/CameraZoomIn": {
+  "src": "a23e7ca4c7",
+  "ja": "カメラをズームイン"
+ },
+ "Menu/InputActions/CameraZoomOut": {
+  "src": "02bc9a2ff2",
+  "ja": "カメラをズームアウト"
+ },
+ "Menu/InputActions/Cancel": {
+  "src": "ea4788705e",
+  "ja": "キャンセル"
+ },
+ "Menu/InputActions/DeleteItem": {
+  "src": "e6cd7b8629",
+  "ja": "アイテムを削除"
+ },
+ "Menu/InputActions/DisableSnap": {
+  "src": "65db54e5d8",
+  "ja": "グリッドスナップを無効化"
+ },
+ "Menu/InputActions/OpenOverviewFinance": {
+  "src": "d556e1912a",
+  "ja": "財務の概要を開く"
+ },
+ "Menu/InputActions/OpenOverviewPatient": {
+  "src": "5b9098e1d4",
+  "ja": "患者の概要を開く"
+ },
+ "Menu/InputActions/OpenOverviewStaff": {
+  "src": "98e147ef75",
+  "ja": "スタッフの概要を開く"
+ },
+ "Menu/InputActions/QuickLoad": {
+  "src": "c3a0095ded",
+  "ja": "クイックロード"
+ },
+ "Menu/InputActions/QuickSave": {
+  "src": "08d6a52b6f",
+  "ja": "クイックセーブ"
+ },
+ "Menu/InputActions/RotateItemAntiClockwise": {
+  "src": "ebd81f1bf8",
+  "ja": "アイテムを左回りに回転"
+ },
+ "Menu/InputActions/RotateItemClockwise": {
+  "src": "cef851b9c3",
+  "ja": "アイテムを右回りに回転"
+ },
+ "Menu/InputActions/SkipToNextSong": {
+  "src": "9c17fd5bcc",
+  "ja": "次の曲へスキップ"
+ },
+ "Menu/InputActions/TimeSlowDown": {
+  "src": "3cb1c0be1b",
+  "ja": "時間を遅くする"
+ },
+ "Menu/InputActions/TimeSpeedUp": {
+  "src": "6da0d4fe90",
+  "ja": "時間を速くする"
+ },
+ "Menu/InputActions/ToggleIllnessList": {
+  "src": "d8c4b3d915",
+  "ja": "病気一覧の表示切替"
+ },
+ "Menu/InputActions/TogglePatientList": {
+  "src": "02160fa557",
+  "ja": "患者一覧の表示切替"
+ },
+ "Menu/InputActions/TogglePause": {
+  "src": "47e51196ea",
+  "ja": "一時停止の切替"
+ },
+ "Menu/InputActions/ToggleStaffList": {
+  "src": "63cf48ec9a",
+  "ja": "スタッフ一覧の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualAttractiveness": {
+  "src": "c6c35ee6b8",
+  "ja": "魅力の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualBoredom": {
+  "src": "49102f1bb6",
+  "ja": "退屈の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualHunger": {
+  "src": "bed69889d2",
+  "ja": "空腹の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualHygiene": {
+  "src": "d36276b9c6",
+  "ja": "衛生の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualMaintenance": {
+  "src": "1d8088076c",
+  "ja": "メンテナンスの表示切替"
+ },
+ "Menu/InputActions/ToggleVisualPatientHappiness": {
+  "src": "9d1c7037da",
+  "ja": "患者の幸福度の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualPatientHealth": {
+  "src": "9ab2cd56d0",
+  "ja": "患者の健康の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualStaffEnergy": {
+  "src": "c83d8a4f64",
+  "ja": "スタッフ体力の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualStaffHappiness": {
+  "src": "5671e3be35",
+  "ja": "スタッフ幸福度の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualTemperature": {
+  "src": "cc73b1400e",
+  "ja": "温度の表示切替"
+ },
+ "Menu/InputActions/ToggleVisualThirst": {
+  "src": "37d6975045",
+  "ja": "喉の渇きの表示切替"
+ },
+ "Menu/InputActions/ToggleVisualToilet": {
+  "src": "7e688a5b6a",
+  "ja": "トイレ欲求の表示切替"
+ },
+ "Menu/Inspector/ButtonClose_CS": {
+  "src": "d3d2e61733",
+  "ja": "閉鎖"
+ },
+ "Menu/Inspector/ButtonCopy_CS": {
+  "src": "5fb63579fc",
+  "ja": "コピー"
+ },
+ "Menu/Inspector/ButtonEdit_CS": {
+  "src": "7dce122004",
+  "ja": "編集"
+ },
+ "Menu/Inspector/ButtonInfo_CS": {
+  "src": "4059b0251f",
+  "ja": "情報"
+ },
+ "Menu/Inspector/ButtonJobPriorityHigh_CS": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Inspector/ButtonJobPriorityHigher_CS": {
+  "src": "18a67888f9",
+  "ja": "この部屋の業務を高優先度にする"
+ },
+ "Menu/Inspector/ButtonJobPriorityLow_CS": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Inspector/ButtonJobPriorityLower_CS": {
+  "src": "49d94e157e",
+  "ja": "この部屋の業務を通常の優先度に戻す"
+ },
+ "Menu/Inspector/ButtonLog_CS": {
+  "src": "ce0be71e33",
+  "ja": "ログ"
+ },
+ "Menu/Inspector/ButtonMood_CS": {
+  "src": "3173b6b4aa",
+  "ja": "気分"
+ },
+ "Menu/Inspector/ButtonObjects_CS": {
+  "src": "9dea4016db",
+  "ja": "<nobr>アイテム</nobr>"
+ },
+ "Menu/Inspector/ButtonOpen_CS": {
+  "src": "c3bf447eab",
+  "ja": "開放"
+ },
+ "Menu/Inspector/ButtonQueue_CS": {
+  "src": "722ad2d05e",
+  "ja": "待ち列"
+ },
+ "Menu/Inspector/ButtonRoomCustomisation": {
+  "src": "07fce9628c",
+  "ja": "カスタマイズ"
+ },
+ "Menu/Inspector/ButtonSell_CS": {
+  "src": "3068c5a98c",
+  "ja": "売却"
+ },
+ "Menu/Inspector/ButtonStats_CS": {
+  "src": "452a7601db",
+  "ja": "統計"
+ },
+ "Menu/Inspector/ButtonTemplates_CS": {
+  "src": "7df96b18c2",
+  "ja": "テンプレート"
+ },
+ "Menu/Inspector/GaveUpWaitingForFurtherDiagnosis_CS": {
+  "src": "bcbbf6cd78",
+  "ja": "追加の診断を待ちきれずにあきらめた"
+ },
+ "Menu/Inspector/Patient/Appointment_CS": {
+  "src": "7b0eae0ccc",
+  "ja": "予約"
+ },
+ "Menu/Inspector/Patient/ChanceOfSuccess_CS": {
+  "src": "17cab3487d",
+  "ja": "成功率は{[VALUE]}でした"
+ },
+ "Menu/Inspector/Patient/DaysSinceArrival_CS": {
+  "src": "f7289ea3fe",
+  "ja": "到着から{[DAYS]}日[i2p_One]到着から{[DAYS]}日"
+ },
+ "Menu/Inspector/Patient/EstimatedChanceMinMax_CS": {
+  "src": "f3daeb3fb2",
+  "ja": "推定治癒率：{[MIN]}～{[MAX]}"
+ },
+ "Menu/Inspector/Patient/EstimatedChanceValue_CS": {
+  "src": "f0668052b7",
+  "ja": "推定治癒率：{[VALUE]}"
+ },
+ "Menu/Inspector/Patient/GaveUpWaiting_CS": {
+  "src": "95798b336d",
+  "ja": "{[ROOM]}を待ちきれずにあきらめた"
+ },
+ "Menu/Inspector/Patient/HappinessReachedZero_CS": {
+  "src": "cac585440d",
+  "ja": "幸福度がゼロになった"
+ },
+ "Menu/Inspector/Patient/TopComplaints_CS": {
+  "src": "e9951d9f5f",
+  "ja": "主な不満"
+ },
+ "Menu/Inspector/Patient/WillLeaveSoon_CS": {
+  "src": "267500832b",
+  "ja": "もうすぐ帰る"
+ },
+ "Menu/Inspector/Patient/WillingToWait_CS": {
+  "src": "d403d2d97b",
+  "ja": "{[SECONDS]}秒まで待てる"
+ },
+ "Menu/Inspector/RoomTemplates_Delete_Tooltip": {
+  "src": "f2a6c498fb",
+  "ja": "削除"
+ },
+ "Menu/Inspector/RoomTemplates_Overwrite_Tooltip": {
+  "src": "da364eb37e",
+  "ja": "上書き"
+ },
+ "Menu/Inspector/RoomTemplates_Rename_Tooltip": {
+  "src": "904a830405",
+  "ja": "名前の変更"
+ },
+ "Menu/Inspector/RoomTemplates_SaveNewTemplate_CS": {
+  "src": "dd27909adf",
+  "ja": "新しいテンプレート\nとして保存"
+ },
+ "Menu/ItemInvalid_DoorExitNotToHospital_CS": {
+  "src": "c3a54b1895",
+  "ja": "ドアで部屋と廊下を\nつなぐ必要があります"
+ },
+ "Menu/ItemInvalid_InvalidCornerLocation_CS": {
+  "src": "fa590044d8",
+  "ja": "この角には置けません"
+ },
+ "Menu/ItemInvalid_InvalidItemForRoom_CS": {
+  "src": "6df075c997",
+  "ja": "この部屋に置けない\nアイテムです"
+ },
+ "Menu/ItemInvalid_InvalidNavigation_CS": {
+  "src": "94a4e04deb",
+  "ja": "到達できません"
+ },
+ "Menu/ItemInvalid_InvalidStartLocations_CS": {
+  "src": "d32596aced",
+  "ja": "開始位置が無効です"
+ },
+ "Menu/ItemInvalid_InvalidWallLocation_CS": {
+  "src": "87ec6abd02",
+  "ja": "この壁には置けません"
+ },
+ "Menu/ItemInvalid_NeighbouringWindowAtLocation_CS": {
+  "src": "fb232734a5",
+  "ja": "隣に窓があります"
+ },
+ "Menu/ItemInvalid_ServingHatchAtLocation_CS": {
+  "src": "8b769cafd7",
+  "ja": "ここに受付ポッドが\nあります"
+ },
+ "Menu/ItemInvalid_ServingHatchNotExitToHospital_CS": {
+  "src": "de4529e78d",
+  "ja": "受付ポッドが廊下に\n面していません"
+ },
+ "Menu/ItemInvalid_Unaffordable_CS": {
+  "src": "2002c51cd0",
+  "ja": "アイテムの購入資金が\n足りません"
+ },
+ "Menu/ItemInvalid_UnreachableInteractionPoints_CS": {
+  "src": "96bdaaaee3",
+  "ja": "利用位置に\n到達できません"
+ },
+ "Menu/ItemInvalid_WindowNotIntoHospital_CS": {
+  "src": "182d2bfe31",
+  "ja": "窓が病院の内側を\n向いていません"
+ },
+ "Menu/Leaderboards/RemixBadges": {
+  "src": "965c8df4d0",
+  "ja": "="
+ },
+ "Menu/Loading...": {
+  "src": "8524de963f",
+  "ja": "読み込み中…"
+ },
+ "Menu/Loans/CompanyName_SmellMyCash": {
+  "src": "bcbc72c55f",
+  "ja": "<size=16>カネのニオイ金融</size>"
+ },
+ "Menu/Loans/CompanyName_Swindles": {
+  "src": "78244cf405",
+  "ja": "ペテン商会"
+ },
+ "Menu/Loans/CompanyName_TwoPointBank": {
+  "src": "49f18e5659",
+  "ja": "<size=16>ツーポイント銀行</size>"
+ },
+ "Menu/Loans/LoanAmount_CS": {
+  "src": "59ad801f9a",
+  "ja": "{[AMOUNT]}（年利{[APR]}）"
+ },
+ "Menu/Loans/LoanCompany": {
+  "src": "de68bd97a5",
+  "ja": "融資会社"
+ },
+ "Menu/Loans/LoanExempt": {
+  "src": "d9874e9dbe",
+  "ja": "対象外"
+ },
+ "Menu/Loans/LoanRepaymentDetail_CS": {
+  "src": "eaee02c56c",
+  "ja": "{[MONTHS]}か月間、毎月{[AMOUNT]}"
+ },
+ "Menu/Loans/RepayLoan": {
+  "src": "e6461e37e1",
+  "ja": "融資を返済"
+ },
+ "Menu/Loans/RequiresBalance_CS": {
+  "src": "4bbb649a1a",
+  "ja": "残高{[VALUE]}以上が必要"
+ },
+ "Menu/Loans/RequiresHospitalLevel_CS": {
+  "src": "f799431180",
+  "ja": "病院レベル{[VALUE]}以上が必要"
+ },
+ "Menu/Loans/RequiresHospitalValue_CS": {
+  "src": "8a9b600ff0",
+  "ja": "病院価値{[VALUE]}以上が必要"
+ },
+ "Menu/Loans/RequiresReputation_CS": {
+  "src": "3bcd484526",
+  "ja": "評判{[VALUE]}以上が必要"
+ },
+ "Menu/Loans/TakeLoan": {
+  "src": "40fe67fae3",
+  "ja": "融資を受ける"
+ },
+ "Menu/Loans/TermsConditions": {
+  "src": "1d8cd2bfc6",
+  "ja": "契約条件"
+ },
+ "Menu/Marketing/ButtonLaunchCampaign": {
+  "src": "01e70f0ce5",
+  "ja": "キャンペーン開始"
+ },
+ "Menu/Marketing/CampaignCost_CS": {
+  "src": "6ccc7a1f17",
+  "ja": "キャンペーン費用"
+ },
+ "Menu/Marketing/CampaignName": {
+  "src": "34bf7a07ce",
+  "ja": "キャンペーン名"
+ },
+ "Menu/Marketing/Duration_CS": {
+  "src": "b65dc47ce9",
+  "ja": "期間：{[MONTHS]}か月"
+ },
+ "Menu/Marketing/GeneralMarketing": {
+  "src": "2967a76112",
+  "ja": "一般\nマーケティング"
+ },
+ "Menu/Marketing/IllnessMarketing": {
+  "src": "eb462969fb",
+  "ja": "病気別\nマーケティング"
+ },
+ "Menu/Marketing/MarketingCampaigns": {
+  "src": "9d4d00fedb",
+  "ja": "マーケティングキャンペーン"
+ },
+ "Menu/Marketing/RecruitmentMarketing": {
+  "src": "2ea69b660e",
+  "ja": "採用\nマーケティング"
+ },
+ "Menu/Marketing/StartACampaign": {
+  "src": "3f69351169",
+  "ja": "マーケティングキャンペーンを開始"
+ },
+ "Menu/Message/Career_Delete_Save_Failed_Access_Denied_Body_CS": {
+  "src": "f1f56cd713",
+  "ja": "ファイルへのアクセスが拒否されたため、キャリアのセーブデータの削除に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Career_Delete_Save_Failed_Access_Denied_Title_CS": {
+  "src": "06d629a868",
+  "ja": "キャリアのセーブデータの削除に失敗"
+ },
+ "Menu/Message/Career_Delete_Save_Failed_General_Body_CS": {
+  "src": "f07076100f",
+  "ja": "キャリアのセーブデータの削除に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Career_Delete_Save_Failed_General_Title_CS": {
+  "src": "06d629a868",
+  "ja": "キャリアのセーブデータの削除に失敗"
+ },
+ "Menu/Message/Career_Save_Failed_Access_Denied_Body_CS": {
+  "src": "93dfb6c6d8",
+  "ja": "ファイルへのアクセスが拒否されたため、キャリアの保存に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Career_Save_Failed_Access_Denied_Title_CS": {
+  "src": "4c6867acdb",
+  "ja": "キャリアの保存に失敗"
+ },
+ "Menu/Message/Career_Save_Failed_Disk_Full_Body_CS": {
+  "src": "f53da9a40f",
+  "ja": "キャリアの保存に失敗しました。\n\nディスクの容量がいっぱいのようです。空き容量を確保すれば、この問題は解消するはずです。\n\nこれが誤りだと思われる場合や、ちょっとした手助けが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Career_Save_Failed_Disk_Full_Title_CS": {
+  "src": "4c6867acdb",
+  "ja": "キャリアの保存に失敗"
+ },
+ "Menu/Message/Career_Save_Failed_General_Body_CS": {
+  "src": "d296e53fd0",
+  "ja": "キャリアの保存に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Career_Save_Failed_General_Title_CS": {
+  "src": "4c6867acdb",
+  "ja": "キャリアの保存に失敗"
+ },
+ "Menu/Message/Level_Save_Failed_Access_Denied_Body_CS": {
+  "src": "51cb50e418",
+  "ja": "ファイルへのアクセスが拒否されたため、病院の保存に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Level_Save_Failed_Access_Denied_Title_CS": {
+  "src": "f5e525baef",
+  "ja": "病院の保存に失敗"
+ },
+ "Menu/Message/Level_Save_Failed_Disk_Full_Body_CS": {
+  "src": "b26b93344d",
+  "ja": "病院の保存に失敗しました。\n\nディスクの容量がいっぱいのようです。空き容量を確保すれば、この問題は解消するはずです。\n\nこれが誤りだと思われる場合や、ちょっとした手助けが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Level_Save_Failed_Disk_Full_Title_CS": {
+  "src": "f5e525baef",
+  "ja": "病院の保存に失敗"
+ },
+ "Menu/Message/Level_Save_Failed_General_Body_CS": {
+  "src": "2f4a2b2875",
+  "ja": "病院の保存に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Level_Save_Failed_General_Title_CS": {
+  "src": "f5e525baef",
+  "ja": "病院の保存に失敗"
+ },
+ "Menu/Message/Preferences_Save_Failed_Access_Denied_Body_CS": {
+  "src": "29e46c374d",
+  "ja": "ファイルへのアクセスが拒否されたため、設定の保存に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Preferences_Save_Failed_Access_Denied_Title_CS": {
+  "src": "1c62c599e2",
+  "ja": "設定の保存に失敗"
+ },
+ "Menu/Message/Preferences_Save_Failed_Disk_Full_Body_CS": {
+  "src": "c2863308d7",
+  "ja": "設定の保存に失敗しました。\n\nディスクの容量がいっぱいのようです。空き容量を確保すれば、この問題は解消するはずです。\n\nこれが誤りだと思われる場合や、ちょっとした手助けが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Preferences_Save_Failed_Disk_Full_Title_CS": {
+  "src": "1c62c599e2",
+  "ja": "設定の保存に失敗"
+ },
+ "Menu/Message/Preferences_Save_Failed_General_Body_CS": {
+  "src": "9e227f8f08",
+  "ja": "設定の保存に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Preferences_Save_Failed_General_Title_CS": {
+  "src": "1c62c599e2",
+  "ja": "設定の保存に失敗"
+ },
+ "Menu/Message/Sandbox_Delete_Failed_Access_Denied_Body_CS": {
+  "src": "d955aa5e16",
+  "ja": "ファイルへのアクセスが拒否されたため、サンドボックスのセーブデータの削除に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Sandbox_Delete_Failed_Access_Denied_Title_CS": {
+  "src": "35581aefdc",
+  "ja": "サンドボックスのセーブデータの削除に失敗"
+ },
+ "Menu/Message/Sandbox_Delete_Failed_General_Body_CS": {
+  "src": "dbb3aa33b7",
+  "ja": "サンドボックスのセーブデータの削除に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Sandbox_Delete_Failed_General_Title_CS": {
+  "src": "35581aefdc",
+  "ja": "サンドボックスのセーブデータの削除に失敗"
+ },
+ "Menu/Message/Sandbox_Save_Failed_Access_Denied_Body_CS": {
+  "src": "b95decf98f",
+  "ja": "ファイルへのアクセスが拒否されたため、サンドボックスの保存に失敗しました。\n\n考えられる原因としては、OSやユーザープロファイルの破損、他のプログラムやウイルス対策ソフトによる干渉、あるいはご自身によるファイルの改変などが挙げられます。\n\nこの問題の解決にサポートが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Sandbox_Save_Failed_Access_Denied_Title_CS": {
+  "src": "992a0cd59e",
+  "ja": "サンドボックスの保存に失敗"
+ },
+ "Menu/Message/Sandbox_Save_Failed_Disk_Full_Body_CS": {
+  "src": "41c58bd463",
+  "ja": "サンドボックスの保存に失敗しました。\n\nディスクの容量がいっぱいのようです。空き容量を確保すれば、この問題は解消するはずです。\n\nこれが誤りだと思われる場合や、ちょっとした手助けが必要な場合は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Sandbox_Save_Failed_Disk_Full_Title_CS": {
+  "src": "992a0cd59e",
+  "ja": "サンドボックスの保存に失敗"
+ },
+ "Menu/Message/Sandbox_Save_Failed_General_Body_CS": {
+  "src": "7df2f8b03e",
+  "ja": "サンドボックスの保存に失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Message/Sandbox_Save_Failed_General_Title_CS": {
+  "src": "992a0cd59e",
+  "ja": "サンドボックスの保存に失敗"
+ },
+ "Menu/Messages/AreYouSureChangeLevel_CS": {
+  "src": "d6c84dc535",
+  "ja": "現在、{[CURRENT_LEVEL]}をプレイ中です。\n病院を変更する前にセーブしますか？"
+ },
+ "Menu/Messages/AreYouSureChangeLevel_Title_CS": {
+  "src": "71a84c837a",
+  "ja": "病院を変更しますか？"
+ },
+ "Menu/Messages/AreYouSureQuickLoad_CS": {
+  "src": "057eb069ab",
+  "ja": "クイックロードしてもよろしいですか？最後にセーブしてからの進行状況は失われます。"
+ },
+ "Menu/Messages/AreYouSureQuickLoad_Title_CS": {
+  "src": "62dea6f486",
+  "ja": "クイックロードしますか？"
+ },
+ "Menu/Messages/AreYouSureQuitToMenu_CS": {
+  "src": "5f67c4b24b",
+  "ja": "メニューに戻る前にセーブしますか？"
+ },
+ "Menu/Messages/AreYouSureQuitToMenu_Title_CS": {
+  "src": "f698a3d1f3",
+  "ja": "メニューに戻りますか？"
+ },
+ "Menu/Messages/AreYouSureQuit_CS": {
+  "src": "b5ddef09fe",
+  "ja": "デスクトップに戻る前にセーブしますか？"
+ },
+ "Menu/Messages/AreYouSureQuit_Title_CS": {
+  "src": "0623791a5c",
+  "ja": "デスクトップに戻りますか？"
+ },
+ "Menu/Messages/AreYouSureRestart_CS": {
+  "src": "255bdd9520",
+  "ja": "本当に最初からやり直しますか？すべての進行状況と各病院のセーブデータが削除されます！"
+ },
+ "Menu/Messages/AreYouSureRestart_Title_CS": {
+  "src": "ba5b80e915",
+  "ja": "キャリアをやり直しますか？"
+ },
+ "Menu/Messages/AreYouSure_CS": {
+  "src": "729a51874f",
+  "ja": "よろしいですか？"
+ },
+ "Menu/Messages/Cancel_Button_CS": {
+  "src": "ea4788705e",
+  "ja": "キャンセル"
+ },
+ "Menu/Messages/CantLoadCareerSaveBroken_CS": {
+  "src": "4776d1b768",
+  "ja": "キャリアのセーブデータが破損しているようで、読み込めません。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/CantLoadCareerSave_Too_New_CS": {
+  "src": "c67995ecb9",
+  "ja": "このキャリアのセーブデータは、より新しいバージョンのゲームで作成されたため読み込めません。もしかして、公開ベータ版でプレイ中にセーブしましたか？\n\nベータ版に戻ってこのセーブデータの続きを遊ぶか、キャリアを最初からやり直してみてください。\n\n本来読み込めるはずのセーブデータだと思われる場合は、バグを見つけてしまったのかもしれません。ごめんなさい！support.sega.co.ukで解決策を確認するか、問題を報告してください。"
+ },
+ "Menu/Messages/CantLoadLevelSaveBroken_CS": {
+  "src": "b6a103db3d",
+  "ja": "病院のセーブデータが破損しているようで、読み込めません。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/CantLoadLevelSave_CS": {
+  "src": "420ed1c8cd",
+  "ja": "病院のセーブデータを読み込めません"
+ },
+ "Menu/Messages/CantLoadLevelSave_Too_New_CS": {
+  "src": "2f03fabf28",
+  "ja": "この病院のセーブデータは、より新しいバージョンのゲームで作成されたため読み込めません。もしかして、公開ベータ版でプレイ中にセーブしましたか？\n\nベータ版に戻ってこのセーブデータの続きを遊ぶか、病院を最初からやり直してみてください。\n\n本来読み込めるはずのセーブデータだと思われる場合は、バグを見つけてしまったのかもしれません。ごめんなさい！support.sega.co.ukで解決策を確認するか、問題を報告してください。"
+ },
+ "Menu/Messages/CantLoadSandboxSaveBroken_CS": {
+  "src": "a9750eddb6",
+  "ja": "サンドボックスのセーブデータが破損しているようで、読み込めません。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、\n（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/CantLoadSandboxSave_CS": {
+  "src": "9695a20b18",
+  "ja": "サンドボックスのセーブデータを読み込めません"
+ },
+ "Menu/Messages/CantLoadSandboxSave_Too_New_CS": {
+  "src": "f45f9aa218",
+  "ja": "このサンドボックスのセーブデータは、より新しいバージョンのゲームで作成されたため読み込めません。もしかして、公開ベータ版でプレイ中にセーブしましたか？\n\nベータ版に戻ってこのセーブデータの続きを遊ぶか、キャリアを最初からやり直してみてください。\n\n本来読み込めるはずのセーブデータだと思われる場合は、バグを見つけてしまったのかもしれません。ごめんなさい！support.sega.co.ukで解決策を確認するか、問題を報告してください。"
+ },
+ "Menu/Messages/CantLoadSaveNotExist_CS": {
+  "src": "5e1f3d06b5",
+  "ja": "このセーブデータの病院はもう存在しないため、読み込めませんでした。"
+ },
+ "Menu/Messages/CantLoadSave_CS": {
+  "src": "26b6e3c708",
+  "ja": "キャリアのセーブデータを読み込めません"
+ },
+ "Menu/Messages/Career_Load_Failed_Body_CS": {
+  "src": "d7409bcbf4",
+  "ja": "キャリアのセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/Career_Load_Failed_Title_CS": {
+  "src": "cb07cd1357",
+  "ja": "キャリアのセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/Career_Load_Failed_Unstable_Body_CS": {
+  "src": "c6911be4d1",
+  "ja": "キャリアのセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk\n\n残念ながら、ゲームが不安定になっている可能性があります。別のセーブデータを読み込む前に、いったんゲームを終了して再起動してください。"
+ },
+ "Menu/Messages/Career_Load_Failed_Unstable_Title_CS": {
+  "src": "cb07cd1357",
+  "ja": "キャリアのセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/ChangeLevelDontSave_CS": {
+  "src": "c9f745cb79",
+  "ja": "セーブせずに移動"
+ },
+ "Menu/Messages/ChangeLevelSave_CS": {
+  "src": "692b30531f",
+  "ja": "セーブして移動"
+ },
+ "Menu/Messages/Delete_Save_File_Body_CS": {
+  "src": "90930fb66a",
+  "ja": "このセーブファイルを削除してもよろしいですか？"
+ },
+ "Menu/Messages/Delete_Save_File_Title_CS": {
+  "src": "1c6317dcea",
+  "ja": "セーブファイルを削除しますか？"
+ },
+ "Menu/Messages/InboxButton": {
+  "src": "4baabf7ec2",
+  "ja": "受信箱です。すべてのメッセージが1か所にまとまっているので、まとめて無視するのに便利です。"
+ },
+ "Menu/Messages/Level_Load_Failed_Body_CS": {
+  "src": "5da3ec84e1",
+  "ja": "病院のセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/Level_Load_Failed_Title_CS": {
+  "src": "4b033f61a8",
+  "ja": "病院のセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/Level_Load_Failed_Unstable_Body_CS": {
+  "src": "165317b61c",
+  "ja": "病院のセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk\n\n残念ながら、ゲームが不安定になっている可能性があります。別のセーブデータを読み込む前に、いったんゲームを終了して再起動してください。"
+ },
+ "Menu/Messages/Level_Load_Failed_Unstable_Title_CS": {
+  "src": "4b033f61a8",
+  "ja": "病院のセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/Load_Backup_Console": {
+  "src": "3145465c2d",
+  "ja": "バックアップをロード"
+ },
+ "Menu/Messages/Load_Backup_Level_Body_Console": {
+  "src": "d0812268f0",
+  "ja": "申し訳ありませんが、セーブデータを読み込めません。バックアップを読み込んでみるか、病院を最初からやり直してください。"
+ },
+ "Menu/Messages/Load_Career_Backup_Body_Console": {
+  "src": "0da9ff37b8",
+  "ja": "申し訳ありません。キャリアのセーブデータに何らかの問題が起きたため、読み込めません。"
+ },
+ "Menu/Messages/No_Backup_Title_Console": {
+  "src": "5afb99b555",
+  "ja": "セーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/No_Button_CS": {
+  "src": "bafd7322c6",
+  "ja": "いいえ"
+ },
+ "Menu/Messages/No_Career_Backup_Body_Console": {
+  "src": "ee7bb7db94",
+  "ja": "申し訳ありません。キャリアのセーブデータに何らかの問題が起きたため、読み込めません。\n\n別のセーブスロットを選ぶか、現在のキャリアを最初からやり直してください。"
+ },
+ "Menu/Messages/No_Level_Backup_Body": {
+  "src": "da9bfb765c",
+  "ja": "申し訳ありません。キャリアのセーブデータに何らかの問題が起きたため、読み込めません。\n\n病院を最初からやり直してください。"
+ },
+ "Menu/Messages/OK_Button_CS": {
+  "src": "e0aa021e21",
+  "ja": "="
+ },
+ "Menu/Messages/QuitDontSave_Button_CS": {
+  "src": "cad8ff86c5",
+  "ja": "セーブせずに終了"
+ },
+ "Menu/Messages/QuitSave_Button_CS": {
+  "src": "1595edae4e",
+  "ja": "セーブして終了"
+ },
+ "Menu/Messages/Sandbox/SandboxSaveUsesContentNotPublished_Body_CS": {
+  "src": "cfac9c07ed",
+  "ja": "このサンドボックスのセーブデータには、作者がSteamワークショップで公開していないユーザー作成コンテンツが使われています。そのため該当するコンテンツは読み込めず、デフォルトの見た目に戻ります。\n\nあなたの側で対処する方法はありませんが、不具合だと思われる場合は、ワークショップアイテムの作成者に連絡して修正を依頼してください！"
+ },
+ "Menu/Messages/Sandbox/SandboxSaveUsesContentNotPublished_Title_CS": {
+  "src": "07040e1ed7",
+  "ja": "サンドボックスのセーブデータが未公開コンテンツを使用しています"
+ },
+ "Menu/Messages/Sandbox/SandboxSaveUsesContentNotSubscribedTo_Body_CS": {
+  "src": "09a648f468",
+  "ja": "このサンドボックスのセーブデータには、まだサブスクライブしていないSteamワークショップのコンテンツが使われています。サブスクライブせずに続けると、アイテムはデフォルトの見た目に戻り、作者の意図どおりには表示されません。\n\nこのコンテンツを正しく表示したい場合は、いったんキャンセルし、左側のボタンから必要なSteamワークショップアイテムをすべてサブスクライブしてから、もう一度お試しください！"
+ },
+ "Menu/Messages/Sandbox/SandboxSaveUsesContentNotSubscribedTo_Title_CS": {
+  "src": "d2b30b75eb",
+  "ja": "サブスクライブしていないSteamワークショップアイテムがあります"
+ },
+ "Menu/Messages/Sandbox_Load_Failed_Body_CS": {
+  "src": "59964e506a",
+  "ja": "サンドボックスのセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk"
+ },
+ "Menu/Messages/Sandbox_Load_Failed_Title_CS": {
+  "src": "e3eed9ef40",
+  "ja": "サンドボックスのセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/Sandbox_Load_Failed_Unstable_Body_CS": {
+  "src": "381d0b7a28",
+  "ja": "サンドボックスのセーブデータの読み込みに失敗しました。\n\n開発者を責めたくなるかもしれませんね。ええ、どうぞ責めてください。本来こんなことは起きるはずがなく、（たぶん）私たちの落ち度です。\n\n本当に申し訳ありません。\n\nサポートの依頼や問題の報告は、こちらへアクセスしてください：support.sega.co.uk\n\n残念ながら、ゲームが不安定になっている可能性があります。別のセーブデータを読み込む前に、いったんゲームを終了して再起動してください。"
+ },
+ "Menu/Messages/Sandbox_Load_Failed_Unstable_Title_CS": {
+  "src": "e3eed9ef40",
+  "ja": "サンドボックスのセーブデータの読み込みに失敗"
+ },
+ "Menu/Messages/TimeSinceLastSave_CS": {
+  "src": "9a27ef9686",
+  "ja": "最後にセーブした日時：{[LAST_SAVE_DATE_TIME]}"
+ },
+ "Menu/Messages/UGC/DeleteFailed_Body_CS": {
+  "src": "59ace807c2",
+  "ja": "現在の病院にこのアイテムが{0}個配置されているため、削除できません。"
+ },
+ "Menu/Messages/UGC/DeleteFailed_Title_CS": {
+  "src": "fe9d157a64",
+  "ja": "削除に失敗しました！"
+ },
+ "Menu/Messages/UGC/DeleteInstances_CS": {
+  "src": "f9c4415dcc",
+  "ja": "現在の病院に配置されている{0}個のアイテムも削除されます。"
+ },
+ "Menu/Messages/UGC/DeleteLocalMod_Body_CS": {
+  "src": "7757cd563a",
+  "ja": "ユーザー作成アイテム「{0}」をインストール先「{1}」から削除してもよろしいですか？"
+ },
+ "Menu/Messages/UGC/DeleteLocalMod_Title_CS": {
+  "src": "e16281508b",
+  "ja": "ユーザー作成アイテムを削除"
+ },
+ "Menu/Messages/UGC/ImageLoadFailed_Body_CS": {
+  "src": "d4073661b3",
+  "ja": "画像ファイルの読み込みに失敗しました。"
+ },
+ "Menu/Messages/UGC/ImageLoadFailed_Title_CS": {
+  "src": "d7e98b8a30",
+  "ja": "画像の読み込みに失敗"
+ },
+ "Menu/Messages/UGC/InvalidTitle_Body_CS": {
+  "src": "d606586533",
+  "ja": "「{0}」というタイトルのユーザー作成アイテムが、ローカルにすでに存在します！"
+ },
+ "Menu/Messages/UGC/InvalidTitle_Title_CS": {
+  "src": "9cba5422e4",
+  "ja": "無効なタイトルです！"
+ },
+ "Menu/Messages/UGC/LogFileLocation_CS": {
+  "src": "ebef3630bd",
+  "ja": "次のフォルダーにある『ツーポイントホスピタル』のログファイルで、エラーや警告を確認してください：\n{0}"
+ },
+ "Menu/Messages/UGC/NoSpecialCharacters_Body_CS": {
+  "src": "6d00e95dac",
+  "ja": "アイテムのタイトルには特殊文字（、。・！？など）を使用できません"
+ },
+ "Menu/Messages/UGC/SandboxSaveUsesLocalContent_Body_CS": {
+  "src": "a9c66711a4",
+  "ja": "このサンドボックスのセーブデータには、まだSteamワークショップで公開されていないユーザー作成コンテンツが使われています。このまま公開すると、サブスクライブした人はあなたのローカルコンテンツを読み込めません。\n\nそれを望まない場合は、キャンセルを押してセーブデータを読み込み、未公開のユーザー作成コンテンツをすべて公開してから、配置済みのアイテムをワークショップ版に置き換え、もう一度サンドボックスのセーブデータを共有してみてください。"
+ },
+ "Menu/Messages/UGC/SandboxSaveUsesLocalContent_Title_CS": {
+  "src": "07040e1ed7",
+  "ja": "サンドボックスのセーブデータが未公開コンテンツを使用しています"
+ },
+ "Menu/Messages/UGC/SomeThingWentWrong_Body_CS": {
+  "src": "2294bc6353",
+  "ja": "直前に実行したUGC（ユーザー作成コンテンツ）の操作中に内部エラーが発生しました"
+ },
+ "Menu/Messages/UGC/SomeThingWentWrong_Title_CS": {
+  "src": "c6701602de",
+  "ja": "問題が発生しました！"
+ },
+ "Menu/Messages/UGC/SteamWorkshopError_Body_CS": {
+  "src": "a6431e8c3a",
+  "ja": "Steamワークショップに接続できません。Steamワークショップで公開するには、オンラインである必要があります。"
+ },
+ "Menu/Messages/UGC/SteamWorkshopError_Title_CS": {
+  "src": "5b2463a402",
+  "ja": "Steamワークショップのエラー"
+ },
+ "Menu/Messages/UGC/UGCDocumentationLink_CS": {
+  "src": "1235f3f46d",
+  "ja": "『ツーポイントホスピタル』のユーザー作成コンテンツに関するドキュメントは、こちらをご覧ください：\nwiki.twopointstudios.com"
+ },
+ "Menu/Messages/UGC/WorkshopDataUpdatesReceived_Body_CS": {
+  "src": "08fd601074",
+  "ja": "サブスクライブ中のワークショップアイテム{0}個について、タイトルまたは説明の更新を受信しました。"
+ },
+ "Menu/Messages/UGC/WorkshopDataUpdatesReceived_Title_CS": {
+  "src": "80adb5c6d9",
+  "ja": "ワークショップのデータ更新を受信"
+ },
+ "Menu/Messages/UGC/WorkshopItemUpdatesReceived_Body_CS": {
+  "src": "e4ee60a35e",
+  "ja": "サブスクライブ中のワークショップアイテムのうち、新規または更新されたアイテムを{0}個受信しました。"
+ },
+ "Menu/Messages/UGC/WorkshopItemUpdatesReceived_Title_CS": {
+  "src": "a4d068ae5d",
+  "ja": "ワークショップアイテムの更新を受信"
+ },
+ "Menu/Messages/UGC/WorkshopPublishError_Body_CS": {
+  "src": "c21863fde0",
+  "ja": "このアイテムをSteamワークショップで公開する際にエラーが発生しました。"
+ },
+ "Menu/Messages/UGC/WorkshopPublishError_Title_CS": {
+  "src": "a9b9fd8667",
+  "ja": "ワークショップの公開エラー"
+ },
+ "Menu/Messages/Yes_Button_CS": {
+  "src": "93cba07454",
+  "ja": "はい"
+ },
+ "Menu/Metagame/Careers/CareerGoals": {
+  "src": "c170097eff",
+  "ja": "キャリア目標"
+ },
+ "Menu/Metagame/Careers/Collect": {
+  "src": "e7ca851922",
+  "ja": "受け取る"
+ },
+ "Menu/Metagame/Foundation/Two Point Foundation": {
+  "src": "fbacf5d567",
+  "ja": "ツーポイント財団"
+ },
+ "Menu/Metagame/Remix/Tab_Normal": {
+  "src": "99e732def3",
+  "ja": "キャリア"
+ },
+ "Menu/Metagame/Remix/Tab_Normal_CS": {
+  "src": "99e732def3",
+  "ja": "キャリア"
+ },
+ "Menu/Metagame/Remix/Tab_Remix": {
+  "src": "965c8df4d0",
+  "ja": "="
+ },
+ "Menu/Metagame/Remix/Tab_Remix_CS": {
+  "src": "965c8df4d0",
+  "ja": "="
+ },
+ "Menu/Metagame/Tooltips/CareerGoalsButtonRewards_CS": {
+  "src": "cea1c55c3b",
+  "ja": "受け取れる報酬があります"
+ },
+ "Menu/Metagame/Tooltips/CareerGoalsButton_CS": {
+  "src": "c170097eff",
+  "ja": "キャリア目標"
+ },
+ "Menu/Metagame/Tooltips/Kudosh": {
+  "src": "b800b30386",
+  "ja": "クドッシュ\nチャレンジを達成するとクドッシュを獲得できます。新しいアイテムの解放に使えます"
+ },
+ "Menu/Metagame/Tooltips/OrganisationValue": {
+  "src": "36fa58f9fa",
+  "ja": "組織の価値と株価"
+ },
+ "Menu/Metagame/Tooltips/OrganisationValueDetail_CS": {
+  "src": "785ae726bf",
+  "ja": "<b>組織の価値：</b>{[VALUE]}\n<b>株式数：</b>{[NUMSHARES]}\n<b>株価：</b>{[SHAREPRICE]}"
+ },
+ "Menu/Metagame/Tooltips/Remix": {
+  "src": "09c047c643",
+  "ja": "R.E.M.I. X\nバングルのシミュレーションシナリオをクリアして、デジタルの星を獲得しましょう。"
+ },
+ "Menu/Metagame/Tooltips/RenameOrganisation": {
+  "src": "e2bdeecbc4",
+  "ja": "財団の名前を変更"
+ },
+ "Menu/Metagame/Tooltips/TotalStars": {
+  "src": "59f23415f0",
+  "ja": "組織の名声\n組織に属するすべての病院の星評価の合計"
+ },
+ "Menu/Metagame/UnlockPin_Desc_DLC2_CS": {
+  "src": "5b4b20c8b2",
+  "ja": "今すぐペバリー島へ行けますが、ちょっと難しいかもしれません！"
+ },
+ "Menu/Metagame/Unlock_CS": {
+  "src": "a6122a65ea",
+  "ja": "開始"
+ },
+ "Menu/No": {
+  "src": "bafd7322c6",
+  "ja": "いいえ"
+ },
+ "Menu/OnlineSetup/ChallengeLength_CS": {
+  "src": "14b264d4dc",
+  "ja": "期間：{0}日[i2p_One]期間：{0}日"
+ },
+ "Menu/OnlineSetup/ChallengeReward_CS": {
+  "src": "9d163a598a",
+  "ja": "報酬：{0}"
+ },
+ "Menu/OnlineSetup/Challengers": {
+  "src": "527981ce3f",
+  "ja": "チャレンジャー"
+ },
+ "Menu/OnlineSetup/SelectFriend": {
+  "src": "bf7244393b",
+  "ja": "チャレンジを申し込むフレンドを選択"
+ },
+ "Menu/OnlineSetup/SelectFriendOffline": {
+  "src": "695ef11878",
+  "ja": "オンラインサービスに接続すると、フレンドにチャレンジを申し込めます。\n"
+ },
+ "Menu/Options/Audio": {
+  "src": "b22f0418e8",
+  "ja": "サウンド"
+ },
+ "Menu/Options/Career": {
+  "src": "99e732def3",
+  "ja": "キャリア"
+ },
+ "Menu/Options/Controls": {
+  "src": "24b6472fcf",
+  "ja": "操作"
+ },
+ "Menu/Options/Game": {
+  "src": "63d72051e9",
+  "ja": "ゲーム"
+ },
+ "Menu/Options/Language": {
+  "src": "4994a8ffeb",
+  "ja": "言語"
+ },
+ "Menu/Options/Leaderboards": {
+  "src": "5adf8cfd99",
+  "ja": "ランキング"
+ },
+ "Menu/Options/Load": {
+  "src": "1c65c5c9e0",
+  "ja": "ゲームをロード"
+ },
+ "Menu/Options/Load Game (debug)": {
+  "src": "cb98be22b9",
+  "ja": "ゲームをロード（デバッグ）"
+ },
+ "Menu/Options/LoadShort": {
+  "src": "f19dbf2edb",
+  "ja": "ロード"
+ },
+ "Menu/Options/LoadShort_CS": {
+  "src": "f19dbf2edb",
+  "ja": "ロード"
+ },
+ "Menu/Options/Menu": {
+  "src": "b61541208d",
+  "ja": "メニュー"
+ },
+ "Menu/Options/New": {
+  "src": "03c2e7e41f",
+  "ja": "新規"
+ },
+ "Menu/Options/New Game": {
+  "src": "620fa59a29",
+  "ja": "新しいゲーム"
+ },
+ "Menu/Options/OK": {
+  "src": "e0aa021e21",
+  "ja": "="
+ },
+ "Menu/Options/Online": {
+  "src": "54f664c70c",
+  "ja": "オンライン"
+ },
+ "Menu/Options/Pause": {
+  "src": "b61541208d",
+  "ja": "メニュー"
+ },
+ "Menu/Options/Preferences": {
+  "src": "d0834fcec6",
+  "ja": "設定"
+ },
+ "Menu/Options/Quick Load": {
+  "src": "c3a0095ded",
+  "ja": "クイックロード"
+ },
+ "Menu/Options/Quick Save": {
+  "src": "08d6a52b6f",
+  "ja": "クイックセーブ"
+ },
+ "Menu/Options/Quit": {
+  "src": "0d82790b06",
+  "ja": "終了"
+ },
+ "Menu/Options/Quit to Desktop": {
+  "src": "6693f15063",
+  "ja": "デスクトップに戻る"
+ },
+ "Menu/Options/Quit to Map": {
+  "src": "79c166d68c",
+  "ja": "地図に戻る"
+ },
+ "Menu/Options/Quit to Menu": {
+  "src": "9441eafb77",
+  "ja": "メインメニューに戻る"
+ },
+ "Menu/Options/Restart Game": {
+  "src": "e0f50d06ef",
+  "ja": "キャリアをやり直す"
+ },
+ "Menu/Options/Restart Level": {
+  "src": "0c2e3e3ce7",
+  "ja": "病院をやり直す"
+ },
+ "Menu/Options/Resume": {
+  "src": "f1cefec9e2",
+  "ja": "再開"
+ },
+ "Menu/Options/Save Career": {
+  "src": "8440b4a3fa",
+  "ja": "キャリアをセーブ"
+ },
+ "Menu/Options/Save Game": {
+  "src": "cdc45feb22",
+  "ja": "ゲームをセーブ"
+ },
+ "Menu/Options/Save Game Debug": {
+  "src": "cbdf195984",
+  "ja": "ゲームをセーブ（デバッグ）"
+ },
+ "Menu/Options/SaveShort": {
+  "src": "c9cc8cce24",
+  "ja": "セーブ"
+ },
+ "Menu/Options/SaveShort_CS": {
+  "src": "c9cc8cce24",
+  "ja": "セーブ"
+ },
+ "Menu/Options/UnknownLevel_CS": {
+  "src": "e431d3c2df",
+  "ja": "不明な病院"
+ },
+ "Menu/Options/Video": {
+  "src": "34e2d1989a",
+  "ja": "グラフィック"
+ },
+ "Menu/Overview Menu/Awards/Announcer/BetterLuckNextYear_CS": {
+  "src": "4b9c5c94c5",
+  "ja": "来年の健闘を祈ります。"
+ },
+ "Menu/Overview Menu/Awards/Announcer/Congratulations_CS": {
+  "src": "1a81759353",
+  "ja": "おめでとうございます！"
+ },
+ "Menu/Overview Menu/Awards/Announcer/NotYou_CS": {
+  "src": "59558c4da4",
+  "ja": "あなたではありませんでした"
+ },
+ "Menu/Overview Menu/Awards/Announcer/ThanskForComing_CS": {
+  "src": "4def0b9b48",
+  "ja": "ご来場ありがとうございました。皆さま、お体に気をつけて、また来年お会いしましょう！"
+ },
+ "Menu/Overview Menu/Awards/Announcer/TheWinnerIs_CS": {
+  "src": "f8995478bb",
+  "ja": "{[AWARD_NAME]}の受賞者は…"
+ },
+ "Menu/Overview Menu/Awards/Announcer/WelcomeToTheAwards_CS": {
+  "src": "1a9232c3f6",
+  "ja": "表彰式へようこそ！"
+ },
+ "Menu/Overview Menu/Awards/Announcer/WhatAGreatEvening_CS": {
+  "src": "6925cd3518",
+  "ja": "紳士淑女の皆さま、なんと素晴らしい夜でしょう。"
+ },
+ "Menu/Overview Menu/Awards/Announcer/YouveBeenNominated_CS": {
+  "src": "3f7253d99b",
+  "ja": "あなたは{[COUNT]}部門にノミネートされています！"
+ },
+ "Menu/Overview Menu/Awards/AssistantAward": {
+  "src": "72239e4b43",
+  "ja": "年間最優秀アシスタント賞"
+ },
+ "Menu/Overview Menu/Awards/DoctorAwards": {
+  "src": "7c5c24f70a",
+  "ja": "年間最優秀医師賞"
+ },
+ "Menu/Overview Menu/Awards/EmployerAward": {
+  "src": "11869c4169",
+  "ja": "年間最優秀雇用主賞"
+ },
+ "Menu/Overview Menu/Awards/HospitalAward": {
+  "src": "c72cc5f04b",
+  "ja": "年間最優秀病院賞"
+ },
+ "Menu/Overview Menu/Awards/JanitorAward": {
+  "src": "0473a7e709",
+  "ja": "年間最優秀用務員賞"
+ },
+ "Menu/Overview Menu/Awards/LevelsPlayable_CS": {
+  "src": "50b50f92ae",
+  "ja": "プレイ可能\\n{0}\\n"
+ },
+ "Menu/Overview Menu/Awards/LevelsUnlocked_CS": {
+  "src": "f97b5b213e",
+  "ja": "解放済み：\\n{0}\\n"
+ },
+ "Menu/Overview Menu/Awards/LevelsVisible_CS": {
+  "src": "5152fed011",
+  "ja": "表示中：\\n{0}\\n"
+ },
+ "Menu/Overview Menu/Awards/MostPrestigious": {
+  "src": "7f98538879",
+  "ja": "最も格式高い病院賞"
+ },
+ "Menu/Overview Menu/Awards/NoDeaths": {
+  "src": "b6ebabbf5b",
+  "ja": "死亡者ゼロ賞"
+ },
+ "Menu/Overview Menu/Awards/NurseAward": {
+  "src": "24801a1628",
+  "ja": "年間最優秀看護師賞"
+ },
+ "Menu/Overview Menu/Awards/OpenAllButton": {
+  "src": "2318e33906",
+  "ja": "すべて開く"
+ },
+ "Menu/Overview Menu/Awards/OpenButton": {
+  "src": "c3bf447eab",
+  "ja": "開く"
+ },
+ "Menu/Overview Menu/Awards/PatientsChoice": {
+  "src": "a81bbf2ae6",
+  "ja": "患者が選ぶ賞"
+ },
+ "Menu/Overview Menu/Awards/ResearcherAward": {
+  "src": "6fc72f94e3",
+  "ja": "最優秀研究病院賞"
+ },
+ "Menu/Overview Menu/Awards/RisingStar": {
+  "src": "4f5d3e9662",
+  "ja": "期待の新星"
+ },
+ "Menu/Overview Menu/Awards/Title": {
+  "src": "575176d709",
+  "ja": "ツーポイント郡ヘルスケア表彰式"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/AssistantOfTheYear": {
+  "src": "e8df348d32",
+  "ja": "今年、最も多くの患者に対応したアシスタントに贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/DoctorOfTheYear": {
+  "src": "c7d55dad76",
+  "ja": "最も優れた働きを見せた医師に贈られます。候補者は治療の質、診断の正確さ、研究への貢献度で評価されます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/EmployerOfTheYear": {
+  "src": "2d1db5e657",
+  "ja": "スタッフの幸福度と評判をもとに、最も優れた雇用主に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/HospitalOfTheYear": {
+  "src": "6e2229adb2",
+  "ja": "今年最も勝ちまくった病院に贈られます（まだ表彰され足りないようなので）。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/JanitorOfTheYear": {
+  "src": "b92a3c674d",
+  "ja": "今年最も忙しく、最も手際の良かった用務員に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/LastWonBy_CS": {
+  "src": "21e80ccdf5",
+  "ja": "前回の受賞者：{[STAFF_MEMBER_NAME]}"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/MostPrestigious": {
+  "src": "ac0377629c",
+  "ja": "最も快適な職場環境を持つ病院に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/NoDeaths": {
+  "src": "01f132aa54",
+  "ja": "1年間、患者の死亡者を1人も出さなかった病院に贈られる特別な表彰です。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/NumTimesWon_CS": {
+  "src": "9b31653523",
+  "ja": "受賞回数：{[NUM_TIMES_WON]}"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/NurseOfTheYear": {
+  "src": "3e6a3ccfe9",
+  "ja": "最も優れた働きを見せた看護師に贈られます。候補者は治療の質と診断の正確さで評価されます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/PatientsChoice": {
+  "src": "680e9b6d86",
+  "ja": "患者たち自身から贈られる特別な栄誉です。投票は主に治療の成功率と評判をもとに行われるようです。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/ResearchHospitalOfTheYear": {
+  "src": "6172ca5db6",
+  "ja": "今年、郡内で最も優れた研究病院に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/RisingStar": {
+  "src": "678f152ce6",
+  "ja": "今年最も成長した医療従事者に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/TeachingHospitalOfTheYear": {
+  "src": "aa54d1df47",
+  "ja": "今年最も多くの研修を実施した病院に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/Tooltips/TrainerAward": {
+  "src": "aa54d1df47",
+  "ja": "今年最も多くの研修を実施した病院に贈られます。"
+ },
+ "Menu/Overview Menu/Awards/TrainerAward": {
+  "src": "156d9361aa",
+  "ja": "最優秀研修病院賞"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/AssistantOfTheYear": {
+  "src": "d83dbecb48",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{1}</b></size>\\n<alpha=#CF>{2}</color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/DoctorOfTheYear": {
+  "src": "4f76208082",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{1}先生</b></size>\\n<alpha=#CF>{2}</color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/EmployerOfTheYear": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/HospitalOfTheYear": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/JanitorOfTheYear": {
+  "src": "d83dbecb48",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{1}</b></size>\\n<alpha=#CF>{2}</color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/MostPrestigious": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/NoDeaths": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/NurseOfTheYear": {
+  "src": "d83dbecb48",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{1}</b></size>\\n<alpha=#CF>{2}</color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/PatientsChoice": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/ResearchHospitalOfTheYear": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/RisingStar": {
+  "src": "d83dbecb48",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{1}</b></size>\\n<alpha=#CF>{2}</color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/Awards/VictoryLetters/TeachingHospitalOfTheYear": {
+  "src": "cba4c6b17a",
+  "ja": "<color=#704902>ゲップ！アワード\\n<color=#B87804><b>{0}</b></color>\\n受賞者は…\\n\\n<color=#B87804><size=150%><b>{2}</b></size></color>\\n\\n賞品：\\n<color=#B87804>{3}</color></color>"
+ },
+ "Menu/Overview Menu/EventLog/AwardWon_CS": {
+  "src": "6ed7b2ba9a",
+  "ja": "病院が表彰されました：{[AWARD_NAME]}"
+ },
+ "Menu/Overview Menu/EventLog/Date": {
+  "src": "44749712db",
+  "ja": "日付"
+ },
+ "Menu/Overview Menu/EventLog/Diagnosis": {
+  "src": "523223d6c6",
+  "ja": "診断"
+ },
+ "Menu/Overview Menu/EventLog/DiagnosisCertainty": {
+  "src": "fd3288b756",
+  "ja": "診断\n確度"
+ },
+ "Menu/Overview Menu/EventLog/EventDescription": {
+  "src": "5e78da3019",
+  "ja": "イベントの内容"
+ },
+ "Menu/Overview Menu/EventLog/Illness Difficulty": {
+  "src": "d950bcf0ce",
+  "ja": "病気の\n難易度"
+ },
+ "Menu/Overview Menu/EventLog/Money": {
+  "src": "a93312829e",
+  "ja": "金額"
+ },
+ "Menu/Overview Menu/EventLog/Reputation": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Menu/Overview Menu/EventLog/StaffSkill": {
+  "src": "1d99162d20",
+  "ja": "スタッフのスキル"
+ },
+ "Menu/Overview Menu/EventLog/Upgrades": {
+  "src": "240f9686ef",
+  "ja": "<nobr>アップグレード</nobr>"
+ },
+ "Menu/Overview Menu/Finance/BankStatement": {
+  "src": "fab4b15eec",
+  "ja": "銀行取引明細"
+ },
+ "Menu/Overview Menu/Finance/Cash": {
+  "src": "069b30db06",
+  "ja": "現金"
+ },
+ "Menu/Overview Menu/Finance/CashBalance": {
+  "src": "ae8b11bb96",
+  "ja": "現金残高"
+ },
+ "Menu/Overview Menu/Finance/CashFlow": {
+  "src": "3f3d781dd4",
+  "ja": "損益"
+ },
+ "Menu/Overview Menu/Finance/Expenses": {
+  "src": "1349582859",
+  "ja": "支出"
+ },
+ "Menu/Overview Menu/Finance/FinancialQuarterProfits": {
+  "src": "fecbc56d1b",
+  "ja": "直近3か月の損益"
+ },
+ "Menu/Overview Menu/Finance/FinancialYearProfits": {
+  "src": "e9b2c97857",
+  "ja": "直近12か月の損益"
+ },
+ "Menu/Overview Menu/Finance/HospitalValue": {
+  "src": "974dcd8f09",
+  "ja": "病院価値"
+ },
+ "Menu/Overview Menu/Finance/Loans": {
+  "src": "64e109fb6d",
+  "ja": "融資"
+ },
+ "Menu/Overview Menu/Finance/Month": {
+  "src": "7cbb885aa1",
+  "ja": "月別"
+ },
+ "Menu/Overview Menu/Finance/MonthAndYear_CS": {
+  "src": "af2f875e4c",
+  "ja": "{[YEAR]}年目 {[MONTH_ABBR]}"
+ },
+ "Menu/Overview Menu/Finance/NetProfit": {
+  "src": "884167976e",
+  "ja": "利益係数"
+ },
+ "Menu/Overview Menu/Finance/OutstandingLoans": {
+  "src": "a880c8116e",
+  "ja": "融資残高"
+ },
+ "Menu/Overview Menu/Finance/PhysicalAssets": {
+  "src": "7690d72bb9",
+  "ja": "有形資産"
+ },
+ "Menu/Overview Menu/Finance/ProfitLoss": {
+  "src": "2ae6e102cb",
+  "ja": "損益"
+ },
+ "Menu/Overview Menu/Finance/ProfitLossTrends": {
+  "src": "583f85dd43",
+  "ja": "損益の推移"
+ },
+ "Menu/Overview Menu/Finance/Q1": {
+  "src": "8860370af7",
+  "ja": "1～3月"
+ },
+ "Menu/Overview Menu/Finance/Q2": {
+  "src": "3bb284154c",
+  "ja": "4～6月"
+ },
+ "Menu/Overview Menu/Finance/Q3": {
+  "src": "4eebf70520",
+  "ja": "7～9月"
+ },
+ "Menu/Overview Menu/Finance/Q4": {
+  "src": "9662421921",
+  "ja": "10～12月"
+ },
+ "Menu/Overview Menu/Finance/Quarter": {
+  "src": "65698aab52",
+  "ja": "3か月"
+ },
+ "Menu/Overview Menu/Finance/Revenue": {
+  "src": "54358a914f",
+  "ja": "収入"
+ },
+ "Menu/Overview Menu/Finance/Total": {
+  "src": "96b0141273",
+  "ja": "合計"
+ },
+ "Menu/Overview Menu/Finance/Year": {
+  "src": "bb89d34e8a",
+  "ja": "12か月"
+ },
+ "Menu/Overview Menu/Leaderboard/CureRate": {
+  "src": "9e8e3d7b88",
+  "ja": "治癒率"
+ },
+ "Menu/Overview Menu/Leaderboard/CuresPerYear": {
+  "src": "e0adfb423b",
+  "ja": "年間治癒数"
+ },
+ "Menu/Overview Menu/Leaderboard/HospitalValue": {
+  "src": "974dcd8f09",
+  "ja": "病院価値"
+ },
+ "Menu/Overview Menu/Leaderboard/Reputation": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Menu/Overview Menu/Leaderboard/StaffMorale": {
+  "src": "19774b7654",
+  "ja": "スタッフの士気"
+ },
+ "Menu/Overview Menu/Leaderboard/YearlyProfits": {
+  "src": "79187b320f",
+  "ja": "年間利益"
+ },
+ "Menu/Overview Menu/OverviewMenu_Awards": {
+  "src": "f66cdb8a3e",
+  "ja": "表彰"
+ },
+ "Menu/Overview Menu/OverviewMenu_Finance": {
+  "src": "c482980d38",
+  "ja": "財務"
+ },
+ "Menu/Overview Menu/OverviewMenu_Leaderboards": {
+  "src": "5adf8cfd99",
+  "ja": "ランキング"
+ },
+ "Menu/Overview Menu/OverviewMenu_Log": {
+  "src": "ce0be71e33",
+  "ja": "ログ"
+ },
+ "Menu/Overview Menu/OverviewMenu_Patients": {
+  "src": "476527c8f0",
+  "ja": "患者"
+ },
+ "Menu/Overview Menu/OverviewMenu_Policy": {
+  "src": "51359e8b51",
+  "ja": "方針"
+ },
+ "Menu/Overview Menu/OverviewMenu_Staff": {
+  "src": "8f7f93630c",
+  "ja": "スタッフ"
+ },
+ "Menu/Overview Menu/Patients/CureRate": {
+  "src": "9e8e3d7b88",
+  "ja": "治癒率"
+ },
+ "Menu/Overview Menu/Patients/Cures": {
+  "src": "b1738faef6",
+  "ja": "治癒"
+ },
+ "Menu/Overview Menu/Patients/Deaths": {
+  "src": "c790d70a19",
+  "ja": "死亡者数"
+ },
+ "Menu/Overview Menu/Patients/Fails": {
+  "src": "c87d56de44",
+  "ja": "失敗"
+ },
+ "Menu/Overview Menu/Patients/Fatalities": {
+  "src": "8228672d2d",
+  "ja": "死亡"
+ },
+ "Menu/Overview Menu/Patients/Ineffective": {
+  "src": "122052ba21",
+  "ja": "効果なし"
+ },
+ "Menu/Overview Menu/Patients/Info_CloseToDeath": {
+  "src": "6ef59ff3bc",
+  "ja": "死にかけている人：<color=red>{[COUNT]}</color>"
+ },
+ "Menu/Overview Menu/Patients/Info_LongQueue": {
+  "src": "6851ba7cd6",
+  "ja": "長い待ち列：<color=red>{[MIN]}人</color>"
+ },
+ "Menu/Overview Menu/Patients/Info_LongQueueWarning": {
+  "src": "489afd94a3",
+  "ja": "長い待ち列の警告：<color=red>{[COUNT]}部屋</color>[i2p_One]長い待ち列の警告：<color=red>{[COUNT]}部屋</color>"
+ },
+ "Menu/Overview Menu/Patients/Info_LongQueue_MinMax": {
+  "src": "441ecb8108",
+  "ja": "長い待ち列：<color=red>{[MIN]}～{[MAX]}人</color>"
+ },
+ "Menu/Overview Menu/Patients/Info_RageQuit": {
+  "src": "18c50e32c1",
+  "ja": "キレて帰りそうな人：<color=red>{[COUNT]}</color>"
+ },
+ "Menu/Overview Menu/Patients/Info_WaitingForRoom": {
+  "src": "55282ae75a",
+  "ja": "新しい部屋を待っている人：<color=red>{[COUNT]}</color>"
+ },
+ "Menu/Overview Menu/Patients/Medical": {
+  "src": "077262cc53",
+  "ja": "医療"
+ },
+ "Menu/Overview Menu/Patients/PatientHappiness": {
+  "src": "edccf286cc",
+  "ja": "幸福度"
+ },
+ "Menu/Overview Menu/Patients/PatientHealth": {
+  "src": "605669cab9",
+  "ja": "健康"
+ },
+ "Menu/Overview Menu/Patients/PatientOverview": {
+  "src": "b0569e361f",
+  "ja": "患者の概要"
+ },
+ "Menu/Overview Menu/Patients/PatientStats": {
+  "src": "cc304d4108",
+  "ja": "患者統計（累計）"
+ },
+ "Menu/Overview Menu/Patients/Patients": {
+  "src": "476527c8f0",
+  "ja": "患者"
+ },
+ "Menu/Overview Menu/Patients/PatientsInHospital": {
+  "src": "ae5d01b6ef",
+  "ja": "来院者"
+ },
+ "Menu/Overview Menu/Patients/Prices": {
+  "src": "e16dd6e118",
+  "ja": "料金"
+ },
+ "Menu/Overview Menu/Patients/Publicity": {
+  "src": "ae5ed6857d",
+  "ja": "メディア"
+ },
+ "Menu/Overview Menu/Patients/RageQuit": {
+  "src": "b3b603be1c",
+  "ja": "キレて帰宅"
+ },
+ "Menu/Overview Menu/Patients/Reputation": {
+  "src": "8d9bec4f22",
+  "ja": "評判"
+ },
+ "Menu/Overview Menu/Patients/SentHome": {
+  "src": "3cf9e7190b",
+  "ja": "帰宅させた"
+ },
+ "Menu/Overview Menu/Patients/Staff": {
+  "src": "8f7f93630c",
+  "ja": "スタッフ"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationMedical_CS": {
+  "src": "0db99db9db",
+  "ja": "<b>医療の評判：{[VALUE]}（{[REPUTATION]}）</b>\nそれぞれの病気の患者をどれだけうまく治せているかで決まります。マーケティングの影響も受けます。"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationOverall_CS": {
+  "src": "f0567529af",
+  "ja": "<b>病院の評判：{[VALUE]}（{[REPUTATION]}）</b>\n総合的な評判は、患者が来院するペースや、新しいスタッフが病院の求人に応募してくるペースに影響します。\n下記の各分野の評判を高めて、病院の評判を上げましょう。"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationPatients_CS": {
+  "src": "a7621a3646",
+  "ja": "<b>患者からの評判：{[VALUE]}（{[REPUTATION]}）</b>\n院内にいる患者の幸福度と、その人数で決まります。"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationPrices_CS": {
+  "src": "8182df5cbb",
+  "ja": "<b>料金の評判：{[VALUE]}（{[REPUTATION]}）</b>\nこの地域の相場と比べて、来院者にいくら請求しているかで決まります。"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationPublicity_CS": {
+  "src": "6d478140eb",
+  "ja": "<b>メディアでの評判：{[VALUE]}（{[REPUTATION]}）</b>\nVIPの訪問、表彰、マーケティング、その他の特別なチャレンジでの成功で決まります。"
+ },
+ "Menu/Overview Menu/Patients/Tooltips/ReputationStaff_CS": {
+  "src": "67907f7cd2",
+  "ja": "<b>スタッフからの評判：{[VALUE]}（{[REPUTATION]}）</b>\n病院で働くスタッフの幸福度と、チームの規模で決まります。"
+ },
+ "Menu/Overview Menu/Patients/TotalVisitors": {
+  "src": "8bc89302be",
+  "ja": "総来院者数"
+ },
+ "Menu/Overview Menu/Patients/Treatments": {
+  "src": "dca8ed7225",
+  "ja": "治療"
+ },
+ "Menu/Overview Menu/Policy/AutoPromoteStaff": {
+  "src": "8e35ff4406",
+  "ja": "スタッフを自動で昇進させる"
+ },
+ "Menu/Overview Menu/Policy/AutoPromoteStaff_Tooltip": {
+  "src": "404240771f",
+  "ja": "スタッフが昇進可能になると、満足してもらえるよう標準の昇給額で自動的に昇進させます。"
+ },
+ "Menu/Overview Menu/Policy/AutoSendForTreatment": {
+  "src": "c9c2869921",
+  "ja": "患者を自動で治療に送る"
+ },
+ "Menu/Overview Menu/Policy/AutoSendForTreatment_Tooltip": {
+  "src": "d5719b4c22",
+  "ja": "患者の診断確度が診断しきい値以上になったら、最終診断のために診察室の医師のもとへ戻さず、診断担当のスタッフが直接治療に送れるようにします。"
+ },
+ "Menu/Overview Menu/Policy/DiagnosisThreshold": {
+  "src": "c48eb73de1",
+  "ja": "治療開始の診断しきい値"
+ },
+ "Menu/Overview Menu/Policy/DiagnosisThreshold_Tooltip": {
+  "src": "743e5fa05d",
+  "ja": "患者を治療に送るのに必要な診断確度です。診断確度が低いと、治療の成功率が下がります。"
+ },
+ "Menu/Overview Menu/Policy/FastTrackTreatmentDecision": {
+  "src": "347dd673ef",
+  "ja": "治療判断の迅速化"
+ },
+ "Menu/Overview Menu/Policy/QueueWarningLength": {
+  "src": "7cd7fd54e6",
+  "ja": "待ち列警告の人数"
+ },
+ "Menu/Overview Menu/Policy/QueueWarningLength_Tooltip": {
+  "src": "b4ff71ccad",
+  "ja": "部屋の待ち列が何人になったら、部屋の上に待ち列の警告を表示するかを決めます。"
+ },
+ "Menu/Overview Menu/Policy/Reset": {
+  "src": "526d688f37",
+  "ja": "リセット"
+ },
+ "Menu/Overview Menu/Policy/StaffLeaveRoomsWhenIdle": {
+  "src": "68ed6ee8ff",
+  "ja": "手の空いたスタッフの退室を許可"
+ },
+ "Menu/Overview Menu/Policy/StaffLeaveRoomsWhenIdle_Tooltip": {
+  "src": "00ee645d4e",
+  "ja": "しばらく手が空いているスタッフが、勤務中の部屋を離れられるようにします。許可しない場合、スタッフはより優先度の高い仕事に呼ばれるか、休憩に入るまで部屋にとどまります。"
+ },
+ "Menu/Overview Menu/Policy/StaffTrainingMessages": {
+  "src": "34157623f4",
+  "ja": "スタッフ研修のメッセージ"
+ },
+ "Menu/Overview Menu/Policy/StaffTrainingMessages_Tooltip": {
+  "src": "b837bae9f0",
+  "ja": "スタッフが昇進に十分な経験を積んだものの、先に研修が必要な場合にメッセージを受け取ります。無効にすると、そうした郵便物はすべて院内の焼却炉へ直行します。"
+ },
+ "Menu/Overview Menu/Policy/Title": {
+  "src": "47543b4bd3",
+  "ja": "病院の運営方針"
+ },
+ "Menu/Overview Menu/Staff/AllButton": {
+  "src": "b1c94ca2fb",
+  "ja": "すべて"
+ },
+ "Menu/Overview Menu/Staff/BreakColumn": {
+  "src": "3924e09c4d",
+  "ja": "休憩方針"
+ },
+ "Menu/Overview Menu/Staff/BreakPolicySlider": {
+  "src": "cf9f1511b3",
+  "ja": "休憩方針スライダー"
+ },
+ "Menu/Overview Menu/Staff/Count": {
+  "src": "268d415176",
+  "ja": "スタッフ数"
+ },
+ "Menu/Overview Menu/Staff/Energy": {
+  "src": "5cc28f3111",
+  "ja": "体力"
+ },
+ "Menu/Overview Menu/Staff/EnergyColumn": {
+  "src": "5cc28f3111",
+  "ja": "体力"
+ },
+ "Menu/Overview Menu/Staff/FinancialProfits": {
+  "src": "e9b2c97857",
+  "ja": "直近12か月の損益"
+ },
+ "Menu/Overview Menu/Staff/HospitalAttractiveness": {
+  "src": "d23b65b09e",
+  "ja": "病院の魅力"
+ },
+ "Menu/Overview Menu/Staff/HospitalHygiene": {
+  "src": "7e9ba67986",
+  "ja": "病院の衛生"
+ },
+ "Menu/Overview Menu/Staff/HospitalReputation": {
+  "src": "0074a252d0",
+  "ja": "病院の評判"
+ },
+ "Menu/Overview Menu/Staff/HospitalTemperatue": {
+  "src": "f8e1e9e511",
+  "ja": "病院の温度"
+ },
+ "Menu/Overview Menu/Staff/Info_BreakDuration": {
+  "src": "9631160c4a",
+  "ja": "<color=red>休憩の長さ</color>：{[DAYS]}日"
+ },
+ "Menu/Overview Menu/Staff/Info_BreakInfoAssistants": {
+  "src": "7b87511dfa",
+  "ja": "<color=red>アシスタント{[TOTAL]}人中{[ALLOWED]}人</color>が同時に休憩できます（{[PERCENTAGE]}）"
+ },
+ "Menu/Overview Menu/Staff/Info_BreakInfoDoctors": {
+  "src": "a32b36c0b3",
+  "ja": "<color=red>医師{[TOTAL]}人中{[ALLOWED]}人</color>が同時に休憩できます（{[PERCENTAGE]}）"
+ },
+ "Menu/Overview Menu/Staff/Info_BreakInfoJanitors": {
+  "src": "98cca55cfa",
+  "ja": "<color=red>用務員{[TOTAL]}人中{[ALLOWED]}人</color>が同時に休憩できます（{[PERCENTAGE]}）"
+ },
+ "Menu/Overview Menu/Staff/Info_BreakInfoNurses": {
+  "src": "b01c943d7e",
+  "ja": "<color=red>看護師{[TOTAL]}人中{[ALLOWED]}人</color>が同時に休憩できます（{[PERCENTAGE]}）"
+ },
+ "Menu/Overview Menu/Staff/Morale": {
+  "src": "19774b7654",
+  "ja": "スタッフの士気"
+ },
+ "Menu/Overview Menu/Staff/MoraleColumn": {
+  "src": "3eff2ab0dd",
+  "ja": "士気"
+ },
+ "Menu/Overview Menu/Staff/Needs": {
+  "src": "94d6125d79",
+  "ja": "欲求"
+ },
+ "Menu/Overview Menu/Staff/NumberColumn": {
+  "src": "b2ee912b91",
+  "ja": "人数"
+ },
+ "Menu/Overview Menu/Staff/PaySatisfaction": {
+  "src": "5a1f235c60",
+  "ja": "給与満足度"
+ },
+ "Menu/Overview Menu/Staff/ReadyForPromotion": {
+  "src": "65523d36c8",
+  "ja": "昇進可能なスタッフ"
+ },
+ "Menu/Overview Menu/Staff/ReadyForTraining": {
+  "src": "9d506d5530",
+  "ja": "研修可能なスタッフ"
+ },
+ "Menu/Overview Menu/Staff/RoomPrestige": {
+  "src": "fea8ef116c",
+  "ja": "部屋の格式"
+ },
+ "Menu/Overview Menu/Staff/StaffDevelopment": {
+  "src": "ea0841165f",
+  "ja": "スタッフの育成"
+ },
+ "Menu/Overview Menu/Staff/StaffEnergy": {
+  "src": "60ed09d99e",
+  "ja": "<nobr>スタッフの体力</nobr>"
+ },
+ "Menu/Overview Menu/Staff/StaffOverview": {
+  "src": "78dc22d815",
+  "ja": "スタッフの概要"
+ },
+ "Menu/Overview Menu/Staff/StaffPromoted": {
+  "src": "1968f7e59d",
+  "ja": "直近12か月で昇進したスタッフ"
+ },
+ "Menu/Overview Menu/Staff/StaffPromotions": {
+  "src": "04da8290a9",
+  "ja": "スタッフの昇進"
+ },
+ "Menu/Overview Menu/Staff/StaffRank": {
+  "src": "0da7c22965",
+  "ja": "スタッフのランク"
+ },
+ "Menu/Overview Menu/Staff/StaffStatus": {
+  "src": "0412e4b9ca",
+  "ja": "スタッフの状態／士気"
+ },
+ "Menu/Overview Menu/Staff/StaffTrained": {
+  "src": "4432e6b0eb",
+  "ja": "直近12か月で研修を受けたスタッフ"
+ },
+ "Menu/Overview Menu/Staff/StaffTraining": {
+  "src": "1c4239c151",
+  "ja": "スタッフの研修"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarEnergy": {
+  "src": "3739ae3e16",
+  "ja": "全スタッフの体力の平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarHospitalAttractiveness": {
+  "src": "dab80d6e07",
+  "ja": "病院の魅力の平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarHospitalHygiene": {
+  "src": "c274cf640d",
+  "ja": "院内の衛生評価の平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarHospitalTemperature": {
+  "src": "d89a81d78c",
+  "ja": "院内の温度の快適度"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarNeeds": {
+  "src": "dc49a101f8",
+  "ja": "空腹、喉の渇き、トイレの欲求がどれだけ満たされているかの平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarPaySatisfaction": {
+  "src": "6960aa0181",
+  "ja": "全スタッフの給与満足度の平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarRoomPrestige": {
+  "src": "824e763bae",
+  "ja": "院内の全部屋の格式の平均"
+ },
+ "Menu/Overview Menu/Staff/TooltipBarStaffMorale": {
+  "src": "8e7cb19bbb",
+  "ja": "全スタッフの幸福度の平均"
+ },
+ "Menu/Overview Menu/Staff/TypeColumn": {
+  "src": "a1fa277792",
+  "ja": "職種"
+ },
+ "Menu/Overview Menu/Staff/WageBill": {
+  "src": "28cd2bb098",
+  "ja": "年間給与総額"
+ },
+ "Menu/Overview Menu/TrendTooltips/General": {
+  "src": "fac9d4bc8f",
+  "ja": "{[NUM_MONTHS]}か月前の値から現在の値への変化率を表示します"
+ },
+ "Menu/Patients/Patient": {
+  "src": "01122a97dc",
+  "ja": "患者"
+ },
+ "Menu/Patients/PatientCount_CS": {
+  "src": "a6fa456279",
+  "ja": "患者数：{0}"
+ },
+ "Menu/Patients/Patients": {
+  "src": "476527c8f0",
+  "ja": "患者"
+ },
+ "Menu/Patients/Status": {
+  "src": "ec53a8c4f0",
+  "ja": "状態"
+ },
+ "Menu/Preferences/AmazonPromo/Link_Enter_Code": {
+  "src": "3e53472ab5",
+  "ja": "そして、次のコードを入力してください"
+ },
+ "Menu/Preferences/AmazonPromo/Link_Instruction": {
+  "src": "631e1df638",
+  "ja": "Amazonとアカウントを連携するには、こちらにアクセスしてください"
+ },
+ "Menu/Preferences/AmazonPromo/Link_Title": {
+  "src": "82174b7680",
+  "ja": "Amazonアカウントを連携"
+ },
+ "Menu/Preferences/AmazonPromo/Restart_Game": {
+  "src": "1f9891a45f",
+  "ja": "Amazonアカウントの連携に成功しました。反映するにはゲームの再起動が必要です。今すぐ再起動しますか？"
+ },
+ "Menu/Preferences/Audio/DJVolumeLabel": {
+  "src": "2c2eddbf3d",
+  "ja": "DJの音量"
+ },
+ "Menu/Preferences/Audio/MasterVolumeLabel": {
+  "src": "369b740328",
+  "ja": "マスター音量"
+ },
+ "Menu/Preferences/Audio/MusicVolumeLabel": {
+  "src": "456d664abf",
+  "ja": "音楽の音量"
+ },
+ "Menu/Preferences/Audio/SFXVolumeLabel": {
+  "src": "e811f3a2e7",
+  "ja": "効果音の音量"
+ },
+ "Menu/Preferences/Audio/TannoyVolumeLabel": {
+  "src": "3547e62d27",
+  "ja": "院内放送の音量"
+ },
+ "Menu/Preferences/BindingInstruction": {
+  "src": "74df46639d",
+  "ja": "キーボードのキーを押してください"
+ },
+ "Menu/Preferences/CancelBindingInstruction": {
+  "src": "7708cc7740",
+  "ja": "Escキーを押すと、キャンセルしてキーの割り当てを解除します"
+ },
+ "Menu/Preferences/Control/ActionBeingBound": {
+  "src": "cbd59446de",
+  "ja": "キーを割り当てるアクション：\\n{[ACTION]}"
+ },
+ "Menu/Preferences/Control/EnableEdgeScrollingLabel": {
+  "src": "71516d2ec6",
+  "ja": "画面端スクロールを有効にする"
+ },
+ "Menu/Preferences/Control/MouseDirectionRotateLabel": {
+  "src": "48a5d638ad",
+  "ja": "マウスの向きでアイテムを回転\n"
+ },
+ "Menu/Preferences/Control/UseRoomItemSnapLabel": {
+  "src": "7c4547c57d",
+  "ja": "部屋アイテムのスナップを使用"
+ },
+ "Menu/Preferences/Control/UseWallMagnetism": {
+  "src": "59962bac20",
+  "ja": "壁への吸着を使用（試験的）"
+ },
+ "Menu/Preferences/Credits": {
+  "src": "948a2e3548",
+  "ja": "クレジット"
+ },
+ "Menu/Preferences/GUI/Advisor": {
+  "src": "f0f00d2225",
+  "ja": "アドバイザーのメッセージ"
+ },
+ "Menu/Preferences/GUI/Advisor/High_Priority": {
+  "src": "dd406bb8e9",
+  "ja": "優先度の高いもののみ"
+ },
+ "Menu/Preferences/GUI/Advisor/No_Low_Priority": {
+  "src": "955d168bd8",
+  "ja": "優先度の低いものを除く"
+ },
+ "Menu/Preferences/GUI/Advisor/None": {
+  "src": "d15305d7a4",
+  "ja": "オフ"
+ },
+ "Menu/Preferences/GUI/Advisor/Show_Everything": {
+  "src": "8bca92e006",
+  "ja": "すべて表示"
+ },
+ "Menu/Preferences/GUI/Advisor/Very_High_Priority": {
+  "src": "d092e117cf",
+  "ja": "特に優先度の高いもののみ"
+ },
+ "Menu/Preferences/GUI/Camera_Follow": {
+  "src": "c02f8dbe3a",
+  "ja": "クリックでカメラが追従"
+ },
+ "Menu/Preferences/GUI/Hold/Visualisation": {
+  "src": "a5691f5686",
+  "ja": "長押しで可視化情報を表示"
+ },
+ "Menu/Preferences/GUI/Hover/Character": {
+  "src": "092b81f9e2",
+  "ja": "キャラクターのホバー情報"
+ },
+ "Menu/Preferences/GUI/Hover/Item": {
+  "src": "eb49f2df4e",
+  "ja": "アイテムのホバー情報"
+ },
+ "Menu/Preferences/GUI/Hover/Queue": {
+  "src": "5d83056956",
+  "ja": "待ち列のホバー情報"
+ },
+ "Menu/Preferences/GUI/Hover/Visualisation": {
+  "src": "26514f4ad5",
+  "ja": "ホバーで可視化情報を表示"
+ },
+ "Menu/Preferences/GUI/Popups/Money": {
+  "src": "f5902ced7f",
+  "ja": "お金のポップアップ通知"
+ },
+ "Menu/Preferences/GUI/Popups/Text": {
+  "src": "4d8e59c1ab",
+  "ja": "テキストのポップアップ通知"
+ },
+ "Menu/Preferences/GUI/Status_Icons/Character": {
+  "src": "ae19213a0e",
+  "ja": "キャラクターの状態アイコン"
+ },
+ "Menu/Preferences/GUI/Status_Icons/Item": {
+  "src": "898a14d8c8",
+  "ja": "アイテムの状態アイコン"
+ },
+ "Menu/Preferences/GUI/Status_Icons/Rooms": {
+  "src": "f7dcf2f20d",
+  "ja": "部屋の状態アイコン"
+ },
+ "Menu/Preferences/GUI/Tooltips": {
+  "src": "9ac4d6da31",
+  "ja": "ツールチップ"
+ },
+ "Menu/Preferences/Game/AutoSaveOnLevelChangeLabel": {
+  "src": "03ebf71325",
+  "ja": "病院を移るときにオートセーブ"
+ },
+ "Menu/Preferences/Game/CareerAutoSaveFrequencyLabel": {
+  "src": "043ef7052c",
+  "ja": "キャリアのオートセーブ頻度"
+ },
+ "Menu/Preferences/Game/CareerAutoSaveFrequency_Disabled": {
+  "src": "b9f5c797eb",
+  "ja": "無効"
+ },
+ "Menu/Preferences/Game/CareerAutoSaveFrequency_EveryChange": {
+  "src": "7187b9535f",
+  "ja": "変更のたびに"
+ },
+ "Menu/Preferences/Game/CareerAutoSaveFrequency_ImportantChangesOnly": {
+  "src": "592c507c9f",
+  "ja": "重要な変更時のみ"
+ },
+ "Menu/Preferences/Game/CareerAutoSaveFrequency_MostChanges": {
+  "src": "5054c3ee3a",
+  "ja": "ほとんどの変更時"
+ },
+ "Menu/Preferences/Game/Epic_Link_Description": {
+  "src": "e013dd8309",
+  "ja": "SteamのフレンドとEpic Gamesのフレンドの両方とマルチプレイを楽しむには、SteamアカウントをEpic Online Servicesと連携する必要があります。連携しない場合でも、Steamのフレンドとは引き続き遊べます。\n\nSteamアカウントとEpicアカウントを連携しますか？"
+ },
+ "Menu/Preferences/Game/Epic_Log_In_Button": {
+  "src": "ac3d080e72",
+  "ja": "Epic Online Servicesにログイン\r"
+ },
+ "Menu/Preferences/Game/Epic_Log_In_Tooltip": {
+  "src": "340060389c",
+  "ja": "SteamアカウントでEpic Online Servicesにログインすると、SteamのフレンドとEpic Gamesのフレンドの両方とマルチプレイを楽しめるようになります。\r"
+ },
+ "Menu/Preferences/Game/Epic_Log_Out_Button": {
+  "src": "c2dc24ac27",
+  "ja": "Epic Online Servicesからログアウト\r"
+ },
+ "Menu/Preferences/Game/Epic_Log_Out_Tooltip": {
+  "src": "3ad9b60c3e",
+  "ja": "Epic Online Servicesからログアウトすると、Epic Gamesのフレンドをマルチプレイに招待できなくなりますが、Steamのフレンドは引き続き招待できます。\r"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequencyLabel": {
+  "src": "380610a2d5",
+  "ja": "病院のオートセーブ頻度"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequency_Disabled": {
+  "src": "b9f5c797eb",
+  "ja": "無効"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequency_Every3Months": {
+  "src": "ff76e0fc13",
+  "ja": "3か月ごと"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequency_Every6Months": {
+  "src": "37bdc021ab",
+  "ja": "6か月ごと"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequency_EveryMonth": {
+  "src": "8ed91b71d0",
+  "ja": "毎月"
+ },
+ "Menu/Preferences/Game/LevelAutoSaveFrequency_EveryYear": {
+  "src": "bf58084336",
+  "ja": "毎年"
+ },
+ "Menu/Preferences/Game/LogLevel_Label": {
+  "src": "a74ccc444d",
+  "ja": "ログレベル"
+ },
+ "Menu/Preferences/Game/LogLevel_Tooltip": {
+  "src": "c07c3bf852",
+  "ja": "ログファイルに書き込む最低ログレベルです。\n\n問題の原因を調べる場合や、サポートから指示があった場合は「情報（Info）」に設定してください。"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Debug": {
+  "src": "a603905470",
+  "ja": "デバッグ"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Error": {
+  "src": "902b0d55fd",
+  "ja": "エラー"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Fatal": {
+  "src": "882384ec38",
+  "ja": "致命的エラー"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Information": {
+  "src": "4059b0251f",
+  "ja": "情報"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Verbose": {
+  "src": "d4a9fa383a",
+  "ja": "詳細"
+ },
+ "Menu/Preferences/Game/LogLevel_Value_Warning": {
+  "src": "0eaadb4fcb",
+  "ja": "警告"
+ },
+ "Menu/Preferences/Game/NumRollingAutoSavesLabel": {
+  "src": "550e86b23f",
+  "ja": "セーブのバックアップ保持数"
+ },
+ "Menu/Preferences/Game/OnlineVisibilityToggleLabel": {
+  "src": "fca73fa769",
+  "ja": "オンライン公開"
+ },
+ "Menu/Preferences/Game/RollManualSavesLabel": {
+  "src": "49329f9451",
+  "ja": "手動セーブもバックアップ"
+ },
+ "Menu/Preferences/Game/WorkshopHelp": {
+  "src": "05f3de5589",
+  "ja": "ワークショップのWikiを開く"
+ },
+ "Menu/Preferences/Item_Rotation_Sensitivity": {
+  "src": "6c7d85dfcc",
+  "ja": "アイテムの回転感度"
+ },
+ "Menu/Preferences/KeyboardBindingConflictWarning": {
+  "src": "d477cda970",
+  "ja": "警告！同じキーが複数の操作に割り当てられています！"
+ },
+ "Menu/Preferences/Language/LanguageAudioLabel": {
+  "src": "58407164ae",
+  "ja": "言語（音声）"
+ },
+ "Menu/Preferences/Language/LanguageLabel": {
+  "src": "4994a8ffeb",
+  "ja": "言語"
+ },
+ "Menu/Preferences/Language/de": {
+  "src": "2527afaa9e",
+  "ja": "ドイツ語 (Deutsch)"
+ },
+ "Menu/Preferences/Language/en": {
+  "src": "81d0d74a90",
+  "ja": "英語 (English)"
+ },
+ "Menu/Preferences/Language/es": {
+  "src": "c0812eddf6",
+  "ja": "スペイン語 (Español)"
+ },
+ "Menu/Preferences/Language/fr": {
+  "src": "ddccec90fd",
+  "ja": "フランス語 (Français)"
+ },
+ "Menu/Preferences/Language/it": {
+  "src": "0e73a9c20b",
+  "ja": "イタリア語 (Italiano)"
+ },
+ "Menu/Preferences/Language/ko": {
+  "src": "e20190bd03",
+  "ja": "韓国語 (한국어)"
+ },
+ "Menu/Preferences/Language/pl": {
+  "src": "a774fbf2ac",
+  "ja": "ポーランド語 (Polski)"
+ },
+ "Menu/Preferences/Language/pt-BR": {
+  "src": "d290b32d03",
+  "ja": "ブラジルポルトガル語 (Português do Brasil)"
+ },
+ "Menu/Preferences/Language/ru": {
+  "src": "466e6d0e89",
+  "ja": "ロシア語 (Русский)"
+ },
+ "Menu/Preferences/Language/zh-CN": {
+  "src": "41f7fd5adb",
+  "ja": "簡体字中国語 (简体中文)"
+ },
+ "Menu/Preferences/Language/zh-TW": {
+  "src": "a59ceb44f1",
+  "ja": "繁体字中国語 (繁體中文)"
+ },
+ "Menu/Preferences/Language/zh-cmn": {
+  "src": "9378e9c650",
+  "ja": "標準中国語 (普通话)"
+ },
+ "Menu/Preferences/ResetKeyboardBindings": {
+  "src": "1d9f1b4fe3",
+  "ja": "キー割り当てをリセット"
+ },
+ "Menu/Preferences/ResetToDefault": {
+  "src": "7a1920d611",
+  "ja": "デフォルト"
+ },
+ "Menu/Preferences/Video/AdvancedQualitySettings": {
+  "src": "9ffc3ccc96",
+  "ja": "詳細設定"
+ },
+ "Menu/Preferences/Video/AmbientOcclusion": {
+  "src": "b10b6360ff",
+  "ja": "アンビエントオクルージョン"
+ },
+ "Menu/Preferences/Video/AmbientOcclusion_Tooltip": {
+  "src": "be327f3f97",
+  "ja": "アンビエントオクルージョンを有効にし、暗い隅のライティング品質を高めます。\n\n無効にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/AnisoTexturesLabel": {
+  "src": "ee38360b05",
+  "ja": "異方性フィルタリング"
+ },
+ "Menu/Preferences/Video/AnisoTextures_Tooltip": {
+  "src": "e979f79ef0",
+  "ja": "すべてのテクスチャー、または一部のテクスチャーのみに異方性フィルタリングを適用します。\n\n斜めの角度から見たテクスチャーがよりきれいになります。\n\n無効にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/AnisotropicFiltering_Disable_CS": {
+  "src": "bcfaccebf7",
+  "ja": "無効"
+ },
+ "Menu/Preferences/Video/AnisotropicFiltering_Enable_CS": {
+  "src": "15cfc5dd35",
+  "ja": "一部のテクスチャー"
+ },
+ "Menu/Preferences/Video/AnisotropicFiltering_ForceEnable_CS": {
+  "src": "2faec1f9f8",
+  "ja": "有効"
+ },
+ "Menu/Preferences/Video/Antialiasing": {
+  "src": "312026ef70",
+  "ja": "アンチエイリアス"
+ },
+ "Menu/Preferences/Video/Antialiasing_Tooltip": {
+  "src": "dd9a409e32",
+  "ja": "アンチエイリアスを有効にし、輪郭のギザギザを軽減します。\n\n無効にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ApplyResolutionButton": {
+  "src": "9639e32cab",
+  "ja": "適用"
+ },
+ "Menu/Preferences/Video/BasicSettings": {
+  "src": "2a94082b58",
+  "ja": "基本設定"
+ },
+ "Menu/Preferences/Video/Bloom": {
+  "src": "e57cdfbc09",
+  "ja": "ブルーム"
+ },
+ "Menu/Preferences/Video/Bloom_Tooltip": {
+  "src": "f134fdb892",
+  "ja": "ブルームを有効にし、画面の明るい部分をより美しく見せます。\n\n無効にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/CharacterDrawDistance_Label": {
+  "src": "b06648271a",
+  "ja": "キャラクターの描画距離"
+ },
+ "Menu/Preferences/Video/CharacterDrawDistance_Tooltip": {
+  "src": "ad7d70c6af",
+  "ja": "キャラクターがフェードアウトし始める距離を選択します。描画距離を長くすると、より遠くのキャラクターまで表示されます。低い設定にするとCPUと描画のパフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/DepthOfField": {
+  "src": "9ef7b1b082",
+  "ja": "被写界深度"
+ },
+ "Menu/Preferences/Video/DepthOfField_Tooltip": {
+  "src": "0b85746f4e",
+  "ja": "被写界深度を有効にし、画面の手前と奥をさりげなくぼかします。\n\n無効にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/FullScreenLabel": {
+  "src": "0829ea6734",
+  "ja": "フルスクリーン"
+ },
+ "Menu/Preferences/Video/FullScreenModeLabel": {
+  "src": "2ea48f7ca0",
+  "ja": "フルスクリーンモード"
+ },
+ "Menu/Preferences/Video/FullScreenMode_ExclusiveFullScreen": {
+  "src": "3e3447c688",
+  "ja": "排他的フルスクリーン"
+ },
+ "Menu/Preferences/Video/FullScreenMode_FullScreenWindow": {
+  "src": "2f97198d73",
+  "ja": "フルスクリーンウィンドウ"
+ },
+ "Menu/Preferences/Video/FullScreenMode_MaximizedWindow": {
+  "src": "8c9fb5bd8b",
+  "ja": "最大化ウィンドウ"
+ },
+ "Menu/Preferences/Video/FullScreenMode_Tooltip": {
+  "src": "ea313b6ebc",
+  "ja": "フルスクリーンの方式を選択します。"
+ },
+ "Menu/Preferences/Video/FullScreenMode_Windowed": {
+  "src": "b13311ab51",
+  "ja": "ウィンドウモード"
+ },
+ "Menu/Preferences/Video/FullScreen_Tooltip": {
+  "src": "c6d9f20994",
+  "ja": "ゲームを画面全体に表示します。"
+ },
+ "Menu/Preferences/Video/HospitalLightingQuality": {
+  "src": "8c6d0ae9c2",
+  "ja": "院内照明の品質"
+ },
+ "Menu/Preferences/Video/HospitalLightingQuality_High": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Preferences/Video/HospitalLightingQuality_Low": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Preferences/Video/HospitalLightingQuality_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/Preferences/Video/HospitalLightingQuality_Tooltip": {
+  "src": "a2a9e14a4c",
+  "ja": "病院内の照明の品質を選択します。\n\n品質を上げると、天井照明の反射など、より多くのエフェクトが表示されます。\n\n低い設定にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/LightFadeDistance": {
+  "src": "11eb77cabc",
+  "ja": "ライトのフェード距離"
+ },
+ "Menu/Preferences/Video/LightFadeDistance_Far": {
+  "src": "cfcd41f0c1",
+  "ja": "遠距離"
+ },
+ "Menu/Preferences/Video/LightFadeDistance_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中距離"
+ },
+ "Menu/Preferences/Video/LightFadeDistance_Near": {
+  "src": "a535711d02",
+  "ja": "近距離"
+ },
+ "Menu/Preferences/Video/MapWater": {
+  "src": "0c79ee9910",
+  "ja": "地図の水面品質"
+ },
+ "Menu/Preferences/Video/MapWater_High": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Preferences/Video/MapWater_Low": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Preferences/Video/MapWater_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/Preferences/Video/MaxFPS_Label": {
+  "src": "d28e4fbec2",
+  "ja": "最大FPS"
+ },
+ "Menu/Preferences/Video/MaxFPS_Tooltip": {
+  "src": "44bb766561",
+  "ja": "ゲームの最大フレームレートを制限します。\n\nパソコンが熱くなりすぎる場合や、ファンの音がうるさい場合は下げてください。"
+ },
+ "Menu/Preferences/Video/Particles": {
+  "src": "ad4aa221c2",
+  "ja": "パーティクル"
+ },
+ "Menu/Preferences/Video/ParticlesQuality_High": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Preferences/Video/ParticlesQuality_Low": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Preferences/Video/Particles_Tooltip": {
+  "src": "9682fdcf48",
+  "ja": "周囲に表示されるパーティクルエフェクトの量を変更します。\n\nパーティクルの品質を下げるとパフォーマンスが向上しますが、見た目の品質は下がります。"
+ },
+ "Menu/Preferences/Video/QualityLabel": {
+  "src": "b9525c361a",
+  "ja": "グラフィック品質プリセット"
+ },
+ "Menu/Preferences/Video/QualitySetting_High": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Preferences/Video/QualitySetting_Low": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Preferences/Video/QualitySetting_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/Preferences/Video/QualitySetting_Very High": {
+  "src": "9055b27d1f",
+  "ja": "最高"
+ },
+ "Menu/Preferences/Video/QualitySetting_Very Low": {
+  "src": "a96d2b69ef",
+  "ja": "最低"
+ },
+ "Menu/Preferences/Video/Quality_Tooltip": {
+  "src": "8b3e50eb68",
+  "ja": "グラフィック品質のプリセットを選択します。\n\n高いプリセットほど画質は上がりますが、パフォーマンスは下がります。\n\n低いプリセットほど画質は下がりますが、パフォーマンスは上がります。"
+ },
+ "Menu/Preferences/Video/ReloadingTextures": {
+  "src": "23cbf7f05b",
+  "ja": "テクスチャーを再読み込み中"
+ },
+ "Menu/Preferences/Video/ReloadingTexturesDetail": {
+  "src": "d3fe734bba",
+  "ja": "お使いのシステムによっては、最大で数分かかる場合があります。"
+ },
+ "Menu/Preferences/Video/ResolutionChanged": {
+  "src": "8d0b91c83b",
+  "ja": "解像度を変更しました。確定しますか？"
+ },
+ "Menu/Preferences/Video/ResolutionChanged_Accept": {
+  "src": "c4408d3350",
+  "ja": "確定"
+ },
+ "Menu/Preferences/Video/ResolutionChanged_Timeout_CS": {
+  "src": "18fda45149",
+  "ja": "[{0}]秒後に元に戻ります…"
+ },
+ "Menu/Preferences/Video/ResolutionChanged_Undo": {
+  "src": "1cdc076b28",
+  "ja": "元に戻す"
+ },
+ "Menu/Preferences/Video/ResolutionLabel": {
+  "src": "b5a4b64b2a",
+  "ja": "解像度"
+ },
+ "Menu/Preferences/Video/Resolution_Tooltip": {
+  "src": "49992f71b1",
+  "ja": "ウィンドウの解像度を設定します。\n\n解像度を上げると、ゲーム全体がより鮮明に表示されます。\n\n解像度を下げるとCPUと描画のパフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ShaderQuality_Label": {
+  "src": "34dfc6deaa",
+  "ja": "シェーダー品質"
+ },
+ "Menu/Preferences/Video/ShaderQuality_Tooltip": {
+  "src": "44c8df23dc",
+  "ja": "シェーダー全体の品質を選択します。\n\n品質を上げると、より多くのグラフィックエフェクトが表示されます。\n\n低い設定にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ShadowFadeDistance": {
+  "src": "e03ce81526",
+  "ja": "影のフェード距離"
+ },
+ "Menu/Preferences/Video/ShadowFadeDistance_Far": {
+  "src": "cfcd41f0c1",
+  "ja": "遠距離"
+ },
+ "Menu/Preferences/Video/ShadowFadeDistance_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中距離"
+ },
+ "Menu/Preferences/Video/ShadowFadeDistance_Near": {
+  "src": "a535711d02",
+  "ja": "近距離"
+ },
+ "Menu/Preferences/Video/ShadowFadeDistance_Tooltip": {
+  "src": "54bad67be7",
+  "ja": "影が完全に消える距離を選択します。\n\n距離を長くすると、より遠くまで影が表示されます。\n\n低い設定にすると描画とCPUのパフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ShadowQualityLabel": {
+  "src": "6e1c0180f7",
+  "ja": "影の品質"
+ },
+ "Menu/Preferences/Video/ShadowQuality_All_CS": {
+  "src": "2faec1f9f8",
+  "ja": "有効"
+ },
+ "Menu/Preferences/Video/ShadowQuality_Disable_CS": {
+  "src": "bcfaccebf7",
+  "ja": "無効"
+ },
+ "Menu/Preferences/Video/ShadowQuality_HardOnly_CS": {
+  "src": "307241dfaf",
+  "ja": "ハードシャドウのみ"
+ },
+ "Menu/Preferences/Video/ShadowQuality_Tooltip": {
+  "src": "e498be7467",
+  "ja": "高品質なソフトシャドウを有効にします。低品質なハードシャドウにすることもできます。\n\n無効にするか低い設定にすると、描画とCPUのパフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ShadowResolutionLabel": {
+  "src": "6cfd676111",
+  "ja": "影の解像度"
+ },
+ "Menu/Preferences/Video/ShadowResolution_High_CS": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/Preferences/Video/ShadowResolution_Low_CS": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/Preferences/Video/ShadowResolution_Medium_CS": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/Preferences/Video/ShadowResolution_Tooltip": {
+  "src": "9ac602d619",
+  "ja": "影の解像度を選択します。\n\n解像度を上げると、影がより鮮明になります。\n\n低い設定にすると描画パフォーマンスが向上します。"
+ },
+ "Menu/Preferences/Video/ShadowResolution_VeryHigh_CS": {
+  "src": "9055b27d1f",
+  "ja": "最高"
+ },
+ "Menu/Preferences/Video/TextureQualityLabel": {
+  "src": "bd4ba51ffb",
+  "ja": "テクスチャー品質"
+ },
+ "Menu/Preferences/Video/TextureQuality_Eigth_CS": {
+  "src": "0b6443eab6",
+  "ja": "1/8サイズ"
+ },
+ "Menu/Preferences/Video/TextureQuality_Full_CS": {
+  "src": "f49bcb4e90",
+  "ja": "フルサイズ"
+ },
+ "Menu/Preferences/Video/TextureQuality_Half_CS": {
+  "src": "52369d7884",
+  "ja": "1/2サイズ"
+ },
+ "Menu/Preferences/Video/TextureQuality_Quarter_CS": {
+  "src": "c1bb837c9d",
+  "ja": "1/4サイズ"
+ },
+ "Menu/Preferences/Video/TextureQuality_Tooltip": {
+  "src": "eeb9405017",
+  "ja": "使用するテクスチャーのサイズを選択します。\n\nテクスチャー品質を下げると描画パフォーマンスが向上します。ビデオメモリーが少ない場合は特に効果的です。"
+ },
+ "Menu/Preferences/Video/VSyncLabel": {
+  "src": "c9de830627",
+  "ja": "垂直同期"
+ },
+ "Menu/Preferences/Video/VSync_Double_CS": {
+  "src": "cf4d53c481",
+  "ja": "オン（ダブル）"
+ },
+ "Menu/Preferences/Video/VSync_Off_CS": {
+  "src": "d15305d7a4",
+  "ja": "オフ"
+ },
+ "Menu/Preferences/Video/VSync_On_CS": {
+  "src": "521c36a31c",
+  "ja": "オン"
+ },
+ "Menu/Preferences/Video/VSync_Tooltip": {
+  "src": "91082020c2",
+  "ja": "ゲームのフレームレートをディスプレイのリフレッシュレートに同期させます。\n\n画面のティアリングを軽減しますが、入力遅延が増える場合があります。"
+ },
+ "Menu/Preferences/Video/WindowSettings": {
+  "src": "08b65f0e65",
+  "ja": "ウィンドウ設定"
+ },
+ "Menu/Preferences/Video/WorldDetail_Label": {
+  "src": "c6520c7be8",
+  "ja": "ワールドの精細度"
+ },
+ "Menu/Preferences/Video/WorldDetail_Tooltip": {
+  "src": "058081ff8e",
+  "ja": "ワールド全体の精細度を選択します。\n\n精細度を上げると、より遠くまで細部が表示されます。\n\n低い設定にするとCPUと描画のパフォーマンスが向上します。"
+ },
+ "Menu/Prices/AllPrices_CS": {
+  "src": "4553c80d9c",
+  "ja": "すべての料金"
+ },
+ "Menu/Prices/ChargeRate": {
+  "src": "f4a6deaabf",
+  "ja": "料金"
+ },
+ "Menu/Prices/ItemName": {
+  "src": "5112c5900c",
+  "ja": "項目"
+ },
+ "Menu/Prices/ModifyAll_CS": {
+  "src": "abb6ccf072",
+  "ja": "一括変更"
+ },
+ "Menu/Prices/PrefixDiagnosis_CS": {
+  "src": "523223d6c6",
+  "ja": "診断"
+ },
+ "Menu/Prices/PrefixTreatment_CS": {
+  "src": "4c4ac06fd2",
+  "ja": "治療"
+ },
+ "Menu/Prices/PriceIncrease": {
+  "src": "037eeddc4e",
+  "ja": "値上げ率（%）"
+ },
+ "Menu/Prices/PriceReputation": {
+  "src": "be330b5fb6",
+  "ja": "料金の評判"
+ },
+ "Menu/Prices/Prices": {
+  "src": "e16dd6e118",
+  "ja": "料金"
+ },
+ "Menu/Prices/TooltipModifyMinus_CS": {
+  "src": "803d589803",
+  "ja": "すべての料金補正を{[PERCENT]}下げます"
+ },
+ "Menu/Prices/TooltipModifyPlus_CS": {
+  "src": "dcdf4e5af2",
+  "ja": "すべての料金補正を{[PERCENT]}上げます"
+ },
+ "Menu/Prices/TooltipModifyReset_CS": {
+  "src": "ca80f7060a",
+  "ja": "すべての料金補正を0にリセットします"
+ },
+ "Menu/Research/GreenLightFee": {
+  "src": "5b48459bbe",
+  "ja": "ゴーサイン料"
+ },
+ "Menu/Research/Output_CS": {
+  "src": "29c2c02a36",
+  "ja": "成果"
+ },
+ "Menu/Research/ResearchProgress": {
+  "src": "2f1cc32580",
+  "ja": "研究の進捗"
+ },
+ "Menu/Research/SelectAProject": {
+  "src": "0ab4e48e0a",
+  "ja": "プロジェクトを選択"
+ },
+ "Menu/Research/StartProjectButton": {
+  "src": "02e31fc9c4",
+  "ja": "プロジェクトを開始"
+ },
+ "Menu/Research/TitleResearch": {
+  "src": "f027f27d0d",
+  "ja": "研究"
+ },
+ "Menu/Research/TitleStartProject": {
+  "src": "a65d26e1f2",
+  "ja": "研究プロジェクトを開始"
+ },
+ "Menu/Ribbon Menu/AllStaffCount_Tooltip": {
+  "src": "47d32e3c13",
+  "ja": "雇用中のスタッフ：{[EMPLOYED]}\\n応募者：{[APPLICANTS]}"
+ },
+ "Menu/Ribbon Menu/AssistantsCount_Tooltip": {
+  "src": "6f4a55f5f4",
+  "ja": "雇用中のアシスタント：{[EMPLOYED]}\\n応募者：{[APPLICANTS]}"
+ },
+ "Menu/Ribbon Menu/DoctorCount_Tooltip": {
+  "src": "f9e41806d6",
+  "ja": "雇用中の医師：{[EMPLOYED]}\\n応募者：{[APPLICANTS]}"
+ },
+ "Menu/Ribbon Menu/FilterButton": {
+  "src": "d7778d0c64",
+  "ja": "フィルター"
+ },
+ "Menu/Ribbon Menu/Grid Toggle Button": {
+  "src": "e0b215b327",
+  "ja": "グリッド表示とリスト表示を切り替えます"
+ },
+ "Menu/Ribbon Menu/JanitorsCount_Tooltip": {
+  "src": "546b478c6a",
+  "ja": "雇用中の用務員：{[EMPLOYED]}\\n応募者：{[APPLICANTS]}"
+ },
+ "Menu/Ribbon Menu/NurseCount_Tooltip": {
+  "src": "38629d3ea9",
+  "ja": "雇用中の看護師：{[EMPLOYED]}\\n応募者：{[APPLICANTS]}"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire": {
+  "src": "012706ea3b",
+  "ja": "雇用"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_ApplicantSlotLocked": {
+  "src": "a6b6e3b67a",
+  "ja": "病院レベル{[LEVEL]}で解放されます"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_CVApplicantLevel": {
+  "src": "ee26c0dc43",
+  "ja": "レベル{[LEVEL]}"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_CVEmploymentReferenceTitle": {
+  "src": "469a75d3b4",
+  "ja": "推薦状"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_CVHiringFee": {
+  "src": "e398c581d3",
+  "ja": "採用手数料"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_HireStaffButton": {
+  "src": "012706ea3b",
+  "ja": "雇用"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_HireSection_RejectStaffButton": {
+  "src": "d98ac12774",
+  "ja": "不採用"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_AllCategory": {
+  "src": "b1c94ca2fb",
+  "ja": "すべて"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_AssistantsCategory": {
+  "src": "32ffef5d9c",
+  "ja": "アシスタント"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_DoctorsCategory": {
+  "src": "f77ccbdb20",
+  "ja": "医師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_JanitorsCategory": {
+  "src": "0fbe8ecb76",
+  "ja": "用務員"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_NursesCategory": {
+  "src": "bee801c6a2",
+  "ja": "看護師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_SortHeader_Name": {
+  "src": "49ee308734",
+  "ja": "名前"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_SortHeader_Qualifications": {
+  "src": "96af06d6c1",
+  "ja": "資格"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_SortHeader_Rank": {
+  "src": "698dcef315",
+  "ja": "能力"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Hire_SortHeader_Salary": {
+  "src": "b083a446a3",
+  "ja": "給料"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Items": {
+  "src": "9dea4016db",
+  "ja": "アイテム"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredAssistant_CS": {
+  "src": "9b1363da95",
+  "ja": "アシスタント"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredAssistant_Qualification_CS": {
+  "src": "cfb3dda99c",
+  "ja": "{[QUALIFICATION]}の資格を持つアシスタント"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredDoctor_CS": {
+  "src": "cbb67c65f2",
+  "ja": "医師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredDoctor_Qualification_CS": {
+  "src": "52cf2214aa",
+  "ja": "{[QUALIFICATION]}の資格を持つ医師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredJanitor_CS": {
+  "src": "efc4e6cf59",
+  "ja": "用務員"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredJanitor_Qualification_CS": {
+  "src": "cfb06646a0",
+  "ja": "{[QUALIFICATION]}の資格を持つ用務員"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredNurse_CS": {
+  "src": "51202d248e",
+  "ja": "看護師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredNurse_Qualification_CS": {
+  "src": "1d9640072e",
+  "ja": "{[QUALIFICATION]}の資格を持つ看護師"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_RequiredStaff_Title_CS": {
+  "src": "1cb1f2b13a",
+  "ja": "<b>スタッフ：</b>"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Rooms": {
+  "src": "769782797d",
+  "ja": "部屋"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_SearchPlaceholder": {
+  "src": "2a37324bb4",
+  "ja": "検索…"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Tooltip_ItemCountNone_CS": {
+  "src": "48ebf188fe",
+  "ja": "院内に設置なし"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Tooltip_ItemCount_CS": {
+  "src": "89080b1a3e",
+  "ja": "院内の設置数：{[COUNT]}"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Tooltip_RoomCountNone_CS": {
+  "src": "48ebf188fe",
+  "ja": "院内に設置なし"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_Tooltip_RoomCount_CS": {
+  "src": "89080b1a3e",
+  "ja": "院内の設置数：{[COUNT]}"
+ },
+ "Menu/Ribbon Menu/RibbonMenu_UnlockMessage_CS": {
+  "src": "b3350ab2c8",
+  "ja": "<color=#2B00FF>{[SILVER]}で解放\n（現在の所持：{[AVAILABLE]}）</color>"
+ },
+ "Menu/RoomChecklist/ChecklistDescription": {
+  "src": "eb488a8ff2",
+  "ja": "チェックリストの説明"
+ },
+ "Menu/RoomCustomisation/ApplyToAllRoomsOfType": {
+  "src": "78f9cb4482",
+  "ja": "同じ種類のすべての部屋に適用"
+ },
+ "Menu/RoomCustomisation/Floors": {
+  "src": "8d74234efb",
+  "ja": "床"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Chips_Description": {
+  "src": "a09f7af70f",
+  "ja": "そっちのチップではありません。別の種類のチップです。"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Chips_Name": {
+  "src": "e85bdbd40e",
+  "ja": "チップ"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Diamonds_Description": {
+  "src": "32a6d5db72",
+  "ja": "この配色のうち1色は、つい最近発見されたばかりです。"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Diamonds_Name": {
+  "src": "0e08b1e34c",
+  "ja": "アトリウム"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Hexagons_Description": {
+  "src": "c71cbe308b",
+  "ja": "六角形が好きな人なら、たいていこの柄も気に入るはずです…たぶん。"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Hexagons_Name": {
+  "src": "9b8175c0fb",
+  "ja": "雪の蜂"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Squares_Description": {
+  "src": "8f5e0d3109",
+  "ja": "ケーキでフロアを盛り上げましょう。"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Squares_Name": {
+  "src": "a5781637ad",
+  "ja": "バッテンブラウン"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Waves_Description": {
+  "src": "624063cfcc",
+  "ja": "床をなんとなくおいしそうに。"
+ },
+ "Menu/RoomCustomisation/Options/Floor_Waves_Name": {
+  "src": "fdc1de1599",
+  "ja": "マシュマロ"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Cats_Description": {
+  "src": "61989849a8",
+  "ja": "猫が動いているのに気づいたら、病院スタッフにお知らせください。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Cats_Name": {
+  "src": "7218587cdf",
+  "ja": "ネコ科"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Circuits_Description": {
+  "src": "b3bb9eb331",
+  "ja": "ただの飾りなので、電源は必要ありません。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Circuits_Name": {
+  "src": "a3ab4147ff",
+  "ja": "回路"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Evil_Description": {
+  "src": "85863ce0d9",
+  "ja": "平らには見えませんが、実は平らです。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Evil_Name": {
+  "src": "e495c11fc7",
+  "ja": "直方体"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Example_Description": {
+  "src": "456dca9a71",
+  "ja": "ツーポイント郡のアーティスト兼デザイナー、ザラ・フィッツポケットによる挑発的な内装です。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Example_Name": {
+  "src": "c77740a530",
+  "ja": "青の残り香"
+ },
+ "Menu/RoomCustomisation/Options/Wall_MP_CA_Description": {
+  "src": "fdedabf892",
+  "ja": "名前だけです。構造的には問題ありません。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_MP_CA_Name": {
+  "src": "8f8fccfe8d",
+  "ja": "キクイムシ"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Toilets_Description": {
+  "src": "9681414a83",
+  "ja": "魚から着想を得ました。"
+ },
+ "Menu/RoomCustomisation/Options/Wall_Toilets_Name": {
+  "src": "34da875e03",
+  "ja": "ウロコ"
+ },
+ "Menu/RoomCustomisation/Title": {
+  "src": "0af7869605",
+  "ja": "部屋のカスタマイズ"
+ },
+ "Menu/RoomCustomisation/Walls": {
+  "src": "1f5c5ce5cd",
+  "ja": "壁"
+ },
+ "Menu/RoomCustomisation/Walls_Inner": {
+  "src": "96b97152a4",
+  "ja": "内壁"
+ },
+ "Menu/RoomCustomisation/Walls_Outer": {
+  "src": "70e5739b50",
+  "ja": "外壁"
+ },
+ "Menu/RoomSizeUI/HeightAbbr": {
+  "src": "c1d9f50f86",
+  "ja": "縦"
+ },
+ "Menu/RoomSizeUI/WidthAbbr": {
+  "src": "61e9c06ea9",
+  "ja": "横"
+ },
+ "Menu/RoomTemplates_LockedCustomisation_CS": {
+  "src": "706985c20c",
+  "ja": "テンプレートに未解放のカスタマイズ項目が含まれています。"
+ },
+ "Menu/RoomTemplates_LockedItem_CS": {
+  "src": "95a5f8d81b",
+  "ja": "テンプレートに未解放のアイテムが含まれています。"
+ },
+ "Menu/RoomTemplates_LockedRoomType_CS": {
+  "src": "ec5b9e22b7",
+  "ja": "この種類の部屋はまだ使用できません。"
+ },
+ "Menu/RoomTemplates_MissingUGCItem_CS": {
+  "src": "a5d031c3a3",
+  "ja": "テンプレートに含まれるユーザー作成コンテンツが見つかりません。"
+ },
+ "Menu/RoomTemplates_TemplateIncomplete_Title_CS": {
+  "src": "d9ebc8b049",
+  "ja": "不完全なテンプレート"
+ },
+ "Menu/RoomTemplates_TemplateUnavailable_Title_CS": {
+  "src": "fc311f47a4",
+  "ja": "テンプレート使用不可"
+ },
+ "Menu/RoomTemplates_Toggle_CS": {
+  "src": "7e06649d25",
+  "ja": "部屋テンプレートの切り替え"
+ },
+ "Menu/Sandbox/Cash_CS": {
+  "src": "069b30db06",
+  "ja": "現金"
+ },
+ "Menu/Sandbox/Challenges_Disasters_CS": {
+  "src": "9cc00d7606",
+  "ja": "災害"
+ },
+ "Menu/Sandbox/Challenges_Epidemics_CS": {
+  "src": "ab83989c0d",
+  "ja": "伝染病"
+ },
+ "Menu/Sandbox/Challenges_Patients_CS": {
+  "src": "37c0187662",
+  "ja": "緊急患者"
+ },
+ "Menu/Sandbox/Challenges_Staff_CS": {
+  "src": "0993df3669",
+  "ja": "スタッフチャレンジ"
+ },
+ "Menu/Sandbox/Challenges_VIPs_CS": {
+  "src": "832529ae35",
+  "ja": "VIPの訪問"
+ },
+ "Menu/Sandbox/CloudHospitals": {
+  "src": "b2647d5353",
+  "ja": "ユーザーの病院"
+ },
+ "Menu/Sandbox/Corrupt_Description_CS": {
+  "src": "235896a5ed",
+  "ja": "このサンドボックスのセーブデータは破損しているようで、読み込めません。\n\n古いバックアップから復元するか、support.sega.co.ukにアクセスして解決策を確認したり、問題を報告したりしてください。"
+ },
+ "Menu/Sandbox/CreateHospital": {
+  "src": "596411a0d6",
+  "ja": "病院を作成"
+ },
+ "Menu/Sandbox/CreateSandboxHospital": {
+  "src": "e945e1647e",
+  "ja": "サンドボックス病院を作成"
+ },
+ "Menu/Sandbox/Delete": {
+  "src": "f2a6c498fb",
+  "ja": "削除"
+ },
+ "Menu/Sandbox/DeleteHospitalWarningMessage_CS": {
+  "src": "21a8dc940f",
+  "ja": "この病院を削除してもよろしいですか？現在の進行状況は失われ、この病院のセーブデータも削除されます。"
+ },
+ "Menu/Sandbox/DeleteHospitalWarningTitle_CS": {
+  "src": "6a2fd5e99b",
+  "ja": "病院を削除"
+ },
+ "Menu/Sandbox/DownloadedHospitals": {
+  "src": "97af2ef7e2",
+  "ja": "ダウンロードした\n病院"
+ },
+ "Menu/Sandbox/Edit": {
+  "src": "7dce122004",
+  "ja": "編集"
+ },
+ "Menu/Sandbox/HospitalSettings": {
+  "src": "fda2725a22",
+  "ja": "病院の設定"
+ },
+ "Menu/Sandbox/Illnesses_All": {
+  "src": "ede6a68465",
+  "ja": "すべて（段階的に）"
+ },
+ "Menu/Sandbox/Illnesses_All_Immediate": {
+  "src": "b0a1571348",
+  "ja": "すべて（最初から）"
+ },
+ "Menu/Sandbox/Illnesses_All_Immediate_Tooltip": {
+  "src": "40dcba791a",
+  "ja": "最初からすべての病気が発生します。"
+ },
+ "Menu/Sandbox/Illnesses_All_Tooltip": {
+  "src": "6f437555a2",
+  "ja": "すべての病気が発生します。難しい病気は時間の経過とともに発生するようになります。"
+ },
+ "Menu/Sandbox/Illnesses_Bigfoot": {
+  "src": "e27c35ae38",
+  "ja": "ビッグフット"
+ },
+ "Menu/Sandbox/Illnesses_Bigfoot_Tooltip": {
+  "src": "2e55eac6ec",
+  "ja": "ポインティ山脈（およびDLC『ビッグフット』）で見られる病気です。"
+ },
+ "Menu/Sandbox/Illnesses_CS": {
+  "src": "58a0f116c5",
+  "ja": "病気"
+ },
+ "Menu/Sandbox/Illnesses_CloseEncounters": {
+  "src": "5b7755e2a1",
+  "ja": "未知との遭遇"
+ },
+ "Menu/Sandbox/Illnesses_CloseEncounters_Tooltip": {
+  "src": "584074d63d",
+  "ja": "ツーポイント郡南部（およびDLC『未知との遭遇』）で見られる病気です。"
+ },
+ "Menu/Sandbox/Illnesses_Easy": {
+  "src": "7f94392172",
+  "ja": "やさしい"
+ },
+ "Menu/Sandbox/Illnesses_Easy_Tooltip": {
+  "src": "6b7010f309",
+  "ja": "診断しやすく、治療の成功率が高い病気です。"
+ },
+ "Menu/Sandbox/Illnesses_Hard": {
+  "src": "3656183169",
+  "ja": "難しい"
+ },
+ "Menu/Sandbox/Illnesses_Hard_Tooltip": {
+  "src": "10ea0660c0",
+  "ja": "診断が難しく、治療の成功率が低い病気です。"
+ },
+ "Menu/Sandbox/Illnesses_Jungle": {
+  "src": "1faebe63b9",
+  "ja": "ペバリー島"
+ },
+ "Menu/Sandbox/Illnesses_Jungle_Tooltip": {
+  "src": "0edaceb2b7",
+  "ja": "ツーポイント郡本土の外（およびDLC『ペバリー島』）で見られる病気です。"
+ },
+ "Menu/Sandbox/Illnesses_Medium": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/Sandbox/Illnesses_Medium_Tooltip": {
+  "src": "abc3fe3847",
+  "ja": "診断と治療がほどほどに難しい病気です。"
+ },
+ "Menu/Sandbox/Illnesses_Visual": {
+  "src": "7c10d4e5d4",
+  "ja": "目に見える症状のみ"
+ },
+ "Menu/Sandbox/Illnesses_Visual_Tooltip": {
+  "src": "a7b6c4d45e",
+  "ja": "症状が目に見える病気だけが発生します。"
+ },
+ "Menu/Sandbox/IncomeMultiplier_CS": {
+  "src": "2a52a5a318",
+  "ja": "収入倍率"
+ },
+ "Menu/Sandbox/IncomeMultiplier_Tooltip": {
+  "src": "8a8211d447",
+  "ja": "この地域で人々が支払う金額にかかる補正です（料金調整を行う前に適用されます）。"
+ },
+ "Menu/Sandbox/Items_CS": {
+  "src": "9dea4016db",
+  "ja": "アイテム"
+ },
+ "Menu/Sandbox/JobApplicants_CS": {
+  "src": "c681cdec6a",
+  "ja": "スタッフの採用"
+ },
+ "Menu/Sandbox/JobApplicants_Default": {
+  "src": "7a1920d611",
+  "ja": "デフォルト"
+ },
+ "Menu/Sandbox/JobApplicants_Default_Tooltip": {
+  "src": "4fd6dc5612",
+  "ja": "採用できるスタッフのランクはさまざまで、資格もいろいろです。"
+ },
+ "Menu/Sandbox/JobApplicants_Junior": {
+  "src": "85ccff296e",
+  "ja": "全員新人"
+ },
+ "Menu/Sandbox/JobApplicants_Junior_Tooltip": {
+  "src": "0074670324",
+  "ja": "採用できるスタッフは全員最低ランクで、資格を持っていません。"
+ },
+ "Menu/Sandbox/JobApplicants_MedicalStudents": {
+  "src": "c7d4f6ad83",
+  "ja": "医学生"
+ },
+ "Menu/Sandbox/JobApplicants_MedicalStudents_Tooltip": {
+  "src": "13a812adf1",
+  "ja": "採用できる医師と看護師は全員学生で、資格を持っていません。"
+ },
+ "Menu/Sandbox/Kudosh_CS": {
+  "src": "8974f8e6d9",
+  "ja": "クドッシュ"
+ },
+ "Menu/Sandbox/LevelIcon_CS": {
+  "src": "817434295a",
+  "ja": "アイコン"
+ },
+ "Menu/Sandbox/LevelMap_CS": {
+  "src": "46f3ea056c",
+  "ja": "地図"
+ },
+ "Menu/Sandbox/LevelName_CS": {
+  "src": "49ee308734",
+  "ja": "名前"
+ },
+ "Menu/Sandbox/LoadCloudSave": {
+  "src": "f19dbf2edb",
+  "ja": "ロード"
+ },
+ "Menu/Sandbox/LoadCloudSave_Tooltip": {
+  "src": "e044bae7b5",
+  "ja": "この病院を読み込み、新しいセーブデータとして続けます"
+ },
+ "Menu/Sandbox/MapSelect": {
+  "src": "0d4a317a6e",
+  "ja": "地図選択"
+ },
+ "Menu/Sandbox/MyHospitals": {
+  "src": "5cc6f5e502",
+  "ja": "マイ病院"
+ },
+ "Menu/Sandbox/NewHospital": {
+  "src": "5b0f5b917e",
+  "ja": "新しい病院"
+ },
+ "Menu/Sandbox/Objectives_CS": {
+  "src": "d03cbf063b",
+  "ja": "目標"
+ },
+ "Menu/Sandbox/Objectives_Cures": {
+  "src": "26ed1467eb",
+  "ja": "患者を治療する"
+ },
+ "Menu/Sandbox/Objectives_CuresValue": {
+  "src": "b4a071581f",
+  "ja": "治療と拡張"
+ },
+ "Menu/Sandbox/Objectives_Money": {
+  "src": "e101403681",
+  "ja": "金もうけ"
+ },
+ "Menu/Sandbox/Objectives_None": {
+  "src": "6adf97f83a",
+  "ja": "なし"
+ },
+ "Menu/Sandbox/Objectives_ResearchTraining": {
+  "src": "5082773323",
+  "ja": "研究と研修"
+ },
+ "Menu/Sandbox/Objectives_StaffDevelopment": {
+  "src": "ea0841165f",
+  "ja": "スタッフの育成"
+ },
+ "Menu/Sandbox/Off": {
+  "src": "d15305d7a4",
+  "ja": "オフ"
+ },
+ "Menu/Sandbox/On": {
+  "src": "521c36a31c",
+  "ja": "オン"
+ },
+ "Menu/Sandbox/OpenWorkshop": {
+  "src": "8e5d9dbc85",
+  "ja": "ワークショップ"
+ },
+ "Menu/Sandbox/OverviewMessage": {
+  "src": "9b6b02046a",
+  "ja": "サンドボックス：フリープレイモードでは、自分好みの設定で病院を作れます。夢のような病院を経営するのも、悪夢のような病院を経営するのも、あなた次第です。\n\n地図を選んで病院に名前を付け、最初の資金とクドッシュの額を決めましょう。部屋やアイテム、アップグレードを研究とクドッシュで解放していくか、最初からすべて使えるようにするかも選べます。目標とチャレンジを設定することも、すべてオフにして自分なりの楽しみ方を見つけることもできます。どんな種類の病気に立ち向かうかを選び、患者の来院ペースを決めて、そのほかの設定も調整しましょう。\n\n準備ができたら「開始」ボタンをクリックして、新しい病院を開業しましょう。サンドボックスの病院は「マイ病院」タブですべて確認でき、それぞれの設定はあとからでも調整できます。"
+ },
+ "Menu/Sandbox/PatientArrivalRate_CS": {
+  "src": "69f8a1a3c4",
+  "ja": "患者の来院ペース"
+ },
+ "Menu/Sandbox/PatientArrivalRate_Tooltip": {
+  "src": "065a9399ad",
+  "ja": "患者が来院するペースにかかる補正です（病院レベルと評判による影響を反映した後に適用されます）。"
+ },
+ "Menu/Sandbox/Plots_AllOwned": {
+  "src": "b1c94ca2fb",
+  "ja": "すべて"
+ },
+ "Menu/Sandbox/Plots_CS": {
+  "src": "6f725601cc",
+  "ja": "所有区画"
+ },
+ "Menu/Sandbox/Plots_Default": {
+  "src": "7a1920d611",
+  "ja": "デフォルト"
+ },
+ "Menu/Sandbox/Publish": {
+  "src": "5a95a425f7",
+  "ja": "共有"
+ },
+ "Menu/Sandbox/Publish_Tooltip": {
+  "src": "9c62d28910",
+  "ja": "この病院をSteamワークショップにアップロードします"
+ },
+ "Menu/Sandbox/Reset": {
+  "src": "526d688f37",
+  "ja": "リセット"
+ },
+ "Menu/Sandbox/Rooms_CS": {
+  "src": "769782797d",
+  "ja": "部屋"
+ },
+ "Menu/Sandbox/Sandbox": {
+  "src": "2652eec977",
+  "ja": "サンドボックス"
+ },
+ "Menu/Sandbox/SandboxMenu": {
+  "src": "3d3ab41146",
+  "ja": "サンドボックスメニュー"
+ },
+ "Menu/Sandbox/SelectHospital": {
+  "src": "06b9045d18",
+  "ja": "病院を選択"
+ },
+ "Menu/Sandbox/SelectMap": {
+  "src": "c1095c7656",
+  "ja": "地図を選択"
+ },
+ "Menu/Sandbox/Temperature_CS": {
+  "src": "ee7a8e2622",
+  "ja": "温度"
+ },
+ "Menu/Sandbox/Temperature_Cold": {
+  "src": "1a3c2e99e5",
+  "ja": "寒い"
+ },
+ "Menu/Sandbox/Temperature_Hot": {
+  "src": "4194726ee3",
+  "ja": "暑い"
+ },
+ "Menu/Sandbox/Temperature_Temperate": {
+  "src": "e83280629e",
+  "ja": "温暖"
+ },
+ "Menu/Sandbox/Temperature_VeryCold": {
+  "src": "0028803893",
+  "ja": "とても寒い"
+ },
+ "Menu/Sandbox/Temperature_VeryHot": {
+  "src": "7aa67617df",
+  "ja": "とても暑い"
+ },
+ "Menu/Sandbox/Title": {
+  "src": "d9b113c93b",
+  "ja": "サンドボックス：フリープレイ"
+ },
+ "Menu/Sandbox/UnlockAll": {
+  "src": "e136265049",
+  "ja": "すべて解放済み"
+ },
+ "Menu/Sandbox/UnlockWithKudosh": {
+  "src": "190933f731",
+  "ja": "クドッシュで解放"
+ },
+ "Menu/Sandbox/UnlockWithResearch": {
+  "src": "e6659995f2",
+  "ja": "研究で解放"
+ },
+ "Menu/Sandbox/Upgrades_CS": {
+  "src": "240f9686ef",
+  "ja": "アップグレード"
+ },
+ "Menu/Sandbox/UsesUnpublishedLocalUGC_Tooltip": {
+  "src": "0e56d34699",
+  "ja": "このユーザー作成コンテンツは、あなたのパソコンにしかありません。ほかの人にも使ってほしい場合は、このサンドボックスのセーブデータを共有する前に公開しておきましょう！"
+ },
+ "Menu/Sandbox/UsesUnpublishedUGC_Tooltip": {
+  "src": "a400da4109",
+  "ja": "このユーザー作成コンテンツは、セーブデータを共有したユーザーのパソコンにしかないため、読み込めません。"
+ },
+ "Menu/SaveSlotScreen/Corrupt_CS": {
+  "src": "6e25aa27fc",
+  "ja": "破損"
+ },
+ "Menu/SaveSlotScreen/Corrupt_Description_CS": {
+  "src": "eebee82e0f",
+  "ja": "このキャリアのセーブデータは破損しているようで、読み込めません。\n\nキャリアを最初からやり直すか、古いバックアップから復元するか、support.sega.co.ukにアクセスして解決策を確認したり、問題を報告したりしてください。"
+ },
+ "Menu/Saving...": {
+  "src": "eedf6b8bfc",
+  "ja": "セーブ中…"
+ },
+ "Menu/Select/Patient/Boredom": {
+  "src": "6438531e07",
+  "ja": "退屈"
+ },
+ "Menu/Select/Patient/Discharge": {
+  "src": "2a10b47fb4",
+  "ja": "退院させる"
+ },
+ "Menu/Select/Patient/TreatmentInfo": {
+  "src": "131a033886",
+  "ja": "治療情報"
+ },
+ "Menu/Select/Patient/Triage": {
+  "src": "2665b3dd87",
+  "ja": "トリアージ"
+ },
+ "Menu/Select/Research/Move": {
+  "src": "6bc362dbf4",
+  "ja": "移動"
+ },
+ "Menu/Select/Research/Sell": {
+  "src": "3068c5a98c",
+  "ja": "売却"
+ },
+ "Menu/Select/Research/Shelve": {
+  "src": "1d4a5523b5",
+  "ja": "棚上げ"
+ },
+ "Menu/Select/Room/Attractiveness": {
+  "src": "f779ac0728",
+  "ja": "魅力"
+ },
+ "Menu/Select/Room/Edit": {
+  "src": "7dce122004",
+  "ja": "編集"
+ },
+ "Menu/Select/Room/Hygiene": {
+  "src": "38a12a3858",
+  "ja": "衛生"
+ },
+ "Menu/Select/Room/Objects": {
+  "src": "c8308b1eba",
+  "ja": "設置物"
+ },
+ "Menu/Select/Room/Queue": {
+  "src": "722ad2d05e",
+  "ja": "待ち列"
+ },
+ "Menu/Select/Room/SelectQualification": {
+  "src": "9e222f70f1",
+  "ja": "教える資格を選択"
+ },
+ "Menu/Select/Staff/All_CS": {
+  "src": "b1c94ca2fb",
+  "ja": "すべて"
+ },
+ "Menu/Select/Staff/AreYouSureFire_CS": {
+  "src": "5663d69b8a",
+  "ja": "{[STAFF]}を解雇してもよろしいですか？"
+ },
+ "Menu/Select/Staff/Assistants_CS": {
+  "src": "32ffef5d9c",
+  "ja": "アシスタント"
+ },
+ "Menu/Select/Staff/Decor": {
+  "src": "e953e8671d",
+  "ja": "装飾"
+ },
+ "Menu/Select/Staff/Doctors_CS": {
+  "src": "f77ccbdb20",
+  "ja": "医師"
+ },
+ "Menu/Select/Staff/FireStaffNotification_CS": {
+  "src": "ea0553ed94",
+  "ja": "スタッフを解雇"
+ },
+ "Menu/Select/Staff/Hunger": {
+  "src": "5994ce026a",
+  "ja": "空腹"
+ },
+ "Menu/Select/Staff/Hygiene": {
+  "src": "38a12a3858",
+  "ja": "衛生"
+ },
+ "Menu/Select/Staff/Janitors_CS": {
+  "src": "0fbe8ecb76",
+  "ja": "用務員"
+ },
+ "Menu/Select/Staff/Nurses_CS": {
+  "src": "bee801c6a2",
+  "ja": "看護師"
+ },
+ "Menu/Select/Staff/Thirst": {
+  "src": "8ec5c0777f",
+  "ja": "喉の渇き"
+ },
+ "Menu/Select/Staff/Toilet": {
+  "src": "151ba3f7db",
+  "ja": "トイレ"
+ },
+ "Menu/Select/Staff/Warmth": {
+  "src": "dbd44e8855",
+  "ja": "暖かさ"
+ },
+ "Menu/Select/Staff/XP": {
+  "src": "9b57db6e9d",
+  "ja": "経験値"
+ },
+ "Menu/SelectMenuPatient/OpenMessage_CS": {
+  "src": "dc4c18482d",
+  "ja": "メッセージを開く"
+ },
+ "Menu/SelectMenuPatient/QueueDown_CS": {
+  "src": "129585d97a",
+  "ja": "待ち列の後ろへ"
+ },
+ "Menu/SelectMenuPatient/QueueUp_CS": {
+  "src": "bafd87bf6c",
+  "ja": "待ち列の前へ"
+ },
+ "Menu/SelectMenuPatient/SendHome_CS": {
+  "src": "d00629758f",
+  "ja": "帰宅させる"
+ },
+ "Menu/SelectMenuPatient/Triage_CS": {
+  "src": "2665b3dd87",
+  "ja": "トリアージ"
+ },
+ "Menu/SelectMenuPatient/Vaccinate_CS": {
+  "src": "06461e5bb4",
+  "ja": "ワクチン接種"
+ },
+ "Menu/Select_BuyHospitalPlot_CS": {
+  "src": "a8416feb07",
+  "ja": "病院の区画を購入"
+ },
+ "Menu/Select_HospitalPlot_CS": {
+  "src": "1fc588b6e1",
+  "ja": "建設日数：{[DAYS]}\n区画の広さ：{[SIZE]}m<sup>2</sup>"
+ },
+ "Menu/Select_Patient_ChanceOfCuring_CS": {
+  "src": "bf669f3132",
+  "ja": "治癒率：{[MIN]}～{[MAX]}%"
+ },
+ "Menu/Select_Research_SelectProject_CS": {
+  "src": "0ab4e48e0a",
+  "ja": "プロジェクトを選択"
+ },
+ "Menu/Select_Room_Close_CS": {
+  "src": "d3d2e61733",
+  "ja": "閉鎖"
+ },
+ "Menu/Select_Room_Open_CS": {
+  "src": "c3bf447eab",
+  "ja": "開放"
+ },
+ "Menu/Select_Room_StatusClosed_CS": {
+  "src": "6f0354bce7",
+  "ja": "状態：閉鎖中"
+ },
+ "Menu/Select_Room_StatusOpen_CS": {
+  "src": "b20868344d",
+  "ja": "状態：開放中"
+ },
+ "Menu/Select_StartPlotChallenge": {
+  "src": "0f7a8ce53a",
+  "ja": "チャレンジ開始"
+ },
+ "Menu/SelectedHospital/FriendsPlaying": {
+  "src": "250f1e58a9",
+  "ja": "この病院をプレイしたフレンド"
+ },
+ "Menu/SelectedHospital/HospitalAgeDisplayMonthsOnly_CS": {
+  "src": "8506a3f84c",
+  "ja": "開業期間：{[MONTHS_STRING]}"
+ },
+ "Menu/SelectedHospital/HospitalAgeDisplayYearsAndMonths_CS": {
+  "src": "c37382defc",
+  "ja": "開業期間：{[YEARS_STRING]}{[MONTHS_STRING]}"
+ },
+ "Menu/SelectedHospital/HospitalAgeDisplayYearsOnly_CS": {
+  "src": "979a942f89",
+  "ja": "開業期間：{[YEARS_STRING]}"
+ },
+ "Menu/SelectedHospital/HospitalAgeMonths_CS": {
+  "src": "fe76a1e0f8",
+  "ja": "{[MONTHS]}か月[i2p_One]{[MONTHS]}か月"
+ },
+ "Menu/SelectedHospital/HospitalAgeYears_CS": {
+  "src": "c7d6ff3cfe",
+  "ja": "{[YEARS]}年[i2p_One]{[YEARS]}年"
+ },
+ "Menu/SelectedHospital/HospitalDate_CS": {
+  "src": "3d0df82ce2",
+  "ja": "病院内の日付"
+ },
+ "Menu/StafPayReview/YearlyCashFlow_CS": {
+  "src": "60a2a15d57",
+  "ja": "年間収支"
+ },
+ "Menu/StafPayReview/YearlyIncome_CS": {
+  "src": "e4e95b5d26",
+  "ja": "年間収入"
+ },
+ "Menu/StafPayReview/YearlyWages_CS": {
+  "src": "c0eca9f10f",
+  "ja": "年間給与"
+ },
+ "Menu/Staff Menu/Ability": {
+  "src": "698dcef315",
+  "ja": "能力"
+ },
+ "Menu/Staff Menu/JobToggle/AllowedQualification_CS": {
+  "src": "e6fcb1d5d0",
+  "ja": "{[JOB]}：許可\n{[QUALIFICATION]}の資格あり"
+ },
+ "Menu/Staff Menu/JobToggle/Allowed_CS": {
+  "src": "e498e778a5",
+  "ja": "{[JOB]}：許可"
+ },
+ "Menu/Staff Menu/JobToggle/LockedAllowed_CS": {
+  "src": "985e6386f0",
+  "ja": "{[JOB]}：許可\nロデリックは働ける場所ならどこでも働きます。"
+ },
+ "Menu/Staff Menu/JobToggle/LockedQualification_CS": {
+  "src": "d3734dbc56",
+  "ja": "{[JOB]}：許可\n{[QUALIFICATION]}の資格あり\nロデリックは働ける場所ならどこでも働きます。"
+ },
+ "Menu/Staff Menu/JobToggle/NotAllowedQualification_CS": {
+  "src": "bc52bbfc38",
+  "ja": "{[JOB]}：不許可\n{[QUALIFICATION]}の資格あり"
+ },
+ "Menu/Staff Menu/JobToggle/NotAllowed_CS": {
+  "src": "a5d090e4e9",
+  "ja": "{[JOB]}：不許可"
+ },
+ "Menu/Staff Menu/JobToggle/Unqualified_CS": {
+  "src": "0319205e91",
+  "ja": "{[JOB]}：対象外\n{[QUALIFICATION]}の資格なし"
+ },
+ "Menu/Staff Menu/OtherOutgoings": {
+  "src": "9e54e8f8e3",
+  "ja": "その他の支出"
+ },
+ "Menu/Staff Menu/PaySatisfaction": {
+  "src": "5a1f235c60",
+  "ja": "給与満足度"
+ },
+ "Menu/Staff Menu/RevertChanges": {
+  "src": "23ed9d039f",
+  "ja": "変更を元に戻す"
+ },
+ "Menu/Staff Menu/Satisfaction": {
+  "src": "70d0c3282a",
+  "ja": "満足度"
+ },
+ "Menu/Staff Menu/SatisfyPayRequest": {
+  "src": "c78e8b46ce",
+  "ja": "昇給要求に応じる"
+ },
+ "Menu/Staff Menu/SatisfyPayRequests": {
+  "src": "ce016ebe75",
+  "ja": "昇給要求に\n応じる"
+ },
+ "Menu/Staff Menu/SatisyAllPayRequests": {
+  "src": "8b0cfeb48b",
+  "ja": "すべての昇給要求に応じる"
+ },
+ "Menu/Staff Menu/StaffHappiness": {
+  "src": "edccf286cc",
+  "ja": "幸福度"
+ },
+ "Menu/Staff Menu/StaffName": {
+  "src": "e4da523b09",
+  "ja": "スタッフ名"
+ },
+ "Menu/Staff Menu/YearlyCashFlow": {
+  "src": "1560add700",
+  "ja": "12か月の利益"
+ },
+ "Menu/Staff Menu/YearlyIncome": {
+  "src": "2cbe01397b",
+  "ja": "12か月の収入"
+ },
+ "Menu/Staff Menu/YearlyWages": {
+  "src": "336fe135e9",
+  "ja": "年間給与"
+ },
+ "Menu/StaffCustomisation/AmazonPromo_Ninja": {
+  "src": "f0812e7a67",
+  "ja": "ステルスモード"
+ },
+ "Menu/StaffCustomisation/ApplyToAllAssistantsButton": {
+  "src": "a1b43c1055",
+  "ja": "全アシスタントに適用"
+ },
+ "Menu/StaffCustomisation/ApplyToAllDoctorsButton": {
+  "src": "4af04227e5",
+  "ja": "全医師に適用"
+ },
+ "Menu/StaffCustomisation/ApplyToAllJanitorsButton": {
+  "src": "0b97635585",
+  "ja": "全用務員に適用"
+ },
+ "Menu/StaffCustomisation/ApplyToAllNursesButton": {
+  "src": "c7de0314f1",
+  "ja": "全看護師に適用"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Bunny": {
+  "src": "44f0f94bb2",
+  "ja": "うさ耳"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_DayOfTheDead": {
+  "src": "c9ac590907",
+  "ja": "お祭りフェイス"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Disguise": {
+  "src": "bc09eb2b85",
+  "ja": "謎の仮面"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Drinks": {
+  "src": "643f5581ab",
+  "ja": "のんべえヘッド"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Horse": {
+  "src": "f9990c19cf",
+  "ja": "馬マスク"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Venetian": {
+  "src": "73f9291d56",
+  "ja": "仮面舞踏会の仮面"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Viking": {
+  "src": "fbc4a5fbd5",
+  "ja": "ツノツノ兜"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Wizard": {
+  "src": "ede8de9a01",
+  "ja": "魔法使いのヒゲ"
+ },
+ "Menu/StaffCustomisation/FancyDress_Pack_Head_Wolf": {
+  "src": "2bf3740608",
+  "ja": "オオカミの被り物"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_60s": {
+  "src": "62ab18cd31",
+  "ja": "イカした装い"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_70s": {
+  "src": "9f594739fe",
+  "ja": "ディスコショール"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_80s": {
+  "src": "c55eff7ac3",
+  "ja": "ナウいレジャー服"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_90s": {
+  "src": "c8923ac9b3",
+  "ja": "スパイシースモック"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Egyptian": {
+  "src": "2053d173d6",
+  "ja": "ピラミッドの夢"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Fish": {
+  "src": "d60025060e",
+  "ja": "なんだか生臭い"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Ninja": {
+  "src": "22d1b6c588",
+  "ja": "忍び装束"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Penguin": {
+  "src": "f6dbb6bc83",
+  "ja": "ペンギンスーツ"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Pirate": {
+  "src": "986f0463c5",
+  "ja": "海の荒くれ者"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Roman": {
+  "src": "21a3cf0f2a",
+  "ja": "ローマン・<nobr>スキャンダル</nobr>"
+ },
+ "Menu/StaffCustomisation/FanyDress_Pack_Outfit_Zombie": {
+  "src": "b1ccf8ea02",
+  "ja": "死にかけトレンド"
+ },
+ "Menu/StaffCustomisation/Options/Assistant_V2": {
+  "src": "9f87f02f2d",
+  "ja": "反転カラー"
+ },
+ "Menu/StaffCustomisation/Options/Assistant_V3": {
+  "src": "22476a95c1",
+  "ja": "<nobr>ゴドリックのおすすめ</nobr>"
+ },
+ "Menu/StaffCustomisation/Options/Assistant_V4": {
+  "src": "92ec1f5e8b",
+  "ja": "なす紺"
+ },
+ "Menu/StaffCustomisation/Options/Assistant_V5": {
+  "src": "ff71ff25b2",
+  "ja": "レモン"
+ },
+ "Menu/StaffCustomisation/Options/Assistant_V6": {
+  "src": "c8c012313f",
+  "ja": "ミッドナイト"
+ },
+ "Menu/StaffCustomisation/Options/Default": {
+  "src": "7a1920d611",
+  "ja": "デフォルト"
+ },
+ "Menu/StaffCustomisation/Options/Doctor_V2": {
+  "src": "6ed1a9c192",
+  "ja": "青の縁取り"
+ },
+ "Menu/StaffCustomisation/Options/Doctor_V3": {
+  "src": "187c060c7a",
+  "ja": "緑の縁取り"
+ },
+ "Menu/StaffCustomisation/Options/Doctor_V4": {
+  "src": "b5d0fea823",
+  "ja": "グレーの<nobr>胴ストライプ</nobr>"
+ },
+ "Menu/StaffCustomisation/Options/Doctor_V5": {
+  "src": "b16d3e36f7",
+  "ja": "オレンジの<nobr>袖ストライプ</nobr>"
+ },
+ "Menu/StaffCustomisation/Options/Doctor_V6": {
+  "src": "0985112334",
+  "ja": "ターコイズの<nobr>袖ストライプ</nobr>"
+ },
+ "Menu/StaffCustomisation/Options/Janitor_V2": {
+  "src": "2716c1e477",
+  "ja": "色あせ"
+ },
+ "Menu/StaffCustomisation/Options/Janitor_V3": {
+  "src": "a18366b217",
+  "ja": "濃いめ"
+ },
+ "Menu/StaffCustomisation/Options/Janitor_V4": {
+  "src": "22526974c1",
+  "ja": "さらに濃いめ"
+ },
+ "Menu/StaffCustomisation/Options/Janitor_V5": {
+  "src": "74da984659",
+  "ja": "よく目立つイエロー"
+ },
+ "Menu/StaffCustomisation/Options/Janitor_V6": {
+  "src": "7e4507e79a",
+  "ja": "よく目立つオレンジ"
+ },
+ "Menu/StaffCustomisation/Options/JingleJam_Santa": {
+  "src": "ea83037156",
+  "ja": "ジングルパジャマ"
+ },
+ "Menu/StaffCustomisation/Options/Nurse_V2": {
+  "src": "d382816a3c",
+  "ja": "グリーン"
+ },
+ "Menu/StaffCustomisation/Options/Nurse_V3": {
+  "src": "b9ba865fec",
+  "ja": "パープル"
+ },
+ "Menu/StaffCustomisation/Options/Nurse_V4": {
+  "src": "3025d54e30",
+  "ja": "ペールグリーン"
+ },
+ "Menu/StaffCustomisation/Options/Nurse_V5": {
+  "src": "5d8788d1b2",
+  "ja": "ペールブルー"
+ },
+ "Menu/StaffCustomisation/Options/Nurse_V6": {
+  "src": "9f87f02f2d",
+  "ja": "反転カラー"
+ },
+ "Menu/StaffCustomisation/Sonic30th_Pack_Outfit_Amy": {
+  "src": "705da23959",
+  "ja": "エイミー"
+ },
+ "Menu/StaffCustomisation/Sonic30th_Pack_Outfit_Knuckles": {
+  "src": "a197e6ffe8",
+  "ja": "ナックルズ"
+ },
+ "Menu/StaffCustomisation/Sonic30th_Pack_Outfit_Sonic": {
+  "src": "95fee4bed6",
+  "ja": "ソニック"
+ },
+ "Menu/StaffCustomisation/Sonic30th_Pack_Outfit_Tails": {
+  "src": "546ba6c8ce",
+  "ja": "テイルス"
+ },
+ "Menu/StaffCustomisation/Title": {
+  "src": "1436f367bf",
+  "ja": "スタッフカスタマイズ"
+ },
+ "Menu/StaffJobs/Level": {
+  "src": "a0db49ba47",
+  "ja": "レベル"
+ },
+ "Menu/StaffJobs/NewApplicantInDays": {
+  "src": "e6206664a0",
+  "ja": "次の応募者まで"
+ },
+ "Menu/StaffJobs/Qualifications": {
+  "src": "96af06d6c1",
+  "ja": "資格"
+ },
+ "Menu/StaffPayReview/AllPayIncrease_CS": {
+  "src": "5641305c4e",
+  "ja": "全員の給料{0}"
+ },
+ "Menu/TimeAndStats/FastForward": {
+  "src": "e5574f24bc",
+  "ja": "高速"
+ },
+ "Menu/TimeAndStats/Month_Expenses_Amount": {
+  "src": "2d4ca8516f",
+  "ja": "支出：{[AMOUNT]}"
+ },
+ "Menu/TimeAndStats/Month_NetIncome_Amount": {
+  "src": "0663c43893",
+  "ja": "損益：{[AMOUNT]}"
+ },
+ "Menu/TimeAndStats/Month_Revenue_Amount": {
+  "src": "5403d2d48d",
+  "ja": "収入：{[AMOUNT]}"
+ },
+ "Menu/TimeAndStats/NormalSpeed": {
+  "src": "d35731645e",
+  "ja": "通常速度"
+ },
+ "Menu/TimeAndStats/Pause": {
+  "src": "105b296a83",
+  "ja": "一時停止"
+ },
+ "Menu/TimeAndStats/PrestigeLevel_CS": {
+  "src": "a0db49ba47",
+  "ja": "レベル"
+ },
+ "Menu/TimeAndStats/SlowSpeed": {
+  "src": "ee583034c9",
+  "ja": "低速"
+ },
+ "Menu/TimeAndStats/Total_Silver": {
+  "src": "c028b8c923",
+  "ja": "クドッシュ：{[AMOUNT]}"
+ },
+ "Menu/Training/ButtonReset": {
+  "src": "526d688f37",
+  "ja": "リセット"
+ },
+ "Menu/Training/ButtonStartTraining": {
+  "src": "8acff43d01",
+  "ja": "研修を開始"
+ },
+ "Menu/Training/CoursesAvailable": {
+  "src": "974c90cd63",
+  "ja": "受講可能なコース"
+ },
+ "Menu/Training/GuestTrainerCostCannotAfford_CS": {
+  "src": "2fadbd6a73",
+  "ja": "費用：<color=red>{[UPFRONTCOST]}</color> + 研修生1人につき{[TRAININGCOST]}"
+ },
+ "Menu/Training/GuestTrainerCost_CS": {
+  "src": "24d78d634a",
+  "ja": "費用：{[UPFRONTCOST]} + 研修生1人につき{[TRAININGCOST]}"
+ },
+ "Menu/Training/GuestTrainer_Name_F_CS": {
+  "src": "7acc71d2de",
+  "ja": "ゲスト講師"
+ },
+ "Menu/Training/GuestTrainer_Name_M_CS": {
+  "src": "7acc71d2de",
+  "ja": "ゲスト講師"
+ },
+ "Menu/Training/NoneAvailable": {
+  "src": "38ce64ff1a",
+  "ja": "該当なし"
+ },
+ "Menu/Training/Room_Lacks_Power_Tooltip": {
+  "src": "8622a3211e",
+  "ja": "使用できる研修室がありません"
+ },
+ "Menu/Training/SelectACourse": {
+  "src": "a7b6d324dc",
+  "ja": "コースを選択"
+ },
+ "Menu/Training/SelectATrainee": {
+  "src": "1ecc70aff3",
+  "ja": "研修生を選択"
+ },
+ "Menu/Training/SelectATrainer": {
+  "src": "db8ad9385d",
+  "ja": "講師を選択"
+ },
+ "Menu/Training/StartATrainingCourse": {
+  "src": "b0bcd31170",
+  "ja": "研修コースを開始"
+ },
+ "Menu/Training/ToolTip_TraineeLearningSpeed_CS": {
+  "src": "efe77c30db",
+  "ja": "学習速度：{[SPEED]}"
+ },
+ "Menu/Training/ToolTip_TrainerTeachingSpeed_CS": {
+  "src": "3ab1d0bb1a",
+  "ja": "指導速度：{[SPEED]}"
+ },
+ "Menu/Training/Trained": {
+  "src": "d46e524806",
+  "ja": "研修済み"
+ },
+ "Menu/Training/TraineeSlotAvailable": {
+  "src": "0bf09e6bb1",
+  "ja": "空きあり"
+ },
+ "Menu/Training/Trainees": {
+  "src": "050082ddbf",
+  "ja": "研修生"
+ },
+ "Menu/Training/TraineesAvailable": {
+  "src": "8b3d6ba3a9",
+  "ja": "受講可能な研修生"
+ },
+ "Menu/Training/TrainersAvailable": {
+  "src": "1a326738b1",
+  "ja": "指導可能な講師"
+ },
+ "Menu/Training/TrainingCourseDaysRemainingUnknown_CS": {
+  "src": "2410608041",
+  "ja": "予想期間：不明"
+ },
+ "Menu/Training/TrainingCourseDaysRemaining_CS": {
+  "src": "9183a1428f",
+  "ja": "予想期間：{[DAYS]}日[i2p_One]予想期間：{[DAYS]}日"
+ },
+ "Menu/Training/TrainingCourseDaysRemaining_Range_CS": {
+  "src": "b03776156e",
+  "ja": "予想期間：{[MIN]}～{[MAX]}日"
+ },
+ "Menu/Training/TrainingGuestTrainerCompletionFees_CS": {
+  "src": "f652ba13a2",
+  "ja": "受講料"
+ },
+ "Menu/Training/TrainingGuestTrainerTrainees_CS": {
+  "src": "050082ddbf",
+  "ja": "研修生"
+ },
+ "Menu/Training/TrainingGuestTrainerUnaffordable_CS": {
+  "src": "15915533cf",
+  "ja": "資金不足"
+ },
+ "Menu/Training/TrainingGuestTrainerUpfrontCost_CS": {
+  "src": "d7cf47f45e",
+  "ja": "前払い金"
+ },
+ "Menu/Training/TrainingRooms": {
+  "src": "82a6a9a979",
+  "ja": "研修室"
+ },
+ "Menu/UGC/BrowseSteamWorkshop": {
+  "src": "582e4fc157",
+  "ja": "Steamワークショップを閲覧"
+ },
+ "Menu/UGC/Button_BrowseSteamWorkshop": {
+  "src": "f1fd3e660e",
+  "ja": "ワークショップを閲覧"
+ },
+ "Menu/UGC/Button_Create_CS": {
+  "src": "686e697538",
+  "ja": "作成"
+ },
+ "Menu/UGC/Button_Delete": {
+  "src": "f2a6c498fb",
+  "ja": "削除"
+ },
+ "Menu/UGC/Button_Publish": {
+  "src": "110a4b01be",
+  "ja": "公開"
+ },
+ "Menu/UGC/Button_Publish_Tooltip": {
+  "src": "fc20ebc3a3",
+  "ja": "Steamワークショップに公開"
+ },
+ "Menu/UGC/Button_Refresh": {
+  "src": "63a6a88c06",
+  "ja": "再読み込み"
+ },
+ "Menu/UGC/Button_Subscribe": {
+  "src": "b26917587d",
+  "ja": "<nobr>サブスクライブ</nobr>"
+ },
+ "Menu/UGC/Button_Subscribe_All": {
+  "src": "24cc46a6e0",
+  "ja": "すべてサブスクライブ"
+ },
+ "Menu/UGC/Button_Update_CS": {
+  "src": "06933067aa",
+  "ja": "更新"
+ },
+ "Menu/UGC/Button_Workshop": {
+  "src": "8e5d9dbc85",
+  "ja": "ワークショップ"
+ },
+ "Menu/UGC/ContentType/Floor_CS": {
+  "src": "f3f6d0343d",
+  "ja": "床"
+ },
+ "Menu/UGC/ContentType/Item_CS": {
+  "src": "7d74f3b92b",
+  "ja": "アイテム"
+ },
+ "Menu/UGC/ContentType/MusicPack_CS": {
+  "src": "188618bae3",
+  "ja": "ミュージックパック"
+ },
+ "Menu/UGC/ContentType/Picture/AwardOffice_CS": {
+  "src": "dddf176c0a",
+  "ja": "四角い額縁"
+ },
+ "Menu/UGC/ContentType/Picture/Canvas_CS": {
+  "src": "6ea5359e01",
+  "ja": "キャンバス"
+ },
+ "Menu/UGC/ContentType/Picture/FrameExpensive_CS": {
+  "src": "1fc42c0619",
+  "ja": "高級額縁"
+ },
+ "Menu/UGC/ContentType/Picture/Frame_CS": {
+  "src": "dcb5465d4d",
+  "ja": "木製額縁"
+ },
+ "Menu/UGC/ContentType/Picture/Poster_CS": {
+  "src": "9157994442",
+  "ja": "ポスター"
+ },
+ "Menu/UGC/ContentType/Picture_CS": {
+  "src": "8ae5811be1",
+  "ja": "絵画"
+ },
+ "Menu/UGC/ContentType/Rug/Circle_CS": {
+  "src": "30954d9008",
+  "ja": "円形"
+ },
+ "Menu/UGC/ContentType/Rug/Corner_CS": {
+  "src": "45671f70ac",
+  "ja": "コーナー"
+ },
+ "Menu/UGC/ContentType/Rug/Long_CS": {
+  "src": "8394f0347c",
+  "ja": "ロング"
+ },
+ "Menu/UGC/ContentType/Rug/Oval_CS": {
+  "src": "01733ae48f",
+  "ja": "楕円"
+ },
+ "Menu/UGC/ContentType/Rug/Standard_CS": {
+  "src": "eb6d8ae6f2",
+  "ja": "標準"
+ },
+ "Menu/UGC/ContentType/Rug_CS": {
+  "src": "54cc2e9045",
+  "ja": "ラグ"
+ },
+ "Menu/UGC/ContentType/SandboxHospital_CS": {
+  "src": "cc2ab63fd3",
+  "ja": "病院"
+ },
+ "Menu/UGC/ContentType/Wall_CS": {
+  "src": "94e8a49953",
+  "ja": "壁"
+ },
+ "Menu/UGC/Cost": {
+  "src": "20b4f77bd0",
+  "ja": "価格"
+ },
+ "Menu/UGC/Cost_Tooltip": {
+  "src": "cedfd93add",
+  "ja": "このアイテムの価格"
+ },
+ "Menu/UGC/Description": {
+  "src": "b5a7adde1a",
+  "ja": "説明"
+ },
+ "Menu/UGC/Description_Default": {
+  "src": "481dd436a1",
+  "ja": "アイテムの説明を入力…"
+ },
+ "Menu/UGC/IconImage": {
+  "src": "5fb297e1f8",
+  "ja": "アイコン画像"
+ },
+ "Menu/UGC/IconImage_Description": {
+  "src": "cf88b6aaaa",
+  "ja": "アイコンに使う画像ファイルを選択します"
+ },
+ "Menu/UGC/IconImage_Reset": {
+  "src": "84ba91a7cf",
+  "ja": "デフォルト画像に戻す"
+ },
+ "Menu/UGC/Image": {
+  "src": "be53a0541a",
+  "ja": "画像"
+ },
+ "Menu/UGC/ImageBrowser/ImageFiles_CS": {
+  "src": "d8f5cf0a99",
+  "ja": "画像ファイル"
+ },
+ "Menu/UGC/ImageBrowser/MusicFiles_CS": {
+  "src": "a559f36ad1",
+  "ja": "音楽ファイル"
+ },
+ "Menu/UGC/ImageBrowser/SelectIconImage_CS": {
+  "src": "12ea28df56",
+  "ja": "アイコン画像を選択"
+ },
+ "Menu/UGC/ImageBrowser/SelectImage_CS": {
+  "src": "be67072b92",
+  "ja": "画像を選択"
+ },
+ "Menu/UGC/ImageBrowser/SelectMusicFiles_CS": {
+  "src": "e67f30c9e1",
+  "ja": "音楽ファイルを選択"
+ },
+ "Menu/UGC/ImageBrowser/SelectPreviewImage_CS": {
+  "src": "fb393cee20",
+  "ja": "プレビュー画像を選択"
+ },
+ "Menu/UGC/Image_Description": {
+  "src": "1ef8977c56",
+  "ja": "このアイテムに使う画像ファイルを選択します"
+ },
+ "Menu/UGC/Image_OpenImageBrowser": {
+  "src": "b69d6b379b",
+  "ja": "画像ブラウザーを開く"
+ },
+ "Menu/UGC/Image_Rotate": {
+  "src": "3709c02469",
+  "ja": "画像を回転"
+ },
+ "Menu/UGC/Image_SelectionArea_Confirm_CS": {
+  "src": "51315b8656",
+  "ja": "画像の選択範囲を確定"
+ },
+ "Menu/UGC/Image_SelectionArea_Edit_CS": {
+  "src": "9669123743",
+  "ja": "画像の選択範囲を編集"
+ },
+ "Menu/UGC/Items/EditItem_CS": {
+  "src": "2b311fcc9a",
+  "ja": "アイテムデータを編集"
+ },
+ "Menu/UGC/Items/Title_Item_Create_CS": {
+  "src": "413bb06ea4",
+  "ja": "アイテムを作成"
+ },
+ "Menu/UGC/Items/Title_Item_Update_CS": {
+  "src": "78af00d843",
+  "ja": "アイテムを更新"
+ },
+ "Menu/UGC/Items/Title_MusicPack_Create_CS": {
+  "src": "cdcd630afa",
+  "ja": "ミュージックパックを作成"
+ },
+ "Menu/UGC/Items/Title_MusicPack_Update_CS": {
+  "src": "df490a9053",
+  "ja": "ミュージックパックを更新"
+ },
+ "Menu/UGC/Items/Title_Picture_Create_CS": {
+  "src": "335ff4e7d9",
+  "ja": "絵画を作成"
+ },
+ "Menu/UGC/Items/Title_Picture_Update_CS": {
+  "src": "c390c37b0d",
+  "ja": "絵画を更新"
+ },
+ "Menu/UGC/Items/Title_Rug_Create_CS": {
+  "src": "3d2f11fc91",
+  "ja": "ラグを作成"
+ },
+ "Menu/UGC/Items/Title_Rug_Update_CS": {
+  "src": "ab2c9dda8e",
+  "ja": "ラグを更新"
+ },
+ "Menu/UGC/Items/UGCButtonTooltip": {
+  "src": "09b61009de",
+  "ja": "アイテムの作成・共有・ダウンロード"
+ },
+ "Menu/UGC/Items/ViewInSteamWorkshop_CS": {
+  "src": "ed3e303ed1",
+  "ja": "Steamワークショップで見る"
+ },
+ "Menu/UGC/Kudosh": {
+  "src": "8974f8e6d9",
+  "ja": "クドッシュ"
+ },
+ "Menu/UGC/Kudosh_Tooltip": {
+  "src": "59009b0ee1",
+  "ja": "このアイテムの解放に必要なクドッシュ"
+ },
+ "Menu/UGC/Misc/ContentSourceLocal_CS": {
+  "src": "e44ca051cb",
+  "ja": "<color=#0000FF>ローカルで作成したコンテンツ</color>"
+ },
+ "Menu/UGC/Misc/ContentSourceWorkshop_CS": {
+  "src": "105eadf151",
+  "ja": "<color=#0000FF>ワークショップからダウンロード</color>"
+ },
+ "Menu/UGC/MissingItem_Name_CS": {
+  "src": "6d548d7b7e",
+  "ja": "見つからないユーザー作成アイテム"
+ },
+ "Menu/UGC/MusicPack/Messages/AtLeastOneTrackBody_CS": {
+  "src": "3d4991a0b9",
+  "ja": "少なくとも1曲は有効にしてください！"
+ },
+ "Menu/UGC/MusicPack/Messages/AtLeastOneTrackTitle_CS": {
+  "src": "c00234367d",
+  "ja": "プレイリストエラー"
+ },
+ "Menu/UGC/MusicPack/Messages/DuplicateMusicPackItemsBody_CS": {
+  "src": "8bf2653a5f",
+  "ja": "ファイル名が重複している曲が見つかったため、その曲はパックに追加しませんでした"
+ },
+ "Menu/UGC/MusicPack/Messages/DuplicateMusicPackItemsTitle_CS": {
+  "src": "df43ec0e43",
+  "ja": "ミュージックパックのアイテム"
+ },
+ "Menu/UGC/MusicPack/Messages/MusicPackItemsLimitBody_CS": {
+  "src": "cc39d3ba42",
+  "ja": "ミュージックパックに追加できる曲数の上限（{0}曲）に達しました"
+ },
+ "Menu/UGC/MusicPack/Messages/MusicPackItemsLimitTitle_CS": {
+  "src": "df43ec0e43",
+  "ja": "ミュージックパックのアイテム"
+ },
+ "Menu/UGC/MusicPack/Messages/ResetMusicListBody_CS": {
+  "src": "62a68f9e0d",
+  "ja": "外部のミュージックパックがすべて無効になり、ツーポイントラジオの曲がすべて有効になります！\n\n本当に続行しますか？"
+ },
+ "Menu/UGC/MusicPack/Messages/ResetMusicListTitle_CS": {
+  "src": "1a6495daad",
+  "ja": "曲リストをリセット"
+ },
+ "Menu/UGC/MusicPack/Messages/WorkshopPublishFailedBody_CS": {
+  "src": "7201527692",
+  "ja": "ワークショップへの公開処理がタイムアウトしました"
+ },
+ "Menu/UGC/MusicPack/Messages/WorkshopPublishFailedTitle_CS": {
+  "src": "c133180169",
+  "ja": "ワークショップへの公開に失敗"
+ },
+ "Menu/UGC/MusicPack/PlaybackModeSequential_CS": {
+  "src": "a7e82daa72",
+  "ja": "順番に再生"
+ },
+ "Menu/UGC/MusicPack/PlaybackModeShuffle_CS": {
+  "src": "e8b4b40ec3",
+  "ja": "シャッフル"
+ },
+ "Menu/UGC/MusicPack/Tooltip/AddTrack": {
+  "src": "14d59c8f4b",
+  "ja": "新しい曲を追加"
+ },
+ "Menu/UGC/MusicPack/Tooltip/CreateNewMusicPack": {
+  "src": "0e02fafd64",
+  "ja": "新しいミュージックパックを作成"
+ },
+ "Menu/UGC/MusicPack/Tooltip/EditLocalMusicPackItem": {
+  "src": "e1d651f329",
+  "ja": "ミュージックパックを編集"
+ },
+ "Menu/UGC/MusicPack/Tooltip/ExpandMusicPackItem": {
+  "src": "18477e701e",
+  "ja": "ミュージックパックの曲を展開／折りたたみ"
+ },
+ "Menu/UGC/MusicPack/Tooltip/RemoveTrack": {
+  "src": "a5b2ccf247",
+  "ja": "曲を削除"
+ },
+ "Menu/UGC/MusicPack/Tooltip/TrackAwaitingProcessing": {
+  "src": "378f324008",
+  "ja": "この曲は『ツーポイントホスピタル』のラジオで流すための処理待ちです！"
+ },
+ "Menu/UGC/MusicPack/Tooltip/TrackBeingProcessed": {
+  "src": "539a13a17e",
+  "ja": "この曲は現在、『ツーポイントホスピタル』のラジオで流すための処理中です！"
+ },
+ "Menu/UGC/MusicPack/Tooltip/TrackDecodeErrorsIcon": {
+  "src": "d7497c1427",
+  "ja": "デコード中にエラーが発生したため、この曲は再生できません。"
+ },
+ "Menu/UGC/MusicPack/TwoPointRadio_CS": {
+  "src": "4617dabe05",
+  "ja": "ツーポイントラジオ"
+ },
+ "Menu/UGC/MusicPack/UI/AddNewTrack": {
+  "src": "14d59c8f4b",
+  "ja": "新しい曲を追加"
+ },
+ "Menu/UGC/MusicPack/UI/ArtistNameLabel": {
+  "src": "66702261a4",
+  "ja": "アーティスト名"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListBackButton": {
+  "src": "0557fa923d",
+  "ja": "戻る"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListDefaultsButton": {
+  "src": "0aabf727ab",
+  "ja": "デフォルト"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListEditButton": {
+  "src": "7dce122004",
+  "ja": "編集"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListEditLabel": {
+  "src": "1feee53b56",
+  "ja": "曲リスト"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListPlaybackModeLabel": {
+  "src": "8dc55bfcd3",
+  "ja": "再生モード"
+ },
+ "Menu/UGC/MusicPack/UI/MusicListTitle": {
+  "src": "1feee53b56",
+  "ja": "曲リスト"
+ },
+ "Menu/UGC/MusicPack/UI/PackNameLabel": {
+  "src": "fd6c8f7e98",
+  "ja": "パック名"
+ },
+ "Menu/UGC/MusicPack/UI/SongTitleLabel": {
+  "src": "69f046034a",
+  "ja": "曲名"
+ },
+ "Menu/UGC/Name": {
+  "src": "49ee308734",
+  "ja": "名前"
+ },
+ "Menu/UGC/NameAndType_CS": {
+  "src": "377c576d6b",
+  "ja": "{[NAME]}（{[TYPE]}）"
+ },
+ "Menu/UGC/Name_Default": {
+  "src": "47786f8790",
+  "ja": "アイテム名を入力…"
+ },
+ "Menu/UGC/OpenSteamWorkshop": {
+  "src": "2de0456c1f",
+  "ja": "Steamワークショップを開く"
+ },
+ "Menu/UGC/PromoPanel/Button": {
+  "src": "2de0456c1f",
+  "ja": "Steamワークショップを開く"
+ },
+ "Menu/UGC/PromoPanel/Description": {
+  "src": "4f6704c4d1",
+  "ja": "絵画、ラグ、壁、床、サンドボックスの病院を作成・共有・ダウンロードできます。"
+ },
+ "Menu/UGC/PromoPanel/Title": {
+  "src": "52630f1381",
+  "ja": "Steamワークショップ"
+ },
+ "Menu/UGC/PromoPanel/Title_InteriorDesigner": {
+  "src": "e6ef21501d",
+  "ja": "インテリアデザイナー"
+ },
+ "Menu/UGC/Publish/Button_CreateAsNewItem": {
+  "src": "ba35f675a8",
+  "ja": "新規アイテムとして作成"
+ },
+ "Menu/UGC/Publish/Button_Create_CS": {
+  "src": "ff5c22f14a",
+  "ja": "ワークショップアイテムを作成"
+ },
+ "Menu/UGC/Publish/Button_UpdateOther": {
+  "src": "f671c55731",
+  "ja": "<nobr>別のアイテム</nobr>\nを更新"
+ },
+ "Menu/UGC/Publish/Button_Update_CS": {
+  "src": "f165f28b20",
+  "ja": "ワークショップアイテムを更新"
+ },
+ "Menu/UGC/Publish/PackContents": {
+  "src": "8928ed6086",
+  "ja": "このパックの内容："
+ },
+ "Menu/UGC/Publish/PackContents_CS": {
+  "src": "8928ed6086",
+  "ja": "このパックの内容："
+ },
+ "Menu/UGC/Publish/Privacy_FriendsOnly": {
+  "src": "4cf7ee0b9c",
+  "ja": "フレンドのみ"
+ },
+ "Menu/UGC/Publish/Privacy_Private": {
+  "src": "7acdf85c69",
+  "ja": "非公開"
+ },
+ "Menu/UGC/Publish/Privacy_Public": {
+  "src": "3d067bedfe",
+  "ja": "公開"
+ },
+ "Menu/UGC/Publish/PublishToSteamWorkshop": {
+  "src": "fc20ebc3a3",
+  "ja": "Steamワークショップに公開"
+ },
+ "Menu/UGC/Publish/ReadSteamWorkshopAgreement": {
+  "src": "5d739c6a9d",
+  "ja": "Steamワークショップ利用規約を読む"
+ },
+ "Menu/UGC/Publish/Title": {
+  "src": "1d0a4a64a9",
+  "ja": "Steamワークショップで共有"
+ },
+ "Menu/UGC/Publish/WorkshopDescription": {
+  "src": "49a2dd834f",
+  "ja": "ワークショップの説明"
+ },
+ "Menu/UGC/Publish/WorkshopDescription_Default": {
+  "src": "481dd436a1",
+  "ja": "アイテムの説明を入力…"
+ },
+ "Menu/UGC/Publish/WorkshopPreviewImage": {
+  "src": "a6ce4c3ae4",
+  "ja": "ワークショップのプレビュー画像"
+ },
+ "Menu/UGC/Publish/WorkshopPreviewImage_Description": {
+  "src": "9a60cfc59e",
+  "ja": "ワークショップに表示する画像ファイルを選択してください"
+ },
+ "Menu/UGC/Publish/WorkshopTitle": {
+  "src": "e66af31abf",
+  "ja": "<nobr>ワークショップのタイトル</nobr>"
+ },
+ "Menu/UGC/Publish/WorkshopTitle_Default": {
+  "src": "0f0bfcf506",
+  "ja": "アイテムのタイトルを入力…"
+ },
+ "Menu/UGC/RecommendedResolution_CS": {
+  "src": "b800fb03c1",
+  "ja": "推奨解像度：{[WIDTH]}×{[HEIGHT]}"
+ },
+ "Menu/UGC/RoomCustomisation/EditFloor_CS": {
+  "src": "b37e8315a7",
+  "ja": "床データを編集"
+ },
+ "Menu/UGC/RoomCustomisation/EditWall_CS": {
+  "src": "e05200ee37",
+  "ja": "壁データを編集"
+ },
+ "Menu/UGC/RoomCustomisation/Title_Floor_Create_CS": {
+  "src": "55d66f309b",
+  "ja": "床材を作成"
+ },
+ "Menu/UGC/RoomCustomisation/Title_Floor_Update_CS": {
+  "src": "5ecf15c41b",
+  "ja": "床材を更新"
+ },
+ "Menu/UGC/RoomCustomisation/Title_Wall_Create_CS": {
+  "src": "748681f8d7",
+  "ja": "壁紙を作成"
+ },
+ "Menu/UGC/RoomCustomisation/Title_Wall_Update_CS": {
+  "src": "2de9587c57",
+  "ja": "壁紙を更新"
+ },
+ "Menu/UGC/RoomCustomisation/UGCButtonTooltip": {
+  "src": "53ad0d514e",
+  "ja": "壁や床の作成・共有・ダウンロード"
+ },
+ "Menu/UGC/RoomCustomisation/ViewInSteamWorkshop_CS": {
+  "src": "ed3e303ed1",
+  "ja": "Steamワークショップで見る"
+ },
+ "Menu/UGC/SubType": {
+  "src": "4233668e4d",
+  "ja": "サブタイプ"
+ },
+ "Menu/UGC/Tooltip_LocalContent": {
+  "src": "5118fa2600",
+  "ja": "ユーザー作成アイテム（ローカル）"
+ },
+ "Menu/UGC/Tooltip_SubscribedContent": {
+  "src": "69d7a6e29d",
+  "ja": "ユーザー作成アイテム（サブスクライブ済み）"
+ },
+ "Menu/UGC/Tooltip_UGC": {
+  "src": "463d85a0d1",
+  "ja": "ユーザー作成コンテンツ"
+ },
+ "Menu/UGC/Tooltip_ViewSteamWorkshop": {
+  "src": "ed3e303ed1",
+  "ja": "Steamワークショップで見る"
+ },
+ "Menu/UGC/Type": {
+  "src": "a1fa277792",
+  "ja": "種類"
+ },
+ "Menu/ViewYearlyReview/AnnualBonus": {
+  "src": "5bf14e364c",
+  "ja": "年間ボーナス"
+ },
+ "Menu/ViewYearlyReview/AwardCountdown": {
+  "src": "b79774a38b",
+  "ja": "表彰式まで"
+ },
+ "Menu/ViewYearlyReview/FullPayReview": {
+  "src": "711e66520a",
+  "ja": "全スタッフの給与査定"
+ },
+ "Menu/ViewYearlyReview/IncomeLastYear": {
+  "src": "e302938fed",
+  "ja": "昨年の収入："
+ },
+ "Menu/ViewYearlyReview/JobTitle": {
+  "src": "754e1e134b",
+  "ja": "役職"
+ },
+ "Menu/ViewYearlyReview/Overview": {
+  "src": "3b878279a0",
+  "ja": "概要"
+ },
+ "Menu/ViewYearlyReview/Pay": {
+  "src": "99938b17c9",
+  "ja": "給料"
+ },
+ "Menu/ViewYearlyReview/PotentialAnnualBonus": {
+  "src": "336891c766",
+  "ja": "年間ボーナス見込み"
+ },
+ "Menu/ViewYearlyReview/SponseredBy": {
+  "src": "eaeac1add3",
+  "ja": "提供：ゲップ！エナジードリンク"
+ },
+ "Menu/ViewYearlyReview/Title": {
+  "src": "d13c066812",
+  "ja": "表彰式と年次レビュー"
+ },
+ "Menu/ViewYearlyReview/TotalStaffWages": {
+  "src": "4e3a576ccc",
+  "ja": "スタッフの給料総額："
+ },
+ "Menu/ViewYearlyReview/ViewButton": {
+  "src": "4351cfebe4",
+  "ja": "表示"
+ },
+ "Menu/ViewYearlyReview/WorklifeBalance": {
+  "src": "700116a441",
+  "ja": "ワークライフバランス"
+ },
+ "Menu/ViewYearlyReview/YearlyTargets": {
+  "src": "073e52cd15",
+  "ja": "年間目標"
+ },
+ "Menu/YearlyBusinessReview/MoraleHigh_CS": {
+  "src": "655d20c1ca",
+  "ja": "高"
+ },
+ "Menu/YearlyBusinessReview/MoraleLow_CS": {
+  "src": "28d0edd045",
+  "ja": "低"
+ },
+ "Menu/YearlyBusinessReview/MoraleMedium_CS": {
+  "src": "87f8a6ab85",
+  "ja": "中"
+ },
+ "Menu/YearlyBusinessReview/MoraleNone_CS": {
+  "src": "0313cb98e5",
+  "ja": "士気：なし"
+ },
+ "Menu/YearlyBusinessReview/Morale_CS": {
+  "src": "9850927659",
+  "ja": "士気：{[VALUE]}"
+ },
+ "Menu/YearlyBusinessReview/NumAssistants_CS": {
+  "src": "af50fcb394",
+  "ja": "アシスタント{[VALUE]}人"
+ },
+ "Menu/YearlyBusinessReview/NumDoctors_CS": {
+  "src": "0cb454a9aa",
+  "ja": "医師{[VALUE]}人"
+ },
+ "Menu/YearlyBusinessReview/NumJanitors_CS": {
+  "src": "0e741e364c",
+  "ja": "用務員{[VALUE]}人"
+ },
+ "Menu/YearlyBusinessReview/NumNurses_CS": {
+  "src": "09c221916a",
+  "ja": "看護師{[VALUE]}人"
+ },
+ "Menu/YearlyBusinessReview/Reputation_CS": {
+  "src": "e20d0e9b69",
+  "ja": "評判：+{[VALUE]}%"
+ },
+ "Menu/YearlyBusinessReview/TotalAllowed_CS": {
+  "src": "16e3206696",
+  "ja": "合計：{[VALUE1]}、休憩可能：{[VALUE2]}"
+ },
+ "Menu/YearlyReviewStats/AppraisalBad_CS": {
+  "src": "7ff3e75ce6",
+  "ja": "悪い"
+ },
+ "Menu/YearlyReviewStats/AppraisalFine_CS": {
+  "src": "5999b8900b",
+  "ja": "まずまず"
+ },
+ "Menu/YearlyReviewStats/AppraisalGreat_CS": {
+  "src": "63191e4ece",
+  "ja": "すばらしい"
+ },
+ "Menu/YearlyReviewStats/Appraisal_CS": {
+  "src": "298e7671e3",
+  "ja": "評価"
+ },
+ "Menu/YearlyReviewStats/CureRateOf_CS": {
+  "src": "3dff4472dd",
+  "ja": "治癒率{[VALUE]}%"
+ },
+ "Menu/YearlyReviewStats/HospitalLevelDownBy_CS": {
+  "src": "d4aa55bfba",
+  "ja": "病院レベルが{[VALUE]}低下"
+ },
+ "Menu/YearlyReviewStats/HospitalLevelUpBy_CS": {
+  "src": "76d65841a3",
+  "ja": "病院レベルが{[VALUE]}上昇"
+ },
+ "Menu/YearlyReviewStats/HospitalValueDownBy_CS": {
+  "src": "7be6903c38",
+  "ja": "病院価値が{[VALUE]}減少"
+ },
+ "Menu/YearlyReviewStats/HospitalValueUpBy_CS": {
+  "src": "d3018b9410",
+  "ja": "病院価値が{[VALUE]}増加"
+ },
+ "Menu/YearlyReviewStats/Income_CS": {
+  "src": "9200ebc5ef",
+  "ja": "収入：{[VALUE]}"
+ },
+ "Menu/YearlyReviewStats/IneffectiveTreatments_CS": {
+  "src": "eddc63b1cb",
+  "ja": "効果のなかった治療：{[VALUE]}件"
+ },
+ "Menu/YearlyReviewStats/NoChangeInLevel_CS": {
+  "src": "7ddaa38992",
+  "ja": "病院レベルに変化なし"
+ },
+ "Menu/YearlyReviewStats/NoChangeInReputation_CS": {
+  "src": "dc0b133b49",
+  "ja": "評判に変化なし"
+ },
+ "Menu/YearlyReviewStats/NoChangeInValue_CS": {
+  "src": "806cb22322",
+  "ja": "病院価値に変化なし"
+ },
+ "Menu/YearlyReviewStats/Outgoings_CS": {
+  "src": "0826e15421",
+  "ja": "支出：{[VALUE]}"
+ },
+ "Menu/YearlyReviewStats/PatientsCured_CS": {
+  "src": "952d3c6330",
+  "ja": "完治した患者：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/PatientsDeaths_CS": {
+  "src": "c4c977b004",
+  "ja": "死亡した患者：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/PatientsSentHome_CS": {
+  "src": "1fc7d04265",
+  "ja": "帰宅させた患者：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/Profit_CS": {
+  "src": "425b7cd785",
+  "ja": "利益：{[VALUE]}"
+ },
+ "Menu/YearlyReviewStats/RageQuits_CS": {
+  "src": "7b8468a425",
+  "ja": "キレて帰った患者：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/ReputationDownBy_CS": {
+  "src": "3c66e28b69",
+  "ja": "評判が{[VALUE]}%低下"
+ },
+ "Menu/YearlyReviewStats/ReputationUpBy_CS": {
+  "src": "040559136c",
+  "ja": "評判が{[VALUE]}%上昇"
+ },
+ "Menu/YearlyReviewStats/ResearchPointsEarned_CS": {
+  "src": "8ea95494b2",
+  "ja": "獲得した研究ポイント：{[VALUE]}"
+ },
+ "Menu/YearlyReviewStats/SilverEarned_CS": {
+  "src": "ad24b4e628",
+  "ja": "獲得したクドッシュ：{[VALUE]}"
+ },
+ "Menu/YearlyReviewStats/StaffFired_CS": {
+  "src": "f14c75d218",
+  "ja": "解雇したスタッフ：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/StaffHired_CS": {
+  "src": "3ec2dcedc7",
+  "ja": "雇用したスタッフ：{[VALUE]}人"
+ },
+ "Menu/YearlyReviewStats/StaffMorale_CS": {
+  "src": "bbb9aaf07b",
+  "ja": "スタッフの士気：{[VALUE]}%"
+ },
+ "Menu/YearlyReviewStats/StaffTrained_CS": {
+  "src": "8e05b79933",
+  "ja": "研修を受けたスタッフ：{[VALUE]}人"
+ },
+ "Menu/Yes": {
+  "src": "93cba07454",
+  "ja": "はい"
+ }
+}

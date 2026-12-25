@@ -1,0 +1,58 @@
+{
+ "Patient/DeathRecord/HealthDepleted_CS": {
+  "src": "bb966128e5",
+  "ja": "健康度切れ"
+ },
+ "Patient/DeathRecord/TreatmentFailed_CS": {
+  "src": "cba4a7a7fa",
+  "ja": "{[ILLNESS]}の治療失敗"
+ },
+ "Patient/DeathRecord/Undefined_CS": {
+  "src": "0cc3268077",
+  "ja": "謎の死"
+ },
+ "Patient/Status_Cured_CS": {
+  "src": "1b68d16860",
+  "ja": "完治！"
+ },
+ "Patient/Status_DiagnosisRoomRequired_CS": {
+  "src": "d87a9af48f",
+  "ja": "さらに診断が必要！"
+ },
+ "Patient/Status_Dying_Health_CS": {
+  "src": "0b72c9ec02",
+  "ja": "死にかけ！（健康度切れ）"
+ },
+ "Patient/Status_Dying_Treatment_CS": {
+  "src": "f560398aa6",
+  "ja": "死にかけ！（治療失敗）"
+ },
+ "Patient/Status_FurtherDiagnosisRequired_CS": {
+  "src": "0cf72ee25e",
+  "ja": "追加の診断が必要"
+ },
+ "Patient/Status_GoingToReception_CS": {
+  "src": "f479b80fb7",
+  "ja": "受付へ移動中"
+ },
+ "Patient/Status_GoingToRoom_CS": {
+  "src": "a2ee10d260",
+  "ja": "受診予定：{[ROOM]}"
+ },
+ "Patient/Status_RageQuitting_CS": {
+  "src": "a8907bcfe5",
+  "ja": "キレて帰宅中！"
+ },
+ "Patient/Status_TreatmentIneffective_CS": {
+  "src": "0aaae6d321",
+  "ja": "治療効果なし"
+ },
+ "Patient/Status_TreatmentRoomRequired_CS": {
+  "src": "45d012921f",
+  "ja": "{[ROOM]}が必要！"
+ },
+ "Patient/Status_WaitingForReceptionist_CS": {
+  "src": "6181b739ec",
+  "ja": "受付係待ち"
+ }
+}

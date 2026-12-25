@@ -1,0 +1,354 @@
+{
+ "HospitalEvent/BudgetRefund_CS": {
+  "src": "1bb4bfac15",
+  "ja": "予算の払い戻し"
+ },
+ "HospitalEvent/DiagnosisCertainty_CS": {
+  "src": "438da63d10",
+  "ja": "診断確度：{0}"
+ },
+ "HospitalEvent/DiagnosisSessionCompleted_CS": {
+  "src": "290acdc108",
+  "ja": "{[STAFF]}が{[ROOM]}で{[PATIENT]}を診断"
+ },
+ "HospitalEvent/EarlyLoanRepayment_CS": {
+  "src": "f6071e4611",
+  "ja": "融資の繰り上げ返済"
+ },
+ "HospitalEvent/Earthquake_CS": {
+  "src": "acbd387c2e",
+  "ja": "地震！"
+ },
+ "HospitalEvent/EnergyBillPaid_CS": {
+  "src": "9b6d0ace3d",
+  "ja": "毎月の光熱費"
+ },
+ "HospitalEvent/EpidemicEnd_Abandoned_CS": {
+  "src": "c3054103b2",
+  "ja": "伝染病対策を放棄"
+ },
+ "HospitalEvent/EpidemicEnd_CS": {
+  "src": "199be228b7",
+  "ja": "伝染病が終息"
+ },
+ "HospitalEvent/EpidemicEnd_Failed_CS": {
+  "src": "b840fbb655",
+  "ja": "伝染病対策に失敗"
+ },
+ "HospitalEvent/EpidemicEnd_Incomplete_CS": {
+  "src": "9d8465080f",
+  "ja": "伝染病対策が未完了で終了"
+ },
+ "HospitalEvent/EpidemicEnd_Successful_CS": {
+  "src": "be9f7ecdd3",
+  "ja": "伝染病対策に成功"
+ },
+ "HospitalEvent/EpidemicStart_CS": {
+  "src": "9960b390b1",
+  "ja": "伝染病が発生"
+ },
+ "HospitalEvent/GhostCaptured_CS": {
+  "src": "187dfeabf6",
+  "ja": "{[STAFF]}が{[NAME]}の幽霊を捕獲"
+ },
+ "HospitalEvent/HospitalReputation_CS": {
+  "src": "b43656a008",
+  "ja": "病院の評判：{0}"
+ },
+ "HospitalEvent/IllnessDifficulty_CS": {
+  "src": "b5833c35b0",
+  "ja": "病気の難易度：{0}"
+ },
+ "HospitalEvent/ItemBought_CS": {
+  "src": "2b40f75738",
+  "ja": "{[ITEM]}を購入"
+ },
+ "HospitalEvent/ItemSold_CS": {
+  "src": "8c0e2eb929",
+  "ja": "{[ITEM]}を売却"
+ },
+ "HospitalEvent/JanitorJobCompleted_BlockedToilet_CS": {
+  "src": "a461ba5e82",
+  "ja": "{[STAFF]}がトイレの詰まりを解消"
+ },
+ "HospitalEvent/JanitorJobCompleted_BrokenMachine_CS": {
+  "src": "69ba2c35f4",
+  "ja": "{[STAFF]}が{[ITEM]}を修理"
+ },
+ "HospitalEvent/JanitorJobCompleted_Ghost_CS": {
+  "src": "769135ad8e",
+  "ja": "{[STAFF]}が幽霊を捕獲"
+ },
+ "HospitalEvent/JanitorJobCompleted_Litter_CS": {
+  "src": "ee4e046f88",
+  "ja": "{[STAFF]}がゴミを掃除"
+ },
+ "HospitalEvent/JanitorJobCompleted_MedicalWaste_CS": {
+  "src": "e5aebe7ad1",
+  "ja": "{[STAFF]}が汚物を掃除"
+ },
+ "HospitalEvent/JanitorJobCompleted_OutOfStock_CS": {
+  "src": "43a04a2d8a",
+  "ja": "{[STAFF]}が{[ITEM]}を補充"
+ },
+ "HospitalEvent/JanitorJobCompleted_WiltedPlant_CS": {
+  "src": "a5d4a8ac8d",
+  "ja": "{[STAFF]}が植物に水やり"
+ },
+ "HospitalEvent/LoanRepayment_CS": {
+  "src": "fa8b815d91",
+  "ja": "融資の返済"
+ },
+ "HospitalEvent/LoanTakenOut_CS": {
+  "src": "91f5194472",
+  "ja": "融資の借り入れ"
+ },
+ "HospitalEvent/MachineExploded_CS": {
+  "src": "0b2f2e3d00",
+  "ja": "{[ITEM]}が爆発！"
+ },
+ "HospitalEvent/MachineUpgradeCancelled_CS": {
+  "src": "55acbe68cf",
+  "ja": "{[ITEM]}のアップグレードを中止"
+ },
+ "HospitalEvent/MachineUpgradeComplete_CS": {
+  "src": "28f6b24ba9",
+  "ja": "{[STAFF]}が{[ITEM]}のアップグレードを完了"
+ },
+ "HospitalEvent/MachineUpgradeStarted_CS": {
+  "src": "db3d331840",
+  "ja": "{[ITEM]}のアップグレードを開始"
+ },
+ "HospitalEvent/MarketingCampaignEnd_CS": {
+  "src": "63da091bec",
+  "ja": "{[CAMPAIGN]}が終了"
+ },
+ "HospitalEvent/MarketingCampaignStart_CS": {
+  "src": "961685c000",
+  "ja": "{[CAMPAIGN]}を開始"
+ },
+ "HospitalEvent/MarketingJobStartedByStaff_CS": {
+  "src": "b52e44d8f8",
+  "ja": "{[STAFF]}がマーケティング業務「{[PROJECT]}」を開始"
+ },
+ "HospitalEvent/ObjectiveCompleted_Abandoned_CS": {
+  "src": "845d21a97b",
+  "ja": "目標「{[OBJECTIVE]}」を放棄"
+ },
+ "HospitalEvent/ObjectiveCompleted_Failed_CS": {
+  "src": "048b04f06b",
+  "ja": "目標「{[OBJECTIVE]}」に失敗"
+ },
+ "HospitalEvent/ObjectiveCompleted_Incomplete_CS": {
+  "src": "0d41a84a1c",
+  "ja": "目標「{[OBJECTIVE]}」が未完了で終了"
+ },
+ "HospitalEvent/ObjectiveCompleted_Successful_CS": {
+  "src": "a38d99f8d7",
+  "ja": "目標「{[OBJECTIVE]}」を達成"
+ },
+ "HospitalEvent/PatientArrival_CS": {
+  "src": "50db0edf85",
+  "ja": "{[NAME]}が来院"
+ },
+ "HospitalEvent/PatientDeath_CS": {
+  "src": "5b36b37e67",
+  "ja": "{[PATIENT]}が死亡"
+ },
+ "HospitalEvent/PatientRageQuit_CS": {
+  "src": "6080bfacc8",
+  "ja": "{[PATIENT]}がキレて帰宅"
+ },
+ "HospitalEvent/PatientSentHome_CS": {
+  "src": "20c9c2c367",
+  "ja": "{[PATIENT]}を帰宅させた"
+ },
+ "HospitalEvent/PatientSentThroughTimeTreated_CS": {
+  "src": "5edd258ba2",
+  "ja": "{[PATIENT]}を時空の彼方へ転送"
+ },
+ "HospitalEvent/PatientSentThroughTimeUntreated_CS": {
+  "src": "43c2d746fe",
+  "ja": "未治療の{[PATIENT]}を時空の彼方へ転送"
+ },
+ "HospitalEvent/PlotBought_CS": {
+  "src": "3b8bf514c2",
+  "ja": "{[NAME]}を購入"
+ },
+ "HospitalEvent/RageQuit_FurtherDiagnosis": {
+  "src": "30a068de7f",
+  "ja": "{[NAME]}が追加の診断を待ちきれずキレて帰宅"
+ },
+ "HospitalEvent/RageQuit_Happiness": {
+  "src": "8aac8e2057",
+  "ja": "{[NAME]}がキレて帰宅。主な不満：{[COMPLAINTS]}"
+ },
+ "HospitalEvent/RageQuit_WaitingForRoom": {
+  "src": "25593fc13c",
+  "ja": "{[NAME]}が{[ROOM]}を待ちきれずキレて帰宅"
+ },
+ "HospitalEvent/ReceptionCheckIn_CS": {
+  "src": "89ea95842b",
+  "ja": "{[STAFF]}が受付で{[NAME]}の来院手続きを完了"
+ },
+ "HospitalEvent/RefusedToPay_Diagnosis_CS": {
+  "src": "44d2ba8e68",
+  "ja": "{[NAME]}が{[ROOM]}の料金の支払いを拒否"
+ },
+ "HospitalEvent/RefusedToPay_Item_CS": {
+  "src": "cdc3d9d7aa",
+  "ja": "{[NAME]}が{[ITEM]}の代金の支払いを拒否"
+ },
+ "HospitalEvent/RefusedToPay_Treatment_CS": {
+  "src": "44d2ba8e68",
+  "ja": "{[NAME]}が{[ROOM]}の料金の支払いを拒否"
+ },
+ "HospitalEvent/ResearchJobStartedByStaff_CS": {
+  "src": "c30ed23b62",
+  "ja": "{[STAFF]}が{[PROJECT]}の研究を開始"
+ },
+ "HospitalEvent/ResearchProjectCompleted_CS": {
+  "src": "7825b693a7",
+  "ja": "{[PROJECT]}が完了"
+ },
+ "HospitalEvent/ResearchProjectStarted_CS": {
+  "src": "25805879c7",
+  "ja": "{[PROJECT]}を開始"
+ },
+ "HospitalEvent/RetailMonthlySummary_CS": {
+  "src": "f076e28a65",
+  "ja": "物販の月間売上"
+ },
+ "HospitalEvent/RoomBuilt_CS": {
+  "src": "000908152c",
+  "ja": "{[ROOM]}を建設"
+ },
+ "HospitalEvent/RoomSold_CS": {
+  "src": "6d1cdfff43",
+  "ja": "{[ROOM]}を売却"
+ },
+ "HospitalEvent/StaffBreakEnd_CS": {
+  "src": "88ce3aec76",
+  "ja": "{[STAFF]}が仕事に復帰"
+ },
+ "HospitalEvent/StaffBreakStart_CS": {
+  "src": "9bd0b1e129",
+  "ja": "{[STAFF]}が休憩を開始"
+ },
+ "HospitalEvent/StaffChallengeCompleted_Abandoned_CS": {
+  "src": "f697eec347",
+  "ja": "{[STAFF]}がスタッフチャレンジを放棄"
+ },
+ "HospitalEvent/StaffChallengeCompleted_Failed_CS": {
+  "src": "b160eccb95",
+  "ja": "{[STAFF]}がスタッフチャレンジに失敗"
+ },
+ "HospitalEvent/StaffChallengeCompleted_Incomplete_CS": {
+  "src": "c44d2e50b3",
+  "ja": "{[STAFF]}がスタッフチャレンジを完了できず"
+ },
+ "HospitalEvent/StaffChallengeCompleted_Successful_CS": {
+  "src": "e31aed39d8",
+  "ja": "{[STAFF]}がスタッフチャレンジに成功"
+ },
+ "HospitalEvent/StaffFired_CS": {
+  "src": "a2f890d00a",
+  "ja": "{[STAFF]}を解雇"
+ },
+ "HospitalEvent/StaffHired_CS": {
+  "src": "493746381c",
+  "ja": "{[STAFF]}を雇用"
+ },
+ "HospitalEvent/StaffPayRise_CS": {
+  "src": "369a9e2f41",
+  "ja": "{[STAFF]}が昇給"
+ },
+ "HospitalEvent/StaffPromoted_CS": {
+  "src": "c78615d831",
+  "ja": "{[STAFF]}が昇進"
+ },
+ "HospitalEvent/StaffResigned_CS": {
+  "src": "02332abf21",
+  "ja": "{[STAFF]}が退職"
+ },
+ "HospitalEvent/StaffSkill_CS": {
+  "src": "7173dc3795",
+  "ja": "スタッフのスキル：{0}"
+ },
+ "HospitalEvent/StaffWagesPaid_CS": {
+  "src": "7406e31461",
+  "ja": "スタッフの給与支払い"
+ },
+ "HospitalEvent/TraineeCompletedCourse_CS": {
+  "src": "ac844bae32",
+  "ja": "{[STAFF]}が{[QUALIFICATION]}を習得"
+ },
+ "HospitalEvent/TraineeStartedCourse_CS": {
+  "src": "da24070f9a",
+  "ja": "{[STAFF]}が{[QUALIFICATION]}の受講を開始"
+ },
+ "HospitalEvent/TrainerStartedCourse_CS": {
+  "src": "b926b8cc32",
+  "ja": "{[STAFF]}が{[QUALIFICATION]}の講義を開始"
+ },
+ "HospitalEvent/TreatmentSessionCompleted_Cured_CS": {
+  "src": "e066472afa",
+  "ja": "{[STAFF]}が{[ROOM]}で{[PATIENT]}を治癒"
+ },
+ "HospitalEvent/TreatmentSessionCompleted_Death_CS": {
+  "src": "b0cc8eff3e",
+  "ja": "{[STAFF]}が{[ROOM]}で{[PATIENT]}を治療（死亡）"
+ },
+ "HospitalEvent/TreatmentSessionCompleted_Ineffective_CS": {
+  "src": "42f8a8bfc7",
+  "ja": "{[STAFF]}が{[ROOM]}で{[PATIENT]}を治療（失敗）"
+ },
+ "HospitalEvent/Upgrades_CS": {
+  "src": "bcef52ac12",
+  "ja": "アップグレード：{0}"
+ },
+ "HospitalEvent/VIPArrival_CS": {
+  "src": "50db0edf85",
+  "ja": "{[NAME]}が来院"
+ },
+ "HospitalEvent/VIPArriving_CS": {
+  "src": "45d4e93f59",
+  "ja": "到着間近"
+ },
+ "HospitalEvent/VIPExit_Abandoned_CS": {
+  "src": "800fefa4f3",
+  "ja": "{[NAME]}が訪問を中断"
+ },
+ "HospitalEvent/VIPExit_Failed_CS": {
+  "src": "7f0d244654",
+  "ja": "{[NAME]}の訪問は失敗"
+ },
+ "HospitalEvent/VIPExit_Incomplete_CS": {
+  "src": "01e767137d",
+  "ja": "{[NAME]}の訪問は未完了"
+ },
+ "HospitalEvent/VIPExit_Successful_CS": {
+  "src": "56cfa12233",
+  "ja": "{[NAME]}の訪問は成功"
+ },
+ "HospitalEvent/VIPLeaving_CS": {
+  "src": "73fa693f80",
+  "ja": "病院から<nobr>退出中</nobr>"
+ },
+ "HospitalEvent/VIPPatientGroupPlural_CS": {
+  "src": "53cabdf7ee",
+  "ja": "{[PLURALNAME]}が来院"
+ },
+ "HospitalEvent/VIPPatientGroup_CS": {
+  "src": "50db0edf85",
+  "ja": "{[NAME]}が来院"
+ },
+ "HospitalEvent/VIPTouring_CS": {
+  "src": "c1cdb304b7",
+  "ja": "見学中…"
+ },
+ "HospitalEvent/VIPVisitingRoom_CS": {
+  "src": "403d46a76c",
+  "ja": "{[ROOM]}を<nobr>見学中</nobr>"
+ }
+}
